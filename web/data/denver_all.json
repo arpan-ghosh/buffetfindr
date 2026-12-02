@@ -123,14 +123,15 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 30,
+    "buffet_score": 50,
     "buffet_confidence": "MEDIUM",
     "buffet_evidence": [
-      "buffet on website: buffet"
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query"
     ],
     "is_buffet": true,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Denver",
     "scraped_at": "2026-11-14T20:51:43.937000Z"
   },
@@ -255,12 +256,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Denver",
     "scraped_at": "2026-11-14T20:51:50.839665Z"
   },
@@ -389,12 +392,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Denver",
     "scraped_at": "2026-11-14T20:51:51.334760Z"
   },
@@ -526,12 +531,14 @@
       "service",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Denver",
     "scraped_at": "2026-11-14T20:51:51.649006Z"
   },
@@ -646,12 +653,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Denver",
     "scraped_at": "2026-11-14T20:51:54.076592Z"
   },
@@ -768,12 +777,14 @@
       "service",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Denver",
     "scraped_at": "2026-11-14T20:51:54.362607Z"
   },
@@ -905,12 +916,14 @@
       "service",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Denver",
     "scraped_at": "2026-11-14T20:51:55.785212Z"
   },
@@ -1036,12 +1049,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Denver",
     "scraped_at": "2026-11-14T20:51:56.145476Z"
   },
@@ -3382,12 +3397,14 @@
       "service",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Lakewood",
     "scraped_at": "2026-11-14T20:52:08.363984Z"
   },
@@ -3507,12 +3524,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian Sunday buffet",
     "search_location": "Lakewood",
     "scraped_at": "2026-11-14T20:52:08.641130Z"
   },
@@ -3639,12 +3658,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Lakewood",
     "scraped_at": "2026-11-14T20:52:09.220024Z"
   },
@@ -3759,12 +3780,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian Sunday buffet",
     "search_location": "Arvada / Wheat Ridge",
     "scraped_at": "2026-11-14T20:52:10.491183Z"
   },
@@ -3892,12 +3915,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Arvada / Wheat Ridge",
     "scraped_at": "2026-11-14T20:52:12.421947Z"
   },
@@ -4026,12 +4051,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Arvada / Wheat Ridge",
     "scraped_at": "2026-11-14T20:52:12.741392Z"
   },
@@ -4169,15 +4196,16 @@
       "service",
       "establishment"
     ],
-    "buffet_score": 55,
-    "buffet_confidence": "MEDIUM",
+    "buffet_score": 75,
+    "buffet_confidence": "HIGH",
     "buffet_evidence": [
       "buffet mentioned in 3/5 reviews",
-      "buffet in Google summary"
+      "buffet in Google summary",
+      "matched 'Indian buffet' search query"
     ],
     "is_buffet": true,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Arvada / Wheat Ridge",
     "scraped_at": "2026-11-14T20:52:13.226559Z"
   },
@@ -4669,14 +4697,15 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 15,
-    "buffet_confidence": "LOW",
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
     "buffet_evidence": [
-      "buffet mentioned in 1 review"
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
     ],
-    "is_buffet": false,
+    "is_buffet": true,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Green Valley Ranch / DIA",
     "scraped_at": "2026-11-14T20:52:15.732730Z"
   },
@@ -5087,12 +5116,14 @@
       "service",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian Sunday buffet",
     "search_location": "Aurora",
     "scraped_at": "2026-11-14T20:52:17.895277Z"
   },
@@ -5241,12 +5272,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian Sunday buffet",
     "search_location": "Aurora",
     "scraped_at": "2026-11-14T20:52:20.745900Z"
   },
@@ -5385,12 +5418,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Aurora",
     "scraped_at": "2026-11-14T20:52:20.951079Z"
   },
@@ -5522,12 +5557,14 @@
       "service",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian weekend buffet",
     "search_location": "Aurora",
     "scraped_at": "2026-11-14T20:52:21.579622Z"
   },
@@ -5640,12 +5677,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian Sunday buffet",
     "search_location": "Southeast Aurora / Southlands",
     "scraped_at": "2026-11-14T20:52:25.656663Z"
   },
@@ -5771,15 +5810,16 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 40,
-    "buffet_confidence": "MEDIUM",
+    "buffet_score": 60,
+    "buffet_confidence": "HIGH",
     "buffet_evidence": [
       "buffet mentioned in 2/5 reviews",
-      "buffet in Google summary"
+      "buffet in Google summary",
+      "matched 'Indian buffet' search query"
     ],
     "is_buffet": true,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Southeast Aurora / Southlands",
     "scraped_at": "2026-11-14T20:52:25.916133Z"
   },
@@ -5909,12 +5949,14 @@
       "service",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Southeast Aurora / Southlands",
     "scraped_at": "2026-11-14T20:52:27.055634Z"
   },
@@ -6039,12 +6081,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Southeast Aurora / Southlands",
     "scraped_at": "2026-11-14T20:52:33.069039Z"
   },
@@ -6238,12 +6282,14 @@
       "service",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian weekend buffet",
     "search_location": "Southeast Aurora / Southlands",
     "scraped_at": "2026-11-14T20:52:33.411303Z"
   },
@@ -6366,12 +6412,14 @@
       "service",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian Sunday buffet",
     "search_location": "Southeast Aurora / Southlands",
     "scraped_at": "2026-11-14T20:52:34.584964Z"
   },
@@ -6650,12 +6698,14 @@
       "service",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Centennial / DTC",
     "scraped_at": "2026-11-14T20:52:39.732741Z"
   },
@@ -6780,12 +6830,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Centennial / DTC",
     "scraped_at": "2026-11-14T20:52:40.433890Z"
   },
@@ -6912,12 +6964,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Centennial / DTC",
     "scraped_at": "2026-11-14T20:52:41.019873Z"
   },
@@ -7030,12 +7084,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Littleton / Ken Caryl",
     "scraped_at": "2026-11-14T20:52:42.995333Z"
   },
@@ -7291,12 +7347,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Littleton / Ken Caryl",
     "scraped_at": "2026-11-14T20:52:46.817087Z"
   },
@@ -7424,12 +7482,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Littleton / Ken Caryl",
     "scraped_at": "2026-11-14T20:52:47.307132Z"
   },
@@ -7550,12 +7610,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Highlands Ranch / Lone Tree",
     "scraped_at": "2026-11-14T20:52:49.357213Z"
   },
@@ -7681,12 +7743,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Parker",
     "scraped_at": "2026-11-14T20:52:50.901876Z"
   },
@@ -7994,12 +8058,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian Sunday buffet",
     "search_location": "Westminster / Broomfield",
     "scraped_at": "2026-11-14T20:52:55.682379Z"
   },
@@ -8130,14 +8196,15 @@
       "service",
       "establishment"
     ],
-    "buffet_score": 40,
-    "buffet_confidence": "MEDIUM",
+    "buffet_score": 60,
+    "buffet_confidence": "HIGH",
     "buffet_evidence": [
-      "buffet mentioned in 4/5 reviews"
+      "buffet mentioned in 4/5 reviews",
+      "matched 'Indian buffet' search query"
     ],
     "is_buffet": true,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian Sunday buffet",
     "search_location": "Westminster / Broomfield",
     "scraped_at": "2026-11-14T20:52:57.102626Z"
   },
@@ -8766,12 +8833,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Thornton",
     "scraped_at": "2026-11-14T20:53:04.480408Z"
   },
@@ -8887,12 +8956,14 @@
       "service",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian Sunday buffet",
     "search_location": "Thornton",
     "scraped_at": "2026-11-14T20:53:04.895666Z"
   },
@@ -9536,16 +9607,17 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 85,
+    "buffet_score": 100,
     "buffet_confidence": "HIGH",
     "buffet_evidence": [
       "buffet mentioned in 5/5 reviews",
       "buffet on website: buffet, lunch buffet, dinner buffet",
-      "buffet in Google summary"
+      "buffet in Google summary",
+      "matched 'Indian buffet' search query"
     ],
     "is_buffet": true,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian Sunday buffet",
     "search_location": "Louisville / Lafayette",
     "scraped_at": "2026-11-14T20:53:07.433239Z"
   },
@@ -9761,14 +9833,15 @@
       "service",
       "establishment"
     ],
-    "buffet_score": 15,
-    "buffet_confidence": "LOW",
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
     "buffet_evidence": [
-      "buffet mentioned in 1 review"
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
     ],
-    "is_buffet": false,
+    "is_buffet": true,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian Sunday buffet",
     "search_location": "Louisville / Lafayette",
     "scraped_at": "2026-11-14T20:53:09.514401Z"
   },
@@ -9888,12 +9961,14 @@
       "service",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Louisville / Lafayette",
     "scraped_at": "2026-11-14T20:53:09.839044Z"
   },
@@ -10743,12 +10818,14 @@
       "service",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Boulder",
     "scraped_at": "2026-11-14T20:53:19.332131Z"
   },
@@ -10922,12 +10999,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Boulder",
     "scraped_at": "2026-11-14T20:53:20.389984Z"
   },
@@ -11116,12 +11195,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Boulder",
     "scraped_at": "2026-11-14T20:53:20.749527Z"
   },
@@ -11330,12 +11411,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Boulder",
     "scraped_at": "2026-11-14T20:53:27.410139Z"
   },
@@ -11548,12 +11631,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Boulder",
     "scraped_at": "2026-11-14T20:53:27.698174Z"
   },
@@ -11764,14 +11849,15 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 15,
-    "buffet_confidence": "LOW",
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
     "buffet_evidence": [
-      "buffet mentioned in 1 review"
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
     ],
-    "is_buffet": false,
+    "is_buffet": true,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Boulder",
     "scraped_at": "2026-11-14T20:53:28.796843Z"
   },
@@ -11955,14 +12041,15 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 25,
-    "buffet_confidence": "LOW",
+    "buffet_score": 45,
+    "buffet_confidence": "MEDIUM",
     "buffet_evidence": [
-      "buffet mentioned in 2/5 reviews"
+      "buffet mentioned in 2/5 reviews",
+      "matched 'Indian buffet' search query"
     ],
-    "is_buffet": false,
+    "is_buffet": true,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Boulder",
     "scraped_at": "2026-11-14T20:53:30.108609Z"
   },
@@ -12273,12 +12360,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Longmont",
     "scraped_at": "2026-11-14T20:53:34.128986Z"
   },
@@ -12468,12 +12557,14 @@
       "service",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Longmont",
     "scraped_at": "2026-11-14T20:53:34.472136Z"
   },
@@ -12622,12 +12713,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian Sunday buffet",
     "search_location": "Longmont",
     "scraped_at": "2026-11-14T20:53:35.327784Z"
   },
@@ -12812,12 +12905,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Longmont",
     "scraped_at": "2026-11-14T20:53:36.190946Z"
   },
@@ -12942,12 +13037,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Longmont",
     "scraped_at": "2026-11-14T20:53:37.172070Z"
   },
@@ -13845,12 +13942,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Aurora",
     "metro_rank": 6,
     "scraped_at": "2026-11-14T20:27:40.088437Z"
@@ -14398,12 +14497,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Denver",
     "metro_rank": 10,
     "scraped_at": "2026-11-14T20:27:42.152040Z"
@@ -15073,12 +15174,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Denver",
     "metro_rank": 15,
     "scraped_at": "2026-11-14T20:27:44.755364Z"
@@ -15477,12 +15580,14 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 0,
+    "buffet_score": 20,
     "buffet_confidence": "LOW",
-    "buffet_evidence": [],
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
     "is_buffet": false,
     "state": "CO",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian weekend buffet",
     "search_location": "Aurora",
     "metro_rank": 18,
     "scraped_at": "2026-11-14T20:27:46.127467Z"
@@ -15684,5 +15789,3854 @@
     "search_location": "Denver",
     "metro_rank": 20,
     "scraped_at": "2026-11-14T20:27:47.541141Z"
+  },
+  {
+    "place_id": "ChIJrVHyOFx5bIcRSRt1EsejJeY",
+    "name": "Himchuli RiNo - Indian and Nepali Cuisine",
+    "address": "3490 Larimer St, Denver, CO 80205, USA",
+    "lat": 39.7667358,
+    "lng": -104.9745164,
+    "phone": "(720) 456-6894",
+    "website": "http://rino.himchulidenver.com/",
+    "rating": 4.6,
+    "review_count": 500,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJrVHyOFx5bIcRSRt1EsejJeY/photos/AV-0GLcICjNy95FKL4UHodiyYvC6c1FPO0FRLXHzkAPzdVhbWFFrvT6suwkTgWwrmqmrPZoii8UzEjZyX7nk6BdgQIOE1e0ppkVJJnwaPTu5TjhHV6x1F1pIJHU139Vd2GTPApbfbxu4JovHQxqdUPj6JrFFnskXT_plmn4elsBbnBfwW7lhwrrrKYJI73J9jn-mc7ybMpRm8x6tRU2Mr1P8xSzTD7QgXk-ty7zW9WyygeaYIpER9yw1G3Yp1tZHjdeLUhYf73c4yOreUgeyikFXRVloU7PkULmhUVPumrYVNgUtsRLiIAl-VR32yX7bsj2J-6ydlNclzZz4xMdEIHIFaC6LQqxh1330FYsQDXT9TE5VVwBluNxK2B7v4akzEMBfazOmQFePA7HAcG1_whb1bhBarl0FiOY",
+      "places/ChIJrVHyOFx5bIcRSRt1EsejJeY/photos/AV-0GLdHkfkA0kz2FAa2DJ2czluqPsaCeYQI6vrFVAv44tAqSna-_PEPU9Stoe8E-fphgwPEFUteqqWu5NXpzdVDX2LX_FXWmGVK57sn2Jm3qwSfmDj_hfGEcPaaeDNAiSmL2Zlh66kcEFJox_M-m1OOsrFv-gqzxia1mXsxUyIpOIgqNsMQUa9aC1jd0CfkpzH3iwd-PiW3YTPjeXyv6PHIpviHXJyWdA4LwdOpb4XvFRP2qzWgMrqHEgDGwK_jlLWjJ8gSRKdDO10JujxM8pQPYo1n2IqpvdzZBFnv-rUzL73xEGulndOgqPWtZjTQwtdH6ybKwAS6TkE5LYdeHBTOL7PJ1hyUB7YK6_eHRd4QiZUcyMcuP_jXFv8UL4ovbQvJ7TnSfreILX2lsoohy6NEoNRZDPQm_WTV27_xV3f8NVJ0",
+      "places/ChIJrVHyOFx5bIcRSRt1EsejJeY/photos/AV-0GLfrnfagl5YsvlxurhZUSuC1gsajRlLCp-p_DJe3H7jQwC5hRvH4uERV3U_rPQY8CJbu95zMIa0z8Wy4btvXOyeoS_t0HS4eg0tKxLc1CBGmi4cxizjBXhWhoHAWPyD2jl4P_ElHt3t-wykPNqhLCQZOT9rj2b8Hjot3EjXD8cCGb0p8EoOrNoyv1LQL3CJuqNzm1ZfqZ1Qz1J2_jQFMl6s9lkVHF62f6r1Aj14Qd2ta9q4u4UVhqW_LVF4BzdUdkjIVbyIRRsDl1QsNTPZfyL98j3ZYbL2tSV4z6xDRaFj1FU5PjLzrcHNXBsb9Cg0849_Hr1Qson9zEdUqoixRGKF5mVH2QxUhnqlM71fzYSSGihGJeI15b0b6ig1Uu4tt3pX8bXw1-xPOajQv90Sv68i85lg",
+      "places/ChIJrVHyOFx5bIcRSRt1EsejJeY/photos/AV-0GLdJGu6yTx6mO0zggK-0ZycHftpTxUVvXRLNex-gg7jpyDvZA3focuG4rNZb-I_CAIN2NLVfHcCCkX08Ktzeu7Xr3fMDjALrD5QK7pUTaibYC4cM0wGGa_o98AbQR0QqNmcVsYFR52X6mwRsX2ZWwVIqxtHMvN8N8auf-hNAszwcMn7Sya0XymRoCe12CSL1kVYAV6QaGu2tTmnqwrUrOx1GWuicTShxAOf7F8Q2lXJcHTv7IJ2H1lg3GvDMTcyfiEpa57xGCPk7u4vSCjgB4llXBOniMEv3T-SuvArRFKuD04qiRepP0ZxFfd9jvTXpAbd98gI9sM29QUdZ5rOzJNO9-bDg8iXY2NvXFyBt6r-E0o1HubPxu9SyYwqFm4qKEWeE1_c8ComlDmjq918dOKn4neQj",
+      "places/ChIJrVHyOFx5bIcRSRt1EsejJeY/photos/AV-0GLf-R74t__pbZc_nXzMAHyXb1_qBOjB0d7ci9PvfkBu7QJtX-dBcSonlbv7qUKKMeoIS_RsvWhrfeQHPwpWsTDR7ajDzoinm40VgvyRPXmBlcDUxFVCEX_j6vSiGx_PkuNekSIoPC_8Qk7U1LNQwyXWxFzv0E0tgVUNPPDILYC_eu4R-hN-RmkKVwxB5j2Iwmgs4oMZAnS2B9Cnjtkd84eEi0iiZ4dZAGJeIuxQpt6T8ysUbOtKVUzI49HrO0WGmatSy0QjYh1yy0hEFr7zXiTbGRmDyVDzNuAuY4fJMiuaNjtkJMYQZXZjklAIPa39ZwmD7uQ_DBmiP-2f_YoIZE3LgYWmvnPjY2-LAJ2XyzzW0vf6-E8P2zMoYMe7nQHRiJRrBWgKf1N3DuHDnaP60pFyx9UW3I0GTsonUGmUYjymm"
+    ],
+    "types": [
+      "indian_restaurant",
+      "family_restaurant",
+      "vegan_restaurant",
+      "asian_restaurant",
+      "meal_takeaway",
+      "vegetarian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 20,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian buffet",
+    "search_location": "Denver",
+    "scraped_at": "2026-12-02T18:07:03.067784Z"
+  },
+  {
+    "place_id": "ChIJwYMoHvZ_bIcRyS414UB7aWQ",
+    "name": "Tikka & Grill, Nepali and Indian Food",
+    "address": "1300 S Broadway, Denver, CO 80210, USA",
+    "lat": 39.6928353,
+    "lng": -104.98705819999999,
+    "phone": "(720) 476-7144",
+    "website": "https://thetikkaandgrill.com/?utm_source=google",
+    "rating": 4.6,
+    "review_count": 843,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20099:15\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20099:15\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20099:15\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20099:15\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:15\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:15\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 15
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 15
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 15
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 15
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 15
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 15
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJwYMoHvZ_bIcRyS414UB7aWQ/photos/AV-0GLfa7QCkhU4b_r2RNVsUv3R1FQEdprqSlAXRP97qzyUN8yNypI4c3Yz3F2IahJCg7ki5NQ4seti8LaBYgUHsjUthhAD6EgyhQCNwDXie9DS2BBj_NTf-z1Nyt39SGFuAdQ0KXRms4bHeyAgXSJFpF99dwmX58KEGNZCYHcpHWKxNuiDoGK49Tyqp_GB2d0WkDSLPwtTz_015rtL616MNVkqgxS84be-O122iGOro0BRhUzZFjoMKbfig1qcThPWCkuSVFE14Vk56J28qps3hAnZ81v8bAmX09Prnhc7AZA49VURLT4UKTZMGEH5mdGNS0UdcQY7VQpe2-GFwT76I4o5KkrEQ3YxI2nYKD3kSr6uQEVeVmMZ6hs3nGfe9rU2AB56QqDHOYYyznJTUAiyvQdTW4MylazvsFRTOMM8g58U9eQ",
+      "places/ChIJwYMoHvZ_bIcRyS414UB7aWQ/photos/AV-0GLeznEK-wquf9OHOdjRVu6E3orZMMg42TxGKNyzn9X0PZSOE1RKcMuC8xF2MAZ64tXsqV-aC2q33f4egGvfumr-57blW9S_uwZxNpxe-4F9wGXn9HWsuXLA-qBbqx_2p-wvxT-y4-kHK3JkIt5VgOmwNr05SwKpfmIAd1diwxf9C7zzQBjYxMoeTOhWt13Pa3eRzLpB-6Ya8q4pCJMEgveV07e0ECs3Zhc5ReBDJP4FEXXviwTtKVzpwE-Siz5BYP9c8g77H-CcIWg66XS9loYtcGNXfqeiuvNVgOTjzWCyzvGhTxY5UHZUBxxd0ha5BMaEaZN_64G-zUNBwgxYMQYnle9u60dpDPLjUwGNkBZajd0xROvsyZBQtF2AsSjSaefy10rE9ePt3vCShVpVr7_aWZuuhHUHrO1wehjKnK2RQWw",
+      "places/ChIJwYMoHvZ_bIcRyS414UB7aWQ/photos/AV-0GLcKtXZMJSxhXXaW-hlQf_PUAxLs2UlNNESQNa5fH7WRpRjrnGPCElQ6Pd8tlaF7-OHmODnFyyKuXJYGnVDA4HH-Vx7lMq9CpgijhagItxrkMMtpGGkCykW1eyxxKDrkfNLj07rlefwX5YXRzK_G-kVvwKeMhlR0OhyBIBCD7aoxzub1FsB5Lfu_Bxf2kycr96P3dkhqyfwGJbPeAUEawsTCi3WEuf_yZ42QyCUzZvYWwR3-7-cSrZJFFOgM5mS2h98ioUPTqhZaAT3gGgSkxA-AJ5j3ktt95NhdzVXkLITngsRMdAj3Vrp7d4l6Ew-N9CBMXtBUgB5rGw22xpJ57wxiuqOMiU5vuTCeNONUGvQGjtsXEhj1PDqQM9o-OrL3dFt1lpbHUMtUS8bJPDF4aLnCpbTie97kwFj_Pl48bwDS",
+      "places/ChIJwYMoHvZ_bIcRyS414UB7aWQ/photos/AV-0GLd75bFOvxvKCXVmK1dzFgUksB4-fVrMd6FFbNTLDgfvPWKTqLZtsm_8naCaQvpulKce9ULrKd0PPJ5-Sv-4cAisj-EztxMYC9sm-0KaWs8N6J-K9IdsQdl2SJxOhdxxG9Q-Dgo8HCEZNbqOMTRexc2-8t3EGErVv0vuKkqU6GTFQw-_8tlj_tzAzKxGDsJIDQBpZkr6zUUGZQ9IJHHjBHdk7yhuqwhhiRCuODGkE9HDojacnJYVqu9iGaOwmVgbkqYGTlHvmq_Dmj4jZ7532-6JUHYABzvxcvq72WQiflDeA9cj3w7HuaqabLoncXjJlgfhfPCqNaHIxY0Fo_vJPpsHjvMOTNJjI8UQ7sODGyD95pAIA5XIVK7NDKTh9Sm4-BOtlnGnsx5ggjNxChOGs1wCt4GCg063nZg-yB9IgMh5",
+      "places/ChIJwYMoHvZ_bIcRyS414UB7aWQ/photos/AV-0GLezuGrvDwGNSBa6-i8S3lSc33BQLxIZHlck19QY8DmtGiDyqBKmq7Dm9lrdYt7CpMXVhI02C67hPSxEOZd90OQZnepNHkdIqaxKkiT1s5a5y7IbsAp5A8HqCXiHgxro69yedtHLFg5EvruGiaNsoE_b3ZsN-qUF2-NiTupbaarg_kE7OpXQUYQ1iw6VOJDQIXDOutJdKeuu-fLvqx1dmaAoz_iGkxu8O0WXcFXT8ZWS_NeKG8EHJyGOznxyeT1TLR0ya1QhF031faMRzLfvt6eTOqVuBXj5kpmbOZSM-9ZgKP1mMn1Baeqlz596cRQmi3mW02FOLTN2r1gzynIFsVmOlLUf1L6_n5omU9CGBMWLvA2Q36qi7sq3Zdrv8Ez7AFZv9j8dqHaimlZfr4w-5XOkgiGUKUABD-_cT9dyunRm3Q"
+    ],
+    "types": [
+      "indian_restaurant",
+      "vegetarian_restaurant",
+      "catering_service",
+      "food_delivery",
+      "family_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "buffet_score": 20,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian buffet",
+    "search_location": "Denver",
+    "scraped_at": "2026-12-02T18:07:03.541325Z"
+  },
+  {
+    "place_id": "ChIJpRtoGAB9bIcRZWJPBzfE92s",
+    "name": "Bowl'd Masala",
+    "address": "2000 S Colorado Blvd, Denver, CO 80222, USA",
+    "lat": 39.6805121,
+    "lng": -104.9385554,
+    "phone": "(303) 472-7779",
+    "website": "https://order.toasttab.com/online/bowl'dmasala",
+    "rating": 4.7,
+    "review_count": 186,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 10:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Tuesday: 10:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Wednesday: 10:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Thursday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20098:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 20,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 20,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 20,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 20,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJpRtoGAB9bIcRZWJPBzfE92s/photos/AV-0GLeSoLMgeeVEPSxfE_vgMQ1UptQZyndBRMCrwhHm_cwkV3gdnmWqUPw_--9Tgy2AO4ebzrm94gx8mVtNnPX_ykSyJftMNfvRgMiK_U2ONQXGvJvJwm70XbuMzaAA5YI1LB26bzq3MKM3Wf98Li3BhxJPMuHLZjQpHow1ceY6WibL3FKAj4C6ogL-Y9fz_5bZRrSO9Fu6glpP04j2DPG2O8kDQoyaIImZ7tk3hxziP5o1_cz1GMVqdmR-MrT5t7n_eSzHmYIHPMTLksAr4iqLjGy80vifIhXc0trz2eLVo2J5cRi12W5TMxuNodsK2mDMXo264Pk3eoKUN_nCVz-xMNRbxPrY_R9in_91INIg3TP0sIN1_UWJ6PzWP1b1lLc0twtcjNIz2z9pgl8ADWw2xaHfmBENp09uLttuGTiiF_eWug",
+      "places/ChIJpRtoGAB9bIcRZWJPBzfE92s/photos/AV-0GLeHpzq62Qyd9UBldl33UVqKumYzYsZKpYCzuRfnFRjQaMI-MpL6ZKDvi7eWbgh6vOHdMppbL3-Nj3Cc2Wrkq4NXT4XkAL4EfXU6LkYPDZ6GCUlUT94R_96KdKz4xiixoyCBsfmuVpsAwfQgWuDa7GaQUHe38eiP2WwNxsGbTLXo0aoeBNX8bST_5YCU-yMOA6VU6UvH-Wjr-W9Zzo-6jyW_UCzVwweDzD9l9jpsUrgd8SWuXgaM8__T4kOYvFsHPQe7mqGGDdEx3vSecDzfamkeKW4lZJI6yOk460_92g3wiq4TfzvdiO0AV5eGCBU1QQmzHtGb_c-DWHgMp0ZwfAcph2TGVBpv-KHcHZoOcM--jaCC3RXMr9Yqr8M8THZcMd9MtVayEVwdnA9RkZvbx8ntb73FTOcrPyXIcm-mIpPYDQ",
+      "places/ChIJpRtoGAB9bIcRZWJPBzfE92s/photos/AV-0GLchD7Re8i2oLI8cnypruWhImrKbUBPK2EQqG3ZGGTP40ErEedGp9ENHS7AlSNGMf3dAcI7vgaV48aRK294dBMYdzYspqlkzDgj7YwQdz76NvuA-QZCg8xKrWWoboSHSDOwXxLT2Szasm5fTRGTP-ldZB1lC-URPoZI7A9YI2UqEqd3fniHZ9EtlFper64vKA7cg17bAjQG5PueTUJENNrm-FidCTH8WY-5kH-kb1gmoBZ3iZNUDHyKjsfPBNguFHXCj7RgfBkCCt6ZNEgPfMvUpbkFmbOVm4hv_CTYSKnDsLJ34Owqgz-eo61x6J1MulGjKdyjkJ8oRMt-WmHZNzSgrgv047v8qGhfdhjMCY4OnQy8ydzPCipQ1Yi5YfsrDTpqFqVjSN7LhPvMPg4KwwbB1uiA7Tu6MUYUoAMbuE_G7kg",
+      "places/ChIJpRtoGAB9bIcRZWJPBzfE92s/photos/AV-0GLehpFDxXi0ThHXu4w_3S_ytkrJiZcXBtYoIE-K2sBeSN8GKw2RHGHK83LIXpz_GbTaFvFKR7MoE-LADq1A9qcsprupnVcErzuWzNhMfqYJDy9tuEbjSIXj8hxb2PRAlqx6uJcxy_yAjfsMdmLV4uYP7oJhTrf-7HT7aCNf2YPZtW9lzpWfBmIw075XtLH9Aq9g1G0rt82DRFgZXZxzzP8kn2s3-ekZ6mCHY0p2rMyDksAu5Y9-v26qg81U-eUqtdEfnlGQgv5brpLWOe5Fpz_x6qsHBCrT_7VlXXRTbxhVaPseT9_jAFg-D1GzdSMnJeauT-VY4tBtfUcV8uxTr6GYRHjhoNZIZ4SZiK1K_lt_rvSE7lau3zUZ-rEJ3y56fEjUQ_7Sk_1Gst64dXx3TegrPHgFNa0j04hAlzzPFd0LvGw",
+      "places/ChIJpRtoGAB9bIcRZWJPBzfE92s/photos/AV-0GLepwOkboG5saKo2S99w3gEU4wOsOB2o1qazFAGrkZfE1qLGWEpvX_sSSungO5eonzCDM9fn9Sup3fh5dgieCd4i8o5wR22Bz12CoIuvPAC_DUXFRPZ9Lw-SLebjkDMjFrhUVDwPTV1_v0lQQSWVoFTpHKAuY6P5F7VcjxXEsx1mtHRRc9MsjyPQgeoIlyE_hO4FSf_SDYUh3XRlmT-mKm0OKfD624wXB3wxc2aIAqDUIeiokGq8bU92ezSDrgGSn_-bTO--Vu4hyAdt6N3dS03oNPbz3oS0AttJJrpURvbWMT_ZVRYjEv157LQGJmvAhTdqacwN3BKeH9DQ3NVKugMpFJjgNOKHpNrZ5YRJJO4lI744T_4vDwXD0XfUnwnlf7JRSGQQoJRB1b-Tx9SVoyLRe1uOPtEiTvL-fuL6KpLetQ"
+    ],
+    "types": [
+      "indian_restaurant",
+      "fast_food_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 20,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian buffet",
+    "search_location": "Denver",
+    "scraped_at": "2026-12-02T18:07:03.791019Z"
+  },
+  {
+    "place_id": "ChIJBY7tReKHa4cRvg6WC7MGnFY",
+    "name": "Roshni's Indian Bistro",
+    "address": "7475 W Colfax Ave #108, Lakewood, CO 80214, USA",
+    "lat": 39.7405745,
+    "lng": -105.079611,
+    "phone": "(720) 289-3513",
+    "website": "https://roshnisindianbistro.com/",
+    "rating": 4.8,
+    "review_count": 22,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: Closed",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJBY7tReKHa4cRvg6WC7MGnFY/photos/AV-0GLdfuiokYkEm0UycKFSmssgXysKyqT1i9RWf_gn2dNL26tBbbXhzNTX_C8weUSMpco9Pz513RmEBmdMQBceYGL16G6wS7BCZFfUZK8vZXcxPkoq8dph61BcT6SXaAFkhNX1WbFXhSD39Ip-mgkDC4Rkc6HanBTAxFcurJbuv5Xme-XAYfTA7JRlwwf5aQyOD1gV4hF7RuQTaC2Mmk_RMlxkgh3x5PK2XoTES3sGuamKOnAgInFUdiDiOf91z8_XwRDrPuvxM2jyVCzTXNK2Ifxuttkp80k2Ck2uOKlvrqbOD7Izdp6ThSFDFeHOEDewQX_zY3rTnKtQ-EfZL8NKZupT5sitj9f4uLr_RV7zNtmblSi85SyWIvej6LppFD0V-rMnvaPf6Ln6xIaYl257yy7_bMEnZjEJE4wfp7vd4pGRB-A",
+      "places/ChIJBY7tReKHa4cRvg6WC7MGnFY/photos/AV-0GLdXUodzXwXOkEeiPESmPOQmPF7cv6GXCF32KjPzwQjVFHvDAHDMzh661Izc00pPGOqLKkL7bfWr338GEj79GAJTAeqt1g5rkFYw6u6nFGXqiQJ6cLtJ7OegxO1tvU92E4BW1OZWJi2EUdUQxv5evzKDThHizNkELgi_H0MlJpXmpR9mh8EhbSfH1jMHH5i2YkHjk6ywsCJzP-V3y2o2mD-Nn7m-N4XhWaaewFe1n0uhVvdWa6gPtymTeiV2UKOhcw-_QbxyRFaBd2-jQhqARIQYNwiwuNVQzkQHEQCnNuIedTIRxT022lHXBscFREYHFrKNOATJASJAAvHofDYJNPf4nECpjKPK4m2NU0XI45jToUfKPvBGcK3UhaJ3W6o7LYG6v3U51RqKFsXEY6MW4COTlrS1oNMHk9F43_zJf1zLeg",
+      "places/ChIJBY7tReKHa4cRvg6WC7MGnFY/photos/AV-0GLct7_JJoll8OgPs6CQ7NO_TzjuRMW33yW-nVfrSPaOvqIN858CcAeyP9TsqYOs0_60TdwUWOlSOj25SI14_DO2lYwewNxV-ZNmHYGw5euZl3JLfcbF14MRty2YyFDPy5darpEzsNlDHBiAKmVVeJNFkrtcgtBA6OzJzBvKow-b6XazXvMgA8pephG8X3B-6y2-JkI-2BBfNQBOGW5bBqRF04k-0XmE6IQWQ98P_rH1zW4EB49hfel9pCtOdcVsPZvsryBkJtjECBRMvLWj4Wv_e-itLLQtj0UVMAzBxiTqbEcq8CGDnrXKSBwI9QMIH5DBDX1ZWsabaPlaHSgiqanBKL1M8W3QpqOAc4NvFo2dCOnzNGnmI0tNDEEzk55pBbXoozSym-5gZWlbycqCrR5YcYTMNUKuy6hfFMmCQCaOO6w",
+      "places/ChIJBY7tReKHa4cRvg6WC7MGnFY/photos/AV-0GLcgJbiex0fpIXanKpuEr_qasENyT45mVozjaHVqeRVGBSwwPXotiWkNZMsl_qRbL5tyVeoDvO-NSg-71ar8QLAiDUPhaalQbz3C7cuuTLxLmeeu88C3ccjoz5p1bEC8aaCJPzuI1e98d73xnHxNXi6TaU8UkKhes8T4kEm5wnhiwhvVYomhCIHBQDPZjC6pktaV_Jtv0zV9RAZdUkmdrTLUap-oG6sIXpjJhCp-O8nFaZfTc0C5-4OW6l1et_JF3LJpRxiiPKhQF8VaumVV9Y7XXoxjT4q-YRLIFQSk8aiwfYESxaJJH7LEjVNWBABbBOBJUMnbPfJiXe07k0WcrB3WjmDJ0L3MypzqXPFIHvWhN_HyZ6KoBw10b8u3ss_-uOgNdWa6NyxG1LEwCafvUmMpJYw6SkBEsFqdxm7jLQ7LZQ",
+      "places/ChIJBY7tReKHa4cRvg6WC7MGnFY/photos/AV-0GLe2FLuLHYKu9DBJhQ-q-bfFWLEHY8_818TdjWrY40AF2yO6eqdjurp7abbk957WZaZfhvatIAm5d_FDHnIFaUa8spoOA0PYFsyi3gWqaN0P4FN3g0jFpoLUwIiDR5-HFgCYSr0Kd9hV212JmKlYq3FszjGLvAaaOP7Oq2Nkqn-XvU_jx69jJUl0Kh8oiKKWinuRgHZMsE8x3Ub2UfaPuJPKwWo2NaZ3gyb-dOnTiC0hlY4CFb0rvWY0eKNajvbNH6XRK2fRjxrWB2txmA7HFV6VKv3d416v-w5go8x8ZIpT-Lj8TK5U7eAjyX8BhpIpYezVlgRNy2fvJJJUUU84ToprIuhxk9Hn6SJKQd-pAkmwPsxUcKo8UTeBp_kUlWb3yfkVNAETv9TvtPyfBuUZumzGazUsEK99Z44-lJ5sHb8K"
+    ],
+    "types": [
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 20,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian buffet",
+    "search_location": "Denver",
+    "scraped_at": "2026-12-02T18:07:05.099623Z"
+  },
+  {
+    "place_id": "ChIJU59u1XiDa4cRrVq6ScyQB9Q",
+    "name": "Spice Hub & Fox Point pizzeria",
+    "address": "13795 W Jewell Ave, Lakewood, CO 80228, USA",
+    "lat": 39.6823456,
+    "lng": -105.1563102,
+    "phone": "(719) 886-1234",
+    "website": "https://spicehubfoxpointpizzeria.com/?utm_source=google",
+    "rating": 4.8,
+    "review_count": 561,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJU59u1XiDa4cRrVq6ScyQB9Q/photos/AV-0GLfMBy6mmCWVqoFZ4qRhgTRmi0tY9zOO20yJSfyieEO43FOv7zRj_bNbHV_vo40pahIiskauQrvTJDxxLug3ydWvFdTAQoM3hYU0fOlv34CCphlMO1Qgg_8zgQVtL3vtCA3UYIA7ymAYIE_nFPWKU32gMNsxgtC5G8AljwaeS41vmNaGh-1fyr8lu4DBuvkRKkTvGVvF9idJ9GXKHd2mrWRvnKeMSjQh265ovaNzL_ABnzhfhO2pAtIWaTuyJs0azjewwrnYYabN3ieRhm-zqUmY4rY2jggQ-0hTUUaJjQl78mHSvPmZ4VcleIZc89SyZKtZEpYszcSnDSfZ6qytO0rRtp1urE3jS5maG7nevWtPFsHhqAuNGSpdQobQ3tFteEQAztD1J-d97hqKTF_nvdu-STlaIaqYoD9AO_qEGhJx3w",
+      "places/ChIJU59u1XiDa4cRrVq6ScyQB9Q/photos/AV-0GLd1GY1Pu3un-zPoHRoesw-hyUaVDe4bLK_6YghFN9ZO7kPHrZJk5liEnsT8-vcxh9gEfDgG767TL4wz785A87IH--T5rvuo8-tcKgj0v9wfhzU_VWsdSkO09BbGo1lFNEE3YuCjMRKoXwivydT4BdKsLXxkgeVG_LdznnbRS6NFiJ56g61-A72R_--E66rCwZb2Mi8kXbbUcAtqCNhOQWSnYi4JQ9clxBeHE_nzymZ6Hurm2jd-LPD9jgJXNH_B4IKf8RtwpfrbT4tPNCxm_WR0B_MsaE535SlCw2lsls_Nqvg0nY7kJlL2cC3wJNcP9Or7Tn8T4rlbIHWdnqNc0dbwyqfQ-wXLd3sdzCaHP00Wq2rgyRD53QVhYtZJBwjdHamndw0X0TRSKF9YAmGKu4VWLDship11CHvYq8yRR_AnfA",
+      "places/ChIJU59u1XiDa4cRrVq6ScyQB9Q/photos/AV-0GLdDIYrcztbiKpREKXvkil-SJNy5urjZdinOXZSbJpTIwocYUb72s9X3oflridHa6dqERyb_dOc7e2zOUC-nvQot4mjb3E03t2iYkN4fSsxrAZh16O44wW7629AJ5302ZyS73KRZpqmnGFK4WtjCwOoZn5QzK8PoRn5VZBfPJQnEK9nLpihgnoM__5bo5WrUKaO16q5A_W3tspRXIAQN0W7ziwTQFZxw6VtoOGzX-T3hacMRehAUTzwX6qy0fdmSNUyWkg4IjokP226fUdYb3uIuJE-y01T1JN7U_UYet5SzsZtxQo4z9cEcnx5NKGp_VHYMyzZOBCyhLALXt00lDPvvg3Fu_Fp7HK-Exwin7BAZNFgDiM7RvDyuRCK-CPFk2xSf14AJDxxNfE_ViTx1MUhUF3xp6l6O-ryxCcOmFKEc",
+      "places/ChIJU59u1XiDa4cRrVq6ScyQB9Q/photos/AV-0GLd9fZE6mgweq-qovXGrOsmpEKN9mFCxcLoYf7vP6NqNo4AY8qYFhWheZP5QJVKLxQMKnsC5zbTDaP_oC4eU2HerZkykRb1GlWfxUGVLLfcOP5ttL3yhueGOhhTblUOmEqASlexLqzk97aJmTmMBGG4gKxboGDR_BtbTMX6m-BElBymg1aK_NKToyuqsDcghxf2BJglIcwX6BXE0CO2O5VpSuidNMVaOQ0f_RMnRc90QLIPKkhRCV1g65zNkkZMDkbn0xcXlXto67_j1EaH3Rn1cdrEE4zylcW3siPC5OOxNksp4WsQe3VHooh6S3pRsWpYu-XfzcOG9FDRKI8hxjMYQePfcR_ZP_xKVmmDFBU2hMffCwUHKlUjPyGtTBKFZH09iyhSjqNl_PvyNSQ4VpylDk7V6KlWebxw8Cri9htO39w",
+      "places/ChIJU59u1XiDa4cRrVq6ScyQB9Q/photos/AV-0GLdgtwJPQ5r1bQUq-RO3Ud138G5fhxqO4Loh__Otpnmqlm_fk8oI3bGDr89hxGr_qE0VNXJ24wLiHp5XqffWXSPB8sMzlA7UFNc9oL_P-rVn9yUWVBs3KQkn2sVKIxAyrHibtBNAdIWtAmviPP7mQzrq7-wEsKKnSMyLpo12GEN_2cNVDj2l2rz_CUxiswYS-8DLY7T2Qq5XR3ZFLuKEu94XHMheS9tm3fr9img2dlI5h1DjRWh6waazHntCm0ogLhISQAlY759ZOwrwBhaqb74WtdfI2vlDbdaVRHYtGU7sY784rwCX0-w8H3Fj5aEQXmGzer5Y2YYqhF75TQu-W84hm5ZHEesoaD3Ao_-6pftbOWCd0JfDFyFrE-ypa591vnt2QeAe9Af12tzSwtAI0LVn19hA3wr3pK69pvnuOVdXtA"
+    ],
+    "types": [
+      "pizza_restaurant",
+      "soup_restaurant",
+      "family_restaurant",
+      "brunch_restaurant",
+      "vegan_restaurant",
+      "fusion_restaurant",
+      "catering_service",
+      "food_delivery",
+      "vegetarian_restaurant",
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "buffet_score": 20,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian Sunday buffet",
+    "search_location": "Denver",
+    "scraped_at": "2026-12-02T18:07:05.425842Z"
+  },
+  {
+    "place_id": "ChIJ9cWOfNKBa4cRkjUD-uRgwXA",
+    "name": "Namaste Restaurant: Cuisine of India and Nepal",
+    "address": "3355 S Wadsworth Blvd F120, Lakewood, CO 80227, USA",
+    "lat": 39.655367,
+    "lng": -105.0828197,
+    "phone": "(720) 963-4005",
+    "website": "http://namasterestaurantlakewood.com/",
+    "rating": 4.3,
+    "review_count": 598,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ9cWOfNKBa4cRkjUD-uRgwXA/photos/AV-0GLdyXXV3ZNd-5Kv3kSf6W41c3qhS4BEyTe3Vsgv9mVvFQldSmZwV_IGvgWTfl8UhC6ExKk3Tuf1sS22ykXA2wKIX4WKLkcY26soHy1eRSTh_rH5bDYRawHQOc2GsIzolNj7eFsZOo154tox6e3P1-BQXcXg76NPliokCefh9_-38brzwR5IzZ9Qfe5Y7lpDGVBjLHIncMlRAiF3fXrmve7hsab9MOLN8Wmp3Q5P8vk2W2fKUiuRy6qIEmBt1SAfxlWArJL4gCzAfDBrO90TtU0PYIHyHiNsEy0nbD0mTNTGXV0Vs5ssJBI06tpU00bvIKAiwm80CyqqVRBSuR0RvUF45TnMvFmTAo4K8hbEWM3KrI6_Vv4TBy5Da2maODvQmK1MA9qQ9T-rwO7Lupsmd__C4hdf30o8",
+      "places/ChIJ9cWOfNKBa4cRkjUD-uRgwXA/photos/AV-0GLfZ6nq_Jel-5n9PaYmJLuMUayrD-dAm00hPFp0eMLPAwcwlaW557rYwEL2PTxlYSNSUpU7h_WhSKs5eJ42cmuGPZ3iAsHl3MD1qFogTznuShmlqByuPmz2q8EoVz_SuTe7Gk9FHFNFI4y5XwyEigFkrgZBsH4bkMaPqwjK2BjeJw3pHTMxY56gDkaym-KlWCyvCeGOznpP7kKYzjSxhF1iq-h1HdpMvvRfwVLT5OJ4eeRvJztb9nKAZ2oTdi96eac1ZpJNX9ov6hyJzphyuEFNE66n2t9xaHFzKDsnN5eOdDTtoeZ66tHqVNQjo3G75fJD-84YTasbNQ7SiZ5SYPg-T2nwOv7eI6RxTK-9OWhpZe1M-kiwps6Y0MxhyG8ssno3UL_czfWYEHasjL1-BkADJ3uPdae4",
+      "places/ChIJ9cWOfNKBa4cRkjUD-uRgwXA/photos/AV-0GLehc4WAYROG8gyA0ovM6UHg-xI7--c0Xqe-M4hf7Z2LPAlBzt8R6hl3b71jv_m_8epCmpF64htZxQ_PEHKN6Jg3Jv3l1-QNUesD6m_34-zLLN2lmF_QL_HHgf6VuDjbWHxlkp7YIyG3XhGzBvti2OI1EoOle4sdpw0BEziaCxsrQJrz8G4srfqOGA5RwtBCZhVm2wcCjA6CUdOpwHjLaLrBENq8qrw6eQ_nNNzUibNrO3VlhvyVi12PEkmx2-1KY3DkPQc_TAI2UoMg-aQ0fA20-WTvig5nKMiiGbamihp21TGH9mj4aQ78Tu8WqaSlund1ZpE_VZ0-EEuiuZFD9zjsGxCk9PyCzr17QZGkA9uT67a0TCHBj2gUMUInPFwIR1RGHwzSY8Vr92m0D9vCKetcxK_2",
+      "places/ChIJ9cWOfNKBa4cRkjUD-uRgwXA/photos/AV-0GLcnqxBDjjkh_lB9zc3ssd07cWQ7Qa5MBAnfyF7bbOczkAJmEi8eNLwx6339wuCq9b0_VraFGdUAZMfe58ILVk4ydb5lUWhXuZB3Bt-TxsNwRKLLbdOTHTZDcdBCVUkoryn5YRSM3FGXITVQORFUh2ioCADF6SlTh62UDzqLS91WpzsA8SHM4ta0PwQh-vwMLOHIE5pc1_piUFzwQ_8eewuXl1KsCbUbPfOX09x1wdfPvYlGzmVRWH5iOsgBbADpeyhc-GgmO1kycWqZopGCSPY47lkHeJakg5DRLJIAAzxigZULx2rj4ioZgKRzqET0rVyjULr8kc9Gsh3brCEY7YO3kdk0yjjAMTnQ3gXN8ynR9F2TliKzsNh-8kBw0OhMbTDAz4XK16L_HkSPadohgWzH0e3D0cI",
+      "places/ChIJ9cWOfNKBa4cRkjUD-uRgwXA/photos/AV-0GLdKnaZ1APjQqf3OKep3B7zhBtivMhOHl2_1REkz8Ic_x87-OuFcFcwdbxuzsVjQd44Ty_wKuE3cHKMFSepkXWO2upwsnBm-gT46NacNU74GDM5tAikf9_6e_1V0ygJy3ynmI9ZwQr9kwhBE363797URrsO_X9MH0tA7CjY7wzxP-pBZyTzT5OiH0aW4tvVZPs5QkSvDdLlnXini8Z5a7HoBHt_2Eclr2sSaNAbwJHpWoEeIgPOGpNbeybXcoIzl3SQrwz4N-gLCUTTsoANP_N2AjxOJyo5-HUr5c0GoqWtx7X4KdyHMOpFoS43QGti_JuohILQqF4Kz-mHwcObeBorSHxUbBj2jt6126hLa1kmGBwPXZYHTumWXO8KZO1F7StT_1x4aXfsQf07dajHkGmZdr-Kh0Bo"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "CO",
+    "found_via": "Indian buffet",
+    "search_location": "Denver",
+    "scraped_at": "2026-12-02T18:07:06.301723Z"
+  },
+  {
+    "place_id": "ChIJS-0DHsN_bIcREQHvxUTn_9w",
+    "name": "The Spice & Curry Kitchen Indian and Nepali Cuisine",
+    "address": "810 Vallejo St, Denver, CO 80204, USA",
+    "lat": 39.7297273,
+    "lng": -105.0126435,
+    "phone": "(720) 971-0027",
+    "website": "http://www.spicekitchendenver.com/",
+    "rating": 4.2,
+    "review_count": 10,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 10:00\u202fAM\u2009\u2013\u200912:00\u202fAM",
+      "Tuesday: 10:00\u202fAM\u2009\u2013\u200912:00\u202fAM",
+      "Wednesday: 10:00\u202fAM\u2009\u2013\u200912:00\u202fAM",
+      "Thursday: 10:00\u202fAM\u2009\u2013\u200912:00\u202fAM",
+      "Friday: 10:00\u202fAM\u2009\u2013\u200912:00\u202fAM",
+      "Saturday: 10:00\u202fAM\u2009\u2013\u200912:00\u202fAM",
+      "Sunday: 10:00\u202fAM\u2009\u2013\u200912:00\u202fAM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 0,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJS-0DHsN_bIcREQHvxUTn_9w/photos/AV-0GLdFoiwlS8Y7IrVxvTR08ToVGDAO8vMfoXYpTvMg3y9cEv6JAEgx5S0Q2k5GlYOPPP5RngvE0EfXZTh9veT1fKGf7bhCz-oyY34N7d3WQzDD2f2bXUhFZYE3hcKgqE69LOP1y6Ii95vZrWyBRFRI9vhYUsO_oG79aRUV5VZUNO-x_s2XcDZq2tgN-PwYGsloCvS3sZC-bXKdd8EfaSvNOTEyosMl5I6FYcETvIyykT4wPXuUso_-c9J1o-gwTm2zZvnPChk5cjdGsgOZ8f_DilxQtIJf1auApn38ttlIrBiDNtw6mDbIo-FSYlYgGq2p8hw2bFagvlAtFpPqBWfPjhDQMGr0bEC7LcDc0br1QkAoQsWntZl8FRbHh-c92C1xmqiYLd6uCH76fpJNL0I3lMtSK3nnfto",
+      "places/ChIJS-0DHsN_bIcREQHvxUTn_9w/photos/AV-0GLcxtVkmz6funCo7Fz6GM4OJt_kTrzRSd2wiS0oovgzRY0Kk8806c0KzJLUVrjX81g5G69690qZBlkD961kEChAeLjzW_PVdX3u3piCnQ4Xm3No11cIVfSh8tqdsaDqTMegWboJpQFSvIdgJp0NDBKqMtBQSdOORvb6mxtB3Yw19AIOusQKLe366SUheWrqk3z6aB0J81gFBIO0onnimELqoizyYPGAHXsKBVrATVRqTueLhrHWLYi1b76BO_l0OJYGloAXw7sSALkVpAcwCRMiOSchNO8N66XiZwwkN0akiLYnpfkv2LUfdkZek0xl3sP338e0Ms3eqT281ix6mQAhOyjsKY0v3NoiOXXb7AVjatSumsMbFqMjNMMByPE0waQQODWVBELs99gWvUtHuVa26kOPaB4s",
+      "places/ChIJS-0DHsN_bIcREQHvxUTn_9w/photos/AV-0GLe7XTq__1E2aRi4vt34-dH8ptMyHfPX0JKfwbVOwSIGBvsuc8ZsjA-zYYL6hSabOP0CQ9NEaZzmF9Vgtlg2E4EwQsma3IQsl7mi9Svx8jhrVFCwrulV2jSjFhPTb_9CZ2GYxOarYi9-tb60z-MxiWAv5WHdkOiG2z9lx5heXN6i1zrCIEMR32M0yIrX4aFP9l1j1yFgG3CcfV89WwVVbKgrDqZY_OEZMqRoB2g3PbOTUcnc0_goI0kvRlJx_iQWXm1JSqpMKHbtXDLYYggWw7NeTFRFjmwsDUa0SygtfuT4wy-kKTQpNXDpaNW4XaPApuyyOW8sY_dOQ4sGrDuKhez69tAJDtdwOo1bRhzCOzGLaY-2OGsitCMUVBbnWZ-Y14ucJ6M5vqLbOvIx2lzXEYZfWsJEGoE",
+      "places/ChIJS-0DHsN_bIcREQHvxUTn_9w/photos/AV-0GLdfeYkjtPhXtN-KKyaNhBIh_KiX7_NIfazbEMvLjfpS2qHhdSxmDi3osmqnpP6AcH3bp94YrptL-2i6UtBVDkLrH72m5DtkOba8f3u2OYAx2eeGjLNTsmFNF_uL48463oPMKrnaxEDCj8BtodjFCMtdjpbCTq53MxQR_5muWPogOzU7L01TE6MaoQMsWVmdmEHKuM4keL-Q57A4rpvmiZWx3MxgPuICrqdqENsFNCDRXylsdVVEs7ZJsWjkxOdTsLakUFGIaAuEPFh4v36n4-9s15YDR2AYVrTqVA-2v0buDXtYNf_RyH4A5QhcNlf9P6p8yr7ovMLFSmz5Weg_BrEteyKn3ANLieVBawBPTuPBIEPMVn_ibdV63u0NoHT0_w9VHZojkW08GGYJU98rGDsb00c",
+      "places/ChIJS-0DHsN_bIcREQHvxUTn_9w/photos/AV-0GLeLg6ljqh4RvnOVD2Wd1doazwlzAUO2-8-H4BH37T3h26LSTxBS8uxQPiYkJpK3uO5O_VKX_L_JjVC09-FGII6oe_iHHZWZIO883MeObq_dkjfu6GFvp_irYsWjMFAlzNOOkfFXCPsGJH5Ilufs3P_16CNi1xxpaRkfTATRZI2L5H8lFy6ImkurdQGtgSvOdF-eBn93fue8_X3tM4Cuo_vjdtV1qek__6AgOyhF1E77XUVo6VN4_U3b5XZH17X34tQXgmGtXcczkmFlatb8NXFKh896m6-GfVOKReDHId7YJ8f3le9UPqSvtb_XVuPUvCch_i6iwTGh6P9p1r9OMUPUR4BjPegcr620qgW4GfvDc-aqdzPVQSlIc--KulXQtT_EdP0v9fNpYdfqF3BYEbAgL7-G"
+    ],
+    "types": [
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 0,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian restaurant",
+    "search_location": "Denver",
+    "scraped_at": "2026-12-02T18:07:12.428016Z"
+  },
+  {
+    "place_id": "ChIJzWzqxYCHa4cRz-McKMrXmz0",
+    "name": "Tocabe, An American Indian Eatery",
+    "address": "3536 W 44th Ave, Denver, CO 80211, USA",
+    "lat": 39.776552599999995,
+    "lng": -105.0342438,
+    "phone": "(720) 524-8282",
+    "website": "http://www.tocabe.com/",
+    "rating": 4.7,
+    "review_count": 4792,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 12:00\u2009\u2013\u20098:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 20,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJzWzqxYCHa4cRz-McKMrXmz0/photos/AV-0GLdElqwxqL61-us7SdE88KchO-aXtK8wR-wrgWmEC_b0etvnDGBCGJ82_KtJi-ORoHBQSJBq0EkO9kEOs25DuehFV99fPgLTDkQfIUuUUP9WTQXma3_7X2KS4yQ9knkQ60gKDdbdSgqr9ryQfTOyX_lxW_1T6tjaIfr33UYFRROoC1vogM51HIajEJ0HBzR10JZHI4iTYgnosB8witGJoYVx6ivSvqdRzlSDlFTWIVIWd_48BZe5-yIxEw8xredEveyikJUwfPOpelrUK_xefwnI2rbYsSAhtfWyTGgBgAEkRLu88-jl38x7afeFjtaekTngRCoBwx5SIokTDZ26LIIStXy0jb1U88aobuA5Q6VKB3Q6re-PT58N6Xl08fIGxDCKlujUEvqHlNhbsfBlR40_S--1_Bv0kM3pEg3_4x4dqw",
+      "places/ChIJzWzqxYCHa4cRz-McKMrXmz0/photos/AV-0GLe70zDIkNtdPsPxwzqkMbyj3N6JS1DeSBUwn1tkPSUwDOcgFsUq4-w-RwGfVp1lAdh-AA77P9xVun1HfKSqXDMpAaouho5B7hJ8F8nCy9Zz7BhPh3OFJxlVhd05VFWFQhPRSJAPj2vUkFQmS3UtjEqTH57Vyv5HTvSdRpQAqO-p_mfvQc0hP92liS6D1bUcr1NZvdhx_C1pCVjfPiOfQ3QMHQdSbnJq1ZZmIRO1jMf4oox0owYD7sg2k3cAlcXpumDHe4hhZP6tntoz9P2lzsKWb85Xzv5qsfOAyJORmxFKrdCyUyA9HZ5etQdCXekd2Bh-vSPRFlpU99BPKmMBn25pI4M20xJtmIz9FJLrsJ4_cIXSdnT318HIXLucL11TWiz29BFVzlbuZoBdLtlrthnh-A",
+      "places/ChIJzWzqxYCHa4cRz-McKMrXmz0/photos/AV-0GLetcPDFBs5OIIb3ON5x-KNAsqclYIstxlX-zFOrNS_5xwi08OwidPK45DviTqWyo3o202H52DwmaguHC9xh0pcpQ9MuW0xBiYd6EkcB9AWoeoRjoHw_7pg2OTMJWQ_X6XjJsJaEayU3rXbRlEj7mLH-gbkHkEyGpcx6kX2anDy9a1J-CHPBbhGcijYfmanHNE8Udixoa7S1_0EsYS_q77FGPb7SvvHJCPXIGSvgT5BzjBDYdPzryKRm3kTim_ZJpOXydD1sqVZdUbaezosK7wtdks_EYDKbp0PdsPBX6NBn1nC7xWWHp97M2rQqYL2BoPumg8r0hure0aTfRG-VSlElzCshJpuwWGqFSOXvR7nRYIvOYKy313y8DIhqJRAgOeLu_gcz2fgilti5h9BbLrW92kduD6DEhB_12a689dIB",
+      "places/ChIJzWzqxYCHa4cRz-McKMrXmz0/photos/AV-0GLdLuWVFa20YAB2MAjPoYSPCVdYOz2VvDsudE9MpqIPKQBpdBwLH-2FUYEHlEbTWtpiwB4juVeOxIzJhiger7KaqZNJm4Ejazyr3UTZiQL_2n9B8M_f9rKam8kRQk0__HfmxnGcEIlYSZynfPKABov3IzlWbKSqnmlXB6X-8YvF31eQj0_K1NKFuFlaFLN9ARNc_q6gIQIhUYtX2krxODj90ZJqBHLikG2IZY608m4a37kVsg25Jk-LSGpQpqlOBakHI6z3tt7glLl_s_lzimoCEOs232wV5om3E_vonNHsdpVCj9HEVqZLQf1ij2YSEwprrGdDGw3u4EJ85YxiG1l_a9WNTG8wIR_uKZD59ZcrTRAJzV7Qz3lX4SslE1mMTDVP7W2xp3dljtSFlfyt-xURDO-HG1p5OAS_WFdPcxWkL",
+      "places/ChIJzWzqxYCHa4cRz-McKMrXmz0/photos/AV-0GLd2GilEOF6v9gs9DgVdydameKyMSJTbppCaia7kyRTQtRwfgaWX-VG6GcT_iJgCn6chbg1Tp6hqCZXO9eUxD9VkkAmegWUeZ3tscRG5oUWGeSjxEIP0m3FRvB7W3_eFZkO54AaI3L9sLYJY0vADze3RkMRJAUJvA8s_2jWQwN5pl6d2W04BdZpGmHjuY8p45UaJa-Huvb7yfF8CZJMyKbhVGZ17w9gH6x42c18XoWLpwSiiFumcUQs1K3t6msFILIJ8-RqFapg7qILYGQVnyFLpgXIHi3Dmpfz_UFbwkyDXjN-7VDAs5NOkhA6Q-7A5SPkBH_ecErgE1VNki-da3gwwJm_rDvcYPTJDZq74Tao2AmTdj4Yrdcbj5acW4-0FB1X4JM5o8UrZM38torL1crGpYEdwinVnDCkbUGH8pTmA"
+    ],
+    "types": [
+      "american_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 0,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian restaurant",
+    "search_location": "Denver",
+    "scraped_at": "2026-12-02T18:07:13.241194Z"
+  },
+  {
+    "place_id": "ChIJFzIZWyuFa4cR-yD7X2TRrOE",
+    "name": "Sherpa House Restaurant and Culture Center",
+    "address": "1518 Washington Ave, Golden, CO 80401, USA",
+    "lat": 39.752269399999996,
+    "lng": -105.2188278,
+    "phone": "(303) 278-7939",
+    "website": "http://www.sherpahouse.com/",
+    "rating": 4.6,
+    "review_count": 3183,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJFzIZWyuFa4cR-yD7X2TRrOE/photos/AV-0GLeiC0pVzh1tBf341Qxa4yPRL835YSkG9Uw-tavEiRDj24WXdYEqG1UwibGh251kKzq_gKVkAHIDhonhqCp34dk75HdS8Ql-Wn5bmFbLtWvKhTxrMKGWiE9rhrDD2y_XIHAFSEY6lkVVQW3QKWFA9poO3AkLOmE_8SyYHznKCWtHlPjPAddYIwDoHje043H3FvMSwLfvAE3Ya4hYOnGnrTUjhNPYCbyLflz33UWHd6zzTHEEwXJMEHIluF4cMiF6eTRjyEXl0ddS2A3oG8RA9ZK7hx7wTFx3PSF40r2TGLq8wam7RIQLwEXfWBXOVyslk0ubo6k0FuDJAMMBJTtdH8OfcXM5JGeI83Wri3INDO7cG7oqe7eYDOWdHvt-2dD20iJ8aUX8SJdfdh0qepX75Eb1TSQ",
+      "places/ChIJFzIZWyuFa4cR-yD7X2TRrOE/photos/AV-0GLeCMS9WZ3DOSSbV7URXvUw5DcjjbG9a2aThScZ-rz_4yUuymGKj7eB4oCeUPFTaDdOet6F7jGtm5zOXjTEu_dGni-SahC0AVzbnYTZ6Xd-87baP9lRcij00PgeVFma1c0fuoXJbtr1BZIGtGHjEBj4woyyl-6T96pFzQ-9cyRupVzEsXdAvBXt5qOZGuFk0S2xdVGArnDncQ0F08R3ivk-fa6mkb5GTo9Ek2V6l0Tn4DQjH477kTLx5ga21CG6FiM_55fqK4ISiWzcqBQJdZu8OGgoNqfePB4KxwfBmu1iMfMvHXwVM_nXm1AGAxUs149A8prC_QaLoDAIVcpvS18QBuzW8U7cKo9kgedbPlk8Aii7UA7PLEV3N7hZgIT1uWi5cMiFFuwWt--Kt72qYF3GZMyXwtkU",
+      "places/ChIJFzIZWyuFa4cR-yD7X2TRrOE/photos/AV-0GLdJobPlZD9fBfPBblCIWMHovRteO3JWSu9FF8NGHGnvTUS_tGYJWUt_tRBrqKedHJTWgL1vGoYd893YK5IYNxqqCP03xKRshbdySVbXS7SPscB48cI1kQ8_f00zaAxMpRqFxfFcS9MBJB3vc7CIze5YZRtPFH5sdyZmuDCC-b57ffB3sq4a_MBCYi--RV527Mj_TgzWX1A9bVhJCJG4B-M3D2nODuu9Q8DXD2SDbX8BI19X_S-y9smg3rZti_MIzb5JOKnnnKnekn6YMu0TJ7lRThcbWap7p4c4HCvhWSlF1ThY1rOB2n48IIb6Z39Tt04jVIbExL8BYAlTPgVhLX3HkUSY5eG6kG_Jwvlf3ErgIiDLUD_XOqAU5nJ2jLNbUOiX3Pb-hw5rNtPMGWwRmAKK6Wj-xv7QhIC7u_s1X1L2Yg",
+      "places/ChIJFzIZWyuFa4cR-yD7X2TRrOE/photos/AV-0GLewvQBSFhdWM6QB5fNyqDzZAcw07AwxZOML_mpgs65eov2wYB0JrFy62nUmM9YWNhlTW4UXqHcF4nm77TDYqRg7NCIL_irGfFu3itS0NaQGaxo7ZineoAozXI55cHYrJ2s1O5c4N-vVCc0fwbJXEL5zSADYRJ6JFArK86KhDyHmo4K703EA2JyURkLWTc9s15aEI_9WRvRKATN9eHsja2337dPG15RwZ6_EdqxUZBN_QF-BAPA51HnKN9E7BoZ6oaP4QuqzQqIbI_56yVVmuaSOBIGpCyeoELbJdwLc6PgInPj1Eb95jwM9GOiMACpPkRXY3nht1oiaqpZUxALgZXGiqDeYnXKbLIUVCDRRlDWH4cLwADg9qWNCpwi6glgNz8rYShnWNYNMvNwBHWHTkSj8-_LOT9DCCnwKcrgDZmQY",
+      "places/ChIJFzIZWyuFa4cR-yD7X2TRrOE/photos/AV-0GLdIOliLgvc4QHMjxszoGkmEbONQDqm-Oth_LvYlYNZ4HQCoBMb2h2pXz-fY5AcCppu6axBq6ZqyEeWzaZPMgzvqQb5WJmweydwwbd-irbZ8L3QKrrkSPfen3Tt_XTip6pwCQmjSlsc8OqZ4vzG8IFs37fJ-ZJRdm1Ejey-eM9eT8W6SWUSfv47jxmUwAaKXIjPivIQhq2zXmwK3W59JCtBNutcEvq466rO0yqNlrktPtCCoNqU0MU4cGS7mEM7SUWiLZqlToiBLc28S61SgJ7eioEhEx-R5Ln5uuR2Si1D7hpyprEgNtC2bKNwCj_yYDemlFI0lxygVh0EjpDc8aC7Ad7UwIUnitqmav1kTxD-Z9QB5XNUSxjfIDdnvICpSsrdhssNa189zWYlkliqtk7wJvUf2pGz6nWRiQosTUpmq"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 60,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 3/5 reviews",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "CO",
+    "found_via": "Indian Sunday buffet",
+    "search_location": "Denver",
+    "scraped_at": "2026-12-02T18:07:13.495367Z"
+  },
+  {
+    "place_id": "ChIJrVWgjEd5a4cR6XlDgL4vyvk",
+    "name": "Ken Caryl Kabob",
+    "address": "12652 W Ken Caryl Ave A, Littleton, CO 80127, USA",
+    "lat": 39.5789472,
+    "lng": -105.1392923,
+    "phone": "(303) 284-4368",
+    "website": "http://kencarylkabob.com/",
+    "rating": 4.7,
+    "review_count": 249,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJrVWgjEd5a4cR6XlDgL4vyvk/photos/AV-0GLdwSSPCCTeUfIi7CwhPAZ2bWj7khIEFa988CxDrObifJncqf0YjU9QHMIxczWpYDzHrDdfGsusjPJOsQV-vr3YLzALCQJLvBBAzuDV2Q9jcyny3WT2w8nRuYHIeERzlPS9bA-RLnPlo3e02NLIyKXBUkk8HqTeOAnZwgFFXO6AfUX2T0sOtiyU2ZmW3eM8tnwoDKb_UyaZ-V5aRcyKfsAIFj99iSZIYzD9g0fq7HCI8uoqD2x7zHNPyMVqAgvAaWBf94M2wyXBoQqvki0d5jptqKV5EFvaA8bEkm6SBkMRGSTep31N3F_vL8C36s-ptOWdaNRL1CTjZLtJ04tI4NMSwdI91WIoPPmg1yVkx__UnP1wzjPNG2QMOmHtOY7kT7eBrVO07_iAEN_9lwF-ZyGYxVathkBc1PxgDcNcKTX928A",
+      "places/ChIJrVWgjEd5a4cR6XlDgL4vyvk/photos/AV-0GLdhC2fSuNR0Ec1XhaMEZ6y1hqp7kvgrj99fynq4zz1-OcU9F_r4nJ3PHZBhrEsKhvTK1-z4nwKKwaKr5RvY0nNH7xCqD1noeqmouMrm5tZe95TkQjKfkuHN_nU5u_tWiRpKwJSIZT0Jp3e6hZdZwxFIDh-kXXdsuG6fU7zz8rMLhwPcZoZ8O4RwR1wRF7c5TzKLG6a50RPcmO4B2-nt9nGuIZo23TeqW1bJNMm_0ls949L-OwJfO8LcY2tOFn488bOIVdhCTQLlmeFpeJEBK-jHsUcjTMBQWi4esXWomAz_ZJnx9GUok9BcYCYcPZoZEvo7t6VrQfAMtG78avGqORdr8ncNZwcTx9Xm0fDyp8h4FV5X1_ShgVKnqeibaZLmohNyMTbd55vDptbq5da_UYwTqtRANDf-00teHm80uwem",
+      "places/ChIJrVWgjEd5a4cR6XlDgL4vyvk/photos/AV-0GLdDXansfBCMND5ReWDcNGdtghrX0JEPeU2coMazCmgYQCk1rHgnqkdIyeNTefxNJoJROouxz-R76bx9LuZBdvHx8MGD0R68XUppw5iPhVv_CtOdz4sScIC_wRtc5lmWqHaswWIi8z1XxNDWi6GJQnypDyOUi7_nf5z5UvgeKDLc_CYzEfFLlTLTsBXcU5sM48al1BH1RA6ng_j3L4et1sGHAFs9ROZntixeuX4XTtqkKI7_4HPmvjohgjWLnkGEXUx15B5CMxWCXIAslPR0sm7EnXIgqz3Qdxu3-mdOn6Rqp4_-exTSQop_7Y1g0LKQAJQ2pwEfaqmbXwuoaJ5zX7wdE8GdyYw8iyNfysfr6my26pXZ18yt7OKhpp550VSNPGmgce0Jm37jmpKV5FLUEPWGmBb01bnuWR9YT2Y3cfH47A",
+      "places/ChIJrVWgjEd5a4cR6XlDgL4vyvk/photos/AV-0GLcgkGdOiyty55rbgUasBKxOg7lz-o2YjZGzAi1AEzab1InPAjTEAWbv5Nybh_tZC_gXFd8sYUFOG2qR4RvwQ70qHSwxf--fhSlkm4SK7uVe7TWL4eQTVMrfDofSs_YmX81nIwjinavPkMaRqu62vD-NQQiGeofXd9Y9q57rKajtAx9_78EK8hk7UtdCtM1B_9PGsP-KDV7HFiQ5-4Hx5YwQ9cdZHYK5045YSLiOS8ZaOLlP4ZHFml7B5_nf53VkOWviE8n4vLaYJDIHKxdq2pcew_lCA2EutGJS00OOtqz0NZ8ynHIxGzAn-jVryTHGVmhKIcRT7VsN0UMoi0uFWrI3xNbPv51bimBUW6_sYz_lSfnMH12vEdYDxdZ8hZ0HJqCfUohREnOj-m3m6IoyOxR-eKPRJCVpPeRp0U0y2AR0KQ",
+      "places/ChIJrVWgjEd5a4cR6XlDgL4vyvk/photos/AV-0GLed3Oxy71SkmNGp3Q9Uf559zea9Ow3mtXv0fbTIj3acFk-S8QMX6hmSvi1P-eZLQVruP7a-DDCRZ-kPGLgerMiPKSkCGd8_J719z9xhQPa95bpye1CWkd6dfwCnnK-7G-xKgTt820wnK7NQ5-TX1kzl_Kvvr8UEFUyKU45WBArE5DVufal9hKFeFsyInhWpxnWt_h12JEMLR3ZxwgGnWfL38ARm7WHAjcFaucfFVysEnwyI8KVk3VqIDBiqlC4f4_y-OAGxf5csfbRcW4eBsYogBRIoKzQ7_yLzGFcvodPvOGNQp3YSDi366hxpcHbAb1G5brT692e4v1fs4NpZq1bC9mmWDgIbc_msmDo891bPEq7HVXaYHqr4FiypGQnEtCWPR7-4ovxLZ6_MNJ1fnadYc0zFfW9uBQ5FxxHgGouBKQ"
+    ],
+    "types": [
+      "indian_restaurant",
+      "mediterranean_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 20,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian buffet",
+    "search_location": "Lakewood",
+    "scraped_at": "2026-12-02T18:07:14.609395Z"
+  },
+  {
+    "place_id": "ChIJUzO3JfmJa4cRHilNVHcsag8",
+    "name": "MoMo House",
+    "address": "7729 W 92nd Ave, Westminster, CO 80021, USA",
+    "lat": 39.8644131,
+    "lng": -105.0834387,
+    "phone": "(303) 578-0742",
+    "website": "http://www.therealmomohouse.com/",
+    "rating": 4.9,
+    "review_count": 636,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20098:30\u202fPM",
+      "Tuesday: Closed",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20098:30\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20098:30\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20098:30\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20098:30\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20098:30\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 20,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 20,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 20,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 20,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 20,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 20,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJUzO3JfmJa4cRHilNVHcsag8/photos/AV-0GLd-B17rZbCEhpYZHE2r4BBjh68uDzMOFqXLKlcCA3gTgyeVNUc1q0awm8NjJYD-TIalT6oLn0Ogflqg3G4FFXH0s9Sm1yf64SugxWjGotd34qd7S5uPaAY3-WO7yucT1wVAOpJNbtyqWmx-ZHXUgKbAykMS0f0AxHAyVktGomyofDAPN3JqdNWd86AFY57zsDb-oMCNRnPmhRC3zMtrcYw8-zH9rZ28552chBOIYh9BXHktTRmbVJ4Y7jJiZYrttDLaieEVXsOUVpwY_g8mnIIhs1c9xo0NBnW6WCAEOoA79PNTF8wSSGI8yehfmKE0Sq2fUdJFvt1t5CiaP1ICndnYdeiDqcm56DMmZtEwbroH9Cj-c_f9p-NWcsfJBavdP1jbanWn0GVvd-2LN4B4pXO5X7s",
+      "places/ChIJUzO3JfmJa4cRHilNVHcsag8/photos/AV-0GLc5eNA9EWQPqU_nK54ekfSLrDth_gd958dBop-BVMbhA5wo017zbx0VwJwiuJTMvwpVF1nXgVr-wiQxRPSUirk_qd0Mm_JR4iNflgWuukVFRAnaO9Um3U-V36JVU8ZH6Qfmx6--xvWvP-l0uJX-CjD6T1rUmvA5hdyrTh9EHTPcSPCFUAaiM335-vNEZK9xHMH3Ey9O9sqhxN7O3Emwm3HSxEirE6XHlG_40ugRS6cvMo-Q5-K8woTQEb_MIUOL4AxkdXE1n_EqdiNowASe_t50wUY-Ts45UZft9Xr8CwqDmRKlKZl7ae_Bs_2zPO2PbyJTirGGOM4LhEDM7oDs30AvAuxX5upkS6xgxBp-jpXtJWaXcoVwpQ3vOaXZG82sN2Z_AZ64pps_YEww334ek-87WYt3_Ss",
+      "places/ChIJUzO3JfmJa4cRHilNVHcsag8/photos/AV-0GLfnZBhU6s8ChBbyj801AlA05J0E7FcLH1nJaO95lwnwPimciVkp-ENf96dpxjUjg1HXd_N4Z83epOpJrYiQR2wZfOL6AGcOoD1fn9y2iS-CU3vQmtxQj2Xq8r9iA6hb7jvjXF74eQ8isjCAuOhvHevDgp0A2U97F9JBv02jCdW_v_2zNlSOJcWl6tFSHuAstvqcxblMLh7bXoNa0tzLUObtutnbNqs6tbAgQVpWnuqmVqGqmJqksX6FyqpR1Ynf76XgadMMyukod0-kgFloVFjsF82t_WD66Np2Esq8Vt6TwdNDTa9GGjmMfF10Yg5ARZVN8QGHZ2YImeLtcAHrqGi0K13rzbOg19DzjbVHwkHsxIB8gkJlq4coZVKI_T4L_UcQTzYjAkUPtFsfw4PYll5d6uhJbBTK3Ur9rXeha2e0IA",
+      "places/ChIJUzO3JfmJa4cRHilNVHcsag8/photos/AV-0GLfogWF5fONHIT29MqzYhNXJhEG6xkOdFoUSqDhBN6CZ7dXfWT6iG_GLoWD-RonfCQvLE4dxm2Tq1omkbFQC1oXRkB_obNgfVtausqfPqAMLUMOoqsihkVWIVTsv1pZKnn6TLzay3LKoin0fL3D1MojrPK0srh9hweEPB73zxU1V2JRisSZUmK329R6Aq5u8-057DEGavBhVSt1nXObo9AiUIY2v2dO2A4s_LhYpRY-S0Axulquz9N0h9Vn_oU2ZV27csdak51vOmaV2dPWLZnjzTvj_UpXn_fzmDdMi1fOXETwlhToYxRbjdP4q8Idh5ceIMfTti36UqoMM7OdHEQzFHZ-30xrC314llmAJ54HJOs_p5KJVgDqhdwaNRT-3LONyjHwA_dDN833g-MJLLed7Qxaaj0kMfT24pLi1DdMsYw",
+      "places/ChIJUzO3JfmJa4cRHilNVHcsag8/photos/AV-0GLdgmXIvYLbpS9x0C77xFUMtW1Aah2XdSyU09kTt3YOUSRkmrICM5k9b6I9NeHo0hy3SWVN10EEL2ZG0dfRtX3rgGH3TlOcXRMMTE5VtR_PwmyBb5u6aiu1CR1gvgBasPdp6-OjpZ_GWd4d6eqf3aXnYlMKpM0r22f8z7XNrB67MuqOd3Zk-SPDIs3aNiihcb-NzBRLWUDYSoeA4jUDilZViJfWLdCxG0V_vpCoU6ij7EjLQ0czqYjgDqonmyv0UiaQ1lBVV_z8B0iSFg4KQK8oypquEsdoRyhgfue7wAqxGiTc9GTHnnJi3kDCk05vS7ZwtFh3wxTdgVuYG-LWP5WoPiWU3hxiBVzeFT9Z4MJ3xXg-_MItjbSNyJHfW3H48PUbVEOytX6-5caHnwSMuiPrzk88WAVGDkvupnDr6Ms3p"
+    ],
+    "types": [
+      "dumpling_restaurant",
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 0,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian restaurant",
+    "search_location": "Arvada / Wheat Ridge",
+    "scraped_at": "2026-12-02T18:07:16.237079Z"
+  },
+  {
+    "place_id": "ChIJixrMagB3bIcR4peQ-TuwMME",
+    "name": "Apna Punjab Indian Cuisine",
+    "address": "8430 N Federal Blvd, Westminster, CO 80031, USA",
+    "lat": 39.8501656,
+    "lng": -105.02470969999999,
+    "phone": "(720) 693-9124",
+    "website": "https://apnapunjabwestminster.com/",
+    "rating": 3.9,
+    "review_count": 72,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJixrMagB3bIcR4peQ-TuwMME/photos/AV-0GLcSMXUn2kRuk4JphLOdBCV0PfeM5yl6kz-zObyFSCRQFLg5-HXrVnnd9W1toLR51Ne7MK6sE92kl-9s5An0FSCPYJg1FWPfZ48VdBbAYzMU4yDb069QFE9o8wNkR0Xc_HaXWS6lzz-klhcQLV2GhhNWTGkqqXxwZ22wgSKj9IVZDvwnUUGI0HgikT3xdc_eLnvT1Bvk6BgvTWTqab3DbBKnd-k4m_btP9qHnm_SeuW5Tft-77Eou3uSCKuQ2KsQ2jZVaKvoaHmy66mHVrz8CmSXoqYrzS9ri51B9dtP-vMH1IWTS-CyYSwxiGDzoje1J2e0AsL78alHVCxg_QR14tOX6_eb7wwJ5qjmAQjQb50ZqZqupnnfQhbQ656-TEUsWuVwXffHrGQSFHTyybmA2xboq_b8JjVQkHVVBI4e58YfoQ",
+      "places/ChIJixrMagB3bIcR4peQ-TuwMME/photos/AV-0GLfqfmNaMSbI5Nw1K89xyVSNhxPLQE6l19QyA7UziL1Bfnm5h1dn9Jt0krjVhWXbnNIzmNuozeOT8tYbkxZrvM5y5qR5mLGZgbbwWJwdvoTlhVEA2Utsu7BUAvlL3zQMeR3C_1TqfjnOZc8BRPySM0Hf3fgqR7Ij_G6cjd_rbsm_u0Sxu1lKWrYRFYMhZ86odre924Tick47V4sW8MkwRYChvEzSdrbQVL86_jmVgDSocfqfeDHvNREqF5BO3fBbnk-bMlxsuHSoPVUXjBVHcdKkdarbP-4gg7AYBGaj1GCpIYeVc1EIz8PAV_2fHb30VLrn3B-0XCvza9aAtbmPOTKKHLwaOZTUl78kHDJVYwMv8Ijvsnt27kPCChQVSjok8p5R51qsL-K650KUZbZro6dozRS86-LXXx8lDwwDXccjHg",
+      "places/ChIJixrMagB3bIcR4peQ-TuwMME/photos/AV-0GLd7JajIG-RQ-eh85XESNCIdah6ZRHMEhBDqCwyMvoY6IWl2sUYHq7fDAS_VOP-KpNwqA2F415oVv89_RC4qHWsfVjJFPmw4ZInl34m9z3GOSPMDTb0PiyO6A1NrAj3BODlJhaLsJ2_13UtiXs9y8TrwXWZH5TrxYY7WIx4FNdu1yf9GIVuj6J5nZ-viqSlOqkFi6SEHvzGnP5oO8mC8eo6EID-VAVawKM53EdO-J9LqLVFDnkA3yDgCRxUG40KMaXgVPmXReA-T8gRDBdVF8WlzzpNHpiMoW0j_ga25nWMe7b6zkEtqdbssK2eM7U5Po8XZTOSBntaMY98FQGhp5w6L0T0gifWnmj5lVmIH-7aEQZ7Zt1wT6Nj3CUhuHGch4COcdQ6KZ6FnOHLgwT10DF5kPYFuIDEcHJ_Th5DrKo6eig",
+      "places/ChIJixrMagB3bIcR4peQ-TuwMME/photos/AV-0GLeZ0c_rGwrgOAP_Vh9grv89cDSA4j-6Ogx3VYg1h3tf-oSC5QpC0i13Pm6lFA3As99fnP7F39kvU_SrTeRwTjVsOT6dns_pcpfdWr_I19c-hFDpBpEVCNsRX-3Cj6bCEnjcjK2iDYqeU4Lm66OL_kZ4JfubZ3Vxbnrx0vAOGNYJEL4AXLiJOqzIOB6Ibgl6vxnOPw0X0xE_73rFNZBAJ31yPecVUgOB-W7gBxQbb9iLOVAW3TDDn_aanjDoctqXb0-IJrGi8VMdw5LteYgxjiYzYo7ahFntPVfgTd3cv-sHl7OQQgb0OqMzXTtqHp3hEwGBtLJZMs5lry3_1uwf9B3l-iWshMhElPrzvZn538BCDjBA_RNvhCT0A6EWQzTYXHUpzdVaNtcBygA_wJQUKmz9eDV_ZoGAq0Dr6xWiQm6-Qw",
+      "places/ChIJixrMagB3bIcR4peQ-TuwMME/photos/AV-0GLfG2S-AiQDehhr14kAJFgxyblPgqiEg3WLlQNUxju2TdnxiHYdWIg6Hg4pq_L20YfRsTYzmly0CDwoohD8XJWhUkZdSvdqgV9z3JY0x4CL6kmbFx-gGYClvyxCZSiln97xNRlaDAhuHZYxgY6vP-SIhdK3OzpbwIJ2pjudeEbHKIGTrow7yT_lkncLN_jSBneSY1f4xtUHifpyBu2IaY6PVh-B4Ob_yYkqMaka_3UuetTAA6GeROiM58Wm_aN071lJgL6JNz5vZCr7Eisvq9JucYQ5RGapAmR2ePXjkoOUP7R-DqIZ3c5hUFcdAZd7Q59LftXN0MAZlQJLS_3JBoEYPLsLF_55CJjosvwQhHc8iZX1tYdAg0s_28oL-aOnRUWgSPR-KhZhzw3l1DChHcGUUzMb-tSt7mWXa7hnRwWtUtw"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 20,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian buffet",
+    "search_location": "Arvada / Wheat Ridge",
+    "scraped_at": "2026-12-02T18:07:19.259688Z"
+  },
+  {
+    "place_id": "ChIJKTCgErSPa4cR0VYCisf3GAA",
+    "name": "Bada Indian Tikka And Curry",
+    "address": "12500 W 58th Ave #107, Arvada, CO 80002, USA",
+    "lat": 39.801454199999995,
+    "lng": -105.139598,
+    "phone": "(720) 593-2464",
+    "website": "https://badaindian.com/?utm_source=google",
+    "rating": 3.8,
+    "review_count": 4,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 10:00\u202fAM\u2009\u2013\u200910:15\u202fPM",
+      "Wednesday: 10:00\u202fAM\u2009\u2013\u200910:15\u202fPM",
+      "Thursday: 10:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Friday: 10:00\u202fAM\u2009\u2013\u200911:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u200911:00\u202fPM",
+      "Sunday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 15
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 15
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 23,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 0,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian restaurant",
+    "search_location": "Arvada / Wheat Ridge",
+    "scraped_at": "2026-12-02T18:07:19.548385Z"
+  },
+  {
+    "place_id": "ChIJdZNBJvl9bIcR-4M7R2Ry5hc",
+    "name": "Nepali Spice",
+    "address": "10180 E Colfax Ave Ste 115, Aurora, CO 80010, USA",
+    "lat": 39.739778,
+    "lng": -104.869816,
+    "phone": "(720) 507-6647",
+    "website": "",
+    "rating": 4.8,
+    "review_count": 97,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20097:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20097:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20097:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20097:00\u202fPM",
+      "Saturday: Closed",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20097:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 19,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 19,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 19,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 19,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 19,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJdZNBJvl9bIcR-4M7R2Ry5hc/photos/AV-0GLeI_McbokxiL0oYrYhJzR_z5fORTgj7Des78M_QEnZXUM9fr6rSKdI0VDH8UpoUg0uz3EvXWMRCBUkw4RYqEBpLyDOcMKo7tUzgCMk7ie1WrDYCzIeN1JdsTQiiZSZ9QyNMLhCKZwrnr5wZ1knwIZvIphUabqj1DQCuqZa1A_a4Gx4zhJCRD8m-Zd_01MOea2L_a2RM0n4Fxpp4NmvwWEBXEY1qJNRN4YmTGYgydPGOvgev8aa_NLMrGVeXkqE5j4StgxHiVpTQH292hdcJnmIw9tN2TECDEP2kksvaH5nVoEud1Dl5E7ukCCY061BRevm4u9tECMkFZJQUq_SG-_QyhhPUwkaiFzpOTvE8LHcGR8X7kphLf74rLD1JvykpMZkMA7SGFK2GCxLCW2t-cxWk98rwJaQ",
+      "places/ChIJdZNBJvl9bIcR-4M7R2Ry5hc/photos/AV-0GLfMzaD05zUKCUoM9kb-J8J07GJskgafAUeQLj0P_9OjrERvGrHGJtofqJxMXN8PMsyM0TuPjmpn51_tFEo0Kn_JNve4arXwlhpEL2MxPGgf_-LCPOjawnFdnAMjJlb0XjAK0ZZEWo1bPqOHs4Aix-2sUcj6nZIUnEcPMhVjbIhiD4OuxxDxG11vl6jty3woBHE0Vy4QLAi1k_fEG-bl6OPvqvp_ZCF98PPJQu9jWgfeD6yOdC6pDRmBEQGv2lqwUZcUhcws8Lqai_-vHkVtVibf6dX9-AY-R9lhhJzQWIID-U2gux6UvS56W1ZGL0mw-EEdQWZ5obu6VO1pwlhX1DhNlTahDW0ZvfQMIHCCZMx9JSvcYRTK778SuZ40BUEsER0Tgmjej-JkVEX5wWAN2lBgq-k",
+      "places/ChIJdZNBJvl9bIcR-4M7R2Ry5hc/photos/AV-0GLeNPBo98Wx8hr-PMRpxAeJCf0qx9vhYIiS-KRJvmBOe3fmklaGjzTkSyTSAw4l9A6LSWbNHJXdMq0IxR1-zoAI3CuQEVYLDBrrCg85eywVqTXeqJ_NkplmSkTTd651INn8jt6c5YAz6bKa9j63KUnko-wBy2VFIZbLZ8UcVJ1BAyO4hgS4uSorliu_2xGs_MQ16ZNCvuWcNiJsBbcqluHF2dluWE-5HdXSg-Xy_2QW7nr82te1sp3dM8e7XvGzmvQv-zzlMlMUV8uMOfpVgrT4FhPqCr6uZ_VCR8VLIWeqMfnOU4ZyU6r6XgZ4evnvKP_ece8uD_GSZWeXFKpHVpygwBG15lB3S7meag9TVlzYHhW_6fNjYAiGy2z0CQm70QgSFVWGAJsfZEDlF1wqH2DhTGFtjYtKCRXzyWda_4FWB",
+      "places/ChIJdZNBJvl9bIcR-4M7R2Ry5hc/photos/AV-0GLfxqf8EuOUSAotslPVdcwDGRcEz8R3OCa08vx3dgN0u_UpQQQ75YJ8ONrP-FYuOdYQqDrmmRzlI25B5g81fJiC3PdzV2i3imzv91M0sq29qILDxb9Yx_mUUzV2HqZhpEOBuTwAVFtut0AKIzwq0-e5dgGONmX7iHfq9WHhAMc2reX0juP8gq4axW8nZ8Tjj00iQQ4kMfnQMnox1r-CSDG7UvaAaw87Cds9U-2in4a9y5ixRwRjN3_57n6V2ENViVKC_Fiyv1dyO9iS3Wmi0sOwRDjvKDWVtmkC6aqO20Ga0uKE5tzEbfkLStJ1rGdKN9930612BaYsz_uX-BOkMQxuhjwG9rm1pwuERxOlldYlamEtN7sIjCPR7Ctic3jRgmvbvlG1ZMfAyAjdBU_nzM-nceOc",
+      "places/ChIJdZNBJvl9bIcR-4M7R2Ry5hc/photos/AV-0GLfYhwAATS84ykCfxUfrKgGSOx0dtWl-yZYiiO4jgvI7qrf2bDZWDtCPbhM3XY8Dp9GRpcDfyeFIA1Lq-7dizceo-zGe8dGN81J0IeE0CE-OXiRsXrnAqVXRgxlWTaQT6leHqk77Pw6NXYr5996znTMOG_-8toc6lIwew-xrMSLMpvB0vCO_qpDp4ZtdoGTlXxMWKC466fxmAa5b_I9zLuLpj8r5ugY8yZLadTuQ0jv7DjJFqPiYGajR7sIor6zb1IqA-Q5Oc5Vv_rwi8bvls1hRMYscLKgyzBMX6hClUf1ua16759IVgrDDKHV6uad9ZGFEYGjZZwOkGgUs5RDvOazbZsA_-9ghnwOk1W-3p0k0ZAwXVgU3w7gLLAzhubFzzaZu4Pxb46tKFAwygnDBa5mmmvPgy947Q_OLuTl3KmkSkw"
+    ],
+    "types": [
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 0,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian restaurant",
+    "search_location": "Green Valley Ranch / DIA",
+    "scraped_at": "2026-12-02T18:07:19.742726Z"
+  },
+  {
+    "place_id": "ChIJG6sOKeKHbIcRZoJOc3fOObA",
+    "name": "India's Harvest",
+    "address": "3095 S Peoria St D, Aurora, CO 80014, USA",
+    "lat": 39.6608391,
+    "lng": -104.84810639999999,
+    "phone": "(303) 751-8571",
+    "website": "https://www.indiaharvestco.com/",
+    "rating": 4.1,
+    "review_count": 694,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 10:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Saturday: 10:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Sunday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJG6sOKeKHbIcRZoJOc3fOObA/photos/AV-0GLeIKxkOe1z9E2f5KoCsbiIF5LwkGDac12CE84oMVenatJrGEGADlqOa5ReAkPdbg2kn1fJxS9GVeYs3jyWXtZPfTVsQAr9WmxuaOebUo-PNwCLllLvOqBBW-kVt7_IW77paucHiiNiPSnvOHPq5KnCo6pzvP4tnee2UvUF0VxCD_L0tkM-TychTXhMKACAjCOiojYXKmnnDQdOmOjsfMWdNw9hzeGJ-gbgQexdhONL_UewKCjw9iad0gexjRd0BGoZZqbqm6yOiAPIJ3xkkYYS5LNdygmcBsCgmBTiU71hWh2aA55CPqgmQmt--oynLMpGbG2oWZkWt-ZUk1dBEpHBB-HJKXmHrCBa8xpoIB2_RRTVdf2ub4CbdwVYLW_Pwlnr_jvFsE6DLPKS87RpsPQEYZWc",
+      "places/ChIJG6sOKeKHbIcRZoJOc3fOObA/photos/AV-0GLcbYbCa0RuQg-Vfbpl5AD7dd8ZB5kxfAJS2AvePuqmHOgKwrApsO3Ov1zzyAZh6CAxnoczOz4Fud_TY7uIJ4aYYEus2R8c2Fw2z4STd6Zxq-vQ7wutZVNbJNzuxD3pSKlDsyQzN7kgp2Wr7FU7moSpSBDtvvzqNciAnREAn6IuVIrs8WfCR3CiD9DuNDvNF-Xtc-IoRQkRd0NdvDc0z4ARrCzqEJZ7IQRXzrOhANF6lV_PjYMamSaDB7jtAOo-BUrM1fgp0CYWknrBIhknQs6rJy2nxo8O952VAlUvkDXJPqXjnDVmSool-6wP3G1gilS8gUuDz4yknGOkulaXA0lPlVEACHJ-k4F3o74zwXY7LfsflWalJI5xjgshCSP9nH4i9cTH99MGh49OxJRW6iiJ4e8XO_UKtPjDEIpTO57kUQA",
+      "places/ChIJG6sOKeKHbIcRZoJOc3fOObA/photos/AV-0GLfXZxB9USADbIMDjvRD4OhoW1MndiSTq6ittqhK9dsoitnxpDqXfenCiZXfwLdjZuNV2eSAQwRV647DlmJ7XR7SGlB0K4vm9JBrbWe9SQKkRVBAWMasC7LyluSwAuuDOjiyPellRojUsZkzpXAHJUKsqFCJFkQUF__jMpnVrRZlxC-gMfonrncS2g-Odq0-ydK2QBGXXKfHxzMtG6UTZIaUcWe0akDrL06EMDSZJTkIBE4ubmbvGzy1CAAnFn26xS1m0D-JB-l4hFTWE37KetY_VrgupXdBxwLiyvjY4FX1opBGX4Ypcll5HtwcRk6kd6s_B8LRgAS3gU1uU6OUXQvwmMvbCYEA9t-aEm55t1Sxf4GVJc22HyhNahLw5JBpTD9j1oMEA8ag1iAtXLBiskq0NxEgxvNdQrB63Opv2YxzLA",
+      "places/ChIJG6sOKeKHbIcRZoJOc3fOObA/photos/AV-0GLfHflgA1ICE1Z-6xLFph4zqTvVXJ86f0N7ahmYwpwIMbhaBAmoxUqopVx6zsbJDJPk22eNWXZ7tdwasb6Ej5PQ7EQqF5t1DZ9wLZ2cBADEfwjnSVGUGlGk_A6t3SP1mxI0PiU1EtXr8ZVUBqYDwUZjmyxMg8klLw-SdAHFe76R7EoDBqBbMjZsUNywj76ag5TV20wjWn9U7T8k_mWXeIAOODlArR4sqU8GB2EwADIZJLFAb29DrtS50zuMAhD_rCIEapAwzyGXgrK-sNUe_ZT-X4RfyVqRUZ2hm1p_HAV2_W0LmgvmqeBQr8fR0ZJ3Og7sHAVErvs2-rAeSWI8rmPioW6tOy8MkP7LI3ayr64hWdNEadA1Ny2DtuGvpBsUijZb7cjYTmkpcFpje3p0vo7tbgFp-5Nc6vXMuk8L-iy_p",
+      "places/ChIJG6sOKeKHbIcRZoJOc3fOObA/photos/AV-0GLcXnFfeLrGrnrJDNJujJ426PxZXItZoR7HUz6sjgZrOJwM-iVvzvkVynjYso2VsZwVuFu8PShv8QexyuZDJuPzrAvcbTX8tUA1ScxgOOCh7GBcnWhMKTN6V2pamUlR7Y1LkRng8pSZDWIQyZgpZXGXS5D4nG9ezfrDcQUNvvzyjmt8WAlLsjrY3akGDLg20-HStzw_D46s4FhRAGcHBcKSOF2WE4KDCIx7WpBPs4XBXo_v2Flfb_yZGUWvP10gIyjqY1qwI2MNnEfQWlwHAfkjpjdTTw6bkWBSqVMk-twAZC_3c-ixqAlRXzCmpE_G_B0RLXNiKDi8IMkjf7XQBwvplXhKUKJsJ6rGsei53He4TxZ2OCN3SNRRb3KRH1n65FJog7v_JFqb7jBfIHEtNoPu1uuWcM1g_--1zK8BV18Nn"
+    ],
+    "types": [
+      "restaurant",
+      "asian_grocery_store",
+      "grocery_store",
+      "food_store",
+      "store",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 0,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian restaurant",
+    "search_location": "Aurora",
+    "scraped_at": "2026-12-02T18:07:20.862460Z"
+  },
+  {
+    "place_id": "ChIJrzEfDxePbIcR09gn9zakd3o",
+    "name": "Taaza Mart",
+    "address": "15405 E Briarwood Cir Suite A, Aurora, CO 80016, USA",
+    "lat": 39.594281800000005,
+    "lng": -104.809139,
+    "phone": "(303) 568-9145",
+    "website": "https://www.denver.taazamart.com/",
+    "rating": 3.9,
+    "review_count": 642,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJrzEfDxePbIcR09gn9zakd3o/photos/AV-0GLeJikF16GhoY46qY9XesGtOwfDJ3F4i5q1bb5x8Wi1lG9MJI86xOghguaDzTEN9b20NgpXkgjihmADskr3A7VBDqROuYJsferxVWaxzGXooioIovdBtUdIqz-A32OPrGvtzlkaJPcMZiFUxgVWHv1K58QLG57t5M4xm6Q46mzVblL9kMKn_Ax5HRe67yZpfvX0Dce6Ebg195-zwmWtZmn794BfXE23xamvtRPRI3hAt9_DQc1mEVFMlDZRQvaei0Ym6Ts-fT7B_LK0t69Ridh2aU5hzmnx_sv9r_ncM_yUajncXPN5ZwtRXPU7002AYMcw5XQgWLsuh-rXANPRk3Io6TSqexfxak5-YP_JE9CKpmXOg3p-PFrTlp_m-E48JFbmEhaFxOG9aaiILpWtSRtpOdke8",
+      "places/ChIJrzEfDxePbIcR09gn9zakd3o/photos/AV-0GLfcfvSsrc5qdsyXdOMzMZofjpjJEgF4QUlfDqWvzm8kNVpRDE1iCLEB4qPd57ylQpHcvoJC77LZK8SmiWhb4FNSHwxM0B9lC0pWNSbSaglWbmH4evhMed6c9cluahSbEzK816jDsOG9aoao0M-6Z81bMO-AW8NUuISIzbuE1oUbKuKAC9GxLYYu_mBvh79WwpDTI9Neh9lPYa8K7HADFAHJ6LpIQFvZcwqlb9QmdonYhSWAKpm5p8x_O9hobeoY-ShX64ySC8YDz2GDq9p575YYJE1iRATQ-bM8tSABMDeV5s-8BQIvptJI5R3dXGwdfo1oV3M3QcXNxIet06RmbzsegqzPeVsvj0kxZHioINS8RXtYY5OBqdvU0mWeuL3mC-5ozOOHv5NbIcino_0KMwx7jrhx",
+      "places/ChIJrzEfDxePbIcR09gn9zakd3o/photos/AV-0GLemUT06TGKRDirPc6lGjud3WRifopybT0T3-0lE-WAWzYt6vkVUhYXkL07lWdCIWU_oipUPedcPBobQpveMGSo9iB9TGGhFtpvn-tDP5QCo02cS93C57bblCZvVPjk2GEiSrQ8ThYZTcojDHLfzyd3YwBQyCDCzzFPhrI2nmvUyqzdiNS7_RI6YlRpTvavgE4NToOMz0p16wW83IveSFKlv6dCPINgI5uWHAtdtbU6fgRyiRjr1yg3_yKzpQ4Lms1oNTCAzY4OpHSLEwUlUvNx-UVrlhRGRP5rFZlv7iBj6nbSVhtLNz4VLmwonHPLuCZJabukdqfcaJrTrx7zJVsmLW7lXqjdh5WQjSsb2VRUeEdILkrZix0scndnP1IkFLyEyifBSEqZq8uDEjwf7Qjux4kM",
+      "places/ChIJrzEfDxePbIcR09gn9zakd3o/photos/AV-0GLchmRsf6FGWzK4zxBLUF3UXtSPdA8pspy-CWx5prehsumdt9Mu-BR6Jny5gZCus9M8FBMz_5JoZQdMfN4Hz-fCzchgpegbyOFCU34rrqm8XxwhUliKNySD2Dtzxu0G8CM65krRNRfeWudbZeu10NjXiI98KGrNDi8Xd8VHDgFbIp9R7XhUN2jnKmYRsu4XTc4ZnM3H-VrEsEFRDlb-RXBjw1UF02UlMm-AMygUulIHoTjOnBSKElUKw9c-DLTaZVkPuiPOtiTkH41d2qYu1wF4PHtx6OV0-Wy5fl8bRzMHNmbmRHduR8WKZZwIXU1yoUgidat3Gamp-_36sJkgvniSa9p8ZxavxvGlNOm_RWMa1DT8I2IghOccXcNca1LieiYO4syWq7xuqUiw2707lxT0W9KQ",
+      "places/ChIJrzEfDxePbIcR09gn9zakd3o/photos/AV-0GLdbGKPvX8cOcvn6YIkKxWVIvVfqLmikYSXRl-cTiQy6x_G9MbP5a4icn_XWgazsv40fvGjC9h93CSvX9Gjlu9s3ms6LDonGduM8LAwcsZSpzB7OtYo4RE28mKLf88qaUaU_3edNC9Crz0WfKwWLtCfgjcWkVNBeK3m9OSKq2JtVDvVwlxt7n0J5XoIepAtySQ4zYwjh6M4hxtck5vjK4rTNJaWYeg2W4-NBN9BVTVRwRLKupIyBo_vfp-_4CMvHUO3nr8Dcwr8euwCoA2OcpJyXGbr0pw-MUwaOIgO6PN1dTMBZg9wWiv1HxQ6FsnNEc_t13Pbhqc17Js736vLGcm35YKq0zJ653xNoHJ3z37ibaUR3aZvvp6kpQizxl7fSzF9id197B4je2_CkdOwGvK_7TQ"
+    ],
+    "types": [
+      "catering_service",
+      "asian_grocery_store",
+      "food_delivery",
+      "indian_restaurant",
+      "grocery_store",
+      "food_store",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "service",
+      "store",
+      "establishment"
+    ],
+    "buffet_score": 0,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian restaurant",
+    "search_location": "Southeast Aurora / Southlands",
+    "scraped_at": "2026-12-02T18:07:24.077967Z"
+  },
+  {
+    "place_id": "ChIJBVbb0nmBbIcR1_pcn8FVSLw",
+    "name": "Hujra Kebab & Gyros",
+    "address": "2897 W Belleview Ave A, Littleton, CO 80123, USA",
+    "lat": 39.6244134,
+    "lng": -105.0228214,
+    "phone": "(720) 703-0821",
+    "website": "https://www.hujrakebabgyros.com/",
+    "rating": 4.7,
+    "review_count": 337,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJBVbb0nmBbIcR1_pcn8FVSLw/photos/AV-0GLdmphtechZtlSGX7HHxtmtH13dD4KjLl5TDcvgelwRRBBPmZeK2--41BS1Zvni7_FAYBPW2CWCYUFwmGMBNw2AfyyJall3o-pZiiPub_cJtFzqUI29Ks1PTrdOLEFpMWgMnrpbjwSg1FcP1Bna0DGcX1X1nf3Zmv62QlRKX9JIC-7_RfGs-uvIfyrYE5zMZSz1NT5V7Vt1nDjJJU3WEbisOFU6ka50IW7iGdL7-83xhTTmgtEdCdMID_Ow_UyRwXcSGk4JOSdAMWwagAfqaJLHr_uZ8oa_PkDtiLgHb3bKX3YE84oJ8wrSSa3iDnK2_2QqvX7vOxNRqGoxO-XVkR94Zl64DyFj2XGO4eb4YFrXvGg3Yma8MFWYMMmWTLrxK1Rz3XgOf3haPLEAdKpKk2k1hj1HN43-42eiRSazf1Fl87g",
+      "places/ChIJBVbb0nmBbIcR1_pcn8FVSLw/photos/AV-0GLe97RRLMhZ6ot0_RbODIiFlUCx7Sk3YElGnOGwA_pO_px-9WLWJApHC34HeQcapWJPro46j3rjHyyT6QXttbagh7tm6SCG5D8O0aKJ_HwaeVgUFfYeD820ag5YZt3SaNtVTZlPbMquTnF2TVqTUV1cjp-7POZyzkVdrfrF_b7cMrxGZF_RbtJ4El_rjayYAc_dxziLxQ74t7wDCiO3uEaxQq80SSpJcSwcqNwLgKdEEE-hX5R0-_6yWI7H02DN8L_UgssqSbZkIEjL7ICnDzMKlLqUGoJJux66aO_xIrR68BR3bvKI-AIJZlm7eddBkCM_f2pBKuyEf6Q1Mcwn92rBwY3V1_C0N6UPldaBiQqS-df0_s64tr5TTSLanir33ZjyaaLGBFZSc0486B8orMWtxlEZb6rXGH4ZN3vH5oKa3Aw",
+      "places/ChIJBVbb0nmBbIcR1_pcn8FVSLw/photos/AV-0GLcqDxjtgx1ZFkRUdCpAKmAKDsqiQ_gMdrN1c2TLsB-KsOtjwUpFrVBEL6f_6zT52v9BsYInSE7Lc71Zw1A11LBm3oznu8w5iByB6AK6JrxfOOR7lmQkadm0IM9Ztp22Tx7F07hXd9m-kIJhR-qAU7hGz3cWabHPRbhYaUN5hBLDcG3xAXZ_6LwcrIE1QjG0ccqBmGAumt2WaCg63Mjb5ESJkCKoFjW0MhNXTe8z5CPk5K5Gcg5Hj_aXoyrqiax1EfJ0fXXN7RdO7zOwqYkv97_p7fnm6xAb9P2W28NmPflow2MsKUPKEsWghxBmyIkXF9AqaxaM-su9usAwHHeIFZ62eSyODiGM-qm7_sTmArKq6UU4NfjAEhiGXOyh6CaJc7ljL2fJNQ7GUTXCFZkyBOB6eMLxTjgiIFs20vamyfLg4A",
+      "places/ChIJBVbb0nmBbIcR1_pcn8FVSLw/photos/AV-0GLcrY5JmeWyxeMfz8VTcAsZC2HG6unaW-ViHL0dbS7mQYQtafuBK_IUxCV-qF2be0fE6jWUMy66aEGTA0vutKELrG79P9jrEEXSVsRjKmROgBVB_lvcnYRJxbMFt9Uyq6WSOku414B6GnErRDk-2qyD-75bxDWApXhRLOaWSC7YqLXKWUtscLjqOb_EM_RUX-1vcE8E4SUdEK8DWUmhwNTh1UOQz9mcReDbZmly1qca2UEEdfMBTJdxyQdVIjHK2DFalYok1pZML_xU3_IY0DOwS7fMEaZQbiEtYi_JmXzVXqHQla_0aUMw3gMJNGY3hJ865URWHWyGDXXo5bhg8HmGuH2QSnqTiyozG-I9r0Es-hBF4zLZI1vM2XeBs7H7pMDcjC7Y_m_NkOPdYwh_-FGbVJa65ICZCbcC2E_pLiZbvaQ",
+      "places/ChIJBVbb0nmBbIcR1_pcn8FVSLw/photos/AV-0GLevpxV6IWoK0o_5xBEwQN8dOWyAaOMLq21pfuoemR2hDcne3NPbF1rp8WF8s2C3qGMzU1LQb5H3hpDfgJcQyXnVGGKPBN90yYCDgrDrd6QK1rsPeSphWxQhFtM4zlKiNsvQ72GGr4W_WKz_i_nHwpqr3-zBls-OkMkISXg1grLdvN_HBCsEjyJKoX2eHI6M9Xv1Rf0E3SId5spRGUfrkJ_CcazKBNYhEbgZJBIYf7e34frlSpBQyiNUevl83owE7SlNUuUdWBf-CRe2H4dVTdCDYQOaU7lqlbpZ1g8VP4zZydjSIA2P2sOIoNPtVGQSU6Hm_lBO43L9jq9qdIogwJTxGHz3rJjSpEg7BjMNshmK5i9cBfyKwz6J3O83qCpg1CCnxJAP__X_SBG6nFazWGtp5chkdw5My_poLyHN9h1V6Q"
+    ],
+    "types": [
+      "middle_eastern_restaurant",
+      "mediterranean_restaurant",
+      "afghani_restaurant",
+      "halal_restaurant",
+      "pakistani_restaurant",
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 0,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian restaurant",
+    "search_location": "Littleton / Ken Caryl",
+    "scraped_at": "2026-12-02T18:07:25.053224Z"
+  },
+  {
+    "place_id": "ChIJr-AIDgCPbIcRYHC-CH4P8ag",
+    "name": "The Bombay junction",
+    "address": "11881 S Parker Rd, Parker, CO 80134, USA",
+    "lat": 39.534964599999995,
+    "lng": -104.7679733,
+    "phone": "(303) 253-0361",
+    "website": "https://bombay-junction.fly.dev/",
+    "rating": 5,
+    "review_count": 17,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 5:30\u2009\u2013\u200910:00\u202fPM",
+      "Tuesday: 5:30\u2009\u2013\u200910:00\u202fPM",
+      "Wednesday: 5:30\u2009\u2013\u200910:00\u202fPM",
+      "Thursday: 5:30\u2009\u2013\u200910:00\u202fPM",
+      "Friday: 5:30\u2009\u2013\u200910:00\u202fPM",
+      "Saturday: 5:30\u2009\u2013\u200910:00\u202fPM",
+      "Sunday: 5:30\u2009\u2013\u200910:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJr-AIDgCPbIcRYHC-CH4P8ag/photos/AV-0GLdB6zAfUjvWM9Dn43v9BpIygL7AduUo6dUnd16aY8X2wtk_861eMcBkxuwqx9BVpHUOeYGBD3D-CsP7xr6uaoQNFDxZZTj0R_X_Js_ipod5wQMnDmBSYDg8hpIUBVPbezqCwgt1uXYRseYV_zonrULQmlZWSLxLgrPz5dARgDFlbiuvsWuzgAxTZ-TXmY2JjV7BMhkA-sVLDMACmrbPcfCPwzo2wx-pUKyXosaQcBq80LrYNkYNRa0Jd94JNDgmfcjnIUtYRMJH5P1H7VaeK5Ldh4Z-cdMJ--vZXlo4QEdZobDgTGJ_j9ELDa34uHq29fqTmXCLYJotrduoX0MkMkBBn_gZsXTvgjhjYif3iSy606HZnMPmxYzNA_KxsK40GQIIXbqR8LOzMiRsIX6HYGpbquJawcOaQ7-hnWrgW8_J3A",
+      "places/ChIJr-AIDgCPbIcRYHC-CH4P8ag/photos/AV-0GLdGr3EcgUx3j4kBe4UXxFAQZre8ULd68f6jTcgqFlME0oL_LUE4uoYbq-Pg2kN7wyNimfsRhCiz2FXJweiWZqBobSaeu-8OqA-jQMeKUVoV1TcnUMQiKclbWAPu4Ptnf95drIYte6AUslRiQT3H-GmPI7m7qPeDczD5V_6W65CRxkxIWli9UUqW3s7aMdvE9gsUYT3AeJvgcx6608RdlghjGXqYOTBeYWhOniZm3Gjscg9OI6HnlX3qPV_D1NcXpVDNJvkO8_hvuY0rEI22YoPhRrM-GvEZIPGjhrP9bQ_GFqoNgmG-RWRmbOuii9xaoRnPl0gDUGeBRy7HUtcJUwa1NtJVgRi97ZWeBOwELJzV-nJ2oyYtyWqjbWU4bPoIDmt48aY-JDbFxAZ76-ekTG84x7Fe9VTeOfFP6pdoaXmf",
+      "places/ChIJr-AIDgCPbIcRYHC-CH4P8ag/photos/AV-0GLfu21_nMSzeNhlP5UsSF6Skkw68vTAz6hwMLJeKQh9LhftApDA2eZBYIjfJUHnSR1U7-fZ80CsMc3D023jzoWHZY4qSOdmi4uWGlUbLalMn-tftKNsZ8pDGi8awG81JYxFk7MrjIdRPmKMs2M08BEPWvfbEWCEI4CnV_lGaBNL3rq6uxcl8ROqv42fQT8aTqp9mCE4_rSc10lsrN4QvGtzFUvtUjB4Rg4mfqoi-jbRm0_MPx7Z9I5KpYZo4YMBXbHo5KVKtPGfu8XbcbsdqzIInNK4iMIMCxiLCPqPtPKv1WVjvCIu2wWFpONR6ApUNKVxTnh0NFrjpEepOJ4vgvGY_oHfkZOuUbUAaVYmnnNZL4ghbecwdtkVVZENwCK8199lY8WruyNumi0GQXATLrZK-DaPMI8yA7e5h36bzS-9mlw",
+      "places/ChIJr-AIDgCPbIcRYHC-CH4P8ag/photos/AV-0GLez_IC-zyGW2EAQPxjOFbPrS71z1jicq_DgxJOD-I5384jCY3I8pdGXZ7w2GIwTigIlnXERiCNRokHhm3iwmu8g48uYcrZAMZKbUvTnp5AWwngasdjGZf95cFVB5e3xS_X0YDUn-Vrliozg-xyEjt6bZ5Po7yuW2uyDXzTeMXfjV4KPuo2ESWuQns1CStFFQ-K4jUqaemdCQDM9wx2PyWv3zYRCOuXZhsR5w97VyirYSVFf5iRUsopht63SIDWTENRlJdEo2wVhalYXpUo1ywiYSb_A4r3A0_d174bVyeoWmcjWtN50jQhmr4aUJWqWxnCgJKiF_7NXQaqioL2-KeIU7PBpGE-lJHsm0XvkW28BX0sFxKz2YSgQjbNY4eGTk3NygPWBaCzezPQDvknwY76BisOkJyNZNeS8UCX1LgG5MA",
+      "places/ChIJr-AIDgCPbIcRYHC-CH4P8ag/photos/AV-0GLcyPRuIdvL_ejA4AH8VluorGwbDCSC8ofYzxytYAZ_KFrN8bWrm-sHL6VY82yjINnU_GLxBHmcRA9uFmqmMYJgtH-JUvPtFFEa1tHnOe8hLwVqeDz9_FLBQG1S53yab4R2jCBYHNfjoJm82wCzO3I5phDQsPKu17XTdJtbdEtCQQO49enC2xy2NxX6nITHaK80WvrjIT9vroWT0ZKbzhMuD-Rq8XlhjIw5TR4LDFe2XzdsGMt3uqLe8IhTCh8gsgw1m35BvfW4MnD7WlDtYy3ykN5gV1iRLlkerDY9Kp22jvSnkbOarqmeaNJhQ5aTtIPiCzHZnA7qKkJNB8yV46ffXe9BebV4epuIV8YvvVeN0mj-fEuJSxZSjpADleLS4V7l4qRm5x8DT-7klyA-fk42QeGl8DDLIhYXbnO3RZAPC"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 0,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian restaurant",
+    "search_location": "Parker",
+    "scraped_at": "2026-12-02T18:07:25.389857Z"
+  },
+  {
+    "place_id": "ChIJb6JX4gSbbIcRA1Taa1LxDFo",
+    "name": "Tandoori Flames Indian Scratch Kitchen",
+    "address": "556 Village Square Ln Suite 200, Castle Pines, CO 80108, USA",
+    "lat": 39.4709419,
+    "lng": -104.8767034,
+    "phone": "(303) 663-2111",
+    "website": "https://get.diningtek.com/restaurant/tandoori-flame-556-village-square-ln-castle-pines",
+    "rating": 4.7,
+    "review_count": 278,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 4:00\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJb6JX4gSbbIcRA1Taa1LxDFo/photos/AV-0GLcdU7TiZzHYvhjaMeK-gRo2FcJIgwHv673LoQdn8d7z7YehEe2taYMmVEqJ80s1zBYBLce_vGjLfy_7Lrqv33FmrgtjaF6DPTLgP0gLXB8de4mA27dl9siJx4TJZgJa2PzYVVbJS7eKiUpFEDM62K-fM8kezBvQM0qL4gwLOm1Q60_n_dfl8Rm-Zbf585U6CpJk-oU6hD2kCPCd0HJo0nCBBnGsyN9K5iy3I8o4ytq7k6CxV6Hp-znBR7oF-WfBGDAOi2a672R60XU77BwGIxIv0O88pGFmGp3fGWwoe6toB8-tRTHZ_671ZMhsYpMhb-JyBzQk4EZicWb8SDEqs4Zz0NrFEnUUutS7vga7gXrI5bjexB2eCFjlHtMNmqk7CMVMROJBOPPjpNb3hQTDgKZZOPq2obp6UG3jsy7LlnGgIA",
+      "places/ChIJb6JX4gSbbIcRA1Taa1LxDFo/photos/AV-0GLeBM9PfW1OA1npUH6HFm4gMy9JZi08CTfIN2yjt_XQG_MesBHq95fGQ6VDUuIqSF0waqy5QbCQ8UfNpZ6YAVoFbLH7IO3vXNfX2m4gS6MAmiOTxPPwH3smxFEWSVbAGAwSuJ_WyCiYDTEaSt2N1bQcig02cgJq0TG_uek-NrHJvf4L_1Nai_fEp2s1Cz7Wnt1PaZRrN1GN_F5tIC7Xxx2yW7XBC8h732vqtJap0AdLHunS6VMBi4sRnXqIHx5qwyIkS_oAoXxHdMVJ9j2FiMDZWwuWOa43rZo9JrJjdhLDDbMR8lju_3sFhUFzNpi6o5AWC-qKoSylZczcSR4hIDvKWD7dFDHC23BV6iqKJd55AUKlPSgMJqm5gi4CQBwtMVzss2TFNkrOIk7-gowWjMRWw64A",
+      "places/ChIJb6JX4gSbbIcRA1Taa1LxDFo/photos/AV-0GLf_PLZ7R8filAFdfPkMkP505r4NCkF2tLMjBOYp7XLgfmfHVq_T1zmX4iUoGPaqebAqR4DrhgWI-BGAXOW_jHc8plen8vSMJe8GOj9a9jEsmWnUwS5RqNLhwE3rKi73KDvqyB4-BZQS_yEXE0OIAXwJ_iowKxl7UwXW70nMBGggVFQszLaVsfdGlQmOG3Y-vzun__Z3CWxvv2gv3oaNEsR24kmP2MdzO8D7M1mVxsUXoRRFD9eHQkKGW8WowKYPpTnHyyqD_-A-ZDnsgaETBnMOxGhOlKPv5cWdtN0AlQBGi7ygU-K0u2qp7wWtyuBwCuiGDdNfV7jdQ8XNo7e8JsmQ9MQND5RzcQkpwDjsEP6Gw8f4IdShTTNPhGPpV8astKEQqhzDyJ8uMBbOi2NjIEx7x1smI4kgA_EUF1br35uVVA",
+      "places/ChIJb6JX4gSbbIcRA1Taa1LxDFo/photos/AV-0GLeTfdmvb0bTcdmzaEyRdGSyepPO7a_yjeOZZxrwDikRnZKx15deFPqTLuAg7BbDLCXqZfGByZyLiXTvV4pOf2MS-FVAnImWLd43q-S-HYQ32bAI1L_0CL0unOMh_Z4MnaIv7mouQDIOC1Tf8_iGJn6fOeJiqersfW8Q8KmHyhOEDnO6NQTXMatE8qWizM-q_WIFmC-dmlNCxpev7ReAJd0G7xwvPKNDiXZMP4Eq9riLHkbkZh1Ue-pGslFhci7CrjpoyEDsq45KFyfyhLy56SAq5HT6Y9pc7lHBrE578_HFKDJXCgm55bMzNi8qAW9XBKmPLsjs6posJOYcdQC3_o2LzVycl_xSEloIOUT0RvxZDXSHCyV7Esga7JsE4f1Mq8syTsfO3TY59UaKZ2Pf_8q-ac6V_2U2C7CachPRtR2lbA",
+      "places/ChIJb6JX4gSbbIcRA1Taa1LxDFo/photos/AV-0GLeZ9NvMiYfaZWUP__NEMw-DopRtJjAL26Noq8S47VFPkMzOANETlLtPC4OXv0rv5HIOml3RP3un__1NZCUKrbYMx866o1hzBtmeLqCi9-ME2HcSSbphFw3JHNFtsew8reYpMxT2AResARx5vZ10EZDdVxzwyAS7s5vfd4i8Wa5L8Czt-13DqGO_AQwZfoaORU1nL7cH5wfpZxX28-oYblh91PDHc0xwEQztk7mthcPOabzyQWsotZW1io1xFDitAM_Uq8PNBhPdSrhEImL6sZyT3KqRiw3S75i7ppaS5V1oMm4c5WBZZ_rOzlU5_xssSoHxa5TPOxG27lSnvT8UwHuSMODq2KfU_vla6xa7f3UDaWp_emoKoFYUFfygSxSp1iObIr1Cwc6aRxsWAq-2fTDgty-hPgRkB5HbKq8D4OyoHQ"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 0,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian restaurant",
+    "search_location": "Castle Rock",
+    "scraped_at": "2026-12-02T18:07:26.926683Z"
+  },
+  {
+    "place_id": "ChIJfYHNzYzza4cR2syjqu5qlFs",
+    "name": "Gundruk- Taste of Nepal and India",
+    "address": "2770 Arapahoe Rd #116, Lafayette, CO 80026, USA",
+    "lat": 40.0135444,
+    "lng": -105.1329667,
+    "phone": "(303) 997-7251",
+    "website": "https://gundrukcolorado.com/?utm_source=google",
+    "rating": 4.9,
+    "review_count": 329,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: Closed",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:00\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJfYHNzYzza4cR2syjqu5qlFs/photos/AV-0GLeGanGwxUksZyBi4XH0yxH52FWdgwStnmDcYLCXiFLZ-XaUxeAJ2LG9QgY0HBny-paxZ2ExptJouaUfhumldtzxjDAjgW4CSM1VslbM4CV5KDbFShmyZhC9bdCV44JWMIQQEOrYDaSlVhK5hwamQOJwux6X4PHTEeO-IOFWY-fdMN45L1TySW2GdQrasVlWxy_hIBj5Iq7tMPm3BeYd28hVyobwLGDH0f1SgaZAxDErKvRJAmtwBYSRIH4xFIABPgidRQRNZIPRvUNsDd2yA6ip4SvNpfQBY_bmgQUc2ILdDdzXdGUJ7_ayZpZrCl7cb_TOYAkuXWBgVruqnWtP3G4kdMDvPgSVQm28kd8gJMw2Rtq-ByAKclD2Eais5fOwvYJM6zz6BBWpXpg7G3hId1vqweRvI-s",
+      "places/ChIJfYHNzYzza4cR2syjqu5qlFs/photos/AV-0GLfki0eShrOSbZj1HbZWt4KuVdfaiUsDiZwnJ4qOkCDCtv6X_CoKP3YH9oHhdyTO0CqnELo-fewO_YHdhZqdMbIAjB-Ynn8ZkdZ55daiKow2sJ8VUAFIBrC-idEs3Cg5EXHXJrCOqxKT9VAudqwNfDELNpulD7_jxpOstoHj6JQjGr0GhmRjcNGeUEVLsiU0jqfeWqE03g3VhDeROwa1q55iJwx-cEo2wy-F6K9j0GzKgLBZ4pbx22B1zUJL6uOkrqmr8mvn53U8KP5SFvvoOBrMqUqKz2IEkDUeA-raF9Y_yygJDk98vxdA23YxXIANR91J4v4DhohFuSO4120wMQOh2JlhVFeT0KvPR9rs_DpKL81wzqxAWd02KFYOthl0AriZ0ZmCUv7-VIE77jB-u4hbCHOkH4KBTMQuoq1YlBZR",
+      "places/ChIJfYHNzYzza4cR2syjqu5qlFs/photos/AV-0GLc-8LEesjaBT-piUXODRua9IcHiNaXyEukPfWVHugSesQeXS3yjHFwZTKktlP5Wds6gWBzOpqRtGqoRwpe8h5Wqjzr7-lG4Gto86ZK6vYY2QuN-ixUM-ld5hkcGm5pRDnnV6XNPh-qIW25CRi4MxDgmUKBkarYmSs2to-X91XdVoXMDnkw6lnNYovtzsB-V25fSQYmp7Xm5Gyi05ar_8rdNpzAyGMD-tFzt6xFHzw9moNVM3zmzn-tGFUydD-qycJgNdYH6wLvC9e-f96N3_fVZFbhzJm1W-2F8TurQuF7j40mcXpVj7lIO4eUHyEJzAMnHVFgZhW4wdkbvb3RiIl-NATS_vJ_mN53edcLYfdx744QzB7pnXOe7oaOTn0WczdGe4owC3oQ5kQFPjHd562hTqXfJ94kzQjh19AyN-uvb",
+      "places/ChIJfYHNzYzza4cR2syjqu5qlFs/photos/AV-0GLci-JnbQ2ztQZfnLpTfUOd-cedv3pH77Zfxlzfv5V28nGo33I5ExhKWxeHIK3VS6zztZVJsp6bZOJhWIsh5PahEpPCRTDfgbFONDtOqMxRbwFHTe-f-q6kngJTgLqxJ1aFNwrmf69AXhaV-LyXkebYtfHhXm-kUJFyWSrUlO6JwikeJ0ftK98YMlq8IgtMalrYb1LEovjvxZcrLgrnDPFD82BkIj-pF-sPMzHijm11QfGXAvF1IQRnhVxiwz-PWNIXmpubEqzbEjLcgMqGXk8gKsw54BT4pNw2-virRQy4CXQ0TxeQlL9CZSvPl6WmpQ11gfYkeXDTXxwCh5kdeK-iiEAwCuO_7TNItTCYi8o70JDJ9twOZIjY4nYr7VPs2A8Z6QPNBK6097dRcgqHwdHqYcbg6L0jjBywIXGrl-pyL8w",
+      "places/ChIJfYHNzYzza4cR2syjqu5qlFs/photos/AV-0GLeWzbo--LntyBeCz7TQWWwBCYstfQqG73JutmUcDSj376f5CN3qaHtuyNvnoO51Z41bOEIzo4YC1twbHNoVYkJ3lZglOrf_cKnkgnCVy5uTIWTGjrkUipFfaF2Ox1F7rMxhDkQtV-7SbE4b-E6bmsVlGL3xRU8zOBZrSfoR9dGMKOLziZ_09j3fZTby4J9xnmd3yBxagb3NTAxjyRaElcvamhDpJphv2qqw3kKWZcNMexmQCaD6-dOWGZOF4wm6MBHz-O7HS2RNKMlB4bs8_2ACvCp4mdXoSyKW7E7IgxvHttRElE6R6ukmRf8uKmL6vpbc3QWmpnCDfj1Jo8PoGldmg_wSWGpL0IxHp2nKytmUykztqpPQibGwe-uIuRsymaIRZAaFgFNQWbr4DG2pgw-sK7D-W60OH7n2iBAoduaxyw"
+    ],
+    "types": [
+      "indian_restaurant",
+      "seafood_restaurant",
+      "asian_fusion_restaurant",
+      "fusion_restaurant",
+      "asian_restaurant",
+      "north_indian_restaurant",
+      "catering_service",
+      "food_delivery",
+      "vegetarian_restaurant",
+      "cocktail_bar",
+      "bar",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "buffet_score": 20,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian buffet",
+    "search_location": "Westminster / Broomfield",
+    "scraped_at": "2026-12-02T18:07:28.244470Z"
+  },
+  {
+    "place_id": "ChIJZYiyGtGMa4cR_p_vEKrhMlc",
+    "name": "Tibet's Restaurant & Bar",
+    "address": "321 McCaslin Blvd A, Louisville, CO 80027, USA",
+    "lat": 39.9664916,
+    "lng": -105.1642227,
+    "phone": "(303) 665-2557",
+    "website": "https://www.tibetsrestaurant.com/",
+    "rating": 4.6,
+    "review_count": 464,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJZYiyGtGMa4cR_p_vEKrhMlc/photos/AV-0GLcwoTQUzf-4f1DEyNhLA24WrUqXu8LT9nm_ArimEeamiIal3GjIPi5n2Tkjdof4mpIen4JrdIgbCXjrc7J4wQ8BReNLWNFIaY4ncS_S8dt1rkVH-57DcGwOeNKoNKU3l0cXRPLZAN98k0b1H0FBt1yB1kAzdcF4ZrbX-2uV12p1eIpHApDYAcRdGvKtk9r4huCwtWtj7WBXDDmYtWUjyVQDpWAZbj1AHmpr-m4KMoSThHhXMgRmFM0I1pEy0grBde_gt6pQ9h86aOj2zG861Kd2kZT5v5ixrz_A5T4fLHJRMn7aGJ9A8vydfRVziKRr7H4UdLbs22VJ5seJyPdbbwjVJdlwRZHdBDRE8X6gN6zNIb7XSPkSImiKgEeIN5mbuC8WAogehVgJdlbv7AEb0xGTTKt_REU",
+      "places/ChIJZYiyGtGMa4cR_p_vEKrhMlc/photos/AV-0GLcCHR8TSwg01oKHH0St8TWdxpyg6tPpL3KbxPD9ZpPT8By99QqL2oIjNb72svsJFvuAP_iem4fdPoATMe3SIeX6Jd1tFcjMPOHTQYK-_xD8syXfDTtz-DmErLh0wprKv_e2h6ETUsYi15Oxhd_2DQzq2XV77D2_dmIGewnowVNVQ6E8x9K4N1njqmQHu56ASSdPjnbuw-aDmN4H-eqIGP8Tc8ooWsCSl_IfNPa99qH4X4TDuzhKIcvyIhb4o0rr8WYGnqgEB-2GzC0zigGVCfJR-_BfqVmpmwlwWH3R3iZLdvA0ROA2XpXJV871D3A2zOUrph_yNHCEisg-vAo8ouvyTbMA1heG9_41wEu0jEUPyI0Cgjh_yTucB0tXKYrAg8hGrm67nZyftBcqW0J4P1MZxK_j9pw",
+      "places/ChIJZYiyGtGMa4cR_p_vEKrhMlc/photos/AV-0GLcezR7zbMCIy5IiciZV4vwHWvRAMfwv_XRHGR7YZCQOVM71e-_mf3kWMIeJAl_cITgyFNs1cGPXjm_Ln8miFy1bH9N3QW22v0MY9aUQDRgwW3owaLq8Lk2PVkRjBquj3E7CClE2Axyf0fcPi6wEGihByUHiCq9ezpumrzYzVVwhrmqg11Rxi218Cjzf1pXeCBd8igvtRXqbe0NZh_bh8VPTk2cfooDHgdSKS2EQBNv3fllJXGMWguCF5eySzGaXGRgSeWV9ay_C-_hP9LnlxHJLkkEsOCJk396I-8NAnH0ge86BRnURbmanEhGSvvTB2qFMjvuQtUagvgxAhTqGc19tysowv4y2eVBttbaQjE8wxT3lL02uc6ax_W6W_2E5bwknlrRe46mh9JoKecNiXsQnCi4A",
+      "places/ChIJZYiyGtGMa4cR_p_vEKrhMlc/photos/AV-0GLd_KdcOAM9MhzGTYWUZlBGkLxJ38b5dY2gE1wztptO2gG7q3MZMn8JfrnQcPXI0s8vRSiWhDS5D9zD19F-Yn4ER1v0zGZpPlLtmJ4TDLje3MDSfbdLmqvsVtg39yb4tsZGlbBjr3eRsiRqLgJnUDej2jic6Qomg4D389GDurYTXrHWn3TBAwJqbnMo3i15MASz46LiZW3_VKZnwzySrRimbrjzP23a1nrKNUi9K1Oc-BuCvJjb_cYdeekYUp2QMjlHnuHPw7OwdtZluJgWA18zIckW-mp3E0Cf0ZB-H-PTKfND9hW_Qf_t_tNbpwOZ7qxXlnuO2N3TzeK1SQi2o0f_plq4tuJQpi4GmyBvGEol2YJNHeIfLGRevCForyEK0hTMRztTyG1hIyNSbgoHyvf0a05s",
+      "places/ChIJZYiyGtGMa4cR_p_vEKrhMlc/photos/AV-0GLcZHwiyAmG2UO2tJPF2t0x7Eusr64YXjg-wn4NfK1o6QVEyJYwsJawLx0Ag2c6mJtV-FME-TqCZY3-EFt_5HsL3UMttDMSHImFSzsL9EWAiu_ir8Xib0oQRcaZUO5QLB0B4XVaIDY9awObTewqfmJcxiHQNcp3SKScic1x4fBQapp8DlKUEOsJvbDOZmCfqSK_LjIaUxHfS19d0gQolZYKUpynmqMUumpzFnbyHk6EeK2TRap5gblc10afL_FLZQjWnwjO7OlLxHuHMuEXaFDb2cI1fl188ymAFgshIQAUC2RFt4zl01E0taMCgmpnQw8k5EhpmGmtEEDS_yGj-NgzvPHsZ_cJ8tIOnvEk1z4eoA45nG_gtxi5ZKkd1si5wH4wAVegxYZEQ-qd6hIutjVx7AzmJ1D4"
+    ],
+    "types": [
+      "tibetan_restaurant",
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 45,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 2/5 reviews",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "CO",
+    "found_via": "Indian buffet",
+    "search_location": "Louisville / Lafayette",
+    "scraped_at": "2026-12-02T18:07:32.669038Z"
+  },
+  {
+    "place_id": "ChIJUT_H2Df5a4cRyf3znxv2VsY",
+    "name": "Everest Restaurant",
+    "address": "2130 Main St #15, Longmont, CO 80501, USA",
+    "lat": 40.196913599999995,
+    "lng": -105.1011604,
+    "phone": "(303) 772-5000",
+    "website": "http://www.everestlongmont.com/?utm_source=gmb&utm_medium=website",
+    "rating": 4.5,
+    "review_count": 371,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: Closed",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJUT_H2Df5a4cRyf3znxv2VsY/photos/AV-0GLdUU4x8cJUCAZ79aKwt4N9iTPC8k6GkNJ3H-zHxHsslwqrVflH4MKhn1ciTpJizC7_ebta1c_dMC-Ac0XPo5Iv7JP4Ad4d9sKghP3Nhyg7V4jUOHcJApEWIiJ-FmWU-HihbLWEQk4tnSsfY5oBqKBPy483LRpTCEOhxsfpNRXNiiv52x2D0-NVJsxxrNDdMvjmMSsPyWWg-kBktTLG3JUKaYVOfDvb2p_vg_thOEGVsV75oV5Aza9ix1TpnG_bSd_oyl0j_y8A_Tymh5ZSQNIUvTJR5vhZxjYH06MhGJ1fp5l3daawN5_T5vNKYw2fjOhzLDyqz4cjzcWvgeDbg_1tDnhgGvaadGHHAAs7cZ8kul8_CBLLeoKuM-4iDoF8-cwJm2QcFYrHXq2EW4JEpVVRlp3k",
+      "places/ChIJUT_H2Df5a4cRyf3znxv2VsY/photos/AV-0GLcoEQFts9FMDfCBuwEqnRT5LlDTj2vwh_T05B6kV_4hp79uRTYoSFPkB1FPohEW922d9AZR8HNmQ749CdCua4teL54_VrvpKVZmFulGY1ATlNeP97aDxetGX2cuU5qpH8jCccK6Q-_xC7MIFYcIGv9xFCctMGpPxpCrvQ7SGr0t-hNyAJrBmlsCWfLMtJJy4eSUz6KVwDAGCV7sZi_HbayQMSVtUrMGr6MVSRxNqYT5xq9CSyikPiJaOyg4Q43lHT13tyxOcCt8Y4iop_kwBVxG530b3f3XtsXwgb5FpbAAQGVaMH812MRllRhCSmMN2EmeDVwUYh6qbJWkKJAXYhsQwj-4ZcaH99s3ZWG9ieOugmgaDlpkarx2H_QsHeP2lX-6H9CLVzcgXiSV4ODNRHVx2tQ",
+      "places/ChIJUT_H2Df5a4cRyf3znxv2VsY/photos/AV-0GLc9lUK2bRlORM5xgfHQX-dvMm2QWmWw_ZOEECgDN8-EOWZw8FYEMYeM1TDL-XWfVKlmjEL2kpujrY6KaYHahEu7nDo_EO8nSu1Wlv14e8tlGTHwycYx8zkWtwul7iwMYBRMPODnQzPGsiUZmSGcdFRmLPt7tB-4q0OpisqvbLvM8tFJCJbsIYMcjv-_f5cDc3-vaCQJZdz99ePXatx-Z0lz0MfaQMcVtsb3nL3pkph01At9_belvCWD5icXe-KEXz1L5CfOZUpWWpkIZhS5xzHM1yxjCYhsLHlJUJAqwqMmvN2WXEEtFt2l5ZqyuefsuFsnuE0rfP8px_JidLkxL-HORrgeetsJgnIRAeS5BfuuvvRIIXWP7Z91xsYy9_wJ3cf0X4hjMvMXX8V75VraVw31VdgLxM5qjawZGv1Ovh7ZUQ",
+      "places/ChIJUT_H2Df5a4cRyf3znxv2VsY/photos/AV-0GLf2atYCKn-ct3-ICGs0UFNoQlMB1LLGPRPtdyWj1kdnoj3xYAgPl-5o-gDuFmhKKFrpR-p7yF1398J_oDiXfyHGtexjRLGQc7ucfiB5mlq_xPaginYLYW06o7wV1oKb12RbStZ8tGOwMJIWw0lzdLGmRpx1sHTZReNMuQMBFRtlTMA8_iy_N2bQ1_qB1njjdDdUbdxnRWKenqeyy9ULrHy4jiR01_iPp3oEKc2sWLgXMAoYahECw02PTsqVzN1AmhNZwPYPVyrb5vYgAXDZHRgJy_n0Hcfnd7WFMhMO7OGUXIl2uoLSEIofBAcBEVZ6EEF4cuJVTxrpTHw_2B5KHa8jEC9eAC0DC8plZ0HuI2Tuv0kVsSZQYNVJ2RmXgXJu40QBmfVBCNY1u9CdRzsCj27FfqA4yNyKZxBrZEgSZMOU",
+      "places/ChIJUT_H2Df5a4cRyf3znxv2VsY/photos/AV-0GLe41saHq8BgL9OFQQfAKVBd4GYipem8On3CWnoaOO_2jmruoLYRDOl857mSF6n3KfqAQ-6QtVCK0bESj2l2p2sTS8c9oPjqE57wUkNgCT-GYbmHFJkHn_4_FwrIxYfq50uFeF0a962lGonUq30oOu0vHmFrqlrX3PY4IzVHvlhiOVoaeYSB3U_l-mXv3BsrWcU4vfaKg5Y6rScwuQDJP2xAv-V8lguTvvXfeneKZrAtev4OdP4KihZPTrXpoNET5JKIeUPp3nYP7Lj2KVPSxXgnwHcKJ290uvRry493vcO-pvgApu-6uyn1NEWaLTphfuBjqcl_CHMph-HAA1VxrxryUfpooUsv4wlPlt-i6riA_tBWR2mcGQes6HfM2QswEKAxYvYC1H77bcJJtiGn2OLjWdfu"
+    ],
+    "types": [
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 20,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian buffet",
+    "search_location": "Louisville / Lafayette",
+    "scraped_at": "2026-12-02T18:07:34.911288Z"
+  },
+  {
+    "place_id": "ChIJKwRBX3_va4cRe4ZXM3w_gYs",
+    "name": "Little Tibet",
+    "address": "4479 Broadway, Boulder, CO 80304, USA",
+    "lat": 40.0558401,
+    "lng": -105.2827214,
+    "phone": "(720) 459-8336",
+    "website": "https://littletibetcolorado.com/?utm_source=google",
+    "rating": 4.5,
+    "review_count": 497,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Tuesday: 3:00\u2009\u2013\u20099:30\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 15,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJKwRBX3_va4cRe4ZXM3w_gYs/photos/AV-0GLfotqxlczLTP4wV3hPJzw3ca99ywxucCMEnxzixOMOrh4B8dSO3c8yD8I5uNsfFQ2koo6yI7chOI1il_B62XhYWIFhCVPYVWaEe9-ujY9NpOWiuvzVCVoujbqpxOKV80YPpLpgJqialxJNOEEECOEFS8z8KmY5uv_vZVZGflrx2CErp_TRwNV4AdusSjhgQ4r2XzFgB_jYjbHSqBgzeymdJRgizCPboLHTj2iGvo2JpSX4Yq6ckZR-LQC16EneMz5EwY1PnEmsYJawPJIHp_QiDNPCAZonPxlwVuEsBzGruJkm-qgbyBH2ZK_JaD69e_khwMQRvd3yL94kn_f4WnaMSb4t4nSsoi6FRXScY483kBD-3svjWKbTLW29gZWzVzLiDz5x4wSNl26MHTZjDag8bNIv-7Iw",
+      "places/ChIJKwRBX3_va4cRe4ZXM3w_gYs/photos/AV-0GLf1ChC4IJoi-fjxzyJ-028Pc-otj2Y5fCpiaboiEn5gUVqYQlR0-THQCKK3aF_WB-zfulPUh8Or2kmfXLU-ewpgMLAiqdoABSY-JmlLxPKMLTjDXyYtun277Dc5HT0lEtidu1cKNDdGmpFszqmrjZu_rZwvyjFqgL_X2_6OAZpwNWjDjOkQlXUrGH5JCOJNLa59Q6otjaN2DHvpPWLaK8ePG-K7FdFqIidrg7jjltWpyKFG54LK2qVVfNUFEUHmy9iEkm_5Cpo_5WLgLbcpOBnkRKRuAbeB7duY0qZwj_V91t47RaXuS_91KXDyrUMrG5J6Xje2eJ-VQIvlI-joKDQ6pRi2wQWqa1T-_nIKvKkRRfElINqckMITmRpEIg8_nkiaFVXWuklI9DbwfQRS1m0RjpWGriRsyM-Ox5KzIPxewg",
+      "places/ChIJKwRBX3_va4cRe4ZXM3w_gYs/photos/AV-0GLc3ZghqhwRgkLeUFFj7yAqboL0bDbxV4KjmoWT3I7-b_rJn9gzkito6-lfssNMswnN25vxbBdAu8qzKkL274tPzPvDVOdM0wHhRLjiOeu5Q_Sq9u6eekxBhFFEu-LSZlmyD0zxOAyihvNPqFOnOXLmOMZPfGMdCDpdIcV9X2UmW8mnSDYxGI234J5YWMUtDjifMOlujsp3iomiNTCLKNppbbk4rnuDBEU0C15UHkrGFp03UiCWn3ui0KmO3iF7Fh3azFzQmTWCAaD1512dUXuKIKov-9cuceZDxVN2_SkrtKgHaSdc_ag0toRypwmfxIKQQHh7QJwk2AHabORVg7KH9Cz6GM7m_eZt0NGOMFxmnjtWHPBnJhTpEdp78Wz6w_nKT4xq2Bn9y1sya39hQ6t6M51oKBqmRa7znWmz4i7KV",
+      "places/ChIJKwRBX3_va4cRe4ZXM3w_gYs/photos/AV-0GLd3SO1EeD91VhpBykujOYGtD6bkt37xcFxDRnIF9Jvk9HDgIAapT3iI7WlunLn097e-JQcVkhxQe9I5utj734h80FWb59DLBt_YnLE5sW9Re5AZARYJw5-PugJ8YlRwmOjtQx3ufDa7UbDi8hbuIcPuRVzBJCboE3hK3rl0W3nb40bIpPPu0MTYkVrrXwd6KDeFgCEMWEGQSmlnfxLPtlLv5tXwhtAWhnaEg0WIHQQGTovOX5YMK90Ld3eeuBSp6G3Ovid0dWuCghCn6_z8aYOTT1P2muD7MVHwRO4goQh5SU_-6Ukk2JhrhSN77R29FzjO4bJgtPxljmPvfPmAQWX3w3UKTGNyVBlp6J8llrA3Va54aX4WV5AFeQotI-utU2Apx75hTXI9pX7fwDJbUp2sDHdP1Rb5hNfYqQ-zNV3xbA",
+      "places/ChIJKwRBX3_va4cRe4ZXM3w_gYs/photos/AV-0GLe6H5Y8Heri22-fX4o_oUfP3L8VkchX0CNDvqAash4ZhpHSBL9LCapkNSv56j_syhbPRehB0kiiHDrVmipzL_ca-fgV3s_qTft53oktegJPwExkMTc_oI4MHrvF3GcMw_YRAWCE0i-T-6eP-USXAWf0nxksytugklHb8fEIkrlb6c1XJJWUjcDtLsJzYpq5Sjfoin6nGTR10-iRgm6BquyEaKb3sbxcUhOsO-iGnIhG4nXomq0fZxxLLem21ijSgeT6StJDrnahRwtGSjmSQlTQzInfXk9mX4reCEZ2eAxXGkJufC9OBs5RZmsPXiQklA1loTULuaFLGTYxWQOsJGrv8PF3-kyZiWm1NGNvKPnN3wJdDBET8NGhou5GYm8r4ebCuzHMnl0xOKXPk4fWldaIFHFrlXsAa7NSnKueiClpNg"
+    ],
+    "types": [
+      "tibetan_restaurant",
+      "asian_restaurant",
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 20,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian buffet",
+    "search_location": "Boulder",
+    "scraped_at": "2026-12-02T18:07:35.309605Z"
+  },
+  {
+    "place_id": "ChIJdciVbTx_a4cRLxRwoXWJd-U",
+    "name": "Kabora Kebab",
+    "address": "2607 Pearl St, Boulder, CO 80302, USA",
+    "lat": 40.0220141,
+    "lng": -105.2606057,
+    "phone": "(303) 818-7941",
+    "website": "https://kabora-kebab.com/boulder?utm_source=google",
+    "rating": 4.7,
+    "review_count": 454,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 10:30\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Tuesday: 10:30\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Wednesday: 10:30\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Thursday: 10:30\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Friday: 10:30\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Saturday: 10:30\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Sunday: 10:30\u202fAM\u2009\u2013\u20098:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 10,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 20,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 10,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 20,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 10,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 20,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 10,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 20,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 10,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 20,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 10,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 20,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 10,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 20,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJdciVbTx_a4cRLxRwoXWJd-U/photos/AV-0GLfu1otm_otwMax_kl6mmjeddP1VjHchDgmZi9UI4-pf118S4dSrnVy5PyA9iDrzJlKuuxLbuKk2tj0UVeDjn--Fh7Q_O-ys9YXRS-w6nP0vlaVO2cKAzXLl1_nTM7-AGE7a6f560xUSxTxOmUpsIDmmulpKYA4JmoKBEoLBkINN1wjJdcr1Mh34-r-_x4LlIRJQQmaWg994qsY9uQ_EuwxcI_tAZEYfNiwva2KYiYNvi3WWKpowvoK7CzNVzzJErEa3bAA6Asx9CZA-S6hrATaQXBFF3e6-MuGFw3U1qhzsVBCmTmkxzuXT6dsDupr-k7_TRnwoEPIb7JOhTsxLJETyl4j4kVlR-XTwHwDDQwLTPLD2AbH0TCKblVBI0ccZYo7RXuNn-PbjB-dNG7cxu4BRKR1z4IANYLS7-6Lgfuqu",
+      "places/ChIJdciVbTx_a4cRLxRwoXWJd-U/photos/AV-0GLd7mkrzpP-XsFDo3MNb1e_d709uJ1l5c4Yb8aLp754Do4jFX2sYTlA1S78wfJRBf724UvzQofMWMfN-__CHMnrNYqfRAu5nG1AP_rIlpANkFH20-tIA3s6JYfk-eTjnDwwBTMwAUTVv1JLx4LP3kBPLujKT9az7fFHpt_nHTp_GEF34iauEAhkaftKQIkKz2EjTnm8KyNZXk9MaS_mK9b6jRBMWzoT-Xoo7Z0g0KFgvkwGGi6noQaFVOnzmjmn3bu-XUDaax4olnfw7JaojlMCIHcsT1Bl-iKKXb93UvnvBr3GxF1lPLsJoiwGnKvuIEh9rluc4Dx5lRufh6ZZE8vIZVSNCe_kdLpmEezZOiDrhWBH0OUFTY6XkGGXj7OPXWMyops3vA9LYRcI1r0gwYvE_T6xQXqZuYruiSd3r_PWduQ",
+      "places/ChIJdciVbTx_a4cRLxRwoXWJd-U/photos/AV-0GLeLydmtRtUmLaoL-s2z86x0Sqfd7J6Edc2SNvF6Xtl1kqXehNMAEbhytcHsQyY0t8iR7awIud7M28a2grYgIxm6alzTVh7HtaSA2xvKuwZGOhy4Q7UJhy3caZbEXP6FL7awNNxHMIgzS_NlSU9F65Ki10OSJFGlPbdXNRhJg-UO4db_x3gdjxEIsbL4SkzxIdsfnDzWOLCTjKSAJlPuRkoJ_QQZDAhQ3o5GaDV4-NLH5nYr7FFAgDHjemVknqFADbzsOmTB4eS1Hezp_-OggyEyFHlYiX3h4Q5wTpbRFx29WRi-NYwIHDXsVBnIDEx6TJzlQb4qQpLbn2Wjj_Hg5j6RpDMqTLTT3p1xgKktSrR0vH7SFHpcUWl7icMxWnUt-NQIyFDHZTuTKrduk_Ugsnsp3VfXeN3IPgYbWj5Xa2ukYw",
+      "places/ChIJdciVbTx_a4cRLxRwoXWJd-U/photos/AV-0GLfUDY9USfecm80gKEXBz62Ojt1USuGtmcgP4GwPGWNyg4MQ5VDSi1LNFGOKyIrC4y7nJVP-_JQxPbNBfes8C0Q7yHj_ySWuikrLK_yrJFW41RVae7c1J4r5_FRYWfDa08GNgJbTYmr1m3Wx07ptd426IviwnWqRGqFclAupsoUv3srewyw2MykRm7xw9unqKY-hMVHoNYEWTDe7Zte9tFlWzqIipj9Lxj06df7L1IHt-smp41_Kvh3SDZatsXbpEZ4YKwlP_90pt0CrcuMkzXsaz7at3sttdMajdhVtEUv3T8J-vNeOWqYlIGvwrtsvIw_uDY9srys-BCnGMp49iYRT9jeHQuBXYluUEU8n62OAGFIc3uN3uQDY4ZnaQG5USTLE0C1yN7duAyZV90dOYI2waE5yAR8RRUAYpCVrhTcRuA",
+      "places/ChIJdciVbTx_a4cRLxRwoXWJd-U/photos/AV-0GLeMyxqQY9GFoFO1Qz5d5RyduSXXcKprewMO-aUGw3qO0CfFIrr2QrQ25UJaucsPZCjXpWQNZiw-OplihnKVPJ846CPHebYES4_XJ00QJf6uhC8p3ZdxTDTWrF25pOlVsmTy5UKHVrcee0bQUIoONJsLvE6PUsVVoEl-k_NGm_WPGJns5OTjLuArMlTRk15F-g-8F-OYB4cVJdxavakMSxM_lpEwE1O3aCxHT_Tkvne3IP2Ej6EsboS1YSNAusNeL_N7hXZjsZfZdBj_g4MwSMQdFg3eTVfjCOcgBa3WQz0FBXruwFAY-XiEC3YGZR68sJSFhMao9VEq0Jgu9ZK14sOH3JN80Cw3wE2NnvaVZWW_vZ9gra1azZO3OwXLWdviYIRjREGUPX60pTybwN2MsNreFp8--yIQ8Z5rndpifNa6RQ"
+    ],
+    "types": [
+      "afghani_restaurant",
+      "mediterranean_restaurant",
+      "kebab_shop",
+      "halal_restaurant",
+      "shawarma_restaurant",
+      "middle_eastern_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 0,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian restaurant",
+    "search_location": "Boulder",
+    "scraped_at": "2026-12-02T18:07:35.910957Z"
+  },
+  {
+    "place_id": "ChIJs3CtOfHta4cRFfNE4pBLTus",
+    "name": "Tibet Kitchen",
+    "address": "2359 Arapahoe Ave, Boulder, CO 80302, USA",
+    "lat": 40.014871899999996,
+    "lng": -105.26342659999999,
+    "phone": "(303) 440-0882",
+    "website": "https://tibetkitchens.com/",
+    "rating": 4.5,
+    "review_count": 864,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:30\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 11:30\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 11:30\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:30\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:30\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: Closed",
+      "Sunday: 11:30\u202fAM\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJs3CtOfHta4cRFfNE4pBLTus/photos/AV-0GLfDSKr58fShtSX1GcXlft_WTqOY_lWVLMvwoBeHDRE5Xlky1hVWbjwQbiUWOkd42AyOg5_EDzKsuPqVjcZL6mfe37egiEogGzNDxJrmBUzQLteqOqFitStYA6CY9HraNMt3nOEnQf_h3_JJ-MZBehA5uMvwn7OXzfttEPoC0MyRU7WXWIo1yqm2ZTqAhkT4b7gTVhhUmEAMAv5t9-qIIqmv8hAvv_HrU9Gi5T5Fgnches2ZPhx7eSG8GliEHJBQUOJhxSQhizrrquNGM0Yx4Fs0dpfv21ngaAv2puSz_RVlFvYRb8bzHf9pu2nXbjDoyBv3FsXbszfHLZQj-MrCxQWbHwUE8B2xW99nUSeqa02NKEdzeTS-lXqxijyvgLyX2CeJLDpqBsMFWPNG2hFY3WksTI101uE",
+      "places/ChIJs3CtOfHta4cRFfNE4pBLTus/photos/AV-0GLc4faG6FwdCg6-qhdid59RhyAZSBCJSAdHySLBwwGMR6CBWz0XEo6UANUcM0tjhdRm5bSNJPHIxhpfUWJ5CyQYf76AM3F7PjItOgCknEGjPrY3yCtPrmjfi0URFle_y4UEiqsA4XEszyXCNdXgGJGHtqqvLJONIoUVRn4PN1EVIlYi_2mHPwfQVtjIjdKIL_cjDYxmyQp26Wsb3hwu_RFkOxrQ9bGiVHgSpROVS2riMO87SJwm4pdcNDYmWGraAAQUyR9wWSdZ2twd07PvvtAAwkTLySKNI83W05jcagRHJlygS6rsM9GxPkUljyE7y0C2fYP8hOn3nnLetQzzPY-oCpmve05jSNR29c9iM_bUhudnvoXuX2BxmUGCgA5__9RDZ-cb9uO1GDm3MR_OiBKoKt8nHK1ujOcT-1_ykugD-kQ",
+      "places/ChIJs3CtOfHta4cRFfNE4pBLTus/photos/AV-0GLdGuSVn3nXXsdU-IiZM5P2IWnUNvTdoYcYrKpNrXH0Hvg18gZpinz77qFmDk17A6cW3Qwcs2aH9-MIa0BFkbXgB0lWVphQyJxI1B9ja4IWsrwXtVlOn9jdWCgPiBFul8EI8dGqyoA5LjM04au68VGobvZENAETTHW1R98efyG-bn5CW51GJacE9CSsSZ2Nm10gTulH1gYaxoghZ4jlbFPeReVU5Uqa6YrgNTosabFvfSZkU5nV_c2uDI7mjqUxJJwKqgXForqv4rFr2e0aKbDkoDpFB-rY4bVifQGn6buOb3by1dkhEiYK_KhhBNvafqdgSIW_teKGgZeN2yiuUU4nPGSMuWeE1z7qdrD7nu5mUEDDU2uoyQWKnuWzrJtD0qWx5YVxQq5lQSXJ8hvm1tu5oFhxxQ14",
+      "places/ChIJs3CtOfHta4cRFfNE4pBLTus/photos/AV-0GLdi9ODSzLGBmA6v6MhyqLB9yAfFwNuyA73iTJwRcqQQjeHANkl7zxyYbi_q8yBoUrd5E48FM687XXWWYA5cmp2gf43Jtn0swGdjMNLW2TDwwO-oPZE_vP9-YvyNF1JqF1IVke5pPzNY-NebZLTZl6eBIvkgni9sX2XiecnuheORDXBtKnREVVWe-1p7eAaQr6tuIpQAkEHgnGILU6DWsbZ3MBd0Hp2KRFS8xbkju_ygIhmW4dmO7uvE9dvTTnp82ZqNpa-mRbkg5r9y-Tl96Y9JY64YnbaojJHmxdkf_892CmRVP9F9VQB_EFRP9fSmn4KwDG_uHbwa4e7QraNxSRNJFjFX6HqRKccTEbIo4jWh3Un8KfzhcI2zFwgiuqFLUiRlVsHRuSln12E3Si9Z_uZPqsivGXqsSn8vKGs53PlKMQ",
+      "places/ChIJs3CtOfHta4cRFfNE4pBLTus/photos/AV-0GLceB8buVuJassCnLFOWm3xcIcVX-wCuGuV_MhmAO-BKqHHrbGyfTHcawTR_ln8-24t-fehBpPEscoU6xs_Vy--KJ-Fd8qdlIZx0dlG8XNAtNjpq4QwdmgvB6s33E_-sjRU-YQRvTaMfuSHQIk55xlbPxGeuGMLw7L6gkcLZpKAml26M4oyCql2bVl__SQ5WApis3L8NLX1hNO2pYalYKAbrkGoepmUlPu_aIY7S-HAnLHHVPHJncthpWT982EbLJrYwORqcZsU_7G18j1YGmiGE_9LzKpvy_9iSmVybF4Sbi306nxA3yUPtMid0EUHhYP8bSPdWGBQYL5MqKYdCYaFLI--QLeAZZ6GIGwBsTPGnux5uywbCqapa4pLLJVf9Z_fwfuihhu-y-eYFCqZKkdun1uvFzn0PDNJ9XjIXOXpiow"
+    ],
+    "types": [
+      "indian_restaurant",
+      "tibetan_restaurant",
+      "asian_fusion_restaurant",
+      "fusion_restaurant",
+      "asian_restaurant",
+      "chinese_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 0,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian restaurant",
+    "search_location": "Boulder",
+    "scraped_at": "2026-12-02T18:07:37.506625Z"
+  },
+  {
+    "place_id": "ChIJ4yM1V03ta4cR9g4V8EVhGp0",
+    "name": "Hundy's",
+    "address": "2825 Wilderness Pl Ste 500, Boulder, CO 80301, USA",
+    "lat": 40.0256921,
+    "lng": -105.24931219999999,
+    "phone": "(720) 900-7814",
+    "website": "http://www.hungryforhundys.com/",
+    "rating": 4.6,
+    "review_count": 43,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 4:30\u2009\u2013\u20096:30\u202fPM",
+      "Tuesday: 9:30\u2009\u2013\u200911:30\u202fAM",
+      "Wednesday: 4:30\u2009\u2013\u20096:30\u202fPM",
+      "Thursday: 9:30\u2009\u2013\u200911:30\u202fAM",
+      "Friday: 4:30\u2009\u2013\u20096:30\u202fPM",
+      "Saturday: 9:30\u2009\u2013\u200911:30\u202fAM",
+      "Sunday: Closed"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 1,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 18,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 9,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 11,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 18,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 9,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 18,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 9,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 11,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ4yM1V03ta4cR9g4V8EVhGp0/photos/AV-0GLdWkX2wzclR8K70tHwv_C0MOdCWL9gTes3_IJa0n7nPZ2ZSBdzCAU37qOjjzE1Y160l6ayMpd-kH2jvzi8h387glT8fE9wA0b-LKEumd2CFEWTQLoivnCd5NL1vSKxIU20MdFzbBuklCgOBoObhKRWxZBHM1rf7zDDV40Z5B6OihiwC3yLhomZLQszfsWWTlsy66qch4j3ri8KmtDY7O_OHhZi1mE3DFrHIK1W8RtvKXbFqieYE6l1w1pg0P0bEisMpjKzpnMgBc0fsxDEB-IjieOTX25BrtgikPrOUy0E6j2CPZLqjesFTn6a1AKQ9AowoSjQn8VT4vhqk8z2aEcagOi-sjXNaQ9i40Oias564cPuqChwp3Ucb73crjiaiyEMYJwddz2OJR3Y3EGTFozCKT7ThQDZuvxxIHVMh1vi0Cw",
+      "places/ChIJ4yM1V03ta4cR9g4V8EVhGp0/photos/AV-0GLf4jKdXA1j2RlY4SM1OX1aD0nSqhcNWtihCZDE-pcIY1s4RFfkdPc_qYl0LWRazcEF7WUmEEYAFg4A9Q18Ql5ncbNxUnwNS73o1TFMHgJOTIoX6mgoCZ3iKEVdok0VKp0TN2jsCRpU5lHKtC4haqxprKcWoS6f1Xr54a_EdgnpV0UFik8XEU_r0zeXFUAm2rfucC-aZkCI1C4zzGfiUBIS8gZZdTg322pD1Pu5kh6EPgEg5iYR-KmEJVZMNju1MhdCNlc478q-nCoXcmBZkVW3Ago_VLb63e1HGBOFIbULS9bL36XRVK4YpAZksEF8ttNNKf2YS4ziZOVbqURCoSs2TWhuGRgcJyIFP98PW7kgY3F0MBKyt3S3fdw_nYl_7aErlXQj8y-GMvcvE3zIqqlAfVKEXWjTKRcTffeBHOYbo0g",
+      "places/ChIJ4yM1V03ta4cR9g4V8EVhGp0/photos/AV-0GLcyTEwmI0Uy0CmxUloSDBkSEUFeCKnbtgg9mDI2VxoIWwSVtmB12MiHviWKxBh-airpjEija_C006GHFyWZhX1e3j3VvDUlcq46InuBH8vxgll82t2Eb62Gke6vjgCYKGMr0OjThrumiKUu7u_5pzhrhHKqK9kYoreKYYzwCy3eiNkNXqyZrNckZnA9SNclV1WGQRxkHp4xCqQafXJO2qJ66tfqRbCvwhu_lruXfOIAgoLm2pVdOuTapX5rQJQCpsaVQpEPHlqh6wrPScN0dNW23uQGWb2yBV4hysbt63SucZATpFFYZFk5zXLNw_7XVMBp2fb4FFyxlP0-TWL1U3n2o3WY0BYQyj46C6p8jDzl1rjmCl_7CS-0rx0KM8gJT0EkuJFrQqPScCur-DilRv1IYAao",
+      "places/ChIJ4yM1V03ta4cR9g4V8EVhGp0/photos/AV-0GLf6opy3lGWmgxRMiy7_1lQGVkILwrm_qG8bw85IlnjNMAq2_CKfYnOVAOUTr5FntOCg6kKWeLskFgF_29MoH1wqukCT6tdvFxtoEUxA8VhCONlU_B0XcOHy3UAE3ZUvxrg0qAwQmeq5S-tyvigODeRpvyFJuSnDinv_y-AtTHNCM6WUMtVnwVhyjvmb0ouIW4kG9rl0IXcYhiWW2POtbqLqJ1iV19Qcy2tjg6n23oFotGST4wOzW7MEkO91PQ1xP96pYSfwfarxchmjQiBpV7Psi29bzxgqtud2ofVEfwtSp2a-3dpfiSI_Pg6ep6XUfovw2JrpFVO0zJRhET4no4TfXmR0aGkzi8VqJVuuUKe49jzRFiCbaUxjEvXSO1DXub9dy73ySZEoTJqy7KZsLbMlUUI",
+      "places/ChIJ4yM1V03ta4cR9g4V8EVhGp0/photos/AV-0GLfIEjy0wCI1cIdKKZSklvivX4Dezl0g9KEXFEywrFhjDYKsIeoHpemhDuzpyUkwvvu1HheDbEYznZxLZz6VdFTJS_lTf1z_QIAsxyHOEd8iIeibijGYdtC1jlojAX-Trg9Wk4TVZflVeaLjuUuxX-c-TgL3l7hacxmuIntSeTh8BWoS5yMknmgnIk-KDDAbj9gQlRUVcLeocv7ASdKMi12wUrN6QoXCAM0LlhdilX99vUvB86emMjccr7pxsgpHArD67MmAACNB8SWti6SLMkCzvvyV3zxAWYCyacovOdAStZfWRXmeFpJ2xBMLpfm07LSuRWrGMhLFqO6Sq5cVQniVSoGZJkiCYxqAYJg3tjalXz4xN4wyW3UM7hUOP6Y7Th47B1KjrfR8bKxwGn4wyhoNisxoP9TgAYjvoyfF0ir9Qw"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 20,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian buffet",
+    "search_location": "Boulder",
+    "scraped_at": "2026-12-02T18:07:40.865425Z"
+  },
+  {
+    "place_id": "ChIJ--BnLnJVaYcR8qU9Iu-jPKI",
+    "name": "Colorado Curry - Berthoud",
+    "address": "903 Mountain Ave, Berthoud, CO 80513, USA",
+    "lat": 40.3047429,
+    "lng": -105.0866228,
+    "phone": "(970) 900-4186",
+    "website": "https://coloradocurry.com/?utm_source=google",
+    "rating": 4.7,
+    "review_count": 116,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 7:00\u202fAM\u2009\u2013\u20098:30\u202fPM",
+      "Tuesday: 7:00\u202fAM\u2009\u2013\u20092:00\u202fPM",
+      "Wednesday: 7:00\u202fAM\u2009\u2013\u20098:30\u202fPM",
+      "Thursday: 7:00\u202fAM\u2009\u2013\u20098:30\u202fPM",
+      "Friday: 7:00\u202fAM\u2009\u2013\u20098:30\u202fPM",
+      "Saturday: 7:00\u202fAM\u2009\u2013\u20098:30\u202fPM",
+      "Sunday: 7:00\u202fAM\u2009\u2013\u20098:30\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 7,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 20,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 7,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 20,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 7,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 7,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 20,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 7,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 20,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 7,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 20,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 7,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 20,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ--BnLnJVaYcR8qU9Iu-jPKI/photos/AV-0GLc8bgKh61-MKAl7J0B5-TMxFYcKi_xHVzXwNUbZoZtbP6JhJ6HHwvrWkPT9RsBDgQ0yiUQ7mQXPDLMO0NV9A3966RwDhCdb95Vvje2u56vZZTFokYqb00OwLLh4VnMB2z8IhOopDH3HBO1CRZ87h_adhgL-16dskvFo13YIl2B3WVxTR65o8AEmiqpHmm2ojSTm0cpOMZyhkQICkbd7iiFxluUMi2-mxE4uFSx8c3O6NFl5WmDd1WeeQfTPBheK0e9jYEk0J0NdxFQu1klgXUxK9rpg8ZxJ_HgQWAtF4LyVNGk8FwLoZdr52UFxp8l1F6mXOVbs4Q46EpiZy7TPYZS3ypb0I6vTTqtnsPUIIR-u4kBBt6cuoO2WL3HrTTagLyw4t-Ls5peZGWbL4ralsvZHqAkYaWmpRdCp_N5W-Bis",
+      "places/ChIJ--BnLnJVaYcR8qU9Iu-jPKI/photos/AV-0GLfOjR4GSNCm1FZAt5dFvB35m5wEZw1OzMVlAQlyQ7HZWSrdbPIArDU8g8k0ttynhyMCIbZXdwmEHrlP4VqWn8kbl71m33GOisrx3sRuU27NsSS8FDxB6mK_fiuyE8D16oT6L_TqdT7_HAB7fjL2uNLF2i5zjTiErhhuE-_VaerJwsRPW-zBUZ_vJ3aGHZqItlYSf4jRShMFrA4NIjNscKNHK_SQKofW9JSwB1i80E-bUZQgJjdWOQNJ_0GSvpyK4pkhm1zCcSJBOaj9rdnRijs2Xmw7xI3_Vj3YcOGRry5-WBLqOfBhCAwS3xyAfO3qkPClTnwRrQr_SHefSHMzGhLCFVk8yjdBEhbXgHNd2XKFlU9mEP-4GhNb_AD5ktF93OMfHWoFE5RoLTolcKx2XN2s9ds5FgDO0z4TxMpz9TIS_w",
+      "places/ChIJ--BnLnJVaYcR8qU9Iu-jPKI/photos/AV-0GLfZ7R0ZAyKqKq_s2E7Ymz2DJULBmnmJ6EJ1cssgVVe6NAZvIMWD_OeijJuR-h7GpzUZCAJecPSGfNTOBET6_3Jzm39vnbHmDypMZlq6NmgY6miMwYXoPf4C8NVe2hrtCVI0XHqFv5t5RQthpib37lZfNH658s5r7YdGPhG3X39s2QeuyqeJwrMuEpq8ASlv9UR1hiRZKVZZpz096uBHrEDdCsC4M1G0bNtczY5AbZjANK4IdpZvcFvZbrPc6JU0ZUH6bYQd6gC_ZSKlAauZes1ktYdXWCW6nYJLZsQKcWO5MTwZOzx0QwtjWZcpLqx23oPNfwEy8d1RuWv0v9Fjg4_g63TdiwtJ4n_z2WNyxHk64k1Mft9koXF7MdFo7VjyFVOX97wSkENz0elBcf5TKiN4MXwUD3hgxJDBWEIVQ9aGnQ",
+      "places/ChIJ--BnLnJVaYcR8qU9Iu-jPKI/photos/AV-0GLdpzxn_BkV6_CtNzWP6TiygdxdD1ejT3xgnCeNHfu5xET2U2HAtJODDJANYq1daSmHBtmiGUjkfXPWM3J0y01eX0C-j14C6TzDCoVJH_N7TqfZPH8J63Ge4fTFSgXqlPYSikCXoMOVedrhaW3TwWHvQ9KotLGgsm8G9Cau0JJ6bZWpxUnNrAziHgB1al62X1SlQhn_nsQLahtr38Qh2Nu5_hhlDFzxmOtOuTuuIPQa5tMRNptzBL8UTEVGQUP5x5AcXqrAp38Yv5fwbpVQxbiSFFV0HGGO6qp0eb0e02Z2Hzho17NIdVg9Gpq0Ph63k2eZI5GYoPYmWQboc2Kc4IE61OFD2187bACtUx8HLphaBDFDm7HOBr1z5xT49f_hTgktBikoCv15JF2rTFs4VkN6iCyWBIJnZkciLQuGA8HmDTw",
+      "places/ChIJ--BnLnJVaYcR8qU9Iu-jPKI/photos/AV-0GLfeqUE8-NbxM_jTUD0APJNewQSUUDOHKtpWrrv9FtaVSjzeTzddcA8xY2OEvMktMTi2pkLB7Jp9IpjouC0muIaGQcR0xJQwsUMzUQTUQrWhgEE7EqqPJLE_6GbUsFcLVNV6vgGvBEkEAvb1nrk18bcIOPEdTLqhSj_FgOCmW12660b9gWj9OIEfb2kCqLbM1TzoZKgFBfytcn1IiDJvtCABdmi5bGlYNdQBs74zRLUh9jcdPvYk-zxDkngEAaQvUxfj-7lWoJNK50R1CQgOE_r9UDmLl22TXaTTf_74QC5GlN1MHFpE_lMxMnu_Z-80T5vAJzmomeljllt3FcIb5RwpzjlgMVm9BSj-U4LJ0Dvs5_gUu3vuOSl-Vfm_5SUiB1O3Dwh8-ogfCvcuJHCoaVS6_eE0CrnDQzkwOqGn3a9SMw"
+    ],
+    "types": [
+      "indian_restaurant",
+      "breakfast_restaurant",
+      "american_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 20,
+    "buffet_confidence": "LOW",
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": false,
+    "state": "CO",
+    "found_via": "Indian buffet",
+    "search_location": "Longmont",
+    "scraped_at": "2026-12-02T18:07:41.378562Z"
   }
 ]

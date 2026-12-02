@@ -145,14 +145,15 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 40,
-    "buffet_confidence": "MEDIUM",
+    "buffet_score": 60,
+    "buffet_confidence": "HIGH",
     "buffet_evidence": [
-      "buffet mentioned in 3/5 reviews"
+      "buffet mentioned in 3/5 reviews",
+      "matched 'Indian buffet' search query"
     ],
     "is_buffet": true,
     "state": "FL",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Tampa",
     "scraped_at": "2026-11-15T19:02:58.870341Z"
   },
@@ -277,15 +278,16 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 45,
-    "buffet_confidence": "MEDIUM",
+    "buffet_score": 65,
+    "buffet_confidence": "HIGH",
     "buffet_evidence": [
       "buffet mentioned in 1 review",
-      "buffet on website: buffet"
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query"
     ],
     "is_buffet": true,
     "state": "FL",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Tampa",
     "scraped_at": "2026-11-15T19:03:00.544609Z"
   },
@@ -413,17 +415,213 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 55,
-    "buffet_confidence": "MEDIUM",
+    "buffet_score": 75,
+    "buffet_confidence": "HIGH",
     "buffet_evidence": [
       "buffet mentioned in 2/5 reviews",
-      "buffet on website: buffet, lunch buffet"
+      "buffet on website: buffet, lunch buffet",
+      "matched 'Indian buffet' search query"
     ],
     "is_buffet": true,
     "state": "FL",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Tampa",
     "scraped_at": "2026-11-15T19:03:03.399318Z"
+  },
+  {
+    "place_id": "ChIJiVdHDgDBwogRcbeoXT8OH58",
+    "name": "Chennai Dosa",
+    "address": "4023 W Waters Ave, Tampa, FL 33614, USA",
+    "lat": 28.0258702,
+    "lng": -82.5103835,
+    "phone": "(813) 290-7788",
+    "website": "https://chennaidosausa.com/?utm_source=google",
+    "rating": 4.6,
+    "review_count": 557,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 12:00\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
+      "Tuesday: Closed",
+      "Wednesday: 12:00\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
+      "Thursday: 12:00\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
+      "Friday: 12:00\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
+      "Saturday: 9:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
+      "Sunday: 9:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJiVdHDgDBwogRcbeoXT8OH58/photos/AV-0GLcivv2F0HdPKiXKQ4cSM50goS43-zjPQAIDLZ-wovhNC7uCEQ1hGhb-ROzPfBGsLU7xNBQdyinnq4pRX6nEzL-aV7Z8vtc7lwZHYQnpouMIQ9LY3rIZJS1-kNnGa6qg8tCWjKs98oeUrJaY2LbE7Hf9IykfUoHj9sRRoDTCVsZAgh51PqgwJu42QRhfd9Bz1bO9neCMD6KXZImlom3TppQjAdXyyD1lXDtb6gSpZtFG11ryOBy_Dk_x6n5mmgZIu4aX8Uj0rQgs2JvBmbZB5zvb2VElKjunK8tePeDdigk5-lRGxSd54M3m4H6IOecumiy_NVv2lWxiGlOIDF2u0R-cTIazfVzh4tg-fD06w7VZahPhq4hGb4wIo6yGedVgFBjuvATK_Thl9-qEBzsyvgFJ74ItQ64XikzxRn5JQzYSZg",
+      "places/ChIJiVdHDgDBwogRcbeoXT8OH58/photos/AV-0GLeByGxgx5jsIKUWQA_hC5bwEubOd39hEHe1v2ljtUibvmBzjZcYewmK1R8U_rGpboWjQzEiL8-ohTOELbCp0jsXDsb9pymNuX-GH1K6LhZhTImdcZbuOSdlYoxv_fOHMZo2Tk5K6A9gupHpJuKBzGTtJTUApQVa-_A7vwqtjkUleNv6tuz0zGYqTv3mfoFse91ZBvjmpJE7VjShbOmc8YBuVUyJp__R8kszfDFTn-TgXWpEO9wWDexJkU4EWjXIgNMF6X-HlJo6EaqINRT74VX1bZl6rPBFCH-HJW1P0miYMfGopID2ZZnZQSgDFYX2rl33zjI5vB3T1-ne82p4OXSw6eWzIByo2t8zbpIuTBMAEICxaCvF-zM9LpnmUkVb1W-61HD99HYzHTDG1fyX4ju3FCcdtlRiDCl3DBxBmCQt",
+      "places/ChIJiVdHDgDBwogRcbeoXT8OH58/photos/AV-0GLcFwOtws2XxtKmy-liJq-EldcX5TqgCw34_0iXTNPrF8mI2cZAncOphu0fHgncxAg4N0AnAH-n4mCPG5_vGdPzii4xyKrI6yWtRFqViJ7Y1sXoUh6uKeJC94m8gNmnHZEr7KHQGu5UV8i0VRTQAfT4HSZqne98TU9Xn6EIL68lYCYjLhnauQgAZOrT3nuImrjlDcqDcQ_p-HyDRtlsY5xbvD_8Gd-cM0minRBB4CHUZHJ3pq89OJtvCMSs_6IP3swPA4_1PpcacUKFHlfer5T_kzE0jvG-9ukHKKXjFcDGQ9d8N6M_tAiD8B4JsHJa4LY1Q3NGD1i6jJKqxdaI5WmitIBTkhNUrgIUsMfYOuN3oTnTm9o5r7cJ0y5DZHH4trCrRphDg6hUQZQcwEM41hQBtKBQenpOgsimnDvVl-uoleg",
+      "places/ChIJiVdHDgDBwogRcbeoXT8OH58/photos/AV-0GLfkT4nLloU6_AnSq3L3ulDD5mddOnPztmb5Gu20-55LLbj9IZzv2X_Yq5E78Oc8vCHBFyK6KrkZxCjnen2vIIjuy-yLHGpSA8Yjgx5yuGFXyt1NS10mwSj8Vl_iAq0-g8DBYNoVeox69NxhA4SQlJScC6jORHpgLEV0ZBXacD4NA1ZH3j33uqQzy0ddVlgGRKGa267JAy11K8rkN3OYO5KKQwXVMDHzlQVe15J0NvbfGMoFDaXjd5l4qOLiddFpUY_TDtbDOyjPceIDCs3uj2-qkHioA3A6ZeY158Wkmysr8TdMQbAmLN9ByXhnSjahjdAk9snkBAd9IT2pOca_cLJ-ZBGVp_MAOp4M1TfujZ3y3prdBaFfc3AD7IR336hzsSgv0hidVFmHXI8eCviI-wDc1kv3AuwGOJdvUujCUK5m",
+      "places/ChIJiVdHDgDBwogRcbeoXT8OH58/photos/AV-0GLe_8ZjdN7psNW1tPbVeWc5NRrD7pcGNkqlg79bmDOXQmrJ4KKg6MWu6MKIEkIi5jRryjnv9xKkLCcLxzDflolTbkpDqnE-BByIp5X3-howR3ny1_wCvJuP4P_44FU4gMuVo9CtriAgej0FOEXDXOcPB6G4aNNj9vbrYarO8SZh2CzzrDk-2JQpJ_Sb5xak30u99iFQDsZqfk6jD0RstmJ-TQ-ksiiYbIo3_jx8kNC8Wcxk9w1OX7CKknYzhY84Dw21YCRTdDRWHCRfzJFN3rPlFFlvnbL8AEkiIaCJ5hBX-r9RNGywcftefn88Oh58sfedwkKmDV66I0KYVNjoxm62VYExupk7usRS41CFicfaZALz5hDfLnrkjliDzrXG9XtM9ikV_9VrZZ9xQFQKSZJUzFprMnBGsFkn6nWLuXa37GA"
+    ],
+    "types": [
+      "indian_restaurant",
+      "south_indian_restaurant",
+      "buffet_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 45,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 2/5 reviews",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "FL",
+    "found_via": "Indian buffet",
+    "search_location": "Tampa",
+    "scraped_at": "2026-11-15T19:03:04.950643Z"
   },
   {
     "place_id": "ChIJUyiNiajHwogRdDmoekthBLc",
@@ -1258,6 +1456,261 @@
     "scraped_at": "2026-11-15T19:03:14.147569Z"
   },
   {
+    "place_id": "ChIJ5zJvAhHBwogR7QkahgV4Kwk",
+    "name": "Hindu Temple Of Florida Canteen",
+    "address": "5509 Lynn Rd, Tampa, FL 33624, USA",
+    "lat": 28.0441166,
+    "lng": -82.53573949999999,
+    "phone": "(813) 962-6890",
+    "website": "http://www.htfl.org/prasad-sadan/",
+    "rating": 4.5,
+    "review_count": 338,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 6:00\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 6:00\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: Closed",
+      "Thursday: 6:00\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 6:00\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:30\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:30\u202fAM\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 18,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 18,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 18,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 18,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ5zJvAhHBwogR7QkahgV4Kwk/photos/AV-0GLenuWLURUsr7W2AjzCsciOtOuSNKrQ1Wufk4soO15ZsrwxeGiw6AWF76xB3NeYz7kQyR2jtdfJty4ObLRPxekMVVmFNKc2U-kf-e5801lwl3rShSrqDwouLtBxHerrt5zajGda7nKBV25IKJsh5stMa8ySTrxeCyfInP-62vLxRgTtiaFWyNmZMDZHbscXBdSkNJ7X2U-cc7c3wy9KkMchTaqS1lX6CQbx-Odo96wx9hYuhxuJPtAWGfGKgUWc_t0EBhHCTlFTTPlf8EVS0oshabwgmimCSTRD9EUOq4ZE7GX2BAHotKU7TxiCqylh5iQkp5Ii0lBCikE90WKWfRw0AIzUCMedo6X_EJQUpalUq-avxc4_alhLJ5ZyeZ4ZhGljUuUV3E9ZzAID-9GavZZ5ZsAAp10c",
+      "places/ChIJ5zJvAhHBwogR7QkahgV4Kwk/photos/AV-0GLdCVITw6NT835FeRJNdwrgRqHZsYDjUML2ndKrNRat2E9FuyZu2UUkSqh-mCRsJqhW22ElKtGDA0rdojbvVPv18mnu6j6TWPBd9LAcgxbwhv13lL-DRMIArLXTBDWByfOKYgyaRzRQhf5V0C2-5yahlLsBAVd0hfn-TyKeDCVjawv47Y7mPTMuK2l4wm9081elPWBrspSLhfMcaNPdUOWsf8Ktpw8vgHRWmdiQsYIWxuzrWEidFXaGGZelMEL31ICQYMdVN9Czt34sbuheD6OgTqEL9KxASCK30xuoRJupPsZChkrMHRDA_8OgsysDHrdxarBMa7ub9KnN7SvvRSPUWSY6M6xHOQx9XVlY49IA-nxXwj1f2errU2HEz-UHPJTEsJF-aGjRBpcg_oHrrEsfAt-NQoiv50ju636WqGgxkfg",
+      "places/ChIJ5zJvAhHBwogR7QkahgV4Kwk/photos/AV-0GLeJAhwvZNTDWoNmyhQhEKNhCEM545H_FQ93EHTkGCz-noZO7M2ecC4N25QK0BGGKxmuEpST4FYo9bjYOkNQ0gSRU716m82E7PbfVJ0wV8Hy1hlf8pAwqvIOa2rfYTC9RGBccz4ObTGhktJcsEBDXUGApcUXOj-kfaTyZVupKM9Al9V34Djvb-oEsxrYbvV39kFaIE3dxM8VO02fx7_bWtSgbwAZihQspWLqSnEvgNJsvXwStQ7FD565WezY748cZLVy1tb5788YiPUAwwl0vrAFdrAhFaq90yrUgjBuGNP898Tw-2i3WzU7Dube1TSImeHmLYqHwIRj8kyeNz-RJQDt6PANPE9261Lv3qYfNpGLjMJiD6s-qlyET98S4QsKRHzRFgIvEsQwMjPNe5dLHqaJ-McMRwrTcj2p3ifKBJ7blg",
+      "places/ChIJ5zJvAhHBwogR7QkahgV4Kwk/photos/AV-0GLfrGCCawEZKy4gm5j6SmuHM75mc2AEeeX2amVNyUegG7ZRL0A1RzxDhZL5JtvMFPwXy6aYPt2riAKXkwd2n8_8rM0zvTGSDBtC0IjNw2Vm10IVZig4Jc1OT6D5jTDpEO4dFtrEDckQzdxjuMUxRCPpNrnfGnZJcmwkvN8wZ3CaR6_xnrX5-kU27hqS0m8gUxjz7hx0ojau_H1xEYpNs_19Y9T7R-b0tLggCf_NzHfTMQZWqPyiiSGV1gszZOAzdT-NqORKEhgFLk2H-s3WP0X6wamZPjkE_pSuu7r7FYJAn6yUrP55WyGFew8O-mmwqgLMP3pgSCjg2wMDWBPWsr7fbZk-m6laSnDgvNXyPKzsZItOWVSMNElKB83wBIVEQzBYdSl6aB8rUgdpkZ2Dho4JjsYo",
+      "places/ChIJ5zJvAhHBwogR7QkahgV4Kwk/photos/AV-0GLeMEjTNrMwcDsII_iRizsqk71EDHSbyPO3Yw5ghP4redxEYPpdJn8HcpavguRyzpo0U9fu0Pysuyg2CEXwbIDaGUOQdr2eg7GdLOaMH-ztTqc5ZFIBJf3DP2i3Brk00veKty6CqlP_3BwIqUZr_5SOHyrCJ-za8m2kxQy95mMfotcCTOiA2sxVyWeV7mbGhaxx2ERkeIIoptAQQuaMipxYW6LeeuXpRJVrPB9wyEcbvu46k5kGVCBFeYn7I7olzRado0B1yEi29T2xjvV7U_sZGrpQUaTabnPPnvg54EzcL4BfTGHYYHwbG2RsopbAPWTw_2Tl8XvrcDgLLVAJ9Pd3FKwAgLD4ahcsXVOY4fNHplHeAI194gnbncqD7ZTEvejvASw6qgODAr6rou24MD_zSvYJtvh87lWmJ8a7FsqqB"
+    ],
+    "types": [
+      "south_indian_restaurant",
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "FL",
+    "found_via": "Indian buffet",
+    "search_location": "Carrollwood / Citrus Park",
+    "scraped_at": "2026-11-15T19:03:23.719289Z"
+  },
+  {
+    "place_id": "ChIJjUOUbQCRwogRZy-qPgtzv9c",
+    "name": "Desi Tasty Indian cuisine",
+    "address": "6812 Ridge Rd, Port Richey, FL 34668, USA",
+    "lat": 28.280200899999997,
+    "lng": -82.7020154,
+    "phone": "(727) 232-6821",
+    "website": "https://www.desitastyusa.com/",
+    "rating": 4.8,
+    "review_count": 838,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 12:00\u202fPM\u2009\u2013\u200912:00\u202fAM",
+      "Tuesday: 12:00\u202fPM\u2009\u2013\u200912:00\u202fAM",
+      "Wednesday: 12:00\u202fPM\u2009\u2013\u200912:00\u202fAM",
+      "Thursday: 12:00\u202fPM\u2009\u2013\u200912:00\u202fAM",
+      "Friday: 12:00\u202fPM\u2009\u2013\u200912:00\u202fAM",
+      "Saturday: 12:00\u202fPM\u2009\u2013\u200912:00\u202fAM",
+      "Sunday: 12:00\u202fPM\u2009\u2013\u200912:00\u202fAM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 0,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJjUOUbQCRwogRZy-qPgtzv9c/photos/AV-0GLevHE81xFLZsLXQ1N-54f04WDxNQVqi6gcyx__QjmtunKdBe_XxCNBsxIIcAd79-xMH746ScbXSrncFppXi26fujHuqCxPIgBENHAo8pUJvfT1eajE9Zna0TsfDCODqaXbHOjRGNx3apM8af3iI29RIOUevRDTmXuRry0b-S6DSeJXhQWFekfEtJd6hB12EuwOUaXCWSzTkmyvsRlQVWtxQO6m2OuSBfHAmi3BlvP6AMqhW7p5mosDEgw7usuU02lE6_ADE8ijWNtceiCFgo-St41NZyaqmH6H8IGs4aI4olRtLNQtJNagzh8LzRJJ4dO_g1Zx5vAfflirbJ93w89c_QDUDGRsidCXShRbO85FoHTInqIrc65kthZTG4u4zSgBXcLBLzbRj6fhEP0nTAtvyYXr2ma4dTiAU579BUQCVaA",
+      "places/ChIJjUOUbQCRwogRZy-qPgtzv9c/photos/AV-0GLdwCEE8XZ2X0I-o63JLxRcupMhmACvMy1YgQ5FnLO0NbELOydvFSKgi-N5EvTavDwPKmLl7GgzkrtwlzCs7PvcxqL-kHyzvgmC8ZvSfuWGQOaguMBFbL6fJggc_15OV-Pe24IgMPCNTYhk2yzLX-MO5Y1h7uGdNxRnmNyRbmKS6Ue89g3Suc7P1MsyDxoxqoZ__1ret5oSjS7nllTZ0xEPJ2CPzQSVeCEfCeR-VLlsIR54HGIg5iVMzCKUbCqq_l3xdcwwb1I0sjGulXQcP1JVb5y85-ALzPZvoWCdUicPVHGoT2GuyrCDEBU1blGmaKcfmRV58Hu1qVSGEYscjWI8LZUAiAWPIFlEfsl4OweUVKCpC57Qwp6N8lqM5CD5coiRDuD9QVUTqj4kxpJAG5aYPROTaSwgyCKiI4ZxVMgZliQ",
+      "places/ChIJjUOUbQCRwogRZy-qPgtzv9c/photos/AV-0GLexXxXTDvgINJ2CAasSXV4rh6CJnT5vFv1gpNoDiCrOPpBSFgqynNXS1YGhN67c7mY6bRS_LHfB0Z27r3sLCZX1TmxqpGWOma74D-QsNbeu2_LNSVFUsIPsZc7JPNjRFQ6kjIVX2US89x7J5VHRvwGlzokzs4bJshnVjTh-xZYBcCfxPmMapHZMQmx-IqjNNq7UWaT5_Bt2-KrdvNxTgSvOHEI7zkVwk_RZqJHMdCuMmOT55zuyU6Ej-ovEW_o5QILaiTMhZUV6ixzMh_g8qNcl49cQ7LMEi0kLo_fYIjyyNwxYxjBB8huSancZG2nXEWdtgxIaf-Dq9wDQAP431JTB-amh1mLg1wLpf5Fkoi0T4ZvLrCxn_ENbpLkosFT3wuJwHhdOP0wJNNXsaApzOWglqcyob6wEiTCjnKjqv8As",
+      "places/ChIJjUOUbQCRwogRZy-qPgtzv9c/photos/AV-0GLeUyz34WzkCFyY4yzzRAJzSsCpcMKTuURqu98EuAh271Zyi7toOhtntoo66RYUJQsZm4t2Vcl0uklB8oZWFf2Dzq_KvEbaiws5aNtKL6QE4Vh8o2ZGE1jncXkxSM8s1o-pXXSlHIRs7nhjrGWuxxa9KBNzgha2fje8odoPGBYrk9KX7MtWCLD6i92kcc7hGPrRXtBcmF3Qzbpa-rXF0SEuy2HUNA9kRYr7Xz2fYwdC337tWqFsnGOPe3ZSeNaOfMlC32nR7GBBb88cSRoTJwQsAR2Fi-i4AoJwaw0G2tlDDC6e7rs2rKGAarEvi9Q63e8xIbMmsn8BalsZNYmki_l4HGbYlJyA6OvBZQ87HO4tz2HKxzKADwFmVfaKrzK1uPiMwepT8fhXycrOXGWfXe2oIv6veXeWoAEBoFBSPygaXkA",
+      "places/ChIJjUOUbQCRwogRZy-qPgtzv9c/photos/AV-0GLfV1RUvldR3P7KGssxWd4C_op_aOqDUbNMOpS2O3auouu9km0v9birnAbBRYbb2RpBw2qqVHfR0j3ElpV7vDX8Wy-QZwSTWIw_fht5GxhBY6qj49SpwAsrW75gfxZ3PfRMH8qZu-ib2bLa-kI0k7ggxI0S40-C4J8bLqgGQ7hh1w_ECsWKER3kzjPtTqNtdyUL8xhGAb9kPaEAN8xlCXxDGtFELN5ewYONvJcl-eaHVdGu9GyVlp-vge5htNPXRGBhbBYnxI8O-6XJ9cCIxhYRs2CpaTP07Ya1Civ0l8p-ZBIiHgTC6o4zVgoH9kB9hehZ7G3g3F-62f1sxxnmdiLW9yfDfJQ0FQdagewS7Gv4E26W5FAdaAufcbj5JPpUc8meSu6ULe_Ckh4p_EvNEjruwa2XzLZk8Q3z7M6Q8OOHZ"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "FL",
+    "found_via": "Indian buffet",
+    "search_location": "Carrollwood / Citrus Park",
+    "scraped_at": "2026-11-15T19:03:25.350194Z"
+  },
+  {
     "place_id": "ChIJu7p17H3XwogRp_cI_y1RRys",
     "name": "Rotis Indian Restaurant & Bar",
     "address": "13025 US-301 Ste 102, Riverview, FL 33578, USA",
@@ -1462,15 +1915,16 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 55,
-    "buffet_confidence": "MEDIUM",
+    "buffet_score": 75,
+    "buffet_confidence": "HIGH",
     "buffet_evidence": [
       "buffet mentioned in 2/5 reviews",
-      "buffet on website: buffet, lunch buffet"
+      "buffet on website: buffet, lunch buffet",
+      "matched 'Indian buffet' search query"
     ],
     "is_buffet": true,
     "state": "FL",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Brandon",
     "scraped_at": "2026-11-15T19:03:46.400246Z"
   },
@@ -1606,6 +2060,274 @@
     "found_via": "Indian Sunday buffet",
     "search_location": "Brandon",
     "scraped_at": "2026-11-15T19:03:52.723024Z"
+  },
+  {
+    "place_id": "ChIJm7aEi2i_wogRl1d5IFNIqH4",
+    "name": "Helo India Food Truck",
+    "address": "5524 Van Dyke Rd, Lutz, FL 33558, USA",
+    "lat": 28.1274968,
+    "lng": -82.5328328,
+    "phone": "(813) 607-0999",
+    "website": "",
+    "rating": 4.8,
+    "review_count": 554,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u200911:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u200911:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 23,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJm7aEi2i_wogRl1d5IFNIqH4/photos/AV-0GLcqRazZLHyGN4XDO75ipAeyEuLSlXga1xJuxEJAWeAVOqUiIroVyK11Bu-DNhHPCcg3U1e-ZtU9MTGNWQWC_0Ww3tONVvE66zjBovV0yhpFyZcX_7iSUhkedu5yJF8ofcyx4CppZCh_jSlYt-DlQuAzB5F7Ss-qSUMK7a1qj2SUjIDXVhTrDLfJcZ-E6Z0PuZwUohN34RFiRd3LzACzLIP7npAYxoMOtSvNw6wR1yaM9uDpWsT3enD2ew7EARwyESuSERP49R0zGAtSUJM9ixDkLP3MIysqcRoUG7YEaf60y8bLXgWtSlnYcF19FlVelkBnP4DF9MZk110l3S3ilDa914QVZxi0jA5ORWDg58bye8FyAn-BZCkreEGtYkqE4SO-xApbPrcPei9GWIKoGCSpLqmWPbLmhlDULNbCS5v30w",
+      "places/ChIJm7aEi2i_wogRl1d5IFNIqH4/photos/AV-0GLeDmCw8kReyf_iNUYPOt7z25tf7t7JdvFFYPPQMMit9fRlxnHTYXDJYQXkmLFLMMUcVJpJRoM4CZLTMSv1bu3wpl_PxdBsObuTiroZRdQQ2pYF9mrkY7POnUmlG_SKlaOK7FbSQKH7RhFaeOjcIwkWX-G_0QdbbOwstzisVDGtOTBSES-XRr9hxvXo8kfFj5ulqw6ko7WVXEOqg2vIAygXjYVs6y4gK7jkEXR-EAdxYoWLbukeA9OvJyP9Mey5MSQwiulpAB1ED6ZfDSwDbaQva_7DDxkRKvzv1qs7T4mu34eTQrJn5794Wj9Ft_r668VVTy3oIEOK8brzY3Blth7_pE4kVypAcrXEbvDrb_u0Axl-6gRThSFbx3HMVAF4DtNvwbpBZ_AuYQDx9TfporaJ2V3QGMA053Vk4d9rI8KYQjQ",
+      "places/ChIJm7aEi2i_wogRl1d5IFNIqH4/photos/AV-0GLedMbElGVer4DaWb70qxwbQfF0GNqcDvO0x1tC1TSMDr_BUL54lQHjOXSjcoKZA9cgflecuHq7BboMMk6f4_NA9C11ci9D20wMK-ctxG0YLSF3N0Wop88nz-eX5P8orJp1umYHbvR3LdfmxtZeSJ2AlQYwGB-oTpZ7l5mx0SI78_tPRFT-73XMo0-3c0PHeNkvAnVbOm0_qzmKrvL3XzupCfUE5depBeycqWEogFNs81zf6IpphbbQkp9yq8S7JQ2ZVV2vvpHrHw6sKesIx8P5LseeG0sjEtszmfdvw9KVA7YMNJ4aZ14pYEz-pfCZP4GyahB3xiNuV262qsS_f5atQW9n5zCeOLwaaBdiHH4fNV0j5a_4OukDA-xe5hLFqVXYs0owGyko_UemULA0T_ZC6HA",
+      "places/ChIJm7aEi2i_wogRl1d5IFNIqH4/photos/AV-0GLdmJZxoJZJtnI6jElMJiT1_Ekid7bBovpQneUsx2kerGkukpPrmC_otDbBzJEHh6dGBFVJ12OinPSx23CNAsbJr__rXIg7gVjnjfGuS2wLVGsqvSekHaHh0cLwwOWHYjD6sTolIiEpXGA7LFt8QPbFpoLFtC_c-HyZEcXRtiw8_48LH5zxnCgUuSr9tC8RkHJ9TPtNR-Lsrq5TNjc1PvHANFq-iJ99rA7WWU4hQHPTEkrngMTb0ZhOWpvxTj2fpqIct1Muj4IAJ3oiQtyt24qmGAnoTagXBbFk8idkrpada4kOSvG_XBunU5tGaBph2bRMuA4JAByNPUS1jWEFqqNSnjNf_UftTTzyYn2LEqi3JdwBKQYo-U2CZUo2yA_PSkEzDAtTB4u3Ug_8AZVHNdphXPhkQ80is6mVR6sCcoxbm",
+      "places/ChIJm7aEi2i_wogRl1d5IFNIqH4/photos/AV-0GLfvR7JgKe67H_OsVDkenC9qNuZFPTn3tK-C05klm4XV_BkbyM_x0tr14BiLv8Qsdx7Hw8HVoVNUWxJeskUvkvTddkLCZv01FTnycixjTUid-cblJGGE5MkgBoWdnb6ljIhYWbBFoYzzi2IgndYlYw0kce1LIG4oSjntYt33qQbYnAc6YlN-TQr26UuZIHSAB-r20Id2ByhzCK6juHd105zy96cEQbOkkXL4R9XQsyaU3qXfjX4KeH9tcXUVF5XSyrnL4hT0ZkRFJ4c4eawuFp1v6khhS2q6fHZo1hoPt7D5bxm44_dmQMnHI1JXBaC1A-Zg7ny3YPGIpfwjxQMGyxS4n2rZ6jCdZwZwNNFqVUYhjvOIMTUOf5gVRFDIx3gYwhhkZ7OpOvyT6ELqhIKTFvibl1KPFTM1ofqjGV-R0olWIg"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "FL",
+    "found_via": "Indian buffet",
+    "search_location": "Trinity / New Port Richey",
+    "scraped_at": "2026-11-15T19:03:55.725234Z"
+  },
+  {
+    "place_id": "ChIJ-Vu3Rqg53YgRihRkNg4io2U",
+    "name": "Taste of India",
+    "address": "3114 Florida Ave S, Lakeland, FL 33803, USA",
+    "lat": 28.0064696,
+    "lng": -81.9566993,
+    "phone": "(863) 816-3973",
+    "website": "https://tasteofindialakelandflorida.com/?utm_source=google",
+    "rating": 4.8,
+    "review_count": 497,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:30\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Tuesday: 11:30\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Wednesday: 11:30\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Thursday: 11:30\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Friday: 11:30\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Saturday: 11:30\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Sunday: 11:30\u202fAM\u2009\u2013\u20098:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 20,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 20,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 20,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 20,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 20,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 20,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 20,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ-Vu3Rqg53YgRihRkNg4io2U/photos/AV-0GLfJgH7x9eHdceqxEJQYW-o7UMbVN6C_cXqSvfWekQPZ4atd8H0apYXnixYwTcYGs0VgWExqaOV9_0tW589IO_rqI2XXSkcrT08NW8diD1lXABNn8gVfujyw-BxVwxxCgZRJ2wc_IBheIerQluc-8p72LZ_-_-iuFPAQuDwlEBbC08l33EH5FcOf2EKP8vTvj3EbNXtLbXldFW_6k3vxNYz_HGlSYgRPW5_zf0woycrVqEZD6d7qeTmU3SnDfPJO5XkdBNlOGeax8kJJD7EP-9qYxhHieIgR6_V4KCG2xlveeAlQYwHr2E37Uar8XmaTi9WjrHvurBTo_1AhDwXWHgTepwcDGvK25WcTSus5jlvFEv-YX7j8x1eGwmEku-5PGzPnmbVr3R670MonqeKhzF4f_EnO3zSr4Y5dd16R9kxe",
+      "places/ChIJ-Vu3Rqg53YgRihRkNg4io2U/photos/AV-0GLfoLJ2V30p22ZbqVpsjvQ6_2K_fjHv3lvMEIQB0QCQw7WWJ9XYoCZ36XrcJHJC6_ZCYnBT0b0fXbXSIIvj_PifgtgGqKabXxu1C3ZmQ4IQltCGdmtJHGGs_-lc0TgF_8DHiG3jqiR_Kozc6jnhM0JK-adE-PHpqd1guvtg_nwPZmZx2tnVegW5nVo0aaHlF7e4emhXtF-nJMUUusmKPGHqxfY5JMmbE726A9bx8hcVw5kOjRGrQUITFbZ2VktexI8AQDSY7quBUCtjIubXeaRdF_yVFrMehhLdTVyu9cg30i4g--kdIxE01Wa0g7gfzKQtG3wfvGF8Pgo3SJ01PfUL1myYZWBSBdy7wfiQjcXwuaK1YEAg-1QEJe1sUvtkbnXx5W2xdKbpj9o8K8dZyKnMVdxUE8CEGfU1Ntk3Pof_KyQ",
+      "places/ChIJ-Vu3Rqg53YgRihRkNg4io2U/photos/AV-0GLctGC-m1vMheMWrVrdEPx04FMbAPohtuTDP7Nr_5jyPtwJQU5vpbsHr4gVYWNiWow2K4_Lv41l-dtV3Ys93-N6DArErD2o4oOPmAVEeOrfK1yJ58vsnopyHFGn_lHuWR9F6UsVjLgRSUuaYZrynLXYXqG7OLGSYzXfE9l0A7nszky51U9mvvsRRaeWKCAiAPF58fEwYWnqn6Bo1XcYOL5HpXIaZ58P7gAnLJurHE894Lg0-qdnuZSVnqIJ0Q3Sjt4tYgegeRmy_6PucdGu478hKOPmP5ng_O4D1nB12vbGzR9etF59sGCuxeqO2TzWjHwoLfTU8RMQffpXb5XnE9IwmkR3OuQFfO9DliM2fCuILWXLcyw0r0MG2D4Dr-0fNLwfE-k6eRs3H4-JbUL4fbBbwiSEmyZbYmP2FxKlr7WIX",
+      "places/ChIJ-Vu3Rqg53YgRihRkNg4io2U/photos/AV-0GLcO0z5PfAWbBQC_rny9tcr08B9D2aFkSISV4fkTHIxBmvucMaxxZ1zZar8AgCLQkogNpxzIoXSg4ME8RpGSkOkRTH1es8tmwc5LO01dy_luZf9xDV6EleI9eEpkmE_funRYElLXsXzovFQNJF5o6fqyklS06bmfRLAKmbXQxKLUMSxvO1bM_bi4CRMgdrBgE2STGDzu6cUorL6CuH6b3DuKuERc5xjytPryfKx7EmzwtcnmgDbsAKqNRiIAm6ZYVzv4OAojF6xSesHfSLrKRAvwkJPy54dt6UICACCGK3B3gejuqDMeL5ewzQws8mfqerSLtcIqGyEq343PNTgwMZNprTjEFBspj9XBVIgc9z0-03eAsx4otBJehTjiOBB0JUtU9HEZA4heeWdhYMdkGQTlJzMvwlWdIsur2zCCV9LMMA",
+      "places/ChIJ-Vu3Rqg53YgRihRkNg4io2U/photos/AV-0GLcHC2pp6w5mPzWfO_-RyDkzBIPR6PDhHD5kmDa1bWBcMk8tEXLpSn1Mw9-o7vipah2JKglF9LVnEYyxPprY95eFVWImzi8iDE-mHgRGkhVzN1uxh0oQor3VvWzPNCPUvyaCqT4brcDySsLhNsF5QosE4P7HeBCIIB33wOVVBvj9N07owFXr2xQzpbuICMABcfWG7OtoVzKA6YyXiIXBAtEuv1NsqQTyfTqug89rxzxiNDO9xOXrMxLYnjDaPJ22Tu4oCEJ6QtMglKu4XSAQlBr-Y9ynf_OQjr3DUrmwwRhworrNsEeJJs2ITESUzZMh92LsJIVCvlylwt3pqoeYM18oOyQa03VCThcxP3Rhh4LCR1IYdzfAMJqfqxpzhfS-kNXY1wbiPaS4HdVa4J-AncJ36EZaEORm13ZK8ye-1AwCfw"
+    ],
+    "types": [
+      "indian_restaurant",
+      "buffet_restaurant",
+      "north_indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "FL",
+    "found_via": "Indian buffet",
+    "search_location": "Plant City / Lakeland",
+    "scraped_at": "2026-11-15T19:04:11.818532Z"
   },
   {
     "place_id": "ChIJ8z6bMPvCwogRWgA07cafMMA",
@@ -2901,5 +3623,151 @@
     "search_location": "Tampa",
     "metro_rank": 19,
     "scraped_at": "2026-11-14T20:28:16.126065Z"
+  },
+  {
+    "place_id": "ChIJM0IuZkq1wogRCKBC7rmS6N0",
+    "name": "Dosa Hut",
+    "address": "10942 Cross Creek Blvd, Tampa, FL 33647, USA",
+    "lat": 28.145369799999997,
+    "lng": -82.2827013,
+    "phone": "(813) 886-4555",
+    "website": "http://www.garamdosahut.com/",
+    "rating": 4.3,
+    "review_count": 344,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJM0IuZkq1wogRCKBC7rmS6N0/photos/AV-0GLfQ5m0MNY2x-s4GgLPUVJmvnGypIC8kXdPULdYoxSlosSz4qMi4elZ9DcopyTSyPSKOFDvMZ9AVylBYvNOW9JAgd86n7_Wp1XHNFyUHEi0iSCuOv7xgN7R2X62yawrYZW5Mluo1CfUol1Jw5jvZ6eaW_Q_TIpP1OrfwKmESruWmIIGQPKCRLs4geUGcV8TUEkBAebYjgvlz3J3NaUmc5b_vAwykQoKSFAPt8RHzwWCssFBjxNsIuubnWB274EeITnT3sq0jm7Ge4xG0siOwB3_DlTexQcKsprMh9xZ885ipAE7dCyjFh7gCL4y2TluUfM3mEZsRnom5-p5T6L_L0eydmdCVTTKrIwzM15CujDoR9dIITl6RCqPTw-Ub3OsIuSvr22QQlEh76CcItFqFU_bgqTo",
+      "places/ChIJM0IuZkq1wogRCKBC7rmS6N0/photos/AV-0GLcO3xakSTDswTbEfpoLpbiZ3Ktr83mJiNqUkHHMP1GVuqqFCEMMXcduH8Qou_4xv1xeIqp9-VaWAGtxzqVVlGg-l_-0SXo1s_ZM_rO7dUP9pBZeCb0olyRiszr5ZrM-CNbO4vHvC4x08AEbvpTy_dY1ik1QmvofgRkjdR3kD-73AGk7a_ibtfgaRPGm5AC_uC-Q6Nk4QEiQixTDJY9cA6ja3y1XODmtk2LjvcY1n9kLc_LNsJ9pWSXwFGLH_Fv_9k1CV8bd69WEcvu5vM_VFrjwMa9tS095ja5g_h3LqG-h5_jHb0akjj_OFKeDJNGW5S13-S3zqU7MW_L5GsvHUoutSOia4-D7jijlHBEzdsKcgpyAVsGQSAZOHLWSUIyNaL1ptR40ka4ha9541luQtmRxDq1nioHiKl2yiCLNtBqABQ",
+      "places/ChIJM0IuZkq1wogRCKBC7rmS6N0/photos/AV-0GLfzSQ05SuNkln6TS9k7Ef7bG3GvbTxWo4SNLBzWYD3CvE5LC7OPUKlp9thaYNc06kOJWouWst8D8DTBIPDjyhrRVbgaU8JwHKGF6iLGLSBwxc0Uu-uhJkca3TvVlmWSxxn56PCiZusPveMwsrWaVjX6QRd0XBZaxij4tXkc50j24riHEt5FToQy-WBTOhYUR0PQqZQpalmMqANftfHFjN9Vo20xaD_UwT9ukTysqsxf2TfNQAyvhISNlpGMcSeC9EScWUWnM2PHLhecv1A5DzqNwhLCqfjfmvx0uU-E2wNHO7S7hwM_l0myfxlZayOYdtq2vcF1znHwvnp4XSD0MQ_1qVWtswkGYgrHmWJC9NQ9gYjUZbmRV2xn6c4CKg2lRteddnFabW4u-QwhmMJBbzEcQSdKJ710jGAkH79BPByF0w",
+      "places/ChIJM0IuZkq1wogRCKBC7rmS6N0/photos/AV-0GLd66EZDZBb2OSBfJD93OQeDuQ_b_9oF684Ah7ylRyK9HjXctwbZQrlPlTN55FlAlImH4fpxo4qUrCBIv09nfCEXdQ6Elt1uwyo_I6hp6Hn75PeZnOfUrpXaJGrNZKXUDdaMK83XLSN3tH6J6rpTdTbp61ioIkTWYf1ExElr05Pbq74JZoVi6XBw2C_vB6cc8f1cQVyT9pR7sCEN2lQvbRqtL75y3gvhdqK1xb-56aZNaZbOyyCTNOLo-KGkh_ghn4u2jNLMkLOVQvo0mh12okIglZOghEu2W9ESMcvlmAqQEOMfbAhsMd8Re1OrTKRI3cnBYbfpaO7NAis1c6QyRw0BhyQ-vpFFOjTKJuHn6tWUcadTHkONyw2YWOClH197JJPJxdS4OvLg4hndcNmyk_wcr8nA7f3V88JQyNJkTs3_Jw",
+      "places/ChIJM0IuZkq1wogRCKBC7rmS6N0/photos/AV-0GLd3yBHGJRtKNwFQG6ScPFqTTmEJcd2oIby-bYI-HAWyd8qLhjebhcWYvZwRyXK2smKmctri3175SHoIHlv1_lLTeEb2O4Asl1gbLQtBX3XclMeWLfzRq2RYzg50CBjATbe7fG1L4KWAu9ZsbNCekvNbff_8Uzkjm8r7Uhmfi2QMFe0qam1MwKEVNhN4tP0MkBBcOtyjQT9mSGzFlM0YU8afa3fUtPtnO71gy1jIMbfZKJzznBuUPOGN9pE9TqduuZvI0DgecC61EOo_ppcr_JuTutD5Y9JidZZ6xCmbYxTmi-Muod1Q7I9D7y8gAsshxs_nCRXAzk0D9km0OK_UK3saZendT1F1SN1tLXAdXyPcuLSMAfqDXWOLzq1F-YL8qhESrSd6a5pIM3ICsUo0od8Vb-vmOC14EslHYJwcjh89RA"
+    ],
+    "types": [
+      "indian_restaurant",
+      "vegetarian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 50,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "FL",
+    "found_via": "Indian buffet",
+    "search_location": "USF / Temple Terrace",
+    "scraped_at": "2026-12-02T18:13:09.346832Z"
   }
 ]

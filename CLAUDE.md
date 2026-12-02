@@ -50,38 +50,38 @@ scraper/data/*.json  →  web/data/*.json  →  Neon DB (db:seed)  →  web + mo
 | Virginia (`VA`) | ~280 | 57 |
 | DC | ~50 | 12 |
 | Massachusetts (`MA`) | 145 | 42 |
-| New York (`NY`) | 357 | 77 |
+| New York (`NY`) | 478 | 54 |
 | Pennsylvania (`PA`) | 173 | 35 |
-| New Jersey (`NJ`) | 321 | 94 |
+| New Jersey (`NJ`) | 448 | 130 |
 | Illinois (`IL`) | 177 | 47 |
 | Washington (`WA`) | 136 | 30 |
-| Los Angeles (`CA`) | 271 | 85 |
-| Dallas (`TX`) | 210 | 53 |
-| Houston (`TX`) | 166 | 47 |
+| Los Angeles (`CA`) | 424 | 120 |
+| Dallas (`TX`) | 346 | 83 |
+| Houston (`TX`) | 249 | 63 |
 | Miami (`FL`) | 91 | 22 |
-| Atlanta (`GA`) | 139 | 39 |
-| Bay Area (`CA`) | 347 | 91 |
+| Atlanta (`GA`) | 205 | 58 |
+| Bay Area (`CA`) | 602 | 131 |
 | Phoenix (`AZ`) | 83 | 21 |
 | Columbus (`OH`) | 68 | 23 |
 | Cincinnati (`OH`/`KY`) | 69 | 15 |
 | Cleveland (`OH`) | 48 | 13 |
-| Austin (`TX`) | 87 | 13 |
+| Austin (`TX`) | 136 | 19 |
 | San Antonio (`TX`) | 31 | 8 |
 | San Diego (`CA`) | 77 | 19 |
-| Sacramento (`CA`) | 84 | 30 |
+| Sacramento (`CA`) | 114 | 39 |
 | Las Vegas (`NV`) | 31 | 16 |
-| Detroit (`MI`) | 111 | 38 |
+| Detroit (`MI`) | 149 | 50 |
 | Minneapolis–St. Paul (`MN`) | 60 | 17 |
-| Denver (`CO`) | 108 | 34 |
-| Tampa (`FL`) | 66 | 17 |
+| Denver (`CO`) | 135 | 41 |
+| Tampa (`FL`) | 108 | 23 |
 | Orlando (`FL`) | 68 | 21 |
 | Charlotte (`NC`/`SC`) | 68 | 12 |
-| Raleigh–Durham (`NC`) | 77 | 23 |
-| **Total (committed snapshot, de-duplicated)** | | **1017** |
+| Raleigh–Durham (`NC`) | 117 | 30 |
+| **Total (committed snapshot, de-duplicated)** | | **1276** |
 
 > Houston/Miami/Atlanta/Phoenix/Columbus/Cincinnati/Cleveland were upgraded from top-20 samples to full grid scrapes in Nov 2026 (merged with the top-20 pass; results >20 km from any grid point and non-South-Asian places dropped). Full-grid mode makes one search call per query (no pagination, max 20 results per query), so dense metros are likely under-covered. Bay Area (34 points), LA (35) and Dallas–Fort Worth (24) are also full grid scrapes; LA/Dallas were merged with their earlier top-20 pass (higher buffet score wins) because a grid scan records a place under whichever query found it first and so can miss the "found via Indian buffet" +20 bonus. Dallas/Houston share `state=TX` (split at lat 31.5°) and LA/Bay Area share `state=CA` (split at lat 36°), Columbus/Cincinnati/Cleveland share `state=OH` (split at lat 39.6° and 40.8°; Cincinnati also includes N. Kentucky, `state=KY`, taken from each address); the API, region pages and restaurant pages split them by latitude.
 >
-> The 12 metros added in Nov 2026 (Austin … Raleigh–Durham) were scraped as full grids (11–16 points each) and all 29 metros are seeded in Neon. Likely under-covered from the pre-pagination scrape (20-result cap): Detroit, Denver, Sacramento, Austin, Tampa, Raleigh (plus dense older metros). `scraper/places_api.py` now requests `nextPageToken` + `places.location` and `scraper/main.py` supports `--merge` and `--max-pages` for paginated re-scrapes. Metros sharing a state are split by **bounding boxes** (lat and/or lng) defined once in `web/lib/regions.ts` (`REGION_DEFS`): TX = Dallas / Houston / Austin / San Antonio, CA = LA / Bay Area / San Diego / Sacramento, FL = Miami / Tampa / Orlando, NC = Charlotte (+SC) / Raleigh. Boxes within a state must not overlap.
+> The 12 metros added in Nov 2026 (Austin … Raleigh–Durham) were scraped as full grids (11–16 points each) and all 29 metros are seeded in Neon. In Dec 2026, paginated full-grid re-scrapes (up to 3 pages/query via `nextPageToken` + `--merge --skip-existing` + `_is_south_asian` + 20 km anchor filter) were run for the 13 densest metros (Denver, Detroit, Sacramento, Austin, Tampa, Raleigh, LA, Bay Area, Dallas, Houston, Atlanta, NJ, NYC), growing the dataset from 1,017 to 1,276 unique buffets and routing NY/NJ border places cleanly to their actual states. Metros sharing a state are split by **bounding boxes** (lat and/or lng) defined once in `web/lib/regions.ts` (`REGION_DEFS`): TX = Dallas / Houston / Austin / San Antonio, CA = LA / Bay Area / San Diego / Sacramento, FL = Miami / Tampa / Orlando, NC = Charlotte (+SC) / Raleigh. Boxes within a state must not overlap.
 
 ### Adding a new region
 1. Add location grid to `scraper/locations.py` → `STATE_MAP`
@@ -380,6 +380,6 @@ Tools: `scrape_buffets`, `get_buffet_results`, `check_scrape_status`
 - [ ] Google/Apple Sign In via Clerk (Vercel Marketplace) — sync "Been Here" across devices
 - [ ] AdMob ads (free app monetization) — requires `react-native-google-mobile-ads` + ATT consent
 - [ ] Android app (Google Play) — Expo already configured for Android, just needs Play Console setup
-- [x] Expand to 29 US metros (all 29 full-grid scraped and seeded; paginated re-scrape for dense metros pending)
+- [x] Expand to 29 US metros (all 29 full-grid scraped and seeded; top 13 dense metros paginated to 3 pages/query)
 - [ ] Admin dashboard to review/approve user submissions
 - [ ] Weekly email digest of new buffets

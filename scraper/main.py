@@ -40,6 +40,7 @@ logger = logging.getLogger(__name__)
 API_KEY = os.environ.get("GOOGLE_PLACES_API_KEY", "")
 SEARCH_RADIUS = 12_000   # 12 km per circle
 DATA_DIR = Path(__file__).parent / "data"
+WEB_DATA_DIR = Path(__file__).parent.parent / "web" / "data"
 
 SEARCH_QUERIES = [
     ("Indian restaurant",      False),
@@ -54,6 +55,7 @@ NON_SOUTH_ASIAN_TERMS = [
     "uyghur", "uighur", "chinese", "sushi", "ramen", "thai",
     "vietnamese", "korean", "japanese", "mexican", "italian",
     "pizza", "burger", "taco", "mediterranean", "turkish", "ichibanya",
+    "persian", "lebanese", "syrian", "greek", "brazilian", "ethiopian",
 ]
 
 # Name hints for South Asian places Google doesn't type as indian_restaurant
@@ -62,7 +64,20 @@ SOUTH_ASIAN_NAME_HINTS = [
     "sri lanka", "biryani", "tandoor", "tandoori", "curry", "masala", "dosa",
     "desi", "punjab", "mughal", "tikka", "naan", "saffron", "bombay", "delhi",
     "mumbai", "chennai", "hyderabad", "kolkata", "bengal", "kebab", "chaat",
+    "taj", "indo-", "indo ", "tiffin", "haveli", "namaste", "sherpa", "everest",
+    "gurkha", "maharaja", "nawab", "bawarchi", "darbar", "pakwan", "thali",
+    "udupi", "madras", "kerala", "karachi", "kashmir", "jaipur", "chutney",
+    "kathmandu", "dhaka", "lucknow", "deccan", "nizam",
 ]
+
+SOUTH_ASIAN_TYPES = {
+    "indian_restaurant",
+    "north_indian_restaurant",
+    "south_indian_restaurant",
+    "pakistani_restaurant",
+    "bangladeshi_restaurant",
+    "sri_lankan_restaurant",
+}
 
 # locationBias is only a hint — Google can return places hundreds of miles away
 MAX_KM_FROM_ANCHOR = 20
@@ -79,16 +94,67 @@ def load_overrides() -> Dict[str, Dict]:
     return {e["place_id"]: e for e in entries if e.get("place_id")}
 
 
-def scrape_state(state_key: str, overrides: Dict[str, Dict], max_pages: int = 3) -> List[Dict]:
+def load_existing_records(state_key: str) -> Dict[str, Dict]:
+    """
+    Load previously scraped records for `state_key` from both `web/data/{state}_all.json`
+    and `scraper/data/{state}_raw.json` (higher buffet_score wins per place_id).
+    """
+    existing = {}  # type: Dict[str, Dict]
+    for path in (DATA_DIR / f"{state_key}_raw.json", WEB_DATA_DIR / f"{state_key}_all.json"):
+        if not path.exists():
+            continue
+        with open(path) as f:
+            rows = json.load(f)
+        for r in rows:
+            pid = r.get("place_id")
+            if not pid:
+                continue
+            prev = existing.get(pid)
+            if prev is None or (r.get("buffet_score") or 0) >= (prev.get("buffet_score") or 0):
+                existing[pid] = r
+    return existing
+
+
+def _upgrade_existing_buffet_signal(record: Dict, query: str) -> Dict:
+    """
+    If a previously scraped place was found via 'Indian restaurant' and is now also matched
+    by an 'Indian buffet' query, apply the +20 bonus without re-fetching Place Details.
+    """
+    evidence = list(record.get("buffet_evidence") or [])
+    if "matched 'Indian buffet' search query" in evidence:
+        return record
+    score = record.get("buffet_score") or 0
+    has_negative = any("negative buffet signals" in e for e in evidence)
+    if has_negative and score == 0:
+        return record
+    new_score = min(100, score + 20)
+    updated = dict(record)
+    updated["buffet_score"] = new_score
+    updated["buffet_confidence"] = scorer.confidence_label(new_score)
+    updated["is_buffet"] = bool(record.get("is_buffet") or new_score >= 30)
+    updated["buffet_evidence"] = evidence + ["matched 'Indian buffet' search query"]
+    updated["found_via"] = query
+    return updated
+
+
+def scrape_state(
+    state_key: str,
+    overrides: Dict[str, Dict],
+    max_pages: int = 3,
+    existing_by_id: Dict[str, Dict] = None,
+) -> List[Dict]:
     state_cfg = STATE_MAP[state_key]
     locations = state_cfg["locations"]
     state_abbr = state_cfg["abbr"]
+    existing_by_id = existing_by_id or {}
 
     candidates = {}  # type: Dict[str, Dict]
     seen_ids = set()  # type: ignore
     results = []  # type: List[Dict]
     search_calls = 0
     detail_calls = 0
+    reused = 0
+    upgraded = 0
 
     # Only apply overrides that belong to this state
     state_overrides = {
@@ -101,6 +167,8 @@ def scrape_state(state_key: str, overrides: Dict[str, Dict], max_pages: int = 3)
         f"Scraping {state_key.upper()} — {len(locations)} search points × "
         f"{len(SEARCH_QUERIES)} queries (up to {max_pages} pages each)"
     )
+    if existing_by_id:
+        logger.info(f"  {len(existing_by_id)} existing record(s) cached — skipping Place Details for known IDs")
     if state_overrides:
         logger.info(f"  {len(state_overrides)} manual override(s) loaded")
     logger.info(f"{'='*60}")
@@ -144,9 +212,9 @@ def scrape_state(state_key: str, overrides: Dict[str, Dict], max_pages: int = 3)
                     if not pid:
                         continue
 
-                    # Exclude non-South-Asian cuisines that slip through
-                    place_name = place.get("displayName", {}).get("text", "").lower()
-                    if any(t in place_name for t in NON_SOUTH_ASIAN_TERMS):
+                    # Exclude non-South-Asian places (especially on paginated pages 2-3,
+                    # where Google backfills generic buffets and unrelated cuisines)
+                    if not _is_south_asian(place):
                         continue
 
                     # Drop places far outside the metro grid (locationBias is only a hint)
@@ -165,11 +233,30 @@ def scrape_state(state_key: str, overrides: Dict[str, Dict], max_pages: int = 3)
                 if not page_token or page >= max_pages:
                     break
 
-    logger.info(f"  Collected {len(candidates)} unique candidates in {search_calls} search calls")
+    new_count = sum(1 for pid in candidates if pid not in existing_by_id)
+    logger.info(
+        f"  Collected {len(candidates)} unique candidates in {search_calls} search calls "
+        f"({new_count} new, {len(candidates) - new_count} already known)"
+    )
 
-    # Phase 2: Fetch full details, check websites, and score each candidate.
+    # Phase 2: Fetch full details, check websites, and score each new candidate.
     for pid, c in candidates.items():
         seen_ids.add(pid)
+        if pid in existing_by_id:
+            rec = existing_by_id[pid]
+            if c["buffet_query"]:
+                upgraded_rec = _upgrade_existing_buffet_signal(rec, c["query"])
+                if upgraded_rec is not rec:
+                    upgraded += 1
+                    logger.info(
+                        f"    ↑ UPGRADED  [{rec.get('buffet_score', 0):3d}→{upgraded_rec['buffet_score']:3d}]  "
+                        f"{upgraded_rec.get('name', pid)}"
+                    )
+                rec = upgraded_rec
+            results.append(rec)
+            reused += 1
+            continue
+
         time.sleep(0.08)
 
         try:
@@ -300,7 +387,10 @@ def scrape_state(state_key: str, overrides: Dict[str, Dict], max_pages: int = 3)
         seen_ids.add(pid)
         logger.info(f"    ★ OVERRIDE  [{score:3d}]  {name}")
 
-    logger.info(f"  API usage ({state_key}): {search_calls} text searches, {detail_calls} place details")
+    logger.info(
+        f"  API usage ({state_key}): {search_calls} text searches, {detail_calls} place details "
+        f"(reused={reused}, upgraded={upgraded})"
+    )
     return results
 
 
@@ -308,7 +398,7 @@ def _is_south_asian(place: Dict) -> bool:
     name = place.get("displayName", {}).get("text", "").lower()
     if any(t in name for t in NON_SOUTH_ASIAN_TERMS):
         return False
-    if "indian_restaurant" in place.get("types", []):
+    if any(t in SOUTH_ASIAN_TYPES for t in place.get("types", [])):
         return True
     return any(h in name for h in SOUTH_ASIAN_NAME_HINTS)
 
@@ -443,17 +533,15 @@ def scrape_top(state_key: str, top_n: int, overrides: Dict[str, Dict], max_pages
 
 def merge_with_existing(results: List[Dict], state_key: str, overrides: Dict[str, Dict]) -> List[Dict]:
     """
-    Merge new scrape results with an existing `{state}_raw.json` snapshot.
+    Merge new scrape results with existing `web/data/{state}_all.json` and
+    `scraper/data/{state}_raw.json` snapshots.
     Rule: higher buffet_score wins (ties prefer the newly scraped record);
     non-South-Asian names and places > MAX_KM_FROM_ANCHOR from all grid anchors are dropped
     (manual overrides are always preserved).
     """
-    raw_path = DATA_DIR / f"{state_key}_raw.json"
-    if not raw_path.exists():
+    existing = list(load_existing_records(state_key).values())
+    if not existing:
         return results
-
-    with open(raw_path) as f:
-        existing = json.load(f)
 
     anchors = STATE_MAP[state_key]["locations"]
 
@@ -485,7 +573,7 @@ def merge_with_existing(results: List[Dict], state_key: str, overrides: Dict[str
             merged[pid] = r
 
     logger.info(
-        f"  Merged with existing {raw_path.name}: {len(existing)} old + {len(results)} new → {len(merged)} unique"
+        f"  Merged with existing {state_key}: {len(existing)} baseline + {len(results)} scanned → {len(merged)} unique"
     )
     return list(merged.values())
 
@@ -556,7 +644,11 @@ def main():
     )
     parser.add_argument(
         "--merge", action="store_true",
-        help="Merge with existing scraper/data/{state}_raw.json (higher buffet_score wins)",
+        help="Merge with existing web/data and scraper/data snapshots (higher buffet_score wins)",
+    )
+    parser.add_argument(
+        "--skip-existing", action="store_true",
+        help="Skip Place Details calls for place_ids already in existing snapshots (still upgrades buffet-query bonus)",
     )
     args = parser.parse_args()
 
@@ -567,10 +659,11 @@ def main():
 
     max_pages = max(1, min(args.max_pages, 3))
     for state in states:
+        existing = load_existing_records(state) if args.skip_existing else {}
         results = (
             scrape_top(state, args.top, overrides, max_pages=max_pages)
             if args.top
-            else scrape_state(state, overrides, max_pages=max_pages)
+            else scrape_state(state, overrides, max_pages=max_pages, existing_by_id=existing)
         )
         if args.merge:
             results = merge_with_existing(results, state, overrides)

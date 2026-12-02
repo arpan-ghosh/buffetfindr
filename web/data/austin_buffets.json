@@ -1,5 +1,129 @@
 [
   {
+    "place_id": "ChIJA9cbwkWzRIYR1HuDQGHPu8k",
+    "name": "Asiana Indian Cuisine",
+    "address": "801 E William Cannon Dr #205, Austin, TX 78745, USA",
+    "lat": 30.1904049,
+    "lng": -97.772346,
+    "phone": "(512) 445-3435",
+    "website": "http://asianaindiancuisinetx.com/",
+    "rating": 4.3,
+    "review_count": 1621,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Wednesday: Closed",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u200911:00\u202fPM",
+      "Saturday: 12:00\u2009\u2013\u200911:00\u202fPM",
+      "Sunday: 12:00\u2009\u2013\u200910:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 23,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJA9cbwkWzRIYR1HuDQGHPu8k/photos/AV-0GLfPAXECrNsuGDSFquVeDu-dwuIF9Q3eO_kAoP-J1ITgvTUHltaQwwYY-VjT7Q40c0JfVUtyCVoBf68oSi-Mox-xFsaTM7Myjr5UIvDB1DZOh0_xzCCdmQSLG6ksRD5rdlu3FhM367-n6s6skrWuorkBWIm__44sMwoBSvbuVRQkB0b4tLVZNgYMFO1btumXZPdpniXOy8jNxZnsgGat1xM094DzHzdRYPMPxniTZofoEn4Jt7JPdyLnjLQW8sJgjeuLWODJQZK5ijfFCq6gIALLvRPvI66BkNuC0L1r9iU86UsexGNL_pll1niMvWjWJCNJ3RJxfbEj3VJicblrkVA_Oz7aRKNwlf1Hz7j4d7xw3sMRTM3NnqQmSsJeSRO11hn6QrfbT3evmF0a6scT3GzGVs0",
+      "places/ChIJA9cbwkWzRIYR1HuDQGHPu8k/photos/AV-0GLcwM8MBXCg8xfOPknKalLxUQBQNN7eN4aJKCRvpI9a41I318sL2KsIP-JtNFfR8ukL06tt4eTo4gSZBV-H8jWZ4Wv6ZV9UY83Kz9Rh9SugQdch-FBpNtgpounRZLjr6X9NvwD4Agx0L_tvBbwWasw4Y5g6fw5ypDMIfB9fUs92ozsq5_whtOtjsjYnUgiAdqxz_CMm-lJ4VLlmL-tG-ty3XL_fWmNhJNBdg74YSIypdMhmC18JI6LbgsIZx_EsrygRgGjUX5Uk3GWudE6bW1P66j3eNzzFLN5_MumFD-WlhfqK_IRivoBFWgxzciYVDldMouYT_c3Y3BjirFMZ2lnSkklOjBubm-VN6sRGsHYSY-E4cfyMp8H5G45eouaf1ZptuL2Q9FsWjfGfHyHInYxPwbLc",
+      "places/ChIJA9cbwkWzRIYR1HuDQGHPu8k/photos/AV-0GLfWDPXMGJG0i3-NwjNkotlrWT9UV--H0bZjRYastLIp6VXZu5ess1yRcabWkl0pzHAuwXJ6CPU45klgycLcPTIaK6X7ZuM-8sg6FrB0Qqn03vmbQ7Fm3dExSwyDaYQ_qaCfIfm4iCL6luBTwHa3x1Pj4rlQy4R9wvCqUn5OEWlcGJf2HoCJfE9-d-GiUXIp4OHAuUsUEpP_Bmep--j8LE56KqTiKbz8AhGz3inIWhaFZ1ictDxahwP7Wm57FCSNhPZl1v-758SKCZJyKIWUJaVbbYTqByFnz2iKBeMraw0zQHGY8HAd4B6GfCnV4Pk2C_PydozFgzdoYsW6kZFrq48f8vQSVKC5zDnhgGz5R1r-PdkHQYDpHIBYkbgQUQMFBx0J6YIwuO9V-HbE63NTq_szq1jFgjF3yi_BK6h1GxSdXQ",
+      "places/ChIJA9cbwkWzRIYR1HuDQGHPu8k/photos/AV-0GLeX4AH8FL058x7uAOyOxLoXdjq7I1UH13IwCnU4KIBfcTEqEGDQFDX6bIY-My048MYb5Qe2aRKYOBHMSnN5z6-uulk0BGhTtQukIQ4pAvfQODrqrG_Cy-wj5jxO93_2H3llkZoxiNbyqCUiSEK21nmDbdYob_R5n0oiO40FvzJwSFlZ1QG6uy1E08SEfojkM03d6vMMGae-JMH7AYWrvNrMkBu5ez0IVU7feT7lKBYoJZI7xcmz-SvahuRBXXSGSHqhDZf9rWN0LOmmyXeC-soY1db4WvUBI3ka-Ip-Wo1YJMD7Qs2LvI-B6zaHzqI_o2AFgVPT-eOhMEn-DGcJktREnZbY0hK2_2p1_plkKa9lmcdrNcoO4HeFTrCsXhjkE3yDUIQAktMJsULNdOhkw7itJCZQeU5afORMdTRXWRuK",
+      "places/ChIJA9cbwkWzRIYR1HuDQGHPu8k/photos/AV-0GLfpLXOjha2FMYOAIru4SVmtVf93W0yIHUwQC0tTINPdbvfhl_3ZN3vSzEE_X6dQalmNxa5DwWt9PUTYHZlRnEDexRsP3OGcFzE0dKdRmtLGA9sA9EBTxDzq0zROHsiqP5fJ0OT8wYKRm0BWDxB0hLAgRsclwn8zqJ0h5gB5nlMJOWhlP0l-5xQrUzTUAIybBxrnuweOTKPBJPUFJsjvOe6WFnd0Xln1mECIkUsYXV9CDXrwntsS-Ut3Ocn-VXYBcdVwxik7-OUyIQZoBiQMRsGTQm3EPPkSz7huiYfbYibhGAel9ePdJnhMxlevBuIE6AtZGO7OsAf-45-Q3wzq2Vc4s0RcQ786iqW_dQntxFGXMKVM5SafYXeAanDmdoWNP5UNEjtYV5mnXOHby98yOItUpJfWn0cVLdwFa2gPoiP2ow"
+    ],
+    "types": [
+      "indian_restaurant",
+      "meal_takeaway",
+      "shipping_service",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "TX",
+    "found_via": "Indian buffet",
+    "search_location": "Austin",
+    "scraped_at": "2026-11-14T20:39:06.770506Z"
+  },
+  {
     "place_id": "ChIJ542p0qXLRIYRRnsaUwQh6Ug",
     "name": "Star of India",
     "address": "2900 W Anderson Ln. #12d, Austin, TX 78757, USA",
@@ -810,6 +934,139 @@
     "found_via": "Indian Sunday buffet",
     "search_location": "Austin",
     "scraped_at": "2026-11-14T20:39:29.576742Z"
+  },
+  {
+    "place_id": "ChIJEY1OPbErW4YRCKADYg5bkgQ",
+    "name": "Desi Bites - Leander",
+    "address": "18145 Ronald Reagan Blvd #160, Leander, TX 78641, USA",
+    "lat": 30.614155300000004,
+    "lng": -97.82109480000001,
+    "phone": "(737) 415-8889",
+    "website": "https://desibites.com/",
+    "rating": 4.1,
+    "review_count": 122,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u200911:00\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u200911:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u200911:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u200911:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u200912:00\u202fAM",
+      "Saturday: 9:00\u202fAM\u2009\u2013\u200912:00\u202fAM",
+      "Sunday: 9:00\u202fAM\u2009\u2013\u200910:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 0,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJEY1OPbErW4YRCKADYg5bkgQ/photos/AV-0GLcTSeGcyoKG82Xi8i_d0-X8IcgJX5Y39cOEoP05BYYaFGnPKrxvQuMlIDpISBIPvbPhfO-1qM8sWf2XSdo6joLlWopVLuigY1UUvoCfSle8aM1KKLTlNyrOXPPS9iGkfG6IKo1WhuSQQGyQKFpCksuUM0KoHFP-ix3knFvFPZzKZLsi-WQlKORj2ZtNO8Ecj3i3I8-1EYQi-Hxa6TK3NtJSqmSUP5xrRRPCoOA9-CBL0a_NPrxOfjllOkNOMOjMl_quyqcL-nBeQ95I72ux_VttDA63pFPp6nA2wCgWWfw43mCFigQQt0JJw7jcjdUqs06Yw5g76CCt2uDjIEMScQpsJ3fkWkuCq49dtx1mbUpJSqiD1-Vui-GBhX6Dfkk0XtLxuppY9W5U3CS9TnLxoiXo0U9PBmraocxQRSXfqUjmTA",
+      "places/ChIJEY1OPbErW4YRCKADYg5bkgQ/photos/AV-0GLdgS0JtYZ1jy102xjkGZVOCImpNs3Sqo-L06zLYBiLkLZnfVcNlSZJm6CZ0O4PiuPs87NHx0jEuwiJ_3Sfb2vIctlEtkQjNkUjMLTgOD4e08YXKS8ilGnZSDAcGcfEgPnA-S1-DXXzDTJY68BqgSaoPkCGjPWZ0ZajKc-wnCvljA8INtlDhzuP3EmnRDBE4iIzmmptgxH00xUFNr7PEJvYaJPT_fhjlJ6u0VseNvfVnZQdWgOF6LhDVuvXEF4ovzx98wF9BLgWuRyuSuVsvkwBqJ5Cb6kGD922ID6N6bcIuCm7_2STwhCFBi4dgZyi2Lg69Z7ZRGpsTHNSZxoTYnDmnxQbZfylSzyoUkSf4JJmjHpSMUe97CX9VPjmSs9zkokosaIXytJ1T9m28OZvnUXKE-N-77uQv11oCudsIt8P_",
+      "places/ChIJEY1OPbErW4YRCKADYg5bkgQ/photos/AV-0GLdp2RbdrVHi7kdd_gisVsEUgnS7TKl_-WXYWwO8Ev1pOgNeJZRXmJJKpCafsQcEvADJ0FWBr26wn9e8UN8R1uZK2IbaTYdDgiLxsuB1osSkX7IWX3I0e_daQ1AxySsx306vGmAOfdGXGz66L4L6uksax4JcCAA7dcYWhCnobcoqOTn3iueU-smhzAgLWgbEl7hfO2C9iKMA-VqGpJaD-pLyl05YzdDP3AdiitMxFe53v4aqs0OtLEojgnrmXcXDzfYuRinAlSY5ZzPL7hhtAhSbtjUwfcVOkDOgjbyMsYODDEHlwo1kIMX6q6S9FEZA5CrM-8Jl2XtwXgL62ZSWulySoY4VCYOqnKoVqqEDCXwt-JM7_YURSrYkhsePQe2AQoKjrh_lwXRwCdYW-jVHZLR0AwbRJy1EqbclRcYQsbJ6kw",
+      "places/ChIJEY1OPbErW4YRCKADYg5bkgQ/photos/AV-0GLckrcjoECoBxOpeKhW3WG81qcIqpG7fyiSepeMmNqCRETd94zDqhV5XVpsqdaVYyGFx-Sy5KwudvBUtmyKF_hV3tdytc0iCH4HUi8_CwCTqttHCTrLzDxZGtATL6MWS12sP-vfTP6BpJeVNC-VjBKg2xtkdwZa-YSpI2iy00KHEnYI0AgyNCbIK1JHfLaxJuWanVBOtSWAvkatTaTvZiXwbvruFu6MAH84BqK9dA61SyEzErhhRJ0cybpJLiKALtQL1ySUTR9BIV9-P4g04Elg-7rMsDAyvoPrnfwGek3rFE_RY_Z7zB7YmyUk9A1OZtsPmRgc1my6lErPjQUmGujQfDRNH8ZuJt338qa_1avAoYXkOsD0FFCK_dn5dQu2xTAjP4RYSlJJHOT4bhh-fCxWmXSbpavco909cKfZrHfEZrg",
+      "places/ChIJEY1OPbErW4YRCKADYg5bkgQ/photos/AV-0GLeJqiwqGHwI9hYbcLS5-psTuKum46GPvg620K1suC8LYAxswwzu6f-ElrSppS0GNgXJBlAU95xpe10jomBMR65qrpEAHjGYGMichf2qlX7js6JOEBWPonTS85VFrkXxqIPweKffuj6C556QkODSxfFzTsgfhY6L-KY8NaMsygPuj1GD0U88m2q6q3zeTt0_CDEpybej_SlOUQrimiNodacZprhu1oyrmKKB6JYzst3wAg7OTr5h7G8MWvlTfAyGNRJBDTKx8_JeFbdhH-i6NUwiUjq6sIaIP0c674xu61Ta1o_J8_esPeGbz_39tjGQ2PcKXfSizszDHVyeDWvXsAz0IetdWYdnUydRMNkrr4_CBioSqmM0dsTz3KAFLFAQaqbFqWfTR2IWqOrTYavu5uIGYfuzl4zlmLN4S4dG8edV2Q"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "TX",
+    "found_via": "Indian buffet",
+    "search_location": "Leander",
+    "scraped_at": "2026-11-14T20:40:16.119947Z"
   },
   {
     "place_id": "ChIJy3F2hf7XRIYRo_gvp5BZopM",
@@ -1855,14 +2112,15 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 30,
+    "buffet_score": 50,
     "buffet_confidence": "MEDIUM",
     "buffet_evidence": [
-      "buffet on website: unlimited"
+      "buffet on website: unlimited",
+      "matched 'Indian buffet' search query"
     ],
     "is_buffet": true,
     "state": "TX",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Austin",
     "metro_rank": 16,
     "scraped_at": "2026-11-14T20:24:03.507596Z"
@@ -2003,5 +2261,679 @@
     "search_location": "Austin",
     "metro_rank": 18,
     "scraped_at": "2026-11-14T20:24:06.130288Z"
+  },
+  {
+    "place_id": "ChIJJUkyYO_PRIYRXqxCwzN1Nng",
+    "name": "Hyderabad Wala Austin",
+    "address": "15803 Windermere Dr #206, Pflugerville, TX 78660, USA",
+    "lat": 30.4470901,
+    "lng": -97.64747050000001,
+    "phone": "(512) 789-6178",
+    "website": "https://hyderabadwalaaustin.com/",
+    "rating": 4.5,
+    "review_count": 1343,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20093:30\u202fPM, 5:30\u2009\u2013\u200911:00\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20093:30\u202fPM, 5:30\u2009\u2013\u200911:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20093:30\u202fPM, 5:30\u2009\u2013\u200911:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20093:30\u202fPM, 5:30\u2009\u2013\u200911:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u200912:00\u202fAM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u200912:00\u202fAM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20093:30\u202fPM, 5:30\u2009\u2013\u200911:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 15,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 15,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 15,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 15,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 15,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 0,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJJUkyYO_PRIYRXqxCwzN1Nng/photos/AV-0GLd64ce6wFlQYdWuVIYkcY_6w1Ez_bcYEMTCyLE4BoyN-r8kYoRY-igoMD91HtYCeHdHkU4Zb3mlR2MxZX_IUj_MJbiQy3Oh-VJGR3ryRbI_TV-F0vN2QSSVpxIuer_dJ8B2n0Ui93iqW6zlAsMFqthf_MD72WKmzbH-3ASBpCdsA-dEPkqKI68Ef83_XcJD8tUnH9HDqzPn7bmL2zdpOG6RueIJ5-1pzgF3eYT4B1BOS1hKXJyuJ_S3LuwKEvdG1eh7AF8IFbPzW6cX2SRpTk7YiUuG38rZzSV0bAY1VfqeZB7vtZSgt5bx2d0rvxImQEhTHpGlWuHO5wGxUzpnMlPmU8o53x2GyB-t9Ioxd9so1_dBADCkH2dtQjN8YBNbUBQwFCBrrOQc7urcD86kbCXhr7Vol1GCsW-cuy23JWSX",
+      "places/ChIJJUkyYO_PRIYRXqxCwzN1Nng/photos/AV-0GLfS2hsMo7y8GB8uEfKVKF8lkkbIE29DoZfCtYBEu2B4ZoymYE7nXlMf9Kn2etkddvXjghc6gS4ngWCG4Nnk6xCyQ_Y0cbo0MgJD01OYSP_NYp8rv48LtqZ2V84vZ8YNqCIzwBS60BCvOjlJw6auaeNoi8FxEYyMWX_GwA0B_CTONQu-NZvNBHxULhDyATvi8DfT7qVllQsnVB56bGx6FkiAfDMsMz5dzHpTgVcHcLlKUJQQwfa4pUuJomFpFfj5IYNSaPM3HnBZdcJJrLFO1uOLaARSjYgOCp5pdJnGK06K51Q5GVFJKPCv30mt-xh0NidgSSNOWkLoxnOgf9ztAzpicLGzk7wU6nc6dXTK2YRRcKrsszQYap894T7ONBRLePKjwbrqrpJU4B4kLgZXbd5zsLJ21EznrFCbaiAPR2seJg",
+      "places/ChIJJUkyYO_PRIYRXqxCwzN1Nng/photos/AV-0GLd2RkrnyzDKPNmgrMQ6kSM9TBniNoMMhd3iuwyhKcogMAg7IhFlh1Orbnfjxhin698aWjW-_zsipJl69C0Q66CGLpareygSu3HA69k88XNayzWKWTaO_R43j_36q-cPZz241Rd5v6yewe2jreb7kpWpMBvVLSJN_q2KK74K7oBWImTFKVVAGagZtv2Ky1553S6T_xDAHrkycFrgENzSzt1oRNuXYdePHUvGnF6VZfOlD1gCbdTQGCy5_cEiS_wKbbJjrfsCIBtK6F69D1hi9YauTgLvg-VZSHdWZofbETUfSok7mpahiTydXK66Dk6HopkGwkB13ABhlzYGPtOL1n4fhoUmgyxd17NLatn5kxqlDAN1eaixVBPtXxeiig0prwY8WXY8f1Ni7DvfFeyoxXlVB2uS_kEPwmD2Y2Fkw-1L",
+      "places/ChIJJUkyYO_PRIYRXqxCwzN1Nng/photos/AV-0GLcXIXbfp10YSIqgh9ItPpoSp9rabt28MElWMFKhpu5NQ0hLrrtSAq4gMlzqzhRRkC0AfvCBLL2IHSHsZIc2oEUbIUk4Y_3eqk_rUHq6qSjbBwQmUeyCvRv7NPhr6H5adT_4cmqj5biSK4XGHDKHlWbEA77637xUJ_VGJ73JDzM9dHZRCvYyRA5G0HYkuip0M1_E2SJgCikIWp4E4-_c0f47h29tMlb5AG7d2tU_d51oXPcXeSwpLMMrdfrerQAnaKrlrGeuANz0C2kMXJsf6K0lJMGosxNw0ZH7LDC-QD_gUgkljZ0B4c8t8RqUoFiPB8f90XxVw-eJIWjcCKUEVbK8xZv0uFegH-dOwbFKJf3IFngRXGmD3igQHAizIw3X5SAwsaCUOVzdS6BRwzQ4FsQdJwXRcirhg-c9I7MTLvIDKg",
+      "places/ChIJJUkyYO_PRIYRXqxCwzN1Nng/photos/AV-0GLc0auXIvxTZDWQ2pxqFh7raxNd6cGwBjyjs8G2htMFSaDDZFeM3mJWqZlYdFAkUwbowSykLkg3SEOvqAGx2u-qdoMeeUyE4KHIqqclJ4kBN4HjgbcPaLSzY4N1sZqd4unq0sGZ2-HEZB4ubJ3HTR84nO_KlBpdufEXMocOfUNQQeqFV021_85ac1n2qLIAILsOFM8kdb4wWWDIJxOMiLCoMT2MnesUMpOeqgSteoqYghEI8HJ09sm7ZHU3xSqwjXSAEGJV8GspRekkEEkfTHSCNYPKL17eCAj--xERuGg0yJjqGt0hBJZ7mHWsPxqiSI_-01KYtvOLcwV-rtxbIZm3BRyCKdTb6bSXmWYgbAMzojZEhAwJba1jWD-pr9yPGPIuCP68VKaXAa8xROHG-CeEerSzj5H0d47SVFapfQXx15A"
+    ],
+    "types": [
+      "indian_restaurant",
+      "catering_service",
+      "asian_restaurant",
+      "food_delivery",
+      "meal_takeaway",
+      "north_indian_restaurant",
+      "dessert_shop",
+      "confectionery",
+      "south_indian_restaurant",
+      "food_store",
+      "store",
+      "service",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 45,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 2/5 reviews",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "TX",
+    "found_via": "Indian buffet",
+    "search_location": "Austin",
+    "scraped_at": "2026-12-02T18:13:19.330714Z"
+  },
+  {
+    "place_id": "ChIJC_bPFKXLRIYRQUGdPhI3U5o",
+    "name": "Zaika Indian Cuisine",
+    "address": "5526 N Interstate Hwy 35, Austin, TX 78751, USA",
+    "lat": 30.3150381,
+    "lng": -97.7085359,
+    "phone": "(512) 719-5575",
+    "website": "https://www.zaikaindianaustin.com/",
+    "rating": 3.9,
+    "review_count": 696,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 9:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20092:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJC_bPFKXLRIYRQUGdPhI3U5o/photos/AV-0GLdwzLw_U0MEP3BFYj5LUFRQyXMpFqxxo4DolTkAwnAZ382w9nNYXxcT7-NCZQ3hIghVKOdcWTUJ1LsN6xd9EkfB5xwjTKjyUhnF5C_EVF8p94DdRJA8MjjGB94wRwie_ALw3c6m7J939Z8iB2sywXwyNG3HxNyHP1suAwU2vDKsb05rzxKm6Yw4IIlHL68eH3lcoEU_lknYtquMVX0wf4x5Y_DKxuV3fgzmpGH99lmapAzctmtorgcl-YYvEqCPhrafibcMuyHVb5whdgrsTrJWOLHPEnxkDm1e3pIYOiieVOiJmu_x7TylGFK6RNnM7PpHk-ytRqIeuJ8S7RbxNc1Niw2ROb17fJBWAvD2EXMxW9YmYchqWcIiE7kQUiG0F5nWlGfOokdvtJpoD9fO-pBC0QBvhrc",
+      "places/ChIJC_bPFKXLRIYRQUGdPhI3U5o/photos/AV-0GLdN52y6qxLOGfmXGVLU25dj3rsYns8uX67ChNuZ7RS7v-LsSNFGhf8iEtMyVQivGbVONcgB6fCVEn37ecZgL_xioUVcRXrRRPuNhIZe0XsqNRz0l5mE64hPCBB5crJeProbYYcQg4qKtrbH81HW8DimP5N37Q6I2J-4sU0YyzycRUvQBWEf46T0Tlm4YSoXUgVkUrponGHrHUEZhjGi35MDJvGpNwJ1gxcJdmgjCD2Akbz4p-s_wa_teWX-fVq6W_TEYkmWKiwHo4pUSZ0CmdFURoYmnCE1v1Mg4CapJ_T1_uA5xau85G7B_lKNKjvxdmefewcAVXRYivWy7g3E570Euue8QpmkgrawotCpFhgs_rP7usDvNNsWXhuwVO_Iac5dAuoROkwbTarubzqXqRXrqbw",
+      "places/ChIJC_bPFKXLRIYRQUGdPhI3U5o/photos/AV-0GLdPFU6etpLYMeWktwZ2WLPFjiCuKQA5gwBttsF3ujX4h1pwiwccq4jGZZkBUssTSQcF0_WNt7hbqqheJhvfrYOun7CFNjYFLRXR3cxK9uyZinbx_14OLwzEMzMspQZ8U0mhTHfHPSQJ9lAYvCMj9jIP9fEviZWgUbyLdQmAZN5mLkpNbg8tX9-lTuoi5lj3FzYVt3udAwHO7PxDmB7waeQxziqeE4Lts2_Q-4RWK1b29Ke8es7Ghwkp_OA6HyKALa7GXpp2tUgPwfOe0I31aAYeTg_ki-e1luDUAyyNsQHDGWmdt67Be2EsuNycqjnEqWP9Oasc7ZgZ7KnQflj6_Du6ds8rEA4PWGMzSqNDKknWr_qIp3SzE7p4XtSkihiLphOqqe9tdE5Eb-LKk6aIjP3T3vs",
+      "places/ChIJC_bPFKXLRIYRQUGdPhI3U5o/photos/AV-0GLfqtmSLWkp2b7q2oi-dHg7xX1pci17PeVesvbnve7FoGivalCXT-ZTYV6BLSjRJ1lTGpwimlzMxvwSinfKY7G1avtu7tpEaWbHBs2Ar0_zuBZrA82DH68sfXTHbx2Et8ry8U0IqGhfaLt4oe4hPriRcnQHm1_N2atWYm4aGgdEak_cvEOPp4yR3y1Rwa2JNk93YKLz-KMgwXDHLpv5_08ivsAKyD_55MfcfrrhrZAtLY_3gbi9NvbS-B9DPmZPyFl4PmaLiuBhCH352AoBr5S8EIPCk0JJatxjjRDU3BgjbezSDSfxAciQavR9nLkqcfgXbKrzAfF63ii4YcuqvwSZBPeDPXSuDFKnqb3UZuSndAXO38LpddAMG5NlmSE41OouxTCZZkUxlUNd89i9e8dkgNgHnCmo",
+      "places/ChIJC_bPFKXLRIYRQUGdPhI3U5o/photos/AV-0GLcSxRlMxkMbh7FH3u8JflldElKMbKHCx4u6MuUwUbHLDNlueCzb8BKfvyfBblyaAQPi4Bnqb23YBlNAl3wx22aRWiRvb9OqhYemnfV9R2k9VdBIe57lIkbEUHU-zlgAacyLOI9VNJfSvCFwpugJXD4FRoYZzOfxWQ2ke7rDsvFeIpBv3UFr8wvmjhju74z3tW8HGykq5tvsYe83LiBKDSzxI7EMTfZLwo2kuC8yamVYQhNq34VZ3ms9kQUx9jg7buvSpowmzqcQ6OGoXawWSxBIkKC_NBOEFY3G-20sq7gr4E6f3r3TFKzxxCVGNzW2ZpRW75ropo5exMkFxYQMzV-Ehism7tDrxg835_J551bzFr9HZ_95I7QnCLVdBzR9bnrfyTL7YmXOGznpuO9emXrR14k"
+    ],
+    "types": [
+      "indian_restaurant",
+      "vegan_restaurant",
+      "vegetarian_restaurant",
+      "bangladeshi_restaurant",
+      "cafe",
+      "pakistani_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "TX",
+    "found_via": "Indian buffet",
+    "search_location": "Austin",
+    "scraped_at": "2026-12-02T18:13:30.561101Z"
+  },
+  {
+    "place_id": "ChIJXRNe-IrLRIYRDuoQYrmbMro",
+    "name": "Himalaya Kosheli Nepali & Indian",
+    "address": "8650 Spicewood Springs Rd #148, Austin, TX 78759, USA",
+    "lat": 30.4327965,
+    "lng": -97.76986339999999,
+    "phone": "(512) 582-0157",
+    "website": "https://www.himalayakosheli.com/",
+    "rating": 4.5,
+    "review_count": 669,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJXRNe-IrLRIYRDuoQYrmbMro/photos/AV-0GLc9o16OiKvhuthh46hJm9iNqtUm7xBya0n0YQXKvb_c9bwMx85iMxF2j3wF1q4hUJmp2rbQCb-V_quD2yEDvjuHV8wfOO6CtGnHGXe-9aTsOKV87xFSNF_i4YCPR06b5WBXaW_uB8YEa9vr8z48bNt0gc8Q8fjoljJ5iXLwe41dVVuzrrkTrr1qzx7WZddX6qGDsZ1uikXsGQl2nBAKWIonQ_DLo1OvcZad8B7qScCIt8-NQ2TQWnOvPxuOsfp-kaWX8aQK0Yr5k_ACzJEYHonlN6n6LZIaoBWW9ZrlxQ1NdrCXEsp5U6-MBpFnptDfJSUAXySO6dNUY6stxob-MJtcKkeA5RjBMwvqDqzmPVp3xx83aMiWPyHb0N8K-qoVIpl-VReweYXwrnTM75IxRZhZJA",
+      "places/ChIJXRNe-IrLRIYRDuoQYrmbMro/photos/AV-0GLcb3YfgYd8o5aZMCp8NTUXD23lHdJBC1GXMhED6TffLfdn3C8rjw92f2cQDH5RPHvxwqpBCPNwuPIhQYbZ1rHvlAOCxs4Zf_LTsVpgl-WFIOw-TprR86QFnviRJOFfVs_m3RpLytRuq8-13a2VeMmJI8qi4L1bKG8FfeC0nTd4mP_Ov-Sa4UQj9PMdHiLy4jPDj-W978zxsMLqW1zvZ4IBIEXdPdspoE9IftSD9Wy_o9ioWAp15au4Kti-SNyhDqDIyFuuaZtF6bEHZU-PTjIoYGOk2vHikQ-ZE3qwxq0MLxFt1HKFXZ40f-p5bUd11STZnvwWsPI6vqs4DgBMMlJO4St9OdFe6X7SYAOZeXSRNYA3a5ObgPhpeA2WAPwpI3nOjXH2O4a0_hWKhI7JR6xVo-9e7-oJsfKnQ1cvT64Dxfg",
+      "places/ChIJXRNe-IrLRIYRDuoQYrmbMro/photos/AV-0GLfoF8xEV1GbdGpXjrfGQUsMDFOw_lzoGSYr2RdOIw-obbUAoYFdMvfBkKyQe_t_nCKoBkXpZsahG0B6dSEr6EsUopiHwRmp_sTcpKk2A_Ld2dUDhW-EgmOuC9Z9blY84hwYGEhPKagPaUTHFRe3hXUtXFFycs6IB-4gpNNkN7xPny5nrFaAMaBu6I1WamrfJqjRTowHBaQSCvO1iTsUccXSBf3BP-gKH4cuXyUJjGIVMDu1zaS9PA4wyAB4Os4tXB0taZ3JvMK4QVONoGJNJwAdaLX5lA7Z1V2pHlS4zXz8OKlNdDTk6xe60RuEa2m9dnGB7l9lqdNHKuDP4yFCT7FN4dbQwtQX_511sLjCZxnvA-vB_UMGtDAyFQiAoQ6cH-8RigdzNproSDXoZ4S-59c9CtBdnwSfsjkTvrKAbO1L7g",
+      "places/ChIJXRNe-IrLRIYRDuoQYrmbMro/photos/AV-0GLeOZmsCJPuFLWqG9tYyszJLZ8s0YDqiFTh6_tMmUa9cwII7yC77PrjJCpBUAc0Vz5Z6n_GxGeSbmW9w80DCLxDF2hzjC4yGawLnfzIWLHfotBMIB2evpoRKbVLUUcZFqAH74S5LhP_mNcyF3zHfKfTxhE9-oIvtQ1xl5EqhwWJDOi9VR_bJvP4wlKD_S_YvZ3h4sij5uWm2IQvtBlBIWSbQSjCN0FoZB7nwGHIBD4guXdEALjkT-LNrVfFNPjk1F8b0wj0eS9vBltppVmH1_aK1lIuNEStyJAFA2OIQ5kBG1lDbaC48wR7dl8VNTmoE5Xjcxhwye4mtZcAkegbGV67dacw7gY42GHDsydBnMYGOK4T4HQpzTFv4OBMk9-xNciiS6utXC97f05GeyJu2_5VmP4_LRpo",
+      "places/ChIJXRNe-IrLRIYRDuoQYrmbMro/photos/AV-0GLfRPx-rFJGfeAKZRIo2O4uaRAFDSYrgOvISFnAqv1v7rtdSrMegjR6nKJVCDbMdLSwwJfxWzTPuD0tAafzRrDns3O2UsAIX8CcQ9GgsT1qoTtpNAousSOa2qw0V6Vf72Js16-G8H6v-4ZP-6D5yi8-q6pt5T6N9JJVwdYa_-CnayM7RvkMrtHbXjr9cGTGhdtHK6X_nZ6lYRFL0kTJsqAAlo-EbAbisjSbwsVcs-Lt86ZwmbgdO0GbmOYsXTK9izJCY-SHHsDH0ffaTjuYvugrFGgBLSSd7twpcqqo5WiXrX0LezMPL-Ywhy81cdZkWoaUUpUlZp3h6R_AWLmkP-bzUCGXA0TF8Y71YccVryVZLeWJ4qfY2LUWojsd61gw6f8caYWUo0o43WT96f4HB2a_OaMOsvni5ttybNlcxV1ml"
+    ],
+    "types": [
+      "halal_restaurant",
+      "buffet_restaurant",
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 60,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 3/5 reviews",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "TX",
+    "found_via": "Indian buffet",
+    "search_location": "Austin",
+    "scraped_at": "2026-12-02T18:13:36.877476Z"
+  },
+  {
+    "place_id": "ChIJrdyNLwAtW4YRUlddzdlq9uM",
+    "name": "Foodistaan - Groceries, Halal Meat & Eatery",
+    "address": "2200 E Whitestone Blvd, Cedar Park, TX 78613, USA",
+    "lat": 30.529839000000003,
+    "lng": -97.79740989999999,
+    "phone": "(512) 986-7252",
+    "website": "https://foodistaan.us/",
+    "rating": 4,
+    "review_count": 864,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 8:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Tuesday: 8:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Wednesday: 8:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Thursday: 8:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Friday: 8:00\u202fAM\u2009\u2013\u200911:00\u202fPM",
+      "Saturday: 8:00\u202fAM\u2009\u2013\u200911:00\u202fPM",
+      "Sunday: 8:00\u202fAM\u2009\u2013\u200910:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 8,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 8,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 8,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 8,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 8,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 8,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 8,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 23,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJrdyNLwAtW4YRUlddzdlq9uM/photos/AV-0GLd1g5szonc0HI5z8LNWrceqHV-mVn_hwcPqBPrjAs-LEsTibxSriGxYQ-Y4fGkQIqXBvKsAkWXXHqPzt23hShyJC_DmXuxK57as_lfUreNDcB_n1PWsxWhkw9I7kv1tIdh4uSJ0FND4Q3-UzwNNDA4s_dfN7cXKyA_SSdQ7A8LmmGb_9XM3K1uJNgCt4zWkk3iFhx7OJtiZndnMsWrk5OSg9dQ4PseYo0cnxodGWu7Vw5WATFPgyz6g7-Gk8Dhn0i_53ozNKIfyEKhNqI0El_Pufp4HcMqHa2l-6JKqn6K5vMvk7TygRgLWL_p6ZwdeHdz-SFqnUAB6tVIq5S2PvgVm9gExsGnFM8D8wLX_eLLEitdtvHWReK7Xf8PfYzScyhW5ojlKuvKT2702sR43twA4dQ",
+      "places/ChIJrdyNLwAtW4YRUlddzdlq9uM/photos/AV-0GLfHJHcRedm9s55gPTN33XCOW38IN80oIV1duWxEtSIgkEZ3CDAm252mhDy-Eu0zkqyWdWM7_Gn-k3vfkxNPZEXMSMWeA_2De-aB3LlQbBA2U9lCqe5YyLlUsykBMqtdfrOB5kuPmSNo5pmIfYX1cfeD9zvmqsc7TQ4rxWkNOdKCdjoMA4m5Lh4O3Y_zdsv6OZb3Mxsy-h8rGhm2lKoZu2fGNmBqz2_uacpa2phvkHkxFS5vCfsAzmER8MHI6oAcTXCBoWhOCkA8cn60Y9-9IPIcUAzv-YYE0JVCg7d0ECh9qJMsWD_LXGkZYaoElO7V7Hl7AIcN2EjbBb6Mbs1Ksppys1npF5QNicwhl3UZWllf_1ixtnwylNhU4UMfw0mO3QQkLuWpc5xwXWPcJbDNcoJI-ZUK1Y0mw9K5hdSSvk4wsw",
+      "places/ChIJrdyNLwAtW4YRUlddzdlq9uM/photos/AV-0GLc4iRJJgDXWDDGd4wFgv3ftPwe7ZM8veLqZ4o4jtsnv8tIfQYlZ7sqqdYACt87vo4Huv-kHsQM0v8EhtLodI1GHhI7IXwiFLbWG03pHWThWQ2BF7aq9VaNLdZvkCm2YschIyUzzMgHbqfFqxx2fur3IHjPYpN2RthJJDRDxgF75ybuiwYCoIcWeI3OPlL_mNU5J3noj0RH2J_-gIo_QhPRskloUEOQ4599in1NnDX9cV9jMZEOEAimRL5Q30P65g75TskItcF8hTsOETD5fHdaRKGfRWityY8baBpIlgQOWcywdNl061xN5dteR-5XxkYSvHBd4sjL40eZ5N-WADHyLhC-yFK5CLNqW7sRzSJDLSVynQWMecQdnpul7036ZK7gEwhM53dOSYL3ADpVxgMiS5MgGO3Jne92Ooab8rClERw",
+      "places/ChIJrdyNLwAtW4YRUlddzdlq9uM/photos/AV-0GLeoUHs6txURjB19DnSv9y_ZDyOqeD9iyTPE4JcsXi_EGySOaFnHqHSDjvDz4MUOrrLnN8JGVz41T5SR18wWhjPPYH5gFkZXeS3BXPS2ONzi9VNpkwerpKFTj5z3TeQ0G_wt62Hg8KMWFO7OYEdemh64F_o0rg3MdjvzI3b2eCcxqOrQpaT82mmWR6pQdRYSMpOrUE4jN8OB0GAVI6GJXAmZwgreOJhYvDTlpTouVSWc9y7QtISXZzdADcexYiJsoI3qqrdrO8tx6Osxvs0gb5ujvn7t_EYG5ZZvJNium62FAPf6AMjhv8l_o80ur703U9EefrisQOLfSBqDSaQqf-tAYmRTv15wl2WyHhThsyvN5FZu_73m5mDmxp5uy91KLt_tKEzGMA65Ogrv9A2MCfJ5UEZ0A8VYS-zVhQSscejV",
+      "places/ChIJrdyNLwAtW4YRUlddzdlq9uM/photos/AV-0GLcvjQAUCEWLI_71LP-Gjb8oiDRIZ99vc-MuDsq_yEdYp6kYS5Di6l2gCSIhd7VPTRT2lTgDbVBewXsMBQNIwbjqCU1fBNRliviIvs7IvDZN-FN8N6_Vc6tax7-hcK7RSpUBGJaf_fGIqZjNKuG3F6LgIFAh6DLafRsT9LP6OKtrAF837Yexpc-ddf8xjcNAX4sqzcopFwcUNjG4lNAlCLjOlh_gLeBQkT1PSPWk5EyNfzjXus-ZTs2UttdiCc2vq3O8-_zqzDuTDX6pcZP1Vz5MzLvCM7Ph6hQp2mfyzYwy-EmVaEqFxKl31Z-w22QcMAa2N_BvDtrvFnwar1oO8zYBffMKuxohvKIHMcRBa6THgqVAxXc6ulmz3jfKpyiqv5zPFyP98P8WaGbG2WEm3TZ-g8qZw-eQ6f46U_gfompc"
+    ],
+    "types": [
+      "indian_restaurant",
+      "asian_grocery_store",
+      "grocery_store",
+      "food_store",
+      "store",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 60,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 3/5 reviews",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "TX",
+    "found_via": "Indian buffet",
+    "search_location": "Anderson Mill / Lakeline",
+    "scraped_at": "2026-12-02T18:13:54.993356Z"
   }
 ]

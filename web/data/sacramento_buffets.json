@@ -122,15 +122,16 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 45,
-    "buffet_confidence": "MEDIUM",
+    "buffet_score": 65,
+    "buffet_confidence": "HIGH",
     "buffet_evidence": [
       "buffet mentioned in 1 review",
-      "buffet on website: buffet, lunch buffet"
+      "buffet on website: buffet, lunch buffet",
+      "matched 'Indian buffet' search query"
     ],
     "is_buffet": true,
     "state": "CA",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Sacramento",
     "scraped_at": "2026-11-14T20:44:40.022660Z"
   },
@@ -325,16 +326,341 @@
       "service",
       "establishment"
     ],
-    "buffet_score": 40,
-    "buffet_confidence": "MEDIUM",
+    "buffet_score": 60,
+    "buffet_confidence": "HIGH",
     "buffet_evidence": [
-      "buffet mentioned in 3/5 reviews"
+      "buffet mentioned in 3/5 reviews",
+      "matched 'Indian buffet' search query"
     ],
     "is_buffet": true,
     "state": "CA",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Sacramento",
     "scraped_at": "2026-11-14T20:44:41.732096Z"
+  },
+  {
+    "place_id": "ChIJiZ1f0vvXmoARpC1XIkA0Wtw",
+    "name": "VJ\u2019s Kitchen | Indian Cuisine",
+    "address": "2600 Gateway Oaks Dr #100, Sacramento, CA 95833, USA",
+    "lat": 38.6130133,
+    "lng": -121.5166057,
+    "phone": "(916) 927-2600",
+    "website": "http://vjskitchen.com/",
+    "rating": 4.1,
+    "review_count": 218,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJiZ1f0vvXmoARpC1XIkA0Wtw/photos/AV-0GLePbnn2-TR9gndr64VUiC9cPqCnWDUACSrEr1GjmfC2WGMMK6-zt1ovp7rRCH2rFjtigzOabLXCIAcy4bXWV6HH6Ybv7u-P01c1Owbb05FxZPwrpGhTDv9pQEkPyOZoU1UYgWJIEPJ6BUptW6NDLbYuBG3zaYR_0be32VkY3fzlOTAzSixphUL0Ah3gFXuluMYLgYk73-h9VggFd0d1hixpBQAXfXOCZ7t9S3H4gYl9CcgWfd2tiVE6J03aZG6asNrlycghKcTQBREkuGouKQSN_g13rFCNFM1465uA7rKlle28CEpa3AsLFHOcynKDjmz5oZx-rxv97f5L-fPeHfg6HgeuEykuUIRrjYF0dS8pWMZmvL5zPkD-vcfPqG9PSFRg3BkG4NfzhM9IfJvJLFR0U-qtAEJVYVo71bDsCOaPXA",
+      "places/ChIJiZ1f0vvXmoARpC1XIkA0Wtw/photos/AV-0GLe1zD3R8Zpp_WJ1EepIPXIYh4FKHLi3QJtFxNR0Nk7DC2MT-0UOyT1RNNRF29IAJUU4ghTLaHNY0Vhr6KMMJ_rxpm4EZyZab0MRqpHsd-xBR5g1oGu9UYnxxLPkd0cXoRgeyXjrBZ2nZ79gqh8JMOBo8SFLa4n1XOGF3LlRwWm29V7cGicpUZPaurPVpnF_HeLNKGE3OorsZZYkv7qKRQZUi-ciig15X1ifZRyvfK_Rh_etgiCR1JSWcHAWWowg5kRzD_zPR6jhL0S1XjN_rBFGXHFNAwQuylXueAqUMJKRgm-fvTvJHV_7dQaV3ZOh93qaSmah9M-9OAMVkApnvw__nA4aacYiOv1r9oCk0wbJSEYISL2GBbQPt9bwpR465iSXHCOzuLilZROeOJCQR7wIUOibZBilQJuETeEcgYFgrQ",
+      "places/ChIJiZ1f0vvXmoARpC1XIkA0Wtw/photos/AV-0GLezagvIbiwSz4Y02KQnHmPKaCcNWY9-k_N4UNbvonnM01lAuMpN8-899nDZtTHlH-b8F-Nuj0bTO3h-1oCBZhBTAurXIPm3uNXEzMoXNNXlFd_d2DKaLLS6a8RqEiuiM5rPYtmGv1GERiCdBw1YjUl3IEJ6kRp3r8K4gxs7mUWAhXfStlK-YyYko7dot4Wswrrto_C6dkyIF0-3gmfBQkkCs6xFxWzIAZJD_eUAeYsIEJWj4pGY965xBAyMFqCpqfRzPKJtwL_2sQ7rrZ4R66CMiQy3iQJha3oEve9fQ1cIIpwuffENDHwWdtURZxC2Ee3paMMRD6ao-YXZJ-jc0nZ2DloaaIY7BD3GcRYiL9yikPxIGv3PmsySjbBlZ2sno5amQOEo8oG34IKG0QgG4rW7Bxr5v4jH8jdlebFZsFaKtA",
+      "places/ChIJiZ1f0vvXmoARpC1XIkA0Wtw/photos/AV-0GLdr66gpXfiNopG2tjFvmutA-IN-PB1Z3l6vwsFgkNrHpA0GYrljbgoxKyKgyzSPWWCjvVWEPA86X2iyb-LW2mxD3qAEZ4oMBZnH_kASESUn_LeSrDnAWHUc2bhzwM0Qt7eCvG3X4zMi-1bYORfyDzB7mTiabkG5v27alAEe0qBBiYUDkqA2Ebk5tjAUECk0aLnvzNxqVYqJVHUkTosZdKWEr_6eUsXLjLMuWhtvocy4q64G9VfDDMTzDlUKVV7q7SuAS2gFlaTEYSB47roo-SSQdFJvPJRTHpAg0JbOhDo5mfXtmMsQNkNumeh97jBlEK2zEehqNO6V8Qk79k7d5zPKu2XqSAWO9iNqHSgxn3TGIalHVYL7chDifGzqGapD1fCl_tVvR0h28EQjFoyqlNKTmf_XIhbqdCL1kAWsUCA1bA",
+      "places/ChIJiZ1f0vvXmoARpC1XIkA0Wtw/photos/AV-0GLe_s-2Rog80V4bwBd9bMOa8DxUJKb_3_AS8xQSfEgNiETcgSlKRHJuQMRiXkckiTCcwOwuqISOyJuAdVZny3Z_drrq8-XtG_FaJs5PP0XR5bbMyHXuiBtObvCqyj8WW1r5SV0fNnFvtwcK2h5X0JNJySXyp4jqLoOZDTl44irXTuK2iR6K4Ah3BXRzlMDACMiDm2OukT5L20VjtYIBzqB2SvAUQIqdMfbt8B3--zduypFLYUpxAIKlpl7pkDe3S83jzJjx1lLZscDgfDc-c528nTEfhDXJHlUPiKOjSFbDij9nM4KbfxZEky9H79bJpXSFYWY4fFNJSR00S_9AvONk-TgPsClv4BhvSJWSy2NSVj8UL81N9UFfcHMquCJJggJdK_iouVhWMszdmIgdlEfhBIh3MZbKOEY06JyVDAHVuZw"
+    ],
+    "types": [
+      "indian_restaurant",
+      "asian_restaurant",
+      "halal_restaurant",
+      "north_indian_restaurant",
+      "south_indian_restaurant",
+      "californian_restaurant",
+      "american_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "CA",
+    "found_via": "Indian buffet",
+    "search_location": "Sacramento",
+    "scraped_at": "2026-11-14T20:44:43.657002Z"
+  },
+  {
+    "place_id": "ChIJcVdWdw7bmoARSe_2AnRPUn0",
+    "name": "Priya Indian Cuisine (South and North Indian Specialities)",
+    "address": "1310 Howe Ave #D, Sacramento, CA 95825, USA",
+    "lat": 38.5895356,
+    "lng": -121.41499689999999,
+    "phone": "(916) 713-2940",
+    "website": "https://www.priyasacramento.com/",
+    "rating": 4.5,
+    "review_count": 249,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20092:00\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20092:00\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20092:00\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20092:00\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20092:00\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20092:00\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJcVdWdw7bmoARSe_2AnRPUn0/photos/AV-0GLcndrF0r5Wi0_LGUL1-x_3k0kb_rvvLnkkQhIcBolmhYx0aPLPv8a8_cE2Cv_bF0BSmb-yHK9gBdW_ycms7C711437YE0ZSTH3ZmsbNiBwVgkpAwaXyGeuRTKwHlKFKF1DnzGm7LxuKTQIYGNQ6Jmk5FzVkuidack-c4ZMVasBBefE0BT68MTLKsnPaGkb7krkwfNcmWsZ2SuNHGV4N45eZJHZDfnKHRxJa-iNaMIRYzDnm9tBoDFM78xnWQhhGvAlIIPXS9c8RF2N-__mK5JmJ3EKgMK6-HZVtCvGYTGlzKZZBctu8uwKZT2aw8LO1FJmbjUcgAcGqzxJ-Dj25LB9qt30i_fQSpLtRzyxr2QoyroCkSKr5ReBYZtGobVnXmJkkofgA0UMtJS5i_cm2_2fOM31SAQ6LpfiTbZ99Owj-",
+      "places/ChIJcVdWdw7bmoARSe_2AnRPUn0/photos/AV-0GLflwufPYrTTOT6ITtDCWjrs8wazUPM-8az7VqVvCFuPImZngHYPf95QCFrBJ33h_fzUDSXK8AjPF9kDiN4QI51iP7ADqBnBzoJvBdc8c_TcHgm-_AqS4ELN6bFl226pNaMJ4zTuomq4G7yoDugXZa9kTZi9hLMobQvaPJhnvUecLg5U4qW7LXONBAk2TRtbJf359sCWdGEbdzleEVpfRd5gYYz9MOSBv2yuSD0_2fScybGwsQCru_06ET_fDLeNF8QAujgJvdQe7kuzJrjVQugmi1NZehyY1kgfcpONWYvTC2f6RMt8qbxqYZbK689NzSN6dP09LpWDhigC8rZe7nXcUnUxmFBx-8Mmwdu3jcLOLnIQCh2A1zMtSBFb398VDzivJwEkuAKZ6T49cl3_DrsSths",
+      "places/ChIJcVdWdw7bmoARSe_2AnRPUn0/photos/AV-0GLcRcx8Tcby4izWYRRFgP7HpBWxMetqAbW9Div4OuHqLmzSWj2JCHRg0bbaCy6foBZFHY34Ic-Vt3gsT4dx60e3y704SdJAk7adRP3YKsUJ8gIr2H0QvEtx1e4S9jLTCZeGDgp65UF7JDZprB9ATBabakJOLUPZcO5KLc8A9UUHn4GVX6KLVLTrYw4A77CDxydZWImZDnccXhsTG6SX9h9jEikXwI4XRFag9Tc76bKVleyZ4Gm6UjDrTzUftYKAhWVO2TdVLn4_r4f6Ly3LOOZNo2V0bsOe6UilWHRjX2idVaOAxUnF_0FoXo-kleghJEM-WkneueMSsSX0GQKzmOvDEknmWb-h9yH40g0PINrCrsrsAmn73BGsAy6228LLMiILS8XPeNrGDKD0UQYAt8bELpvat4VYtE6P_ZGkdEmEHRw",
+      "places/ChIJcVdWdw7bmoARSe_2AnRPUn0/photos/AV-0GLcwdDm_GRL8pIjuntdR-6v79LTrfltR4MCiE6uOpMfQF5EJ_7-lwNFPA5bo-9mn6oLzQ7z77GFxdYSbxaopVjaD52UARlhVAUzv4yS0uewOQf1Fb2bA7CBcfZQz0cpziviz3BN4Ey32HCE_IP2Il_onreEGS88_t0SD3b1nv_XXSF5gpyKGi53Wi7K6ONa86pXiWx8JiQGA2VH-d3jESzoFtvIqnRXoqmxZIUxFKrB2TuhWk52SBlEJWMx9fyYAShsehfHg74karNluyY6LdRYAsWPQZfTl0n6Ohxngd3BKcWQ9Yztv8hXVRadUfREaPJBvPmMvPX7wE1Yle-cxJq_JGVlAyB19ogPPSK1-RUvusvxgjE9rK4Cl-vvA3ho1I46BhlWOZkl7RtgCQwtnyAzAw-4",
+      "places/ChIJcVdWdw7bmoARSe_2AnRPUn0/photos/AV-0GLcLjntcnDF0YkqIm8zonJUAzQtu51ZOftTNZNE2pUlzlQYJGzLTJG3MzFtqI2ikBFutd0M8ADpJNOokE4kk6AVTCD-nzlRaL6xY82ZByovVl6_O-XGKkrTq6AsCeN5ISVSXfpTiuMqdSGgn1lApaMMr9Iio761oMyuhrbIdRFmtUes_mYPCY9JVUkhLV7OGVnH8dDx661EnJjPNQ7Y-sS62bm2bLntmjpZX69Nr8dJSsy374D0218HFti7menGiVcZcwrmyQX4Kes2Hf6Fi75-1sbTy3Q6fr2Bl4cURmUVYXJVxccMuRZusRsmkkOXwnrYs2rtKuZSIwWF2U9OviYcZqwi7NbTPB-4cZMJNBs1fwSY7QttERB-t3Ac8lQUlme7KNnFaZut6MnI4kyic0uwFHw"
+    ],
+    "types": [
+      "indian_restaurant",
+      "food_court",
+      "asian_restaurant",
+      "vegetarian_restaurant",
+      "south_indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "CA",
+    "found_via": "Indian buffet",
+    "search_location": "Sacramento",
+    "scraped_at": "2026-11-14T20:44:44.486619Z"
   },
   {
     "place_id": "ChIJgTMR-E3dmoARf9wNHVlxuz8",
@@ -1920,6 +2246,127 @@
     "scraped_at": "2026-11-14T20:45:04.012607Z"
   },
   {
+    "place_id": "ChIJ7dbDfnrFmoARHAhuhTKbC8U",
+    "name": "Tandoori Grill - Best Indian - Pakistani - Fijian - Restaurant Veg And Non Veg",
+    "address": "7208 Florin Mall Dr, Sacramento, CA 95823, USA",
+    "lat": 38.4948297,
+    "lng": -121.4352475,
+    "phone": "(916) 538-6812",
+    "website": "http://tandoorigrillonline.com/lWr0",
+    "rating": 4.2,
+    "review_count": 328,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 10:30\u202fAM\u2009\u2013\u20098:30\u202fPM",
+      "Tuesday: Closed",
+      "Wednesday: 10:30\u202fAM\u2009\u2013\u20098:30\u202fPM",
+      "Thursday: 10:30\u202fAM\u2009\u2013\u20098:30\u202fPM",
+      "Friday: 10:30\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Saturday: 10:30\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Sunday: 10:30\u202fAM\u2009\u2013\u20099:30\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 10,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 10,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 20,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 10,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 20,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 10,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 20,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 10,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 10,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ7dbDfnrFmoARHAhuhTKbC8U/photos/AV-0GLeZhsv9dky_7TSq7ALLRhJ2_VcsxvIgTygLGGHAyZzZ4E2Ikzxp-BW2SJcXlaBlkGkUIKcjWrc37s1dgsVMJRB8-iZ1tStX0PUiK-amXfkLx_ZdKvxRAQk1OQjl0nNJ860aAXSlVrVq3LXUjs1KkPNjLlfTnGrYMI3upVtO134y0gcFwL_I9ThLhXBxd6XchwKZeZTuVDGZ_Z_Kp8BdCgEjSo0Q_YOAZ4Yt5t31Lnq9Z_JUY7SbQL9UQoDlTg9mrMV81YLtsCq9VhOlk55PvXvaWhdqE0H3N64wfrTGgarfxncqbSWkK0vOw5Cz0t83_bTmgxaZIeGPuYMmZYgCxz7usycrwb8nLAVr28WsJV-3w0VdIprOQ9RyD_5UyP-43HL-CE_R6BeeMByRR19ma7XD7LLp9iQ",
+      "places/ChIJ7dbDfnrFmoARHAhuhTKbC8U/photos/AV-0GLeIcuAz76q5ts5fDBkX_E-o6aueiKvu6p-YXrW3pvg7JPNeqnGa0fldSJCLHVRFCy3fwZNO4dxeHwHVwUYM88BcHGQW68w8mzrXMAmNuu3cEQM56vLrMK3Leyq9XjQB5WSYhErsaoJ-bs_UXWf8Wd7WCjbozCdXPBS2WoLQ3UUCP09gpkhuKF5vW1kAAkeXPkUiK7Z44UDLYx2fD5DmBtafdxcZVJLcUtJXURcFGWKnzPdYMZGNEOOWijnhsJJJHqyeRFfkeNEKXEXPtYTc56nEGw_9tizfZIBYk2AajUMOFXkVzbgNgNBmvWnf6DW1t4qrtFm7Cb9k7VFRfI452luvRipXza_9YHwjLQvTiKZlkD_yErmZKtVDTwi6IqZFiFR3GVoHi9x0CJ70i7xHKkz09lQ",
+      "places/ChIJ7dbDfnrFmoARHAhuhTKbC8U/photos/AV-0GLc0jotPrmHK0nl594C7zKaRzIQwAFigYaQDe7vu0w2pBVoDYd-DQy_6w6iyFDqE20x9plVmGdOo0rEBxFzWoWRc06XGXK6xvRh8YWT5FKNefBiKZAX9HOxcSYBrUZrQLPnX67v23YL5hxProed1eqhTQbbUfLdu7h7clbmtUDteWWjj77aDgCexWGnBugiOsVPFk4nlFMFI1Gr67CqulxwkXt3QFnUgVsCHNCvPtKTLLXIpusbfjMUrTcCcOduuR0oFfWZaEfPQp0WZvWX65THvY0eT5fFEfo2tUp83uqL7JRkRlGCwzvR3N4c_B5hd0IC3baalc8mGjO4cPzHWvUfsT0AbkU0kO9zLnKu9pwojxi7qI5iUfYd7eeEBfmcWfEDpSkjNjjAKgCqsktHyRHrnLxDg",
+      "places/ChIJ7dbDfnrFmoARHAhuhTKbC8U/photos/AV-0GLfnZBmGI39zRH9BhNRMh5tISzUHggHAVKvFTfaHW-7HwcKE0tUh0-VrwkARR1_2afuK9pJJeVa9jN5cHV02fT_0CFGn6tkaZM14jEPaWdaQHTNAymMQD7pg6HNVq1OIV19I9BW-qJE93FIPr0JCN3eXhk44EppbvtnM5qtE_2e0SY9A0OuOHTzi600HBSUELyaQSMGBC5cAxeRckb3-WbX5CpZvMbJeDyc7j2mxec1csiKX79KGriqQheoJZLXNuLNidz9lMnXjSWIEGsJwoZ1pbLwyz8YNNY-RyA0Kct-ZlnIunnyEftyvMybJEczLRdvAo1re_F_FINGcwgCeR2PEnIgiXBSG1vAFkUQGRvxJVFnpjJUZp3yMPCI2TtiyPewF7RrHyfkwmkqHCGGMzN0FUwJkW2I",
+      "places/ChIJ7dbDfnrFmoARHAhuhTKbC8U/photos/AV-0GLeXQA4rbMTJCiQDctgdgmpsZlMz6_e0Mxd16tnZDMr8Mg-c-0HCRXOMmqxswmG9zOmrHsNGIOFd6Tii_Nc5iEgqXERWfa2X_cw6qbvQGBz8GwfumQ1cmytuVVt62LT97FvPE84geZP3pY5iG53hoQlv2U3HtqNUZ_Ni65mCCtJU3RUntl5APIH93EpjHn0oODmUKr14eEfRIzx5Wf9tPeL8tg9xUIWEPfVlQFuOuOV53b8s0hJtB_4IvEIlQBSG1W5CMsoiu60vpB1DrxmYs6I5lnq6TleEaRgkuMkT9HI-Rdv1Cmp2cwYjT36QMODHJcELMc_pMe4_dx6-j_-nfiR6NPnUhchgHKY361C4z9e4oR7XTt6-qVYFMNJoNifN1OF2uKf8RbAOmWh9vflgi9Q8HOA"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet in Google summary",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "CA",
+    "found_via": "Indian buffet",
+    "search_location": "South Sacramento / Florin",
+    "scraped_at": "2026-11-14T20:45:05.089473Z"
+  },
+  {
     "place_id": "ChIJV-I7wsDFmoARL6Qu0qPPNNU",
     "name": "AB Indian Cuisine",
     "address": "7400 Elsie Ave Ste C, Sacramento, CA 95828, USA",
@@ -2034,17 +2481,273 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 55,
-    "buffet_confidence": "MEDIUM",
+    "buffet_score": 75,
+    "buffet_confidence": "HIGH",
     "buffet_evidence": [
       "buffet mentioned in 2/5 reviews",
-      "buffet on website: buffet"
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query"
     ],
     "is_buffet": true,
     "state": "CA",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "South Sacramento / Florin",
     "scraped_at": "2026-11-14T20:45:05.841124Z"
+  },
+  {
+    "place_id": "ChIJHxWCeu3PmoARZJrxEEWX4po",
+    "name": "Chaat Bistro | Indian Restaurant",
+    "address": "8128 Delta Shores Cir S Ste 140, Sacramento, CA 95832, USA",
+    "lat": 38.4652236,
+    "lng": -121.49297209999999,
+    "phone": "(916) 629-9347",
+    "website": "https://www.chaatbistro.com/",
+    "rating": 4.2,
+    "review_count": 239,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJHxWCeu3PmoARZJrxEEWX4po/photos/AV-0GLfXL_ACstQYJyLgmiTZ89HY2QRpYUlbWt4s2Ubc0XNL5K7eTUZ09oWpJ4sFCMqRpfhE41KgKkzrRcVQiNEKkbX4iAH_ZiJnnnYQ9mT-wvo5_QLW2k1sekSgojKMTyuPij7lZOEJH-w9eTHAqgG5JHToWm4ObX-nCZXuY6OC_drNqYTH32wEYI7OgEmxQKEm9pf-5zktRyNvhy177Jb49pLRpn9AdUmcZcIvEtny4wgh4EnPfMMFTEaTV0ijkaE_CkARLyP5x8T1m1QUuUFCW7b2iYpGFgaBasLmNFYMlzdTcOdB8kuzqfNAUYcG5fy8bTpa05xpo7kkeinGixabEmjkXi133X4JTBURYWVf-NZNiicOt1kULPcnKk0dT4cWABxtqzzE1J9MmfyRL6-cJcY38yir61Q",
+      "places/ChIJHxWCeu3PmoARZJrxEEWX4po/photos/AV-0GLfGUYJtGS7f-jHhBj7uM4y2V9YTX1yf6Wp52oez800sqCWpxIR43tN3O51otR071Oyh14GLxKBnoRKaQH1VstlEYYvF7dxIm4fbJuFN6xcnmKd-QYKQTFyE3whsOePQwTcLwIBtyZO7GGZOIxjxQwVE_4DLMaD-8lDBBfYGcTDpVIHLSJysiKL0XP2iQ-pQkM-Rx46dDuIYVNnG9NMU_cm84K-mCV7ZE91OAbTqgDzD9nOWcTvCf6KQgiUBwbmpynm878tju-fgwz4wXoQmncgEt-CGgJIdkhWqjKHsT_zsTlsvvRbqwUNOUgEb8LHY5dhrTFqJPBN6Y6c_kXlrOTk80FhmP0-DsNUDYp8SerhdP2PaJ2uUE1DNy5z6nF2_bql3YMqB3DIeAcPFuKwDzogKJ2EUSMU3BUlixzT0dxevdw",
+      "places/ChIJHxWCeu3PmoARZJrxEEWX4po/photos/AV-0GLdkIQNDYmevWlABlstZcv-KF_ssO0KkD3WncG-L4aJJWMBLSvVAHYv9wtpW309pnNQB1aibGUIuVzWs8gCLJ2in1zrnuHUc6H7n4voBYgzB3SyG02FBLbfd6yFXairSH8MLlQOgJ7CM5lagc8CXmGGcpS40nj-_y-wru1fE2HCoE33ooeHgNy5Savnr3vr6tiDuZtn6hlm1RKwvDKKMay8w3WD08yeMBFTI4zTW6bSYnM3VZVQBRM1jM5BzYHiJsTAhNlPaW0XCt-wwkeSRBvmGd_mzJGYHOtDWbGxAF7iy51M7q22YXOHbhXOdsUo6wHuziphj352qqnpHV1pzj90vsFOgmeQs9pBQAitizG5scw9nfCJt4Lvhdvcpa43oXhMoVjGszkNB4TcNm6aLrCGoUa8",
+      "places/ChIJHxWCeu3PmoARZJrxEEWX4po/photos/AV-0GLciN0VJzM1L6YTqX-MhRsl_y7u2DQzkU--tgTfU6_vJJpONU4ND0VinthvlN4JUZvSQmspyWurXBUMEWLpfG-OxB-fYIvgweK5I7ETv2OS4smtjkolEO3BxMLNdO0db5cmJ5G4VnkqAk-bCWEDVwJk_Qad3O2IBs_toHZ_b-Sf3Kj06CFmGU8c3f-uPgF0GqGLrM8FrsK_XavxAJmS7uUJp6d2L_dbKITubYcb2IGeObdV-kBDociJMG-LUclvUUd0ZWg31M-crgQqBN14Qb3cVXLg5QhpPQwBbKA7-pJ5WZTbB69a5fAcFNqpDFDY3Aan6A6O5t4Rw_jazojRkGUFPadUhR5Au9sj--cMuHvDzU8D-c1_0qOb7YQ5JGOtv1wHx3jD1y3R4k-rfQKnX3H8MxsmEw7wXcfiVF3weBGAp",
+      "places/ChIJHxWCeu3PmoARZJrxEEWX4po/photos/AV-0GLdhnj2xc7AFyfWUELspoHAWDh6lzGtElJCnHeoGJDw-lrktOJz1NmOjlFHgDQWdqUyC_zjErMMQ1TtVwmVjmFELJ8CZfRknwZGAzrZ4VhWM0yGKKuBway4mo1U7Qx6eL_S0b7B3oOoRkTakbyvEg9EYHzP647-2YyKD3Shf_m4V-YM3ATMtay4gWyj8oMiOt89RKU9AAscqIsK5swJ89WUtISr0sEaOb-7GRuw5oo6L5jxo6PHeJ-nTIJh_jKeATV3CekUcN-To-NMntwbvsFnHJgoWUWlJRy-wlLMuUMdXM_QCLhj_jURawIwPDpfvwGBGI0O0QaQ-ZUBVw2eJVikE_Tfkuuz18BV1hrsQxYESkfhSNvogRIp0acsUlrqHQx5Rm8QJTHFX8co9VFVOclx5jdQ79gYgO_OYXtvaucdq4A"
+    ],
+    "types": [
+      "indian_restaurant",
+      "north_indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "CA",
+    "found_via": "Indian buffet",
+    "search_location": "South Sacramento / Florin",
+    "scraped_at": "2026-11-14T20:45:15.774480Z"
+  },
+  {
+    "place_id": "ChIJh3XURgDFmoARSFZ9dXxnnKw",
+    "name": "Summer Palace Cuisine - Indian",
+    "address": "7900 Florin Rd Ste 11, Sacramento, CA 95828, USA",
+    "lat": 38.4951351,
+    "lng": -121.41089819999999,
+    "phone": "(916) 402-8568",
+    "website": "",
+    "rating": 4,
+    "review_count": 37,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJh3XURgDFmoARSFZ9dXxnnKw/photos/AV-0GLf1ZeIKZmWgUbFd7HauzZeUwY6wIoxFk1AhSFFSmw0kX5KIaGWrllVQfmC5SA-QusaChVInxQrsobEWiMJMh7EAG5zUGDUkIy3yH2sR18HwdDACAxavhgwfKprux3-ObX1geqDNY2uOJwFmVwVvce8llb-obe3IOjx_5g7hmFJWgiPTG5GDPEcfrxvecFf-lmA3zSA1K_eJzK56o0pV3pNLNsCUu1tt76rV4hMrc0AVpTHzIouJ-VAVDe0ujJJ0VoAZJ2PMIzCyTyBxhErd4Ij7bxk2YAsOSDXXHKMLQqK-2nBkb_NvZnXiY0r3yv0AxXLD9cWCvjL56Kyuw8aeeq9FZ3tnHQsl_pMGX3z8HCxl1TmUWyt211T-UASHVnd3BbZBVJK_jxnj9ZlpauGkUWnXBSk",
+      "places/ChIJh3XURgDFmoARSFZ9dXxnnKw/photos/AV-0GLe1VBQBt1_gJnpW1_wPzTLfimuD71sHhXAcCjMozGhzvVG3Qe0IRZFGGrgkY4sRsGOdY1-1fWF_5hYEfF-Cpo6g3un1LzaazVwouQVfwHw8OqQjky-G-tgPvDLQQClymfARuGJkIs0mZwVA2TlviuXR9B37I5amkc1YbOQN_Xvo24lO-hljP7DEUf9TggFqTvuaFcONQVwRVC7sZ5inv2VMa5ArImV9ZLlLqXKrwWU6jut71EnmWjX4jP9MIRyIduInFjgbaOx5mawMbgz0kK0_qaZRHQBhRtWhKt8xP2_GFjInEalnAtKeqaik28v91Saind8Fkyoy6tTwVCJCcej3WkYUpm23vo57lzCf4C9dKQNPivN8OLTwUUV4XDXnMJWk75Xr7Ga904gKL2_inwVsQWo",
+      "places/ChIJh3XURgDFmoARSFZ9dXxnnKw/photos/AV-0GLekZbPZ4jb6rNVD01mDZq2Oq5A1XLzDQztmkAWIUG3eRd4rVFxd3RzbjX1K8Rty8kE-c7klZY1v6O4dFljMbejVg6KDW4x1JOxVZa0j4QZyTApWvd8_ze6eTituI6CynMoAxk2dlY6vOCfg1eqUcNiMNTWPfwhyzr9yVaaCsUEDNRNNVD3GMBBxkZDbM8cncf51QESbno4Vm2WzxqVuAztjC-CNLbDsC60ozbdRwGIkGnf7kWguUQbYdKur839Ycewuga0KGJU0K17ylk9fU19_XkXzADz9Oc_zNyi3sNsZz6lNp7CNIGH0tFhbTdMmetC-Jo_FCBUHuBhJseX0wo3JcogNngWtUiHL3EuFHEzZasbR6SFNpmNxlh4edLuNjNvRYiPFeRekr6Ro7b1BdGL_-xneAX4",
+      "places/ChIJh3XURgDFmoARSFZ9dXxnnKw/photos/AV-0GLe2UPbAu538vEJGWqpsikIk5xjfPRYHmiyXoPYIYuMmAM_eLjcI_t473e-2trf2-XhzlgHWT-ho8lo1zrk7hZ3HApzOmOoqi8eeKJ6QkCSxmuAVPZs15nrzZormI6tZVso_iwJ7VXkIf9gtk0fOwNynmOVgwkR77NXhte5h90dmlcMFkcjI8V2Z-lT7KxaJyeNuVX2NayM-CL9Mh4EI861SsaiiXG2okUcmwzxZ8TtbpPEXIBo2hzM_bx96C3i7e-bR3AWexKYcWGIM-zJaggDVcQlywaGllMYev5AhjejveMk-JYpNrxZsH-j_U6jj587A8gMRm9vtJTNLIMt_fwICGHfhlS1-cymnB1hwOBFWCSngsUk8ILv5hSujPxerWfeF4SyEksI07tJgg4hsSJWlSA",
+      "places/ChIJh3XURgDFmoARSFZ9dXxnnKw/photos/AV-0GLe49inU8_6OkvjOodNsH_dgA3I7_4vhhMQcezbfflA3Xo3Bhmxi5NuLZEklIZJR75fWMq4964Nikh1H21bIsq1MIT9qCHH0kb2KiyFeEuCTSb-Wtx6YH100PxiMakJ_snNNHyL6T_4VjubZmqP4eGHADcQ3plCXG_ZJFDdY-IzIovVGzYqrdpFpMdIBhBw8uDvNYTzfMHn5862gjR9UOyEGu5pcR77eWzDfLBIIoKTegRgmOZcveNdCxFJOjqIBLc-2hKiP2t9dsFzdlpNZ39K82PNrPnsNv12XhoihV9RZt4yAqhZOd3iBIBgJx587BndnjeGwZ6LX1yxG-rTpAwMoYx2lsMTVEo7-X85SpJ_rgMZB6wBgsC-NhmBue1x6KGEt5cRuQ-TFNiV_oMFbGrV_Pu4lvo4"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "CA",
+    "found_via": "Indian Sunday buffet",
+    "search_location": "South Sacramento / Florin",
+    "scraped_at": "2026-11-14T20:45:15.970866Z"
   },
   {
     "place_id": "ChIJY5vEk8DFmoARXAKXfYRepT0",
@@ -2170,16 +2873,17 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 60,
+    "buffet_score": 80,
     "buffet_confidence": "HIGH",
     "buffet_evidence": [
       "buffet mentioned in 1 review",
       "buffet on website: buffet",
-      "buffet in Google summary"
+      "buffet in Google summary",
+      "matched 'Indian buffet' search query"
     ],
     "is_buffet": true,
     "state": "CA",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "South Sacramento / Florin",
     "scraped_at": "2026-11-14T20:45:18.477579Z"
   },
@@ -2706,15 +3410,16 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 55,
-    "buffet_confidence": "MEDIUM",
+    "buffet_score": 75,
+    "buffet_confidence": "HIGH",
     "buffet_evidence": [
       "buffet mentioned in 2/5 reviews",
-      "buffet on website: buffet, lunch buffet"
+      "buffet on website: buffet, lunch buffet",
+      "matched 'Indian buffet' search query"
     ],
     "is_buffet": true,
     "state": "CA",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Roseville",
     "scraped_at": "2026-11-14T20:45:36.737610Z"
   },
@@ -3035,15 +3740,16 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 40,
-    "buffet_confidence": "MEDIUM",
+    "buffet_score": 60,
+    "buffet_confidence": "HIGH",
     "buffet_evidence": [
       "buffet mentioned in 2/5 reviews",
-      "buffet in Google summary"
+      "buffet in Google summary",
+      "matched 'Indian buffet' search query"
     ],
     "is_buffet": true,
     "state": "CA",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian weekend buffet",
     "search_location": "Folsom",
     "scraped_at": "2026-11-14T20:45:53.566660Z"
   },
@@ -3252,18 +3958,143 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 70,
+    "buffet_score": 90,
     "buffet_confidence": "HIGH",
     "buffet_evidence": [
       "buffet mentioned in 2/5 reviews",
       "buffet on website: buffet, lunch buffet",
-      "buffet in Google summary"
+      "buffet in Google summary",
+      "matched 'Indian buffet' search query"
     ],
     "is_buffet": true,
     "state": "CA",
-    "found_via": "Indian restaurant",
+    "found_via": "Indian buffet",
     "search_location": "Davis",
     "scraped_at": "2026-11-14T20:45:57.685001Z"
+  },
+  {
+    "place_id": "ChIJNYxpplMkhYARQQCcmGbQ6hQ",
+    "name": "Punjabi Dhaba Dixon",
+    "address": "7800 Batavia Rd, Dixon, CA 95620, USA",
+    "lat": 38.443452799999996,
+    "lng": -121.85884149999998,
+    "phone": "(707) 640-2704",
+    "website": "https://punjabidhabadixon.com/?utm_source=google",
+    "rating": 3.9,
+    "review_count": 959,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 10:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 10:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Saturday: 10:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Sunday: 10:00\u202fAM\u2009\u2013\u20099:30\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJNYxpplMkhYARQQCcmGbQ6hQ/photos/AV-0GLfoV72cppOyYV8qwx7VY3mjQpo4_iQVJckDqVxNlq0QK3zY6Ciw8TJeTPTrETtjq6KreZ05vppC5nJf2JgJ-W-F1JRWXMNiYCskqjoNvrOmjafHWOJVG3zyW3WdQA1VQ5uyU3j64BbKOL3z_8M-GNsZCwJULx0FvOajXBAuvl6qOAYB2_VXGJW44cmbgRTO50mB0bAiPuzys4Ms1hZAob80fm37EeOUKIh8lophrjrqldevj-bMTxydsQ7uT0DkY785esPU9aPAuaohG3p3yNcewJgTmQjdLAcIx3f_bqne-aLIqfLWnWMd8OqTwL2fM2YIOR1p3-aNBsunkD7e_wkRF0-txocVN5C2JqdFrd77cb1-2VD-1Tps6iRYRDFYnefOb2ZxOK1ASBNdkdo5-nepRfSiPfja7ZbpLxSC6MSoHw",
+      "places/ChIJNYxpplMkhYARQQCcmGbQ6hQ/photos/AV-0GLeQBP-tOdFWDg0cq5KGWk1XkEDiej1kIz6uh8fxYGxruPKL1zBIrpYWl248EfgxqJhynSYR4flUY1BZkrUAqJzCnojJGzS0kit2efw_6niyzUAdTTUjHg1agaIKrI9Cus6jwV3OlFnCX9CNpCH9a1rJewIAyRDSVkQWqykPjGQ1WF4g9lU3WUS20bLuf4HxQTI8rHCOyHXwAPEhW7bRwQ3NdrrrIC348h0g1nZxjMbqtDHypLGzM1Jc30LUtEC5d7MqunSafPJ_r6GtPQSoeDVex9BIlgn_Pizz_zFvBPzahj15EW_1Ag5Wfm33TEqfGDTyIe6ETxxv6oGCGox1wEJSxHv-V6a5l8UHLoqH91sfcXn6uDyMynTNFyjBX88Yaog1x9hLNScJkWuqJleAALzHxy0EEbUHrVJHeydSgskYUQ",
+      "places/ChIJNYxpplMkhYARQQCcmGbQ6hQ/photos/AV-0GLee9z-bFmKr7Yrw1GR2nCo5bGNs2vipYQ4-Ik1GKvcOzK7Vn5Cd9v0h-cZVJHPJzPByH7598B-b4hCeeP0MC1X7ThLkGX-hW0sFqbW6X8Wshz_AGvfb3dg2obhyrPd7083OXZNg_iSsh6UHn_dsjEW2XODPtwbry2qQSGLEbj3YPR1wRCnxHXnoZh6w_edjv-uMmNl3AlCG-0NWipVB0RNxlLrVe7ufmKPvg8a055eWJgjz5s-UioVBNsEhspRSvemzk51j12eKDKOMHR-Te-nLMYe-zUOxD0OcnUF_H7gl779u0jQLu-HsU-k2aOhFH4VGZCZiwve8drmIpRm7eoacmGFfvCMUQSgzunMWexy1PSAjPIZWBBDIZGeHzNajfb3onsI1GB7ofqHvVJfzYO7tUJE9i8w",
+      "places/ChIJNYxpplMkhYARQQCcmGbQ6hQ/photos/AV-0GLcAyx_CsxDcFxG0yuY3uDOlcd3tq3m4rvTGuwScQCcgc_lsY8VXn7gYmseTtTWVbEG-4sNQMfm2573_l5FOPj1-Qyk7n6qMD-KbppUhoLTuUg5QJmMk6IEFtB6RpEmm1iMbz4FrEEdw-0ZR0BjP2TRfV9UxZ7ut7eM91Yrfznl7lnwdKPSwOxO7B5gd4LKMDdXK3UGGczvtnIqc0jCInIQsyXMewHArZ364409fZKl8lCoEoNpWBguhDaDq_mA8PAWwF_boFd27Yuy4nbyOjQZ9buZU-VeOYypV25RpKAKO8w53vtlEq5QnMLvaUBhi14JyTXfMorSM3FkPWTzltX-45qJ8mYsQi_lPiVQZ6mxluMovj0rRPhNbRtwLqOGuDe-n7jBRZH9G7clH5f01B3TJEt19-xoExrOK_dJpyjeQ8g",
+      "places/ChIJNYxpplMkhYARQQCcmGbQ6hQ/photos/AV-0GLcIB2Xz6G6sZBLqGLAH5XI8COmTRW_CAQsRepAncyQY0OpdYYEJ_K0fjfN0NoXPVOBbzOa710VaEINGDzVDMFNjLg-BFwzPMYs-AMHiJAiod-PWgqSif_pmKlVhLVelQDTiFvRBxPL0aE2exIEpI-0R_cZ_31cLFjijMS-ewwxWboRhYATuIngJkqQfzQ28JW6vQMHxAadnFBOnGw5Ne9NQAVvJ_bxKtS-_wJ_ChmdRMnH_Fha8Y1PqCyTmxFUU3hZ26cwV-E7tXV8GJ8lWnWoy_1KHnnVZ9D1a60H-vXs61U8MtIcUiQ3sx-RLkruUkZyuMp05U1Tnx8ovMIrsW_GLUdidP9kbpcjZiF6gHE4XcwlrAcngllgkdcI3-1q5_nP2sLFrq8638Ky5LiWUtvKo2bF3IPGBeV_QKpGCH-qL"
+    ],
+    "types": [
+      "indian_restaurant",
+      "buffet_restaurant",
+      "north_indian_restaurant",
+      "pakistani_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 45,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 2/5 reviews",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "CA",
+    "found_via": "Indian buffet",
+    "search_location": "Davis",
+    "scraped_at": "2026-11-14T20:45:58.284474Z"
   },
   {
     "place_id": "ChIJJ0M90L4lhYARs5N0ECY5D5c",
@@ -4843,5 +5674,407 @@
     "search_location": "Sacramento",
     "metro_rank": 20,
     "scraped_at": "2026-11-14T20:25:22.021740Z"
+  },
+  {
+    "place_id": "ChIJ-z2_TAPUmoARYBYmKjkdZpQ",
+    "name": "Kabab Corner",
+    "address": "1001 Jefferson Blvd, West Sacramento, CA 95691, USA",
+    "lat": 38.5750682,
+    "lng": -121.52405359999999,
+    "phone": "(916) 371-6777",
+    "website": "https://kababcornerws.wordpress.com/",
+    "rating": 4,
+    "review_count": 771,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ-z2_TAPUmoARYBYmKjkdZpQ/photos/AV-0GLciSeoXxFAt3J5oWEyBbqAh6AagIqlZ6SD3psSTrl1GlMK0b8-BvWxp0qzCyDgmBxZx5CPNdMnciGv9SAsbl6q7320-dQ9DiVofg-h_pMiF3aPWWSBez45ESuZjL5j32H38llnbpjyyYx_QMTWKQ2OnMKi5bmTeEJm88uV0AlW23UPz0IIGKjBBC92cb6YwgiJc2E5hHKh3JUSJ6-7ut_-UtOxka_wkutbF0LqPz_x0XrkUZ5I6JXFeEba8YWip7mg8RS424XoEZZqAUKRD9Yv_nhHoHxSJRrZAx95srNfapyF5aOZ92q7qBnoNxcO2ez4f_Odp5_6JLomYbnGOGnfCRcHfH7EkUWnjg09fK3rjV-MXWMjExENEbvXJqmv1gUUlRD_nJRNWkr8CMOTY7KKTWjTLgcM",
+      "places/ChIJ-z2_TAPUmoARYBYmKjkdZpQ/photos/AV-0GLegWqg85pViuPW01g7r6aJlQrzV7PIImrbbGN7NwjhMGp_LhRNIdUOnJatWbaeN0JrxsU07XJerx7Qz5Yb0BZ6usFXc6-hznVcCZW4Lp5GY8vUmrZQf0Yk04vIzTSHIy7MCvBfCqwQdu_2fcoSEEjjq6WGK0BLJYlPpfYqcsXa_yK4sg7Xo8nClbYxuB6tuAOoQWPUQvCaUkxKmE7Qgb6cYlZAfGpNC2rp7Nwd37pygnMz5DXH-4yFqfWv8VhrIKKwMup56Hv-z62T_uHLeVQQ_aTeviyJoeU5TScjNwv9RYYoFl_2Z5eavrIBd4U1plhARXJH8NqiKNQ9xM9BdEH-IvHVu4wg9CFGrxOn_EzGALYlxlr2fPRHA-2PRQ_xhmd9pRSLbvLGqrd8-CSviWCZA1Q",
+      "places/ChIJ-z2_TAPUmoARYBYmKjkdZpQ/photos/AV-0GLcYvwyQLF4lPPxjaA__RIHcRW3F0NuZvFK2-rKrOCaTjVittkP7xBY4RxIMLm5FZS9k2s6m4Dop50oir1YW2j4-ZZaR_jVnp9skAxijOuudk-iJ-t0DYc9JJDRfIWH8Jm3CXLTGiLBdDkrvC1_Aa4KiZ83lvkisrW8R23witZfgp-PDmmnkFevV9cIRFX6-ATH-R6cIrL3g9XHWqe45Ibf2xma9Ek7AiWC3QBfFOiQYUrd-P5dFKd5AyCNVcitCVnDkCkIB-maLb981nF0pASUazMdY5ZHfX4jANhdCDW9G4qxTFuDK84SMn4xWn022ctjj1PsdssF8AeU5SP6Aii5iS1S2yvZRU520w2iXD_0NJdiEc5RWdqkTgQr160Z5NysXvIqJJJHqsK6dpJ-GtZcttATv",
+      "places/ChIJ-z2_TAPUmoARYBYmKjkdZpQ/photos/AV-0GLekCupnNHzLrus_Gx-bBUQK88NMuTiCf7pULg9kKLm6l5bZf2tnldxtBTTr00h33wc-GhrOILG9HSSyYunCI1Zpwxplk__cA8jb8DUeRpQ4zsLt5a3Wj_RPcrz4S3KjJtB-FAsy9rQX1bGNzMgtO4o2doXmdgM7gwsVRbm2XliYPdgFcqKs8nI5Wpwd3-Q55x8GRMHdv-VzHhVaw76wvi-D3flbetkAonKgGWsgMbfYWm6kxlygZacOhAUE5Qd1WtFD2lHVdPIC02TEkTqB1KUvTuzZuMciypNe0-AF3xPy_U_yV97_9DZdKvNEzLMOQxKpKzeczR9DJ54armBcaCuDNGvZ3cLcPscpNDWsSPuagh2DrT5tGE004TGAMGkNfyBIywmKK-o5o7PjmMqEA5hX2_8",
+      "places/ChIJ-z2_TAPUmoARYBYmKjkdZpQ/photos/AV-0GLctTFM4OGj9faH6FI2Zlgy7KlWds9Oi8Q4npZUTh08ImBPDNGA63RiAK428l3cIoktIjr274FlAcOlKD9bbtE8dnY9Ydn6I7MjpDLg1UgCwMA6th4rS7rJNmN0vtlHSfu9SEPrwC3763cHwuFBHqch5f9rN8rGewpywx0tWSgv4Upswi1hnO2WrHoUz88gGwaoULy8CszKl2EdrqdsGRr0vZzvVgkpTIYNJt4IqfiZK-zTah6PteLuAsXrBKuf2BGiXKhD483VmOCm4VnFTmjZPuCtCtXDobjZQ81gabOKuXMNrl0oqtV6beZi7S1trBsjs2tho6N1BWcwiuFkr_nhiW5V-asBiLsKXmZY6Qz99N1doXbNNisAUhHJ9TmSXifdaDDJqWh7H--HMdEKSyZfAxNoj"
+    ],
+    "types": [
+      "pakistani_restaurant",
+      "kebab_shop",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 75,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 2/5 reviews",
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "CA",
+    "found_via": "Indian weekend buffet",
+    "search_location": "Sacramento",
+    "scraped_at": "2026-12-02T18:13:01.253648Z"
+  },
+  {
+    "place_id": "ChIJ7ydkC4D7moARw_5ami54V-U",
+    "name": "India Oven Eldorado Hills",
+    "address": "4540 Post St, El Dorado Hills, CA 95762, USA",
+    "lat": 38.6517042,
+    "lng": -121.0681899,
+    "phone": "(916) 293-9520",
+    "website": "https://www.indiaoven.com/el-dorado-hills/",
+    "rating": 4,
+    "review_count": 235,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:30\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Tuesday: 11:30\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Wednesday: 11:30\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Thursday: 11:30\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Friday: 11:30\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Saturday: 11:30\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Sunday: 11:30\u202fAM\u2009\u2013\u200910:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ7ydkC4D7moARw_5ami54V-U/photos/AV-0GLcr6DkOSFj1oguCXzBHmZJPcre2E-TSTf-omzM34embELf7-6V-I93I2OveZ2uIGO5JX99ay3hJXA9L7k-D3CZc9sFHH3X2UO1EMoC9mmFC6TlbokDOBlLBCUYc5Gf_pty6xXFvzEx1HpLOt5iqBPTgm4d-XaWMvUkuWbPyRtDX9g8nSYp1zahWJLRXzWga5USbskLJ8dLZHGp1fJ5z4_ex3bu1aJWIPMWrBSUOA_lNADpLt-3f3mirT-eWBzYKpiMyqShs-vwoPWWC19m7VV3DqEQqYaW3YkFFHOnnCuFhgpyc3R7_o00QFsRJiuzM9C19_2fjp8lPdEL5HMaLukWQu3GHwAXGJkxj-1fGkjqJlNBaS71cK6cn6mPZUAsHTwycvXksNg0nsg7yBKNJKsEBQLMz5NE",
+      "places/ChIJ7ydkC4D7moARw_5ami54V-U/photos/AV-0GLe2VFvS9r0PSjmRI0H8ycrkYR-DNTPCE4d8-uQLFryjMmGWc9VegZf6PEPZa4YTvj4LC11nVwNoIgBZHJ9UvEL5TYFGAwpPoZo2YvhR3BAMT-cllHGFIMGAqGsIKboz5c3BjZP4E_ypM07Y4Elm3QVK0hKaUbcTm_J5ZSd_ycXDTI3waCX8GJKRhPBHBY3vORmXdvU7BJkBL13mE-yY8jpZ_n0btOqoBaYpPyGO57YUZS_NHnXUlOcq6mkhoxz9vxwX7Hrx7s6BMhliRojrzUMC_U2Qn2lMQKg77h1FX2YOqOWPV88AYojltNRgJ1YIgAe5Oltlp09myvkeWFaViaMVQuhdx1kZrh0CZaoB7zS_71teBmLlJPLxoor0Y2KwpaSac-tRakWjXdiqRSIMQq3XEtKRHc0",
+      "places/ChIJ7ydkC4D7moARw_5ami54V-U/photos/AV-0GLdddoNYDfBOgDWLnFglEl7WWx8o2MvBSxKZBXMebPltwYRQ11hF_zKunpcnj2bagYmShmKFZgboUt8KO2YRm8s346y_IkxrXreg2OfRI14p2xcyJ2J7pI7VxPTvGust-JpV9D0bQFHGCankieNOFK_KNgY9esygqbwKckVyxgcp7CT-mZ6K7I21z5oUPZVen4Pk-RQ8-pmhLVv1wDSEpNDVyqHyFjyA4y53PSMkSRUnOrEq1DRwAAOyxGkWOXr7wYSLY7nFQU51GrWnEWt3qLRUpNS7fyyjxtXCob5AtC8On70B2OalH6I4zKe3frYoXz0ChBeK_fGLZhnUQMz25_F999k4gxAO4f1s5lKHxlssHJlfvV1t3iCzstInvRGmRuUKuIqPLhQ8KzBuJqwy0t3P1yi4ExvYEoJq92phEhWv",
+      "places/ChIJ7ydkC4D7moARw_5ami54V-U/photos/AV-0GLcOsesDiREPDkMdi8N7eWs3Cqnre2zmsdJWdy4-DNbq95qqB3fzm7_HnaRNuSWTZKQDqJSwkGM0tcsmrUzIw_1Z9xf36qRLXLMTnjwr1XPlfB7RtQ5M62SzaMI2bIk3pcu8lK_MOR2i1TZFmPK7cIJwebtYLe-8RoRFpI1EFdgjh6Z-ySN9ZYhO7TYYykjMvHCTy9tsGWsjOCU27aARf6kREsIhS0u3YZ5kmDICww57B2OlmpbUSZxPnZf2mTXRulVL-Iz_e4BxCry_MP_JeBCApKQCFCCqCnTqUYdG6JBEtw9eB4fyic610g_e4jJCqE7XyD1wSvzVt4n9_Il1LTZJgQKoJS0ZAKerw_kblYDu2J0rlxAYR1wD-hKp0YSqXGcohr-czwqowIo0md6smvZCZEqmsyCPnaNYUEytP2byrQ",
+      "places/ChIJ7ydkC4D7moARw_5ami54V-U/photos/AV-0GLdK-K03fhlzpnx-9LG1Hynqr3tQFKQo17x6JWSbx7lUY7X0LKFRyu4H-db4NmTNuaF2hkYPcS4j2-1t-GXVrCeZ4ZwTwcSrn_od9s9bQ7WEEZfUYyNHrnmZpek72ZghlI-oUAF2zMNqMBYhI3zTYbRw6PBmKm8EUKSErR9QNfORGM6KUQhxVfJHdSnz7U_JdOW_X09R4puGm_pxqiJ0s2I5lD8_fijP0prVnwReXUmG7JKBXQLpwoVttGlgmALYL4FWhDC0jUtMgej13CVxktbJryT8_ni37KZmG_C-hY6aF_tK87cP01nFVDRDSYdAJu5Wnr2giedVBoQWmdPyft8yLEMk5ISrIYHXxe4yZiv2L04248tQ1CCdKKgyGs5uATlJVuSqK8M6Kt36Ukblw8BahI8"
+    ],
+    "types": [
+      "indian_restaurant",
+      "buffet_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 50,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet on website: buffet, lunch buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "CA",
+    "found_via": "Indian weekend buffet",
+    "search_location": "Arden-Arcade",
+    "scraped_at": "2026-12-02T18:13:07.118407Z"
+  },
+  {
+    "place_id": "ChIJRTrVzOLhmoARGgXYUWzwztQ",
+    "name": "Bangla Bazar & Restaurant",
+    "address": "8505 Madison Ave Ste 100, Fair Oaks, CA 95628, USA",
+    "lat": 38.6647099,
+    "lng": -121.24397719999999,
+    "phone": "(916) 903-7301",
+    "website": "http://facebook.com/banglabnr",
+    "rating": 4.6,
+    "review_count": 127,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20097:00\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20097:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20097:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20097:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 9:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Sunday: 9:00\u202fAM\u2009\u2013\u20097:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 19,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 19,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 19,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 19,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 19,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 20,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJRTrVzOLhmoARGgXYUWzwztQ/photos/AV-0GLdjGvniggOn0ByWVKlZzOLzhlFbewI1n8KdZi60GhiPCZ97Bq3_yBMDOeopb6KJVnvm100t3wGZGGOIEnebPosxkhqXQzDQgnmc7z5jVTcMCfjtCescZab9HP7dhePEKDdKjS4CTHlUdfwiJjkgKbmamJMlbPI39ZHfCtwzwLXSevgdHYUwJ4EF-_NmfLkvB8HnDlBj5sZ7Skjwvj-zyMVOSIZH2mhM9tYtXuQhGFDqgFestDbn4X2_ZDIU-lmas96NAlVBeIeYiWgkKghCiZxXfiBqSoihdn8zMT79WjzdlhX38j-c_eheB7zzdo8SPxSEH2n-XtbDzpIvoqXKkGxqXrsXI5eANJz12ek_hJS113tUsSYYGUoI5R8dDrsi7dMGk7BWqaLtbJjVqqWmuN2FZhs5UD70m0IMF95ZBAE9-g",
+      "places/ChIJRTrVzOLhmoARGgXYUWzwztQ/photos/AV-0GLdAV9ITaYuHL1RwOvJr4512suywAVapSXlpXU5b8Vd1Y03nQlG8DfRRTiZFqK6nkRKt16jzXvyp6So0Jo5ZXm6URJezL8xU70642DdPBU4hfriab9QE54wG54o_cperqYLB6ZZV1KfyhTZRezEr2Q0Vc9mPDr8bdItt9PDbjn-BNMq6t3N4nKSfAUFp990NqUhUI9Z41fQ5nd6h7TlZlLkBUq3qAIykHCjaozkQlAfUTOJGki5d1bhhTKkRlfhIjsboPFFkAhTzsQadXrNjfeoaTJwrVNeK-H8Lc35ikhvnskeFnTXukfXuX1p3voMSUCDXUw-C2xBdiazicnrEoeb4yIw3myLLIgFWxOmYRtkPZnsslviXl7UTtq6xibGHSpqmoDYB2o8RovitcffTZzwsv6WVCvmFpV6IPAGLZU_J",
+      "places/ChIJRTrVzOLhmoARGgXYUWzwztQ/photos/AV-0GLfFZ5aHPVUuk0hIyorpKccxtfT26Y2wkdeCa7ncdWbzP8y8VU4rFhtDlPU4HGo_Q4Cv5hWFDYAAAx9FEVD8k_K2SelxneIog1h97wCvdzZgANkXer9MbiK2cOGmoEA8flqqKKxV2DOqHqCam4JnBxuDKw6iOMcDzF9G01nW30bcwDcFs1pk_cEpZCPRXdpF3HJGDDfFFTap5TxfuNAKOa_R6L0yUs5pm21XcNhIVu3Qkh0f3npmt_Dbu3lMV3-XNldCkvyiVliV_vPSAxl_15segHUdBMb16VgUexx0M2zAcOFooNlyv-TthHpL0VniynhY1_N99tW604oFJNUZsunEqgBmAkSSLHW56EhwPglajI8vPRFRY0RxLeV-EvMpy045ENgtloMA9GFyrDVez3PT3jI",
+      "places/ChIJRTrVzOLhmoARGgXYUWzwztQ/photos/AV-0GLcgg_6v6LuwV73q0s7V_fx4a1Fcdbd687RChftaL4v60jV4ZNiH6U_wrDgxwaygqhOjKVestUaoT3fA4LTqXcKddL06EBWYBEBxivfRg-_7av3dVeKJpHfWS5GDUvJsLEJrwKJzs0hdkQOLydkrdyAdmxkNtFfs3aluWlh475IDvBKs-Epwkubx7-ci62_ZQa79qj-6Wx8cIQsI10fmDK7aZ17IyhB5kEFphTEdwozCu6DGbB56LR7jlQvs-e-uh4zO3UsLn3fAaFlbyJ6_aY-UtM4UYMaNUShbsrwdmh0xl3I8eDXNyohU9TiIMm6gRv2Yl7Ox6DU4ANDZ9LkteEitjgRQFoiuUcP6zx2fG6n4F9oIbXCeLAhbZtfdyQJ_cWBj4e5vcyrAGQZ970EWkp9krTCSO6UI2RhbSJAMlItd",
+      "places/ChIJRTrVzOLhmoARGgXYUWzwztQ/photos/AV-0GLdFH0_ONyVSXNB828BUi4cY9HcGas-N3fDIw4wE3kNVmAVUaJWfla-91wsjWa_yFu5_5WNwC_s_XUAY4-c05UhS3BHNV3fJNXzjMZi8xNZprMAd4DlCgP-PV-jVRZo1Qp0TZUeP1MuH2Raj7_DHgmRW_L2uKVwKqJStypVg9dJbNvixjUCgaIvMRXP804mh_-pQorzR9uJYqd3xTLq7ZPjgfDfx7X35BqzBrh5Yf2gwfQtcuu4ZP0jh1zy6vP-VhSiNhI5xGa2PcbR_lH9nEjAANhx4IRnUzIBXXwfqTveUrAvhj6ZggEWeKvUlVrgmGQyuuzzYsoZNXYynbPs_2XpcSDNMetadL0lPy519lg_Op8jVM4QKn4i1ti2ijagyCm6qsnUQKjqfr3oma1d4loeULJteBE3yebtsRmoec7lsuw"
+    ],
+    "types": [
+      "bangladeshi_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "CA",
+    "found_via": "Indian Sunday buffet",
+    "search_location": "Rancho Cordova",
+    "scraped_at": "2026-12-02T18:13:12.044405Z"
   }
 ]
