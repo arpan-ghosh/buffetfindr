@@ -79,13 +79,16 @@ def load_overrides() -> Dict[str, Dict]:
     return {e["place_id"]: e for e in entries if e.get("place_id")}
 
 
-def scrape_state(state_key: str, overrides: Dict[str, Dict]) -> List[Dict]:
+def scrape_state(state_key: str, overrides: Dict[str, Dict], max_pages: int = 3) -> List[Dict]:
     state_cfg = STATE_MAP[state_key]
     locations = state_cfg["locations"]
     state_abbr = state_cfg["abbr"]
 
+    candidates = {}  # type: Dict[str, Dict]
     seen_ids = set()  # type: ignore
     results = []  # type: List[Dict]
+    search_calls = 0
+    detail_calls = 0
 
     # Only apply overrides that belong to this state
     state_overrides = {
@@ -94,11 +97,18 @@ def scrape_state(state_key: str, overrides: Dict[str, Dict]) -> List[Dict]:
     }
 
     logger.info(f"{'='*60}")
-    logger.info(f"Scraping {state_key.upper()} — {len(locations)} search points × {len(SEARCH_QUERIES)} queries")
+    logger.info(
+        f"Scraping {state_key.upper()} — {len(locations)} search points × "
+        f"{len(SEARCH_QUERIES)} queries (up to {max_pages} pages each)"
+    )
     if state_overrides:
         logger.info(f"  {len(state_overrides)} manual override(s) loaded")
     logger.info(f"{'='*60}")
 
+    # Phase 1: Collect unique candidates across all grid points, queries, and pages.
+    # Collecting before fetching details ensures places found under both "Indian restaurant"
+    # and "Indian buffet" keep their +20 buffet-query bonus, and lets us drop >20 km drift
+    # before spending Place Details API calls.
     for location in locations:
         for query, is_buffet_query in SEARCH_QUERIES:
             logger.info(f"  [{location['name']}] '{query}'")
@@ -107,6 +117,7 @@ def scrape_state(state_key: str, overrides: Dict[str, Dict]) -> List[Dict]:
 
             while True:
                 try:
+                    search_calls += 1
                     data = places_api.text_search(
                         query=query,
                         location=location,
@@ -130,7 +141,7 @@ def scrape_state(state_key: str, overrides: Dict[str, Dict]) -> List[Dict]:
 
                 for place in places:
                     pid = place.get("id")
-                    if not pid or pid in seen_ids:
+                    if not pid:
                         continue
 
                     # Exclude non-South-Asian cuisines that slip through
@@ -138,86 +149,102 @@ def scrape_state(state_key: str, overrides: Dict[str, Dict]) -> List[Dict]:
                     if any(t in place_name for t in NON_SOUTH_ASIAN_TERMS):
                         continue
 
-                    seen_ids.add(pid)
-                    time.sleep(0.08)
-
-                    try:
-                        details = places_api.place_details(pid, API_KEY)
-                    except Exception as e:
-                        logger.error(f"    Details error for {pid}: {e}")
+                    # Drop places far outside the metro grid (locationBias is only a hint)
+                    if _km_to_nearest_anchor(place, locations) > MAX_KM_FROM_ANCHOR:
                         continue
 
-                    if not details:
-                        continue
-
-                    # New API field names
-                    name     = details.get("displayName", {}).get("text", "")
-                    address  = details.get("formattedAddress", "")
-                    lat      = details.get("location", {}).get("latitude")
-                    lng      = details.get("location", {}).get("longitude")
-                    phone    = details.get("nationalPhoneNumber", "")
-                    website  = details.get("websiteUri", "")
-                    hours_text    = details.get("regularOpeningHours", {}).get("weekdayDescriptions", [])
-                    hours_periods = details.get("regularOpeningHours", {}).get("periods", [])
-                    photo_refs = [
-                        p.get("name") for p in details.get("photos", [])[:5] if p.get("name")
-                    ]
-
-                    # Website buffet check
-                    web_has_buffet, web_kws = False, []
-                    if website:
-                        web_has_buffet, web_kws = website_checker.check(website)
-
-                    # Score (scorer reads displayName and reviews from details)
-                    score, evidence = scorer.score(
-                        details,
-                        search_was_buffet_query=is_buffet_query,
-                        website_keywords=web_kws if web_has_buffet else None,
+                    c = candidates.setdefault(
+                        pid,
+                        {"buffet_query": False, "query": query, "anchor": location["name"]},
                     )
-                    confidence = scorer.confidence_label(score)
-                    is_buffet = score >= 30
-
-                    # Manual override: force is_buffet regardless of score
-                    if pid in state_overrides:
-                        is_buffet = True
-                        ov_notes = state_overrides[pid].get("notes", "")
-                        evidence = [f"manually verified buffet{': ' + ov_notes if ov_notes else ''}"] + evidence
-                        logger.info(f"    ★ OVERRIDE applied for {name}")
-
-                    record = {
-                        "place_id":          pid,
-                        "name":              name,
-                        "address":           address,
-                        "lat":               lat,
-                        "lng":               lng,
-                        "phone":             phone,
-                        "website":           website,
-                        "rating":            details.get("rating"),
-                        "review_count":      details.get("userRatingCount"),
-                        "price_level":       details.get("priceLevel"),
-                        "business_status":   details.get("businessStatus"),
-                        "hours":             hours_text,
-                        "hours_periods":     hours_periods,
-                        "photo_refs":        photo_refs,
-                        "types":             details.get("types", []),
-                        "buffet_score":      score,
-                        "buffet_confidence": confidence,
-                        "buffet_evidence":   evidence,
-                        "is_buffet":         is_buffet,
-                        "state":             _state_from_address(address, state_abbr) if state_cfg.get("state_from_address") else state_abbr,
-                        "found_via":         query,
-                        "search_location":   location["name"],
-                        "scraped_at":        datetime.utcnow().isoformat() + "Z",
-                    }
-
-                    results.append(record)
-                    tag = "✓ BUFFET" if is_buffet else "  ------"
-                    logger.info(f"    {tag}  [{score:3d}]  {name}")
+                    if is_buffet_query and not c["buffet_query"]:
+                        c.update(buffet_query=True, query=query)
 
                 page_token = data.get("nextPageToken")
                 page += 1
-                if not page_token or page >= 3:
+                if not page_token or page >= max_pages:
                     break
+
+    logger.info(f"  Collected {len(candidates)} unique candidates in {search_calls} search calls")
+
+    # Phase 2: Fetch full details, check websites, and score each candidate.
+    for pid, c in candidates.items():
+        seen_ids.add(pid)
+        time.sleep(0.08)
+
+        try:
+            detail_calls += 1
+            details = places_api.place_details(pid, API_KEY)
+        except Exception as e:
+            logger.error(f"    Details error for {pid}: {e}")
+            continue
+
+        if not details:
+            continue
+
+        # New API field names
+        name     = details.get("displayName", {}).get("text", "")
+        address  = details.get("formattedAddress", "")
+        lat      = details.get("location", {}).get("latitude")
+        lng      = details.get("location", {}).get("longitude")
+        phone    = details.get("nationalPhoneNumber", "")
+        website  = details.get("websiteUri", "")
+        hours_text    = details.get("regularOpeningHours", {}).get("weekdayDescriptions", [])
+        hours_periods = details.get("regularOpeningHours", {}).get("periods", [])
+        photo_refs = [
+            p.get("name") for p in details.get("photos", [])[:5] if p.get("name")
+        ]
+
+        # Website buffet check
+        web_has_buffet, web_kws = False, []
+        if website:
+            web_has_buffet, web_kws = website_checker.check(website)
+
+        # Score (scorer reads displayName and reviews from details)
+        score, evidence = scorer.score(
+            details,
+            search_was_buffet_query=c["buffet_query"],
+            website_keywords=web_kws if web_has_buffet else None,
+        )
+        confidence = scorer.confidence_label(score)
+        is_buffet = score >= 30
+
+        # Manual override: force is_buffet regardless of score
+        if pid in state_overrides:
+            is_buffet = True
+            ov_notes = state_overrides[pid].get("notes", "")
+            evidence = [f"manually verified buffet{': ' + ov_notes if ov_notes else ''}"] + evidence
+            logger.info(f"    ★ OVERRIDE applied for {name}")
+
+        record = {
+            "place_id":          pid,
+            "name":              name,
+            "address":           address,
+            "lat":               lat,
+            "lng":               lng,
+            "phone":             phone,
+            "website":           website,
+            "rating":            details.get("rating"),
+            "review_count":      details.get("userRatingCount"),
+            "price_level":       details.get("priceLevel"),
+            "business_status":   details.get("businessStatus"),
+            "hours":             hours_text,
+            "hours_periods":     hours_periods,
+            "photo_refs":        photo_refs,
+            "types":             details.get("types", []),
+            "buffet_score":      score,
+            "buffet_confidence": confidence,
+            "buffet_evidence":   evidence,
+            "is_buffet":         is_buffet,
+            "state":             _state_from_address(address, state_abbr) if state_cfg.get("state_from_address") else state_abbr,
+            "found_via":         c["query"],
+            "search_location":   c["anchor"],
+            "scraped_at":        datetime.utcnow().isoformat() + "Z",
+        }
+
+        results.append(record)
+        tag = "✓ BUFFET" if is_buffet else "  ------"
+        logger.info(f"    {tag}  [{score:3d}]  {name}")
 
     # Inject any overrides that the search never surfaced
     for pid, ov in state_overrides.items():
@@ -226,6 +253,7 @@ def scrape_state(state_key: str, overrides: Dict[str, Dict]) -> List[Dict]:
         logger.info(f"  Fetching override not found in search: {ov.get('name', pid)}")
         time.sleep(0.08)
         try:
+            detail_calls += 1
             details = places_api.place_details(pid, API_KEY)
         except Exception as e:
             logger.error(f"    Override details error for {pid}: {e}")
@@ -272,6 +300,7 @@ def scrape_state(state_key: str, overrides: Dict[str, Dict]) -> List[Dict]:
         seen_ids.add(pid)
         logger.info(f"    ★ OVERRIDE  [{score:3d}]  {name}")
 
+    logger.info(f"  API usage ({state_key}): {search_calls} text searches, {detail_calls} place details")
     return results
 
 
@@ -303,7 +332,7 @@ def _km_to_nearest_anchor(place: Dict, anchors: List[Dict]) -> float:
     return min(hav(a) for a in anchors)
 
 
-def scrape_top(state_key: str, top_n: int, overrides: Dict[str, Dict]) -> List[Dict]:
+def scrape_top(state_key: str, top_n: int, overrides: Dict[str, Dict], max_pages: int = 3) -> List[Dict]:
     """
     Cheap metro scan: search only, rank candidates by prominence
     (rating × ln(1 + reviews)), then fetch details + score just the top N.
@@ -320,7 +349,7 @@ def scrape_top(state_key: str, top_n: int, overrides: Dict[str, Dict]) -> List[D
         for query, is_buffet_query in SEARCH_QUERIES:
             logger.info(f"  [{location['name']}] '{query}'")
             page_token = None
-            for _ in range(3):
+            for _ in range(max_pages):
                 try:
                     data = places_api.text_search(
                         query=query, location=location, radius=SEARCH_RADIUS,
@@ -412,6 +441,55 @@ def scrape_top(state_key: str, top_n: int, overrides: Dict[str, Dict]) -> List[D
     return results
 
 
+def merge_with_existing(results: List[Dict], state_key: str, overrides: Dict[str, Dict]) -> List[Dict]:
+    """
+    Merge new scrape results with an existing `{state}_raw.json` snapshot.
+    Rule: higher buffet_score wins (ties prefer the newly scraped record);
+    non-South-Asian names and places > MAX_KM_FROM_ANCHOR from all grid anchors are dropped
+    (manual overrides are always preserved).
+    """
+    raw_path = DATA_DIR / f"{state_key}_raw.json"
+    if not raw_path.exists():
+        return results
+
+    with open(raw_path) as f:
+        existing = json.load(f)
+
+    anchors = STATE_MAP[state_key]["locations"]
+
+    def eligible(r: Dict) -> bool:
+        if r.get("place_id") in overrides or r.get("found_via") == "manual override":
+            return True
+        name = (r.get("name") or "").lower()
+        if any(t in name for t in NON_SOUTH_ASIAN_TERMS):
+            return False
+        lat, lng = r.get("lat"), r.get("lng")
+        if lat is not None and lng is not None:
+            dist = _km_to_nearest_anchor({"location": {"latitude": lat, "longitude": lng}}, anchors)
+            if dist > MAX_KM_FROM_ANCHOR:
+                return False
+        return True
+
+    merged = {}  # type: Dict[str, Dict]
+    for r in existing:
+        pid = r.get("place_id")
+        if pid and eligible(r):
+            merged[pid] = r
+
+    for r in results:
+        pid = r.get("place_id")
+        if not pid or not eligible(r):
+            continue
+        prev = merged.get(pid)
+        if prev is None or (r.get("buffet_score") or 0) >= (prev.get("buffet_score") or 0):
+            merged[pid] = r
+
+    logger.info(
+        f"  Merged with existing {raw_path.name}: {len(existing)} old + {len(results)} new → {len(merged)} unique"
+    )
+    return list(merged.values())
+
+
 def save_results(results: List[Dict], state_key: str):
     DATA_DIR.mkdir(exist_ok=True)
     prefix = DATA_DIR / state_key
@@ -472,6 +550,14 @@ def main():
         "--top", type=int, default=0,
         help="Search-only scan; fetch details for the top N restaurants by prominence",
     )
+    parser.add_argument(
+        "--max-pages", type=int, default=3,
+        help="Maximum Text Search pages per query (1-3, default 3 = up to 60 results)",
+    )
+    parser.add_argument(
+        "--merge", action="store_true",
+        help="Merge with existing scraper/data/{state}_raw.json (higher buffet_score wins)",
+    )
     args = parser.parse_args()
 
     states = list(STATE_MAP.keys()) if args.state == "all" else [args.state]
@@ -479,8 +565,15 @@ def main():
     if overrides:
         logger.info(f"Loaded {len(overrides)} manual override(s) from {OVERRIDES_FILE.name}")
 
+    max_pages = max(1, min(args.max_pages, 3))
     for state in states:
-        results = scrape_top(state, args.top, overrides) if args.top else scrape_state(state, overrides)
+        results = (
+            scrape_top(state, args.top, overrides, max_pages=max_pages)
+            if args.top
+            else scrape_state(state, overrides, max_pages=max_pages)
+        )
+        if args.merge:
+            results = merge_with_existing(results, state, overrides)
         buffet_count = save_results(results, state)
         logger.info(
             f"\n  {state.upper()} DONE: {len(results)} Indian restaurants found, "

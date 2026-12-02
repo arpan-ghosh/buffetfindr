@@ -56,8 +56,11 @@ export interface RestaurantPage {
 
 const CACHE_MS = 10 * 60 * 1000;
 const TIMEOUT_MS = 25_000;
-// The server clamps `limit` to at least 1000 anyway; ask for it explicitly.
-const LIMIT = "1000";
+// Ask for enough rows to cover all buffets nationwide without truncating (and leave
+// headroom as new metros/pagination add more). Keep "All restaurants" capped at 1000
+// so toggling off buffets-only doesn't pull 4,000+ rows on "All regions".
+const BUFFETS_LIMIT = "2500";
+const ALL_RESTAURANTS_LIMIT = "1000";
 
 const pageCache = new Map<string, { at: number; page: RestaurantPage }>();
 const inflight  = new Map<string, Promise<RestaurantPage>>();
@@ -68,7 +71,8 @@ const fullById     = new Map<string, { at: number; restaurant: Restaurant }>();
 const fullInflight = new Map<string, Promise<Restaurant | null>>();
 
 function queryString(params: RestaurantQuery): string {
-  const query = new URLSearchParams({ min_score: "30", limit: LIMIT, fields: "lite" });
+  const limit = params.buffetsOnly === false ? ALL_RESTAURANTS_LIMIT : BUFFETS_LIMIT;
+  const query = new URLSearchParams({ min_score: "30", limit, fields: "lite" });
   query.set("state", params.state || "all");
   if (params.search)                query.set("search", params.search);
   if (params.confidence)            query.set("confidence", params.confidence);
