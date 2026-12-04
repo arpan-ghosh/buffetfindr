@@ -1,0 +1,77 @@
+name: Weekly Buffet Schedule Backfill
+
+on:
+  schedule:
+    - cron: '0 9 * * 0' # Sundays 09:00 UTC
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: 'Maximum number of restaurants to process'
+        required: false
+        default: '200'
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: weekly-buffet-schedule-backfill
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check required secrets
+        id: check-secrets
+        env:
+          HAS_DATABASE_URL: ${{ secrets.DATABASE_URL != '' }}
+          HAS_GOOGLE_KEY: ${{ secrets.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY != '' }}
+          HAS_ANTHROPIC_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+        run: |
+          missing=()
+          if [ "$HAS_DATABASE_URL" != "true" ]; then
+            missing+=("DATABASE_URL")
+          fi
+          if [ "$HAS_GOOGLE_KEY" != "true" ]; then
+            missing+=("NEXT_PUBLIC_GOOGLE_MAPS_API_KEY")
+          fi
+          if [ "$HAS_ANTHROPIC_KEY" != "true" ]; then
+            missing+=("ANTHROPIC_API_KEY")
+          fi
+
+          if [ ${#missing[@]} -gt 0 ]; then
+            echo "Skipping weekly schedule backfill: missing GitHub Actions secret(s): ${missing[*]}"
+            echo "Add these repository secrets under Settings -> Secrets and variables -> Actions to enable automated backfill."
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          echo "configured=true" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout repository
+        if: steps.check-secrets.outputs.configured == 'true'
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        if: steps.check-secrets.outputs.configured == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: web/package-lock.json
+
+      - name: Run schedule backfill
+        if: steps.check-secrets.outputs.configured == 'true'
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          NEXT_PUBLIC_GOOGLE_MAPS_API_KEY: ${{ secrets.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BACKFILL_LIMIT: ${{ inputs.limit || '200' }}
+        run: |
+          if ! [[ "$BACKFILL_LIMIT" =~ ^[1-9][0-9]*$ ]]; then
+            echo "Invalid limit input: must be a positive integer" >&2
+            exit 1
+          fi
+          cd web && npm ci && npm run analyze:backfill -- --limit "$BACKFILL_LIMIT" --stale-days 60
