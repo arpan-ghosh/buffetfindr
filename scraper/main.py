@@ -624,13 +624,7 @@ def main():
     parser = argparse.ArgumentParser(description="Indian Buffet Finder scraper")
     parser.add_argument(
         "--state",
-        choices=[
-            "maryland", "virginia", "dc", "massachusetts", "new_york",
-            "philadelphia", "new_jersey", "illinois", "washington",
-            "los_angeles", "dallas", "houston", "miami", "atlanta", "bay_area", "phoenix", "columbus", "cincinnati", "cleveland",
-            "austin", "san_antonio", "san_diego", "sacramento", "las_vegas", "detroit",
-            "minneapolis", "denver", "tampa", "orlando", "charlotte", "raleigh", "all",
-        ],
+        choices=list(STATE_MAP.keys()) + ["all"],
         default="maryland",
         help="Which state to scrape (default: maryland)",
     )

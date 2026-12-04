@@ -47,6 +47,14 @@ const REGIONS = [
   { value: "orlando",     label: "Orlando" },
   { value: "charlotte",   label: "Charlotte" },
   { value: "raleigh",     label: "Raleigh" },
+  { value: "indianapolis",label: "Indianapolis" },
+  { value: "pittsburgh",  label: "Pittsburgh" },
+  { value: "portland",    label: "Portland" },
+  { value: "stlouis",     label: "St. Louis" },
+  { value: "kansascity",  label: "Kansas City" },
+  { value: "nashville",   label: "Nashville" },
+  { value: "saltlakecity",label: "Salt Lake City" },
+  { value: "ct",          label: "Connecticut" },
 ];
 
 const CONFIDENCE = [

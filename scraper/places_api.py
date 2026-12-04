@@ -64,7 +64,7 @@ def place_details(place_id: str, api_key: str) -> dict:
         "X-Goog-Api-Key": api_key,
         "X-Goog-FieldMask": DETAIL_FIELDS,
     }
-    resp = requests.get(f"{BASE}/{place_id}", headers=headers, timeout=15)
+    resp = requests.get(f"{BASE}/{place_id}?languageCode=en", headers=headers, timeout=15)
     if resp.status_code != 200:
         logger.warning(f"Place details {place_id}: HTTP {resp.status_code}")
         return {}

@@ -32,14 +32,18 @@ export interface RegionDef {
 //   (includes Lakeland) and Orlando east of it (includes Clermont).
 // OH split: Cincinnati < 39.6° ≤ Columbus < 40.8° ≤ Cleveland. Cincinnati also has N. Kentucky.
 // NC split: Charlotte west of −80.0° (plus its South Carolina suburbs), Raleigh–Durham east.
+// PA split: Pittsburgh west of −77.5°, Philadelphia east.
+// WA/OR split: Seattle north of 46.5°, Portland (OR + Vancouver WA) south.
+// IL/MO/KS split: Chicago north of 40.0° (IL), St. Louis south of 40.0° & east of −92.5° (MO + Metro East IL),
+//   Kansas City west of −92.5° (MO + KS).
 export const REGION_DEFS: Record<string, RegionDef> = {
   dmv:         { states: ["MD", "VA", "DC"], files: ["maryland", "virginia", "dc"] },
   boston:      { states: ["MA"], files: ["massachusetts"] },
   nyc:         { states: ["NY"], files: ["new_york"] },
-  philly:      { states: ["PA"], files: ["philadelphia"] },
+  philly:      { states: ["PA"], files: ["philadelphia"], boxes: [{ minLng: -77.5 }] },
   nj:          { states: ["NJ"], files: ["new_jersey"] },
-  chicago:     { states: ["IL"], files: ["illinois"] },
-  seattle:     { states: ["WA"], files: ["washington"] },
+  chicago:     { states: ["IL"], files: ["illinois"],     boxes: [{ minLat: 40.0 }] },
+  seattle:     { states: ["WA"], files: ["washington"],   boxes: [{ minLat: 46.5 }] },
   la:          { states: ["CA"], files: ["los_angeles"], boxes: [{ minLat: 33.4, maxLat: 36 }] },
   dallas:      { states: ["TX"], files: ["dallas"],      boxes: [{ minLat: 31.5 }] },
   houston:     { states: ["TX"], files: ["houston"],     boxes: [{ maxLat: 31.5, minLng: -96.5 }] },
@@ -62,6 +66,14 @@ export const REGION_DEFS: Record<string, RegionDef> = {
   orlando:     { states: ["FL"], files: ["orlando"],     boxes: [{ minLat: 27.2, minLng: -81.85 }] },
   charlotte:   { states: ["NC", "SC"], files: ["charlotte"], boxes: [{ maxLng: -80.0 }] }, // metro crosses into SC (Fort Mill, Rock Hill)
   raleigh:     { states: ["NC"], files: ["raleigh"],     boxes: [{ minLng: -80.0 }] },
+  indianapolis:{ states: ["IN"], files: ["indianapolis"] },
+  pittsburgh:  { states: ["PA"], files: ["pittsburgh"],  boxes: [{ maxLng: -77.5 }] },
+  portland:    { states: ["OR", "WA"], files: ["portland"], boxes: [{ maxLat: 46.5 }] }, // metro crosses into Vancouver WA
+  stlouis:     { states: ["MO", "IL"], files: ["st_louis"], boxes: [{ maxLat: 40.0, minLng: -92.5 }] }, // metro crosses into Metro East IL
+  kansascity:  { states: ["MO", "KS"], files: ["kansas_city"], boxes: [{ maxLng: -92.5 }] }, // metro straddles MO/KS border
+  nashville:   { states: ["TN"], files: ["nashville"] },
+  saltlakecity:{ states: ["UT"], files: ["salt_lake_city"] },
+  ct:          { states: ["CT"], files: ["connecticut"] },
 };
 
 export const REGION_KEYS = Object.keys(REGION_DEFS);

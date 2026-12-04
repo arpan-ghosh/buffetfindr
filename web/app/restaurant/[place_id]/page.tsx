@@ -37,6 +37,7 @@ const REGION_LABELS: Record<string, string> = {
   NY: "New York",  PA: "Pennsylvania", NJ: "New Jersey", IL: "Illinois", WA: "Washington",
   CA: "California", TX: "Texas", FL: "Florida", GA: "Georgia", AZ: "Arizona", OH: "Ohio", KY: "Kentucky",
   NV: "Nevada", MI: "Michigan", MN: "Minnesota", CO: "Colorado", NC: "North Carolina", SC: "South Carolina",
+  IN: "Indiana", OR: "Oregon", MO: "Missouri", KS: "Kansas", TN: "Tennessee", UT: "Utah", CT: "Connecticut",
 };
 
 const REGION_NAMES: Record<string, string> = {
@@ -47,6 +48,8 @@ const REGION_NAMES: Record<string, string> = {
   austin: "Austin", sanantonio: "San Antonio", sandiego: "San Diego", sacramento: "Sacramento",
   lasvegas: "Las Vegas", detroit: "Detroit", minneapolis: "Twin Cities", denver: "Denver",
   tampa: "Tampa Bay", orlando: "Orlando", charlotte: "Charlotte", raleigh: "Raleigh–Durham",
+  indianapolis: "Indianapolis", pittsburgh: "Pittsburgh", portland: "Portland", stlouis: "St. Louis",
+  kansascity: "Kansas City", nashville: "Nashville", saltlakecity: "Salt Lake City", ct: "Connecticut",
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ place_id: string }> }): Promise<Metadata> {

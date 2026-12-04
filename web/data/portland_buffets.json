@@ -1,0 +1,3668 @@
+[
+  {
+    "place_id": "ChIJf3gtpgQKlVQR1ga9AjCsvI8",
+    "name": "India House",
+    "address": "1038 SW Morrison St, Portland, OR 97205, USA",
+    "lat": 45.52016700000001,
+    "lng": -122.682991,
+    "phone": "(503) 274-1017",
+    "website": "https://www.indiahouseor.com/",
+    "rating": 4.2,
+    "review_count": 1021,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20092:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20092:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20092:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20092:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Saturday: 1:00\u2009\u2013\u20099:30\u202fPM",
+      "Sunday: 1:00\u2009\u2013\u20099:30\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 13,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 13,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJf3gtpgQKlVQR1ga9AjCsvI8/photos/Af18TIosK3wkklIjHPbBpZ9aEfWkCJzz0yS_yzz2fZQWt4wIA3DXrXp0EME_Ux0PjRZDrovqFf-mGfVyj52Otim_2C42eFkPbc570x6OWk71UBQQdIzlT3vIjgGGj0UylMDNTlJkRaYt-R9Wxa1b1Na1DNt4WXu7djih6G1LGnhh3X-HqIsqovOR96WxmarWUOS0kRM06sA1xZQ4fCeOV85hRpqJV8_d8BAEgovFGEqvZa79VBUNBt6vQXa-RkaMISBOxZhx3BZl3m1QXWQSa2VHzAarLvfGA6YeyWdMpf9O8Inxurt-m8uC2pspl5V4Job9F3scvhDjUs-uJaZ86X5DIcHTqlDtz8BfJ6-VTLo-pMDdn8n-RzNGCzzKtYp1i8QwTPbB2bZHuRZQYQkNW_gxM7WPSt1PHbwkHRIRzCJpLlMXOQ",
+      "places/ChIJf3gtpgQKlVQR1ga9AjCsvI8/photos/Af18TIq3gfnjvkg3erT3-yYLAWSGP7bdO3aNhONRZM27rK88l0rZjX1JSNLCRqYngcmvTdnV0wVmz9emrI1x5ozCBIedFDl07lu6On0C4rs1M77wkHq8LwQefnRONvl6pz9Bhna0Q8LMGUYLDHnA3zFMmcaMMJDeCLpTWorAXdX4h2Yfnn6dAk2_AXzt7sI6C4wjuP_HoOcOc_a9Gp2aaLKKsi4c-rCoQO7NF9My2BLOVc-OmNYGuAR00I9tnRx5iQyWxrs2KywbjPyKf1405lqZ-5xWc3t77SefI2PKtVZIjbUW1FaIK-RIrzYxs3WP39rbm1G_4VklZYoCrmx8cSXJne39Ek-TRjsUOHTXa69nHW1b9XXHjtKRkWQbll6AFDViEePNbRfqxjbFVj8hANgvQvJF_mxO7dY",
+      "places/ChIJf3gtpgQKlVQR1ga9AjCsvI8/photos/Af18TIoNaJcjt11B7HWu1ks2p2YUuLN0NAeedaLWJ-Q-oRhLC26wgGT7_bt0xCZPa2T9mi6wn5cYPquBUeLMFZ-lAAGfYL_1YTNUx52RLKifRnyUrZIAZinA7Kdol6NW7DypE_wxAq_k2DGapErD0nQUJ2-sqsKToM0ShyChSyxPX_3LnYAsFSRUc6-gfEmSEkNRelONXisVNJQ73Ta_ZrcVJQy8xULEHNHXsA4WogW4wYvF4ypWjTut-xWlBhPs_tnH6DB9J4JGxkLiGRydnO1kRxgBUxFkhsGkRX6JamodDtNZysRY89Uur-Ksw9mbm4SpIHy-55Ng1mTi_Iu3X2gngzz8jojYmuiswR2HaRpkoF4wm6n0sDv-OjIJnwqsGEZQ2k-X8PcgNbg9_-bw4Mr3FDZg8vuChlUnlasbqpIK0bcqAw",
+      "places/ChIJf3gtpgQKlVQR1ga9AjCsvI8/photos/Af18TIppZIe7vxzV-SaVYbPfu3kUEuOmwetd_8HVUpzOvtolt1X90BpudL5zHXjdt7rHkoR9bmR08IGKJi26x9dsGt7amOAwkcnmRv6ZbwFfR3PUh63LUVUf8CbqXt_cFGNI_ExKWGe3esm2tQNA_Zj8-ImanKNYgvhWW1oJyoHitKMgJpCtrt8yFm8f9g_b66mVTEJKA-Vm2CYVbOZKQshPystxC86JBsfYIbXs6IuXgOYy1J8y31es06RTw0fdoB6N6Pp4Fcf3VnqFv043eXPqhVtRoD2CoRr8B6N8XP_H7KJUJORKQ7O1RtgL_aDS8mSmo8Imomp9K43r38WrenBMVvozskFUl8MYiKbqTtVOkxrEfWukMJF605Y_C2-0Yu-mzr5TxtzZjTVo2i1lO3jDJQvfbl9W_6EOjt6cyqRFNF_JDw",
+      "places/ChIJf3gtpgQKlVQR1ga9AjCsvI8/photos/Af18TIquGA_nQ_axusk_fCvHs5tbPOaa18rKS85finFJWaIbVXfRvvTOBAYujHnC3W-MWLorPvZF4PwJJIqKMiY37jZj9G5NSKuZQsAGUECTQWEQbAYhaES4nRnb4SHzq8vc-IB6vaupLeiD3iYXZFtZQ376xBn0KHEUJ3jIjV1JDw38u6ZIXuIIuyM9qcOaYkOnhjTfJgU_etk3Pvgea6E9eCTmlToxDzEPLAfu57iEZxxeytrcIgOap2Od_GyMJYr8F0mv6jQxngJcn5kUtq0EFIDf1vguB3lkG70q9EIC8Wz3N0acF1IAbGPp8iW1O5KurLXQnIg9R1LG9M6MApL5P5SoExFeD6zYlM1RtybILORWKPIsoZT6HtPRpqH26eLqUJVdSM3_zwxHfbmneyeTfYkVIWdNc14"
+    ],
+    "types": [
+      "indian_restaurant",
+      "asian_restaurant",
+      "meal_takeaway",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "OR",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Portland / Pearl District",
+    "scraped_at": "2026-12-04T18:33:09.264861Z"
+  },
+  {
+    "place_id": "ChIJedK7E1l1lVQRH7k6BtyM0tE",
+    "name": "Sizzling Indian Kitchen",
+    "address": "12130 SE 82nd Ave, Happy Valley, OR 97086, USA",
+    "lat": 45.4343733,
+    "lng": -122.5724807,
+    "phone": "(971) 233-8899",
+    "website": "https://sizzlingindiankitchen.com/",
+    "rating": 4.9,
+    "review_count": 597,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJedK7E1l1lVQRH7k6BtyM0tE/photos/Af18TIpU8dQ9E9YzJcZe2JY91TvwHphZfdXmLY6Zbu_1fjmjk3audSiVggUM095dcGH96-QcQZVjCh4aUDff46lptWlMhlJRnWANZljDB4-74ENrMua9ohRWnsxIQqbBUyMjx_MczmRYz2RlG1q4K2Kk09EISIIrx-pVE5tL1n-aIPZyLOdmxJMMTJ9NJfsk3H3YUI6qLRFNJfwRt2jExE-7489E6_mOm5Km-pOGVwJ77UZKvXg8Y421karmNg72ZbZ5wpUnJPM4dVJhinF_7Sqe09XJClHrRRCkQ6Y3PsJAdT6IB94NpshlMoV4lzfoG8nMj3r3Cpxy-ZTYpte5VuGYeLGfOfJnb9xlTwNf444NTOEmijAl7LxiraN-wvAp892IsKgmJjpmWyjghdkPVxiqp2k5Qj3BmnRW1gnY2i_JRR77eA",
+      "places/ChIJedK7E1l1lVQRH7k6BtyM0tE/photos/Af18TIqFr8yz2UOvfqNnVKNgtcsKIcRaXx1AaAfNBSYvfCgOblIEAeDmVhZ7XGOz1RPaO-3nw_JIeiq8hLd5R4Hw0OxfUvcDLCVo71qICS-tVcZHe8p8ilzw7aG-AitvZ9JhLir4P-TQwJdWvqlmHwHeoYCLWe8vawPVoxY8RbpBrm2P0dMx-isAmkuzzBS3vvJqNLyD1zzyvUmVFPQtsbL2uP2crhNriqel-rezyWbWIWkW__Kc50utB1aaZUUzwbso2ybf6UuB3d_2LUT8C67e1ZOIMPMyPpnEif4wBQZ6NzRBg_rZv7oCnWul8ZsEuPJlAWmVxD_bYCxfAJf5It9qYBYZLZ1nUt_IZzZYUwkmho7UpLD8U5c36Y_An1idNrSKG5q_2srYJvO4W6AqHbKeYxZnmLqsahYLShV4ZmRWhmiaSQ",
+      "places/ChIJedK7E1l1lVQRH7k6BtyM0tE/photos/Af18TIrNcpdbnPsw9UiOPxrIUeEt9OVF6S8lgRfKNHvZlM8ZTchxqBEHR26tUeBjY3YfK6RbQzCl_QQBiq7X-Jop7Pf54wGZ9SM3QuyoMMqayLTOrmymzFFYB-0XHLHBJHSGun79pLnl8L65Cw7bmk7VOv6R0PrnUOWte3XSaupteooAG3Wdpcf3hwo03g18Yr0G5wZWRx4qwfWlvvlb0FzbdUxO4Jiaqh25OtK0yto-4abbMc_FlMJo8n4zr9As3BAfy9UeUmnirRvwDH4nNZ8tB72sfPTufsQcOPwkMEzfaEIFpROa40nMyszBWz57_iqoClIUpPBQHFdapTG-bUXK5ERl764h6qIJX1tqKMGFcqSCa4UDxmzT1xcRXeHss71miigCN8ryDDpzP4mjMtxWEWx2mpRnT6SI_MaxHSr1a3jUfw",
+      "places/ChIJedK7E1l1lVQRH7k6BtyM0tE/photos/Af18TIpKBeMlB90UYI6JIg9bImnWCoI5IzPdD29kkIJk0tdgIgeqwnbuI3GcZY8bxii332akW35zZpsDaxofQH2gi6TwkaRQJjdWE4rvY8xw9srlAAjtktdwL_w8dmiMBZyRlYEt5lwbdLzM9v0MLNgbSVaW9wTg-MPW4EjSPIFC-nPScu5lCcAphScELVDiQrjkxEZCHOPwq9_HCOezgdzwuR7zba6nXX-dfzvtsnlPwUovHsjh3Lidcjr1z4xI10VYOd7HjvIiBEAsNEgKUacm51jyW-7IjQpvdqZKFP-FsvQaDANYKrM6-1Uh-Lj9UqAi6jRIzeGVm5Ml681blJn1b0STXti9RT5sJSwDiBf4pROin-AMrCSEOonUeQ3YK53jbE_r0L_7ZrdtBs7POTJmrfgNn3ayVSAHQOCWr_hJlzVZXg",
+      "places/ChIJedK7E1l1lVQRH7k6BtyM0tE/photos/Af18TIrJdd1PTCWw6n5c70q_5woty8zGA9wiOmiMxgL9fxw1jn1P5r2prpm_zGS9CnIMq7ocM71aJzcxb5J3RmAdQ6dWprw1YAMXV2O8Yy8E1Scomv9wC_rTJ5ppvU8wURqW0BH4N-bgyrNCzYIT9Zmqu4_8YN-POf7OAmlFqIRPlgSF-3c_i7nO_fciwOn60OX7L_vaRGMxxqwKtTX0yiyZJ3K4eyfXBoiDAX12TJzDllZ0u8ekYAFs3z5ELfiz7nMvKTlVdDbGNEcnEaKkkTz5YBURSB_AyNCLoIDh4yVzGTijxsX3Rofim71Pp4ZDIQgkiW7t6oIDdg5FWofOosaFeCF53Ydrr5Dy5FhyhmWHpi5wP1vqugRaCtEox1lARXX7EgxuIGDkjsNkIbRERat4naGGqO6JNdqI1cfM_-EukaVtXA"
+    ],
+    "types": [
+      "north_indian_restaurant",
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "OR",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Portland / Pearl District",
+    "scraped_at": "2026-12-04T18:33:21.244772Z"
+  },
+  {
+    "place_id": "ChIJ_YI9Fo2glVQR5v3K77EehP0",
+    "name": "Dwaraka Indian Cuisine",
+    "address": "3962 SE Hawthorne Blvd C, Portland, OR 97214, USA",
+    "lat": 45.5119136,
+    "lng": -122.6215577,
+    "phone": "(503) 230-1120",
+    "website": "http://www.dwarakapdx.com/",
+    "rating": 4.3,
+    "review_count": 906,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20098:30\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20098:30\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20098:30\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20098:30\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20098:30\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20098:30\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20098:30\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 20,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 20,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 20,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 20,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 20,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 20,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 20,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ_YI9Fo2glVQR5v3K77EehP0/photos/Af18TIpQajcnKofRv8KPvST7fR8dFjXqXxAA03K1RytTygndUGOiCfSOvLol2yNjIvxs_88yyTK6jesXbckkFo8BRRQOMRmnqTOL-6HPJcPb3pZ4YkxqYes4rgA-opuxkbanwoArE6IBxeikBslmtgnbR080J5CAzD6JwjP0359_34klusnIoTD4GwKZujWMfh0k8cUDdC9oPI9w4KhhYZPzJKyT4Mmyc5XBooZb7JKntPzNk6SZLOV15KybiHk7TFCp-wfooTZpXfcE4hsnLCIYv5-rIL6PVp2XhWFBbab3f-L0UCqfBNluel29YkrQmChoNMtXemno1LnV5NVDMVNU5DUffkb4-_XqIrO3SMxHpFavN4m5SsQkst7rCF4wTs9JGZp2zt5E_fR63j74M16p0G07DFjldWrwfnAuVltxCCR0fw",
+      "places/ChIJ_YI9Fo2glVQR5v3K77EehP0/photos/Af18TIoyc36bdwwuS_37ThQm7kOAsVx71lbkM42OynRuw6skdegDlUcmqr7tzYTvmpV4KfvRQ0-UD1BFDBmAf8wUlhlgBTJF9MgQFYmtBmNbYdrQuim2fNkSuRAouT3aVdlNlLYYmdDV4Qyh99n784-4Xuxn_iCWQdeoQvteRqmmF3nqNQE4Rb8d-Fh0utah3_gVVoo3aJVd7YFMfcYs1auAu6dfAyVlfvzAzzMENtNW-BGTMa_JHtslJJkxQmOiaqODJaTqPiz4lzL6EoOPO72u7oilaJNITh0OSc8Xss2xvdtGg9eAa8ETjt3oiQkumCKvETWm_Zufqu5JjrmwMv3x8x254TNS-ciYcJC8qIG_eTKwHTVovrjj7_lkvQ-cxT1LvjDo2vu1QQBdB8QYT0FMogiGHQ2Bni2Jwhahg8eii29O",
+      "places/ChIJ_YI9Fo2glVQR5v3K77EehP0/photos/Af18TIqNtoCVq9ozCOrQZQiZt03epJsKSsWa4QhSCy4Cko5xag5Zz05JxCiOIeY7rXO5_pOd7g77GPCoOUdGbwlZJMJrI6iKytczUUdZk5tXPuRoWYP0k8KNK7DUol-a7Ft30FZeuPuMnWhkp4174L2E8RVxrqW2Lakyc-9iBVpOEBIhCQ9xHXmjnLtaNAwWTZgyoD4C55bvSTvY2et457TtfhlpSV7De1qB-fw3AMD8yBPRiLxgGQn6sbWU-FZd2kpUaU4-r9qnbY7DITBkFQODqdaWgIHAMdC8vlA0g-V7lwtcXraIRsZHXvf7kA8M3D9hJcJ1wNEzjTAlzCNy5FL0Qc7R15Gl_tgZwyOgRK5_JVif-FGyHz9ZUkT3pn2cCBtLLZnsDOvSFCh5wjODstXAHRLXCxDiPDBkkeQPYf2Ud6yjLw",
+      "places/ChIJ_YI9Fo2glVQR5v3K77EehP0/photos/Af18TIo3jFYf89fJvEt2fo0OXyD_Row38D8VsnpwcetO99OFQAXf242ZxGhWBhuAatQcB16HOQS0E0H669AVhINhN3FFf504NHkUABBk5yZO2GZTjceN-0Sv-4xnQUt3eMtIS_vxjpp7qKdBt6I3xYbqpFNuzemFqjW21IOU4112YQWpn98siO4DSkU0ciOdX3khwPQAkdEVe-Ty5lNNpT5DFWuxkq5m_-wh2PRF9Jjv_2HBBn94h6D0Nd1IaZ8XXbQMAsWQPUvzhRVoL-4k0o-fmCx4Gi_Kj_2VKWl6z85JAs7xauOqnHyotgfSwba4N8IHc4B1P-O9KfpAn6MO21cZvqnvfFDhCgOHnFiQP5rk0QQP3e7O5s2ZYHUG6IZKs5YY0OHGpmalU0iK1plEHD75Ckz6Rmj6GALryKQHtGLHnEo9",
+      "places/ChIJ_YI9Fo2glVQR5v3K77EehP0/photos/Af18TIomZjjH3_ZFHgn-4iNq-7kgGrzX7hCYRgdQfHYZsxpY3iz1TUFy-wb2A7DtuCL0grLvgOjdQn-0uqBRESdclQMUSeh28EMcBaapycCzUrOqeMxP-r03bKznmI3mLGLS6ZJ6Wpuh22Hm7IaBy3a8n-PKotFXj24kOOQtLSA481c8JyArsmfTCzfaG8kZP1THEFGfmU56JNlhEoMLFmu9K2VrlbDMFc2tR0R_KxOGquR0E9yGtJrwS4nqTHy1_Hjes-1QZX5b_Fx0GrK0tFZJTWNaZg0I8liI0DtP5K5QZ6IJR3hQQ6bTolzrMgwc709VsY5MAi28ldq3DWxCgRFxIvpM5w6rS8Sj2SgdQM0QzzG_QDTVuXwGU3erKzbk7X9c7aoejfzBqEp0OjaX0k1qFGCJGWFT1CaCG_5qQ3oZx24iDg"
+    ],
+    "types": [
+      "indian_restaurant",
+      "buffet_restaurant",
+      "vegan_restaurant",
+      "vegetarian_restaurant",
+      "bar",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 45,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 2/5 reviews",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "OR",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Portland / Pearl District",
+    "scraped_at": "2026-12-04T18:33:26.441548Z"
+  },
+  {
+    "place_id": "ChIJ30NfkgsPlVQR2CndsohOa_4",
+    "name": "VANAKKAM PDX",
+    "address": "14740 NW Cornell Rd #160, Portland, OR 97229, USA",
+    "lat": 45.5312428,
+    "lng": -122.83053429999998,
+    "phone": "(503) 747-2049",
+    "website": "https://www.vanakkampdx.com/",
+    "rating": 4.5,
+    "review_count": 445,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u200910:30\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:30\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ30NfkgsPlVQR2CndsohOa_4/photos/Af18TIoKdetAVp6gl3NmTlULKNvF2SVnJnQStXFb8cZqYvhwGCL1nUeZNAeuTJ2gELNCDlf4SrEXSBDs-cdKKTWc3ZxZZwAXkxEVczutm7Pmbr00mClncnQpm534E_aQDdjbHQpa4d4zeSnOM8rE-yyF06IvHyaRa-pdSsas6XR0roS88_VP_XxbtclnN4b6Y5H8cOldwKWLGHUoEyCjyWyd4oAIie2WFwXRoV_eL4GF0mOSvsmJrQgHzVPYsNtsuVNPBeuywyM_DudaGGYZGX81l9Q4hgEqJ3OeYkQSSSv6CPMnICrRMxLXDT2Yx4ZDuq6JHScYtY5ZP7Y76Ak3-ZqG-OUIYXSfO-UbEIbDZhjibnUyVkYCtiINxGvs3KsU_ktQXqqtX1Xo-Q51sTXo4Wo8OYA-WPDcy4Q",
+      "places/ChIJ30NfkgsPlVQR2CndsohOa_4/photos/Af18TIqbvdlg8QOauJ8js6S-joaJeP9zEh0fnqwPnGdk50stWuCM5DQ_XgTDvqSvwCa72qAN4-xxdBzqynyY3p14zCdEKlHxukrjQHO6-JdcyKzefEsNgTH9mP-xzB-yanwQsgPet-T3tlyBSIRcO_zjZQ_KZaPkKBwwZ-t2d3U8jhzI9FSL515Mj45t1Wx4DnCv7M53ic-iHHek4nb_TrCjyQuxSwMSk9OZUL04gx-g6cMUuyscQexhW8k2e-fNhG7nMsdi-Ml3FD1wnttZeuIGIASu7PXjYvFVbMunCpBIMERa-iKkVTTa3T7JxfYEbkYT9OaiJEJXausK5bdGIiUSHu6KS0t_eOlDhRr7goLPgbGy8osCg-AjJfue-Tbef_pvxfKaeDRUKgc1AI7D-ViAHEY5gO6f",
+      "places/ChIJ30NfkgsPlVQR2CndsohOa_4/photos/Af18TIoy1lmoFRDmHUaPruiR5BpGTFZGKWuWnZ4SrKCoIwGRAYA6JcUsHdn-Asmwyjbt3Y_L3cbZBVDr3nsi9pD4MGcveRGwT3Asz4emXgnNxVpI3uRjJeJ6O-45olQvL1stlYIQrAT4H3BxwsQcVo20pW0mARmv5Hd6T_TEtVOOpp1H011wB57580nxEPHIdW0G0aky0HPq3kS1Z7d0Yc3RhRPC6W3e5Qiw_5wQdmDQRUxD5W4QUPoYCq8JmLnR5e3_XbGYA_zbX_xlapm45i2GJ8z-ZpBkM7u6IkNZUXTavuKlCKrl3npxRikB84gUr6mUSRzAhEPRjeKo4S3z_Mu34L8aTHDnazjZ_5MbxPAG2EE-gWwnzfbSEJo_2tCfhLZRAX3nBCBp2Zd5_qzF-uLpKByMI9F_hEU",
+      "places/ChIJ30NfkgsPlVQR2CndsohOa_4/photos/Af18TIrU0KjWa98spzjiYMFwfokcyhTQqLPhCt7bQNsUjd21T9XUBKB766EbkGCRmqbNmrU5a_Dt5AacBkPkOZYrQHgv19J5DmPlEJt6b0dDnQFhWp6TeZ4cgW92W86F_pSxtzlkdBTp7lTNuZx_PWjkwUJ_yqF_53QMZWVV6xg8ceXLF4NTTh9sQ_LOQ8L4ODjMGBdEAYAqm1mVtFdWJL40ePqbIljv4sE2x7jn_i2puuxJXMYb2kwq4lVI3ygPMY8lUbSnlBJMvrnkmyq8doQMSUzZHvMiaTts4yQDkjQrKmRCvpSayP8r6evgBt_e3sJpBW-WmJGxv8Hy-V39vGAD0T6kJT7nvI1p3nybebfEy5t2qslVwscPC93OAAX7lF7djUuEboCRn6KvrXsd7sXL4xjtaE888ldDja0XyFcJFcAAuQ",
+      "places/ChIJ30NfkgsPlVQR2CndsohOa_4/photos/Af18TIpu7XdYXa8q5bIKzD3LAlEJzEHC0Z6Ni7udeZguLvih9BQy5ybjvORr5ONpueSbTp9oJWbWp7E_LAkOZogErEARSEWHbtMyvDXDkyx2pYb7iK-eLj3TANSpP08Vj5YVbun8fI6R7yUV0wXDnpajmoBV1MLhboQLZRmZoAbuHL4qQz5vF9VBIgEYLsSsfRhGjS9ytTLQQuSARde_-jyH4JTNl-7AQujLbDDiR4RVcHqBgWGdK0VO3j2kLl5Bs1SZaZEmP5NQmdjQ2xIlqg7RSgNZiBmx53jIVk7pgoRYchXTm7YDHlgAq7W7Ia_OW0C2KqIGsbbnTxXLHefx3rUL3uqbTx47Hv5PugGoxMpnwcpSbpUvrNh4DIO7pYl4qApQJwNU4D0uiMGgOlusfN2GTJ-p-zRjv094Sz8u3q7hO7ID"
+    ],
+    "types": [
+      "indian_restaurant",
+      "halal_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 75,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 2/5 reviews",
+      "buffet on website: buffet, weekend buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "OR",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Portland / Pearl District",
+    "scraped_at": "2026-12-04T18:33:26.859693Z"
+  },
+  {
+    "place_id": "ChIJXWS5QuUJlVQRXAfvbJWcaTU",
+    "name": "Siri | Indian Cuisine",
+    "address": "1323 NW 23rd Ave, Portland, OR 97210, USA",
+    "lat": 45.532319199999996,
+    "lng": -122.69882869999998,
+    "phone": "(503) 208-2259",
+    "website": "https://www.siriindiancuisine.com/",
+    "rating": 4.1,
+    "review_count": 1012,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 2:00\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 2:00\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 14,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 14,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJXWS5QuUJlVQRXAfvbJWcaTU/photos/Af18TIoQ1XJBm0h1o1AYHh9j03Uquuhg3Ll0F14sAyFOW64CmY4phwQIkuutl39E9EfZido2Yuzy0rE8GbnZuKcOT1BRQeBx49fczeFejq3FNjxlLmArMBYZ5bWhozl2fv9PQy2RjBaWTEl4aC63F5prygQLBioukJHN89C3sTR9tH6aS6cFdW2eib3AGD6u-uTjzp45xmCmh1cdjt7uQuqgvlNKd_GWDELEA90ohNOXpzGJkndLNhSm3iSnUEebsgOIufZOsos-DqHpLfy7vefzx8pJ02U1OI48SwqHe6-01g0lgjLRZPOs6-FHcQ6WtGjKz9zIC0HBfZRvmODEPY1gYKtsF08pCQvs44hHYxn_N92jHpq18ReXVGYOlotlhdMbM-4YHeBklKOzBwshQK1rRD8qD0vb3Dhq4xH4bXKL5IvM_w",
+      "places/ChIJXWS5QuUJlVQRXAfvbJWcaTU/photos/Af18TIoq5rKP1BVQE8Hz0BBQhMQLfmuRzO9p75DDSJS1Sz0MyZD7wppx5YA2mEp6onK46IYu4k6GZ7uriVQmcn6uyDmV1aprufDspqejsW9eFTsI35_cV_cJNV7klY0Sv7NVqa00O7FccqwFWnWtXz6Us9wQrDtVUgkyQVyDCjrOA5mspy-E8jtZXNlbb-EQ1N75BWAAECii9Dvotr3Ag2Cs66rxcOEGBF9c0lNmNSQsvmdTOwv4DzAHaJ98UmtdU2ULAEk_f1OMoGuXRMzemJihMIMCd534iafu-W2vmUnm9JIdUFklJSKPEhecgl_N519Z4ALit3SwCSNWRAggY4HFzy0-yQV0CpBp0OVKfZAODU0VhskN9x25EUYEj4li4KoP4Q0yNSh3tOkmubGmdWbFizEqwg9Vs7z4oHQvYGD3TmNb",
+      "places/ChIJXWS5QuUJlVQRXAfvbJWcaTU/photos/Af18TIoVzSfyxHe1k1R5vRJWl5v6PRxaxDNXGiHgT7xkMKfulqg1VvhxaS0sTL0HAMpOLcjJfoBuhfF4vo7ITPgWNfqEU6-KyvYO80tOwKTdwFpJufpLoOkRPMeCEwpm08PwPTnWaLeUboGIKhUkPI2Xu0Ww8sUOT0EcvhVcBMC50DEO7vMSGFR-g49h-PnAjnDKd45U6um_1e9YFWcEMSPKUznEbTUzYaua7Sq9kzq13JVxkePsT21rJSLM36PIcd4izec6ZD10htqIvhbLpQOm-sNvQ-tFjf_Hj_PzqTstbNJm1YgwWLGctMDdZz7g3DcPjt0ureZNFM_Dib80wYXco-B-OHfBw5sHkYvlQABTxYsBkqEHgrFWZIciaQQxZGU6OeVAB1spWbr7B4bGQGgzkE_-1dHE8xY",
+      "places/ChIJXWS5QuUJlVQRXAfvbJWcaTU/photos/Af18TIrREM3eNAUqPNSEE34OxkdAcWLkYCOLrKOZhtKSgvdiVzy57Su_FsKrmktKJB-6n7TRO197R7rfOs9_0oS9YBNrMyha1YdJKf7RcfoEKiPVNNPAfZtmqvRqfoEuXPmm9_cGg2TwXR_ZueUm01mOUKAUzIF_-Wlu9HWaIufR0MC74e7fxDM1y_2afrmJ3V5I4AM45TOrFkN3-toApZ1YFaU9SRVeCWYX6JI2YWzIlB_CUNtSHFwm4GF5w1bf5op8GgFNdId_7VQWyZizzWSX3Bm5zBepw9MB0GZSYlrTnKjjZEQgbRUdEjo0QjpZA6JRIhh1KGqSLLVn35RcN6uiF12Zjf5GL-O5HxPPso4tmuvnAsC-W11bPQAgcGAHiu4QvaGE_9gFpRD8QPY2lw6fFMKM7YDhXak",
+      "places/ChIJXWS5QuUJlVQRXAfvbJWcaTU/photos/Af18TIpy9pE5f2Ucv5fu39-GaaXD3cKB6Jc2pl9BtN2PGy6gKRDG2X7FmmkSbZLnCJUPR-nfajtnI3peoFxExTyYr41LdgSYzLgt7xpLUGbZwkCDW2pUbgPSVvmNQh9nM-IhAI1fMWFOQD_bQwQN4A_hRsJ6ZQorMxKHndED9W2tbjjOaLftXOqgLz8rMxwlKBypBxEDOiHYEyV7D4PX7T1uQeO1C5P5hHco8ZOLNZOOCsbXDeM5APf7HTFZ2f9E1ncrmSiKB9XWBTk6IR98u189GuSmLVozZialuE4SKWM-aBl7CBk-d2Ujh5I6GWo-YMyiebJsCn0Px1v4-Eni1j9GvIPwWJyZSB29axYwaDWBhmKtNCrACqDwIIgQ9pym391c5Ll5i1A1yc7hlAL4Bm6gcILWcYC2MVM"
+    ],
+    "types": [
+      "indian_restaurant",
+      "asian_restaurant",
+      "vegetarian_restaurant",
+      "bar",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 65,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet on website: all you can eat",
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "OR",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Portland / Pearl District",
+    "scraped_at": "2026-12-04T18:33:27.727107Z"
+  },
+  {
+    "place_id": "ChIJaTrFUceplVQRJq_S0Vf-rtQ",
+    "name": "Naan N Curry Indian restaurant",
+    "address": "8537 N Lombard St, Portland, OR 97203, USA",
+    "lat": 45.5902637,
+    "lng": -122.7544434,
+    "phone": "(503) 719-6168",
+    "website": "https://trycurrynaan.com/",
+    "rating": 4.7,
+    "review_count": 314,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: Closed",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJaTrFUceplVQRJq_S0Vf-rtQ/photos/Af18TIpXX1ktnzUnomafIkgCmFLx2JJGenHQuqloD4TbRDKr4K6-yAMY73alidTwv637Wf84gWSB7kwIZvvVxLj6R4Wz8tScnQzTZ013cy0kWAwk8hu8Sa8QNqqxgMI2VMSSKs30GbSQe1V5PUOoe69l21lwFSidJGRQ3FEoJD2yM2QZs1hy_yjHl13DUWJFdc5Wod_8UxAmPHKKAx7S2WaTUwPgyexNEv6PFOQZ8Mrs_3_LBylW0j5lTsPIZAhDDdF7L2lSfpN9b8Ui2yNUeos4tP0dzoXlw2_BK32-NFgGuBokBBpwEAjUjwE8gLCLTKVAI28LVGvTeCDE-cyVSyG7JuXoGqWkENjp7oNVoC3TKC9vcSpfXOl7CBQHH6MfkcGGGlaCDrJ4fi61S-QkEcx_eO49dmI",
+      "places/ChIJaTrFUceplVQRJq_S0Vf-rtQ/photos/Af18TIrIKj6K6Av36o43hXR_pbIEhKLRALpy7xGnMf-QF6uh-eJlIXt7thmo06bNniuFP5hjmNPylDWRisA03KcQgLvCoTdzZnyKZi56j_I0jMBzLM28y6bdilUjoJDoc7tqLSC2GPU3So0cmNsUetg4S6s6IZGlbGwq6e00Ysf_UXDwHZ9aDKfxf2GoACxofdG8vNQp9cU5pqS4ZqcAq6fZH8hQJyNODsDB1IsYWY8v17F6AB6g2tOQFFVGA72agmHrtbiqdPvgSsGa_rDYglhBntb1IhaeqRZc_ghlK4ChaV42vpBEg5J1HT1tVcQ6EFd18CKqXbPFyOt6q-RUNap3Idt-XjJ9ldC6XTEloWUcHhLsI2YmtkaZ0t-QY31cLTMICdr5mAOCyPOKWVeH2znH_XxnqDDqw23jEzxZXASo6l8Q",
+      "places/ChIJaTrFUceplVQRJq_S0Vf-rtQ/photos/Af18TIrKBXw761ABI9eLl4vTIwkZJATO58ZQ7uSNKg476vVouQihhfQlLITI4R1y4I2cWYgxmmqVcCYXuXG29zNrKREKOmfsVHCEhwInHNsQcRZv6f34w63Ogs0ujkJtDZuRUzLqa2ACBlHQV0Rgi_tZlCLxgTOkNLmVl6AT6-kqAuVNGigwoobvK7OBrWRHhBGM63Arev3Oxsg-Nl6eoUI2UtPM8Uo_ppiz_ivNLqv9TVDtvMNruKEbmookkr1FWxz3iB95w4zWbH3svKzcfZHw6KOhiyxyZBJWUv3nbbeQCwytF3XUjJ73eW-5kiEl-azFlUOAg5CdxHPtvNAiC6QL2uJcOWBfX2GUcGL-zswIEqVN00H0joTVgcapYCTvFhn4znmIKa42N_8jZwGLL06Q8nKxLhg",
+      "places/ChIJaTrFUceplVQRJq_S0Vf-rtQ/photos/Af18TIoILjrsuYtPbOk1IoMDRsRsfNynCIN0TmnM0xMEvb9U7nyR5VTx2PRNJCQogyxDIo-JhpAc0wqKMAJR-Wa-QHN1PfxwySdMJ1bkD40Birluz8RRFZUkaPDH89Pkp1KoR-NxjAaInLkP3IdxXxFMU9gYLmcxhUcKrqBI_cr8zAOQUkv-RObLcJwZ0_EfqleHAshLkW70NcWe0gR78t8P9Vuhj66XDXDhnejGvEJyHBHySJzFHb4B6VfwV5wZHb7KVxdHAJjVluszKLRYvADBfykyI9MOoCVvj9pNXAPqGN6nBKbpo4_iFduvpAyUczEUPTpuDb5vIIrVaSe4dUVyAoDpcjohct_rQ-YvU1ljOQrbKBkM_jvxo3UtYCf77vKgmSJrJaCm-CMDVxgLjaWw-HIM2g7zjco",
+      "places/ChIJaTrFUceplVQRJq_S0Vf-rtQ/photos/Af18TIqV7Yvz2QerW3EE7BGAIfSOnTdRM2mHwVf4ucn3bBGg_OKwnPfasnHvoEt-vBHRyVPIEO6xS0Mii5C_PSdSKHzzsHxQUzYRqnuVL7gPTVLmKQAZwPwKFyVXyXG5leaCuWGi7ngPRCm44_VZMy2f_UUgW9hGciwhgYaLVpG0bJFbNngFHzXuLiXN_eIqoRf9UoGl8JdBgmgrcIAKvIMwrn5cPqJwm-QjlVARh0ukerwpGvo3o29cQRyVN-zJs4lmQdFFUtCnR_mEz097-TFiRMmwPR43tHMlM8_USKfjSagr5K8M6xxaz4TafptQvTYTO1WNy9ne442CGoKZKMIJjB_yAKUXt6A_zZz0v-A1n-ohonffYC_gnhfMssVko363AKtrwQRqlKf3h54aQPNT1ss5hfFokPn6rDG7mvvo4a78PQ"
+    ],
+    "types": [
+      "north_indian_restaurant",
+      "catering_service",
+      "meal_takeaway",
+      "food_delivery",
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "OR",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Portland / Pearl District",
+    "scraped_at": "2026-12-04T18:33:29.346416Z"
+  },
+  {
+    "place_id": "ChIJe-6Cl1GhlVQREFIKNsZ9AjM",
+    "name": "Namaste Indian Cuisine - Sandy Blvd",
+    "address": "8303 NE Sandy Blvd, Portland, OR 97220, USA",
+    "lat": 45.553188899999995,
+    "lng": -122.57749720000001,
+    "phone": "(503) 257-5059",
+    "website": "https://www.namasteindiancusine.com/",
+    "rating": 4,
+    "review_count": 2339,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJe-6Cl1GhlVQREFIKNsZ9AjM/photos/Af18TIpIveZLXXnCzkK5y2bYQBKmKa9T8Cy33qRhf2JnFRWrvtA_BXUSQzkJnBfJWJ8nZS56MmJR3PbIuO2v9mxgLRspcUxnvETuW5X0SbTwLWIAoTZ_Vajwb5wzmaHBXYecKO-VTo-lRkHTb6GHD9y6NZ9FlbYa0KzRPBASDVzorXzK5VzsJA17GJx7b2rkueRz8Iyqi4zUaX6H0rlZ9BrqL03mVaNc3O6iEjG17qcYX0wGDKM5g2uTYFeWcfE2317aVHbao8EaLf1pxjh_ZjguLq6gDO2ZDLqL_PQL8VL1g5RwKu4ifY-47AEq8GRbpPWt2uMjcYARIvtkdJ7eaYbEZ01wHij7vV7V4k5_zq9L_nWFeJjFubZtPFIc_8SebsPAsriFNmFukfgSWe79ecUtEYVtqzK6",
+      "places/ChIJe-6Cl1GhlVQREFIKNsZ9AjM/photos/Af18TIqN58ZxePSsS7QvKMj0aP9TkK6uDW5gfhRRq8sg2SyQYU4Y1_DO4eX5E7QBs8u5f9OX8-BOyDhv-BtIg8DFbnDE3mWGDO0t3GVmA_zdFOWKbKp3XGmRg56640TpgVsEi6LYUhTuCtv3Ta6lAK91SDciTVfMMPLGaGkh9__PR-UuY9jxiD9ki_4E0NaYlqUDqQZkza6Dcsx8QJZSIA-ok-iZi_YQpCk0L4VKx-gdv5k4cvGcDiM4o69D4GGD1vVA5zBlbrH5r5frmFocvay--S46oD2ElXwkDRUUGzDWtK99KyhWt994mcgfOu5fSF6-JRKBNxlxvMzP89u7TcyXAU7c03CQMXjlfmFSMTF-xEJAJYDk23SbuW8vU37dYGjKlFfu6Uun3GzqK6-IgOyYSsxcMdGuHIM",
+      "places/ChIJe-6Cl1GhlVQREFIKNsZ9AjM/photos/Af18TIqyEQlDiiVTVnEy4bFpoilH_bGllto3-szGuNek_dRP1wuXPEyx8-G6dK5yIVykimn01ymF0IKJgn_fYyJ6kO55-CUQHpQUsBNCVIlzMsbg16EjTyn82-iOFeU0EYSZn4vCQJz7OAZw5hutI1um7165afNOqi3w73VYNKZbUhZSzMK2ZVYnVgNklvHTO1RQfegl6uZKeibpazLfFNZmfuiS9-3GV0j_NgcclQMdBMDdA6De4WOQzWxG1-y__-2MLvneoDka8tuflrI6SnzvacaQG0qxhogpZFNEMXeZhyvvArUM6k7RW9Lbrf_CLQLFHk8sx3A9fOV_Nss_cUZrzL6vjAVqZow-sEh9al9nz5MoTLBph99DpgFfBkPPRyHywrk7685ZjfJUjkVW-za8U0ry7vtIpogWoGw",
+      "places/ChIJe-6Cl1GhlVQREFIKNsZ9AjM/photos/Af18TIoHvpyqif8jP8KF9JR46l-jOvpbQJAGHw14RtjS6VNDpYVdA1qP-H8oQKK0DY3XAgM--B1BJvBlG_TFE9tFtNgmREj6hc0kRd7z7fSURlqP8AYzo-LGMuEZiE11Ei3rnWmwteAc0GuLsvOoYHR8sEILfYXYOOvnsfcZMiMBqVp5mYe7wI7kJaE1RFzlQF4cMvsboJQ57PeYy9SW0wK8JCNJQNaESVvwedAN5AdUHtbPpP5IKEyrXzaHnZqAvHm4o2MzqwD7IY9l96ihTnSrr4VvgYc9MpKPn6N3FqbwwfDuYw7kt4o1npMAmA3OLVZ7ukKVQoHZ4fvQipNeSNPZO6ecgzE_gk2lHy7C_PeLBEu0rLfiCVukOpomFx-Bs7L3hXH-Sb4CJSEcDsGgYNH0xD7g7sIc5K-yXqPqDa22WSRIcg",
+      "places/ChIJe-6Cl1GhlVQREFIKNsZ9AjM/photos/Af18TIpRgyK0b_7fg6y9cdAMNQ829LLc-qPH6-rTpKdjBeuv4FR9euQ5s_m3AxtWJgJXg2s-aqBD_SenBGvjir_CbzUuJyUaHsb-MzYM6RGfudCwBTle4Ps0RPYzj736UdT352JfvQ7LU6AwUHmV9TsmPU7JlrFhR2RqjIpPD-lo9E7pF4GRC9FzDCxCW-nBU9CK08Ov3BFQih3BCspEjgQXjDVcMl1GnHpRYZLGwlacs8Y1iaOCUDspKYbsiNsx31wC_VqgCf8mnwEdluCyoLKid0Z-bHaGw1vsyXGY21fIav14RGS5h5RLiTWWx4N5cC3WhGG9WI1pWWKGtM6d-BAo-j3KWs_y4Abl96T98hqGQdrQV42p_JdUsfrRwDRe9AULE7ZBQp5t8-LemE8xiuJ4Aa32w7n5JizWNfVxCKKcZkYj8Q"
+    ],
+    "types": [
+      "indian_restaurant",
+      "banquet_hall",
+      "buffet_restaurant",
+      "vegetarian_restaurant",
+      "north_indian_restaurant",
+      "seafood_restaurant",
+      "pakistani_restaurant",
+      "meal_takeaway",
+      "event_venue",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 100,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 3/5 reviews",
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "OR",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Portland / Pearl District",
+    "scraped_at": "2026-12-04T18:33:34.591344Z"
+  },
+  {
+    "place_id": "ChIJW59U960PlVQRHHpHJrzcHmw",
+    "name": "Ganesh Indian Cuisine",
+    "address": "14603 SW Millikan Way, Beaverton, OR 97006, USA",
+    "lat": 45.4951945,
+    "lng": -122.82695760000001,
+    "phone": "(503) 671-0432",
+    "website": "https://ganeshpdx.com/",
+    "rating": 4.6,
+    "review_count": 839,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Tuesday: Closed",
+      "Wednesday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Thursday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Friday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Saturday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Sunday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJW59U960PlVQRHHpHJrzcHmw/photos/Af18TIqjEQbTcMfDdAaMIecagSY9jjnAr_AijOoa9XNksA_a3qBYk7gs3R3RBG-TxdRDt0xDTaLBUrDPFOsxLPaKCffwzCU0Qphlea8GjURMYzbNVj2lKST2uTQ632d-JcBGavASIjpkvoMj3GWTfGGIx74VDhcPkRrqIVhDiU8sfdjfnDE1WtOHUQB0OjQA08hM4AwFbXWxKHMKWUHdP3-uQ2QjbwtqrqPa1KpiJG4ALqopxOu4leU6_TbQuwaBGxaWSQyKdAM_oEZmiwNwsITA8nSoI-YqbzMrMtF6xQYQwCuUXy_WgRdgANYKf2QiKnuQmPr7DNHCAZydjfJVxB3B7Bwm3qIjKGQRbkZASrkY_ksA3wz0Y_tzLjEY4pelZT94lxlB5RThV-pLsl4cEJJjOyl9Lc8Ew1lWMKS_LO49n2lTNA",
+      "places/ChIJW59U960PlVQRHHpHJrzcHmw/photos/Af18TIrrLPiRE88fsQ066HCrva4J18aIa-7mFRp25aggLyRsX4d_VhDkmE2uAPNhfz-gmd6UAOSwDHAQUlpidS9PgjwIrb2O1fH9o_bqHeP4AaKVTOhXiPbeAo8JNcKl8zPQ9EiS-zjPtNDztuNjCh9yorunf1rHRnkYl_zpf3JxeksMCj-EP7hEnxs9N-PeayZto2-aNvGHMAC-5ILrhWqb2WVzz5hyEuz0RUFjgB_XKKXbhPAh4ry5j2Plwnbzefnt4zRz8ajbozXrIEGKdtC39S9w1jD8ND_ttrcGy-BgyggmO_xm23O4hDWuW8U5tTbNxonynD_vC60OxfIjrYld2ilI3C5lZAqghzVlZc8rR5YuDquBp2KplqqEoUmW22Idn9mvLtXr3YXWkViJv1zNEq-lHtbBXYo",
+      "places/ChIJW59U960PlVQRHHpHJrzcHmw/photos/Af18TIoHfF3x5cEn7zE6NaQJIj0MNdpmCS-argz2ImnyNk7Lr4j6NaFckPcwNk1sXiBIupPA1kkKOA2ifFxjcwi7R9L_yAXtHwpUMDw-1WLwssqAw6hitcpMp8WZvs2SucbCA15zR1UJZ3f5b2reIkN1-tFOyS2LaPRy4jmx03XFAM5rOfqhWGSjb1nPRb90u-mUFVfrU4zQXIvqnr23QEPXfeRU1o_08jE8ri7QYyuQc0dIEVUEMR5GP606LhfnJrcsRJbE0aYPU0DuYQCB94-IsO4R5hgP_t7UUIQG4Hl4XXeLEhP_kM7MAGCTxhb_kaA2AbK4_c9fV133ZrE7V4I-Gq676eZjBA7vr4IAH_uOfNVYtGEghLyEmdnvVeomBlvR1Mg4NX1_UH_jzppaz2Ag_mqq1H7Lqj1Hrer-6APXsRcSQg",
+      "places/ChIJW59U960PlVQRHHpHJrzcHmw/photos/Af18TIpaiXDwUhgcWrjzPkmv7qspntzzwqEqP3SEW0ReDvLaHlQjs3aAzhDqcLCadYia8_e-iCPVseS8BQlv4o81TS61EJsW7foTm3CZDWKCFJUrVIaG_gRm6vBdaV_kGJZnPG_Sv8lO5akszaHyEfHpZNEluZ7rEjkVFNBSeD7NFAi5_v3nJTMPkjzmjTe0b-GzU729V1Yl8ywFVV7nh1we7aQzKXUA9c1_Y666trOdjBPWLye1EhFLdhHpitiNiQ0_KXsRktnavoDV8JDn0rnq7WXO-WnKqcO0GUv1qHwfBfexSgF1j4O2Y10Lo_oirq-u-tGYqNbM05-rzdmQQe-SuhXB0pDrZN4LgxUp5BOZXPDZ8aCTFL8mVlMfww7rEUFT8w8WIc3SbGWbEVBvoIpyWW0Ao3-mGCbctGe-pN9rYjrBxw",
+      "places/ChIJW59U960PlVQRHHpHJrzcHmw/photos/Af18TIoGZ2wXnhYZ0EnJ6ml8Hv_l6l5iOg8KlQDqDRcOG-cT_Ayp2Acn_Xw4V_HFpWca7TFGW1Oji6qRgEBcYHEemKwKIOBUSsLk8yBCOHucdbhKZhcfLXgmErOyap97esv4vyGSBPCLXdPxFsI_j4r6vP0rCyb11VYcf35ZGLQICiJG4gO5j8JIlEV03yJUCsxBF9WKs5EjxkA9OIo6boruSY97-z-ehvTpuXK8T--dSx6IRioh8YzH_woqPuGaZ-XU2kts80bhv5KL9Rh9-oefXJ4etcJP5--29H70TpIIiaf49I1Gny63SJRXW1BMaQb7FOyWrb5pXICzxMeaL1RCxzHqNfBRsOUU5Egkv5rKXiDuTpbAaN1TTI1uixH1sVMY5RGtTXMfcBAoJgyiKj0xmSTGdoSnUATD2_ZV_OouWFH_"
+    ],
+    "types": [
+      "indian_restaurant",
+      "vegetarian_restaurant",
+      "north_indian_restaurant",
+      "pakistani_restaurant",
+      "south_indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 65,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "buffet on website: buffet, all you can eat, lunch buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "OR",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Portland / Pearl District",
+    "scraped_at": "2026-12-04T18:33:35.055632Z"
+  },
+  {
+    "place_id": "ChIJLUfoF7WglVQRCTQrSo62RhE",
+    "name": "Namaste Indian Cuisine - Weidler St",
+    "address": "1403 NE Weidler St, Portland, OR 97232, USA",
+    "lat": 45.5344688,
+    "lng": -122.6513498,
+    "phone": "(971) 319-6176",
+    "website": "http://www.namasteindiancusine.com/",
+    "rating": 3.6,
+    "review_count": 884,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJLUfoF7WglVQRCTQrSo62RhE/photos/Af18TIo3nJAuxYjkyr2SBeUN4B2dYNq1RJXUPuSrKZ5HnVzs6n_Bdv9ivjmudA1Z-XTA-NHhMtZNWGrLFHki5BUrzRnsvH6ojy18r0Xd_gckz7hZID1Og1nGmKjBHTtYXG84VSZjNAva5V6dnqjYY1Ur8qhIr22f-4lopWRAqvzmLaB7AjBIDjy6KD9Vwn3tfrixOCIEYCY8K5Z_5Wbae8cHxpUmMB8bRxXJCAs6fNzEc5sxJykhUy1m-iQnafg2K4p3uuJih3luxJSRYcNg4xh7IaT7kRCJu4nCo60dbnqxrPtE1WsD4solmOn7nK0IBCGntl47Zx-yWtOzOEQDxSI0bUDzT48CO8laWUA_ToB2XX6Ty1m0-Ew2VOBHnokQTOxgBU3BFZ3Qoq-_ELlKnNjDlVXq5e4",
+      "places/ChIJLUfoF7WglVQRCTQrSo62RhE/photos/Af18TIoA7gQlGgxmtQPcQ7jLi9723PdV28JCd4dDPmQQgiWKlcPLq_OpjOW_XsGzsVKhaEI5uHkBR6i2IIHNB9Cl8nU4siHTcxsnYqWk-vAuT72RsDAqN7Rg8szLc07ighaSQvLVhYubADyT8f0uZNboUO3sQKyB4d5oCwx4skjRHspaF3h-bZkDPYhocP_xxS1OlAqjZXQ22NG6aWg0BR4HXlk3zMGXZ4zMZdTRSaWg3Z4EQyFGAKOTWjnF8dFC2ObIdqgxBRWVkpGHJ3wtuhHJmNtL_GB4zKLwX7s7PQXXnKbKqFKRl7c5j79O3z-VDwDsj_BDpDUeUdzSuoY5tZMXLpOtgycLabLuTgA6ADnSHMQVWdKyRKi3RKaABGP0SeHpzixXlwYfcmTX_r5CfVnklvLzpzOkZZVAL17LInTLcNTBig",
+      "places/ChIJLUfoF7WglVQRCTQrSo62RhE/photos/Af18TIqXMDXhOXLflgiBsHhw3ujDiYxxc69N8K-NoiQOIqIgsr2GjPVQI277OMLWC6TDR2xDB3pE9EVwvBlfWLXiAfY1S2bYa6Z-hwndbAM2X9pVZwr6s75xRnAyqFNypeHLOQMTx6DB_hc4Qw3oUQlMutko4OfqVsGJLR4h7Wyee9VOEJC9QzYyUuWmjiRHdw7fh2Sy0AC14Rw2L5HTyrjPm_w3KnKTAk07bJTIaDeHeZby3m2tK1yyCjBs2DadAIoCI0T2XF2Zpm6RTOVoDFYMvuLBfRncYUHyD5Ehqk5IqlWbT4I2kxDkxkWyQ6Z8CnkNXWmTjtNmFoZbp3iJLpAVkyh8SZJqDziYJcM9hWkiu-RVSNcir_OaLTibQZbjwMngXwbE_neIH6M_zT61HvizHthUdBQ",
+      "places/ChIJLUfoF7WglVQRCTQrSo62RhE/photos/Af18TIqSi0XcTOWPea1XVs49D3mBx2t5yH_aT0mngBAK9I0xyGbPz73J4AhSBJJ3I0JUSnFYuWUk-HANFsKpOPZIJTErjNFRsJszdHPh_EMJ1L-gUtq8-kItmo5mG1Cu3FDB3lpEJdYZPictnvJ8Lp_zGoPSNiDrb8tx1vqABJt9Q02KFU4qsz4DQFw73boXXx1FWegMfxZHaRrCalMHEyYVlcIo-U-iVktEyJTW3PXuYrRXzplsdSNVQ-_AjrStQ6hyK0JoClnTtcUfjWVaBPqh8Sgc8xQYVECNSY2wJDHTLs_PEOHTymXdRFcQki01UM5-jlDZho08qdfJMkOxIVPvSwphjBxT69XeAgdA9d_Sh4ZdQWel6kLowDIVsfY4D0eHke1wzLKOJqQXiFlvUv9Aon1eEvz8",
+      "places/ChIJLUfoF7WglVQRCTQrSo62RhE/photos/Af18TIrQ5Xnb9eQxh9eRlhTniSj5IoOap9zmgSOjqPUjX_FQ2QBfV3UYmX8TbHh3xBOZJmZOp-G2YsdJeRgBhpNol-S8f8jIUJFyX7UhCxfoH9iyW6FUiiMIp2uci6xOT80JKQ5EkbRsqcjfJFB6nUnCwnXQ7kcwsm5c3KIwu8yQl9M37ITlbqPfNXRrfP28sk4DI3f9gFAT8yPqJxMn2r5gI6eZ2pVvLE48EDov7EcGuA3bhS46uug6RmRmpnrLH1hLUbeirdCxl8D1qpMgSdrJy49-7a13x5iGU3pg9AuFetJjSnm8WvPYWOoM1AWZr5skydFOIjWFh68nXkbMxSSMSu1megmvKRhA92wRMJ8ziDoy_V3BGHqzlUlX1NboJSSp_70vHPR-lYCP5_tOEd4IS6x_cNqTYrQ5AfMkUKWocx_7OA"
+    ],
+    "types": [
+      "indian_restaurant",
+      "vegan_restaurant",
+      "vegetarian_restaurant",
+      "catering_service",
+      "food_delivery",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "buffet_score": 90,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 2/5 reviews",
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "OR",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Portland / Pearl District",
+    "scraped_at": "2026-12-04T18:33:36.208088Z"
+  },
+  {
+    "place_id": "ChIJrUGEPOgPlVQRBZSz-TYuams",
+    "name": "Desi Bites",
+    "address": "2760 NE Town Center Dr, Hillsboro, OR 97006, USA",
+    "lat": 45.5396278,
+    "lng": -122.865666,
+    "phone": "(503) 464-6855",
+    "website": "https://www.desibitespdx.com/",
+    "rating": 4.4,
+    "review_count": 1291,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:30\u2009\u2013\u20099:30\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:30\u2009\u2013\u20099:30\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:30\u2009\u2013\u20099:30\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:30\u2009\u2013\u20099:30\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJrUGEPOgPlVQRBZSz-TYuams/photos/Af18TIokFSDwP4tEOiDUigp-KdpVTP1oCv7uHYxGryBvhkA7sdl9_s8HrXmkA2xREfY3chAmT-9mTo5ZKVvxHqkN-W9m9X_fab98p9YP7F8wRrCjVSHWLefXrvWF6h7TRzJI1z_uzDVWxE-yjxOpCipVSo0nQUHUX7flxg-UmGfkJkSgMra9EGZS7hYFDRAyKbWhxFbraGz7u4ZHnu6S3wQGPKhju57swU07lE-Zz15bgX89D26nYnOWT4dAzqoVhAhOThI8fXQD-Fysd44iVIELx-Fu1wg0D0rIP5AbmEuR48pFYAizfu56ViZiothmWwOd23vl09YPk_fjna_yoQUolA16gaPaeiw7fuy40yLy8EBiWrGhnknU7oLzh70QPBQQ7FjTBik_9FSBjcX75WuR0e1eosLgA5s",
+      "places/ChIJrUGEPOgPlVQRBZSz-TYuams/photos/Af18TIrUwHx3iMBtov-XXKNp8Q90mZ_1vNYfegVh-FMVIuOEB-CyR0IpaplnUaNnc5L56pQfhZxRvemm5GH1GSJQvDcOkdWUbVPfrucufFlxmoHaYxvIJ5qW_N5y7QT8CNtJxULk51aHaP8C2KAh_21rFG5vHx1cksh8xRichnG1xTgOOVUUDVqC105kzLs_ByjBsejetmEUSma0LIlUyAjitEhgFTQKrJ3t-fhK5j-sOS6nwyqLWffdDICE558tp57SgivfLD0wPNvgcXFHh5dV3WX01FeGrx3JFzVq3r5v8wQCuzcqLlNEjZ0dVyHG6OJ3b3JLVxpC_9XIoD939Jv8homN8UpHZghBIhevwD0Jib5Ym_T5vUX2PmFJbGQbSXal9qyJbuePR6WS7dkTfeGKVyfV1Tw",
+      "places/ChIJrUGEPOgPlVQRBZSz-TYuams/photos/Af18TIqokygFovRz00bBc98eVkVPozDP07zSC2jBGXN42kvXwxpBJN98j48IGfCl_WQElB_6QhRchTC_G4pTen3DnWoY2WzOjwxPkYWpVrof2s_enmlLrW-f26qqNgRCzAgfb33IKWr9qbq17Esm5lJRXqbakPDFyf-Dz2-upePdkrhMjN18jlgQvW603ZtEEgE6QRHxxPey0q0ADqy9uKLRaGoOUyQC3y89qIxvjRZbT5mnsLIvXGDY4Jvi68hEakSSqLOS595fR40ako9QMi0x418JChgpkJcpG2jvWbk_5RorKsRsNtwRU6gvFmmLyz3muS9yy2zK-OqJltBmLgCARpRY1ydqRGzaXtxUtXiEhy6XLJdcl3nAg-4r_Lr6XXxjTCcFyFxGhMPvBGPVk7zsANf2kygrBNSdKNIHz8N0ury8QA",
+      "places/ChIJrUGEPOgPlVQRBZSz-TYuams/photos/Af18TIrlFJ0QLJNOKEs7z_ZeFyixFyAmhBu2rPticw7uxQT-Z7suCCt89HB8TZU2D0-qkpfsbSP8_hIgZAxALtxRlVcMYbPTy1dVtZyYHY_OxiMKQClluxGnrzwjpdc8bjiEjT0SrH8F9wTYRwWw6WRbXm7ARocWrTdTi155936F5G9Ihjtr8l5Vb-twHSQtHG8oQ36w83OBncggGVIR3yeJMZZsp91_-kDg76MXz4NYQm-_6JLuxqinf2wuL3oRiEddeXGqvD7IYcTJ-Q-ycBxHabg4p2-3lYWu191BnIrONW69lbtfro30ZnWpM9VdHXGArq_HdOcfVAOMKrDM5Q_5e_xxIapJATjgUnl9v9lYEyNX-a8YqQyTlVnB5bXaH_WoTPB-xTRf86CAhyj4FsZKovtj5Q",
+      "places/ChIJrUGEPOgPlVQRBZSz-TYuams/photos/Af18TIqVN2l_cTkoexLhJFuf-q6pJr60ebr2Nkik8R95rUZ0LiZL-kltN-tu5cC_pPxsaSvKZuv70PrwVYdY9NVTG6Fnmz9FqKF-CQuRRiTrV2Vbu93_Aidm9kBCgAEBHpoUae5qmFVBp9MBhbEOerKdiiGxW1dSmPPTxfnT2xKq4Wu87qiiqpEY8qBorJtloenscrv6KKuXFbmT-BCFmHE6ehFYiiRnbiJ9T5vCsGHUJSiIxndxI64waOnw_iKxzjDL2NZV0YajlPN0SNDDTCisosulcQKNF2HJXT4slH0E7Zxe9zDsI3sgU1HMgNUpQJL13iDhYgQAn5H1Y-nPrqICPS9pOzLq9JhPzsOevjhFm4yAnoMyRRb32rMIOHoGBAhBsXGZQUr7Ac2-imXAnsugsK6j9l5gpamUpIe6UfJ0Rjkl"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "OR",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Portland / Pearl District",
+    "scraped_at": "2026-12-04T18:33:44.082263Z"
+  },
+  {
+    "place_id": "ChIJJxhyhCijlVQRwTnDUK7tX4M",
+    "name": "Best Of India",
+    "address": "13882 NE Sandy Blvd, Portland, OR 97230, USA",
+    "lat": 45.553240599999995,
+    "lng": -122.520099,
+    "phone": "(971) 373-8334",
+    "website": "",
+    "rating": 4.4,
+    "review_count": 177,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:30\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:30\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:30\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:30\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:30\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:30\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:30\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJJxhyhCijlVQRwTnDUK7tX4M/photos/Af18TIoUlo4dKX37YAfNoX0JDSO0NZwdwW1fQqY0eAvXxbvi_MflQ5wvVkdkulvh4G31XRPJ8aIYlczYI6bgvxmK53Zf8bjvyBfUSDhYdpv3rUTysibQNZdDcdx36on093Swj61PPuWPfCMfhg0Yb_rkSDG52rfAQPZ2Agou-QAtHXKol7gGDYI2d4Esw9DXCbzF6xguE0JnxFHNnvTuarEpCusZPYpdi6APQLbrN6hr5LSp7V3pUpvXDvB81RbtpdI8rQYhq8hHA1db-iT0n8ux5yUE2klJzw1XPCPmJJDHTr3Dd-7p1j6m7IoJene7BonYfCjZ222u9wgXFrVS8oxQmSBo6fcyY-qHXptIag3e4JeZXms3CNJYePGjxjDbkvYjB3GnDfNj0k8BQHwvd5SxCGtZ5kA",
+      "places/ChIJJxhyhCijlVQRwTnDUK7tX4M/photos/Af18TIrGUo-l0GC_fJmGIvahzBviigk3fyKOchOkz2Jjak8oWv0jNDQia0n1bljukcaamPQaEwdM4s8eKd344w-gnStUdcGqpH6O4BYLJPMffa-Tz5BfbSzqC8nRjonGn5gwRs6K1f8gS8JpTtKNImbyM1vsARmViUYF9BH8BZLmHNcGA-w0wyZE3hA1uZXmXkjPq47MLXdWec-S9sjN6rvtPiyjApHssFGTuW05mkA0KffF7h7Q5YG9PvqcfcjcjPpeBHXVn1uVkhWv2mx4viJQujVjhOa5j9TpZPQKC0-wXz64DQjGTY13BeP-25a7JV8T4fCHeHaSUaugCVhuo2BJcdJW46SF5CJ6rVuMDb5wUA-xtMGni1mSHA4gDHP5whDIFpr4XJegzC83HzKMWSC4R3GLf-2jNWZ1mHR0vQNfLWFkjA",
+      "places/ChIJJxhyhCijlVQRwTnDUK7tX4M/photos/Af18TIqqCvUqJYW1UilJlMDTjNP_pi8LmYnqGAB1t7HzK52KPm1uqobC7nfAhfTkS0Clu94Yl6dFb5rPFHafySJkXQKP0Uue3en8s6EosChxlfu2sRucudUmt64_zO5DnEI89XC1aBwaDBRIUMczgiTUGVXnr7xiDk_65TqYHCfsYNSeVEWS_nRE5vWXm-5fqNPE0UVphNtwhA-eI5ZwvIqUgGjbR3tLqMm-eywR7hex0UJIqEvEyNXYl4PgsUe4Wwlg0kMy82yBBDRC9IIC7DUSgqFJO6omOC7on98gwDPwMWmVUV13uK7TpRlV-b1TApmXkJgaINCz7aj2R8p0kFjzB0i57yu2pToMoRz4fbGpiYD3zUAszKPsz6Sp1o51FUcejECt71-YXqVhzc65wlnWK5I4sk3phhyprXijgwmArnav",
+      "places/ChIJJxhyhCijlVQRwTnDUK7tX4M/photos/Af18TIqn52kuOL1T_yLL55IGIfQ5sdm05heculi0lyQchD50WpBdaUryYLqIKdTmzMs0-z9weTiYW1X_ko3OENcAp77mMxXnolFuMpvDub76lnukqeTP4g8CSuCqEemvspxJWsC6BL-JQczS4AsKPwm552i8x-__bInaXaLlH-7UeqRmGGrZLEPBN-KlEUEP-Apb0dE3o3GHLK1QYAJZ6sb8o08F69RLEudUC_MQgG7iLISGFrbTyYT2OuKdNcIx4IASOdIyRhIbIBXR7fKYdlFzBhG5OoQMZxR2iM56tpevk2kIDZrRrzjWbbehVC6n1Z9YiDM-C5HNocznDYtJ1GWPShfvdK8-o7vf8GOuomosTm8PMnm25pxbLCjSiel8lIeGJrRltrLOV0UAA8A8cWFTZ4w2p-rad7Okwi0zHdcc7WcX",
+      "places/ChIJJxhyhCijlVQRwTnDUK7tX4M/photos/Af18TIpOlTnZ1LcMBPzGoOgGrRGIUtEDPW1ev4KnO6ZbSqQcQd-PjeHqW_KGAt4oWVc6of_dAEvonLiP-VWPiiBOm-X1rBFGHWgUsnx3cQqCI6Ybay8F-rTkLStPaA8xAZ5FB9jeN66U_jT99QxZh2DynbNfWGtTjDW37M6YUtzYc8QUk8jiZKj-YrHViFZTSLH75VMeYaNFscDg95-34IKoZ7o3pb2aq3uim2FXQPuX9Mch5vniK1jW7-XzrXwn7s1a20sQOWnlelY6AVacA6c5BI3c9ibZrPIWbKzXVWJmfv-7Eio6e9V6uRrobYjeoT5HBGwQRX7i-OJlu4oeS5KdeFN_Isi0TzswBOhwRAkNa6O4A-aF6ushsLXhBua5youjf77c6RyAlUmOL3lnj4mEn1pb_q0DYFBlJ-ioJ9OxoAIx"
+    ],
+    "types": [
+      "north_indian_restaurant",
+      "pakistani_restaurant",
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "OR",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Portland / Pearl District",
+    "scraped_at": "2026-12-04T18:33:44.793669Z"
+  },
+  {
+    "place_id": "ChIJvWqFtvEFlVQRX-oq_aNhvXQ",
+    "name": "Bagichaa",
+    "address": "4950 NE Belknap Ct Ste 103, Hillsboro, OR 97124, USA",
+    "lat": 45.529974499999994,
+    "lng": -122.9318868,
+    "phone": "(503) 856-4055",
+    "website": "https://bagichaahillsboro.com/?utm_medium=GMB&utm_source=weblink&utm_content=bagichaa",
+    "rating": 4.3,
+    "review_count": 69,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: Closed",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:00\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJvWqFtvEFlVQRX-oq_aNhvXQ/photos/Af18TIoJaPIvwvcK1OyuGvuBj3vynb2DsEf23LJAXIuri1_zLbkYRcN96mKc-cdUt0F1Ek_Oe3K91_QVpzpq3bPsw1M5c2VI3vqdOISLWjuQ0CXkmAkxbMYmFNVhRq_NPPchr-j23vzo7-QPpR_NNRtzrppD5X5K5kGW-ugwXG9LIPYuiH0bKXaLTHivshK2ZbzRBt0uTzuROOBjsqcF2c3gZBLRIYnwwrbvMLojZ55re9-KFJQHfsSoIjI95B0vqSgclf7kgX_s3xyXMs8lQpBN_oBc7aueDllSGLBOnMxPqoN1dBmURhGg83iWt9cLFQZlxhRoCpt0ok3VKu-Il4Y6QF20GjFVr9g0QGZu6kRBWTdYF_Q1HbYBfCR7ncHlH9HUjvPuThmXXLtALU4zzDCN05XitaLPTPSscEZVmc1ki6XzQQ",
+      "places/ChIJvWqFtvEFlVQRX-oq_aNhvXQ/photos/Af18TIrvAFJnMAmiyeJt7RqVqswjUcqWB7X0lc1AY7IptN-cBxUZ57WB_D4tNbttSybpxqvyQ7rYQ3ZcWoLieQHfjDAWmA0K7SLS9FCGEIz3bvVSKELRJQKK6itQPBkxB_eAlJb6WUxAtlNJZhPDdSNQuqmtOZ_pz-8wtaAiuG-tNMp94p1Z92SG2EjpB010wpgx4mowKlp0WUqbg5OmgiIEDla1kPB0MRBzeodIA0SbyAFWW1wv15COoSAIeipmDXQDWUzJ7AC1GdVCP4DCabs1_JLJlXRAkuIpRvRGKBr2k2fdlKJzs0upoN_l9p5S_skj2ig5rruZ_Tl4JTWZLvFY_29oj72L4_RiI1y7K-aOEHhBffuTts5jfJJPIUDJORFMYmLPAjKxroIH8RKazfM-_kzbRKjHrbKm2S3FJEFX3eo3DA",
+      "places/ChIJvWqFtvEFlVQRX-oq_aNhvXQ/photos/Af18TIoWbI1P2tKKEu452fh9r1fmV9IuoQ7SxcfQiulPE3tYXVxgMu2l5_lPXSmTOXz6zgDK6pKwat_jscReDE5j9cJwZzgEt5OQic6ROf_rlH6Mfm8EDksUq1Yyv-UPWzEbDu6-vCHR8va_5cwhn0ZfnyKdio8wVWUGs6kQF6ES8leRgNATPgLJBJ8OQApr2dd46v50mIdvf_WN5inVc3beowd27QWHVt-mFNZm8id0OjVobtO3h1hDuy6fLpsbDUCcKc1b9u7a2s7NQfTvXdxJNYCLRlk5G8hcJWV8MvnF3ffngPhULmW-MJR5-li8Owvm9QCNLYerf_bc3ZXm1V2q3OtbomQ6x99y6O3o4RJ40jVFZpTN9EgOvNJ0FbIM1lx-6bUstpO9BKnGipB2sNW8xHsAoplWBJUXjr7EaVkSC3VxUw",
+      "places/ChIJvWqFtvEFlVQRX-oq_aNhvXQ/photos/Af18TIqcmXaIxIT6aP--miz0HjtS-N6RuzdeipqE_wBWcIZaDyALMd7KaxQ4YtSkpvnIqRFRUmguWQ7WTj8jvGlXBkBLI8WuwNHs7_Gxl51aaBgLtbKu5JR9XEg4P58J9nTR90V2X1LlZ2BLPjxmp5VpOZbLYvCOcvZfhQmaBwY99yl8-UekLv3WaL10fgQpY2Z3zwpxExwddGGtKrsXAgyW0CqXlNMbxZ3lMJwN9SHZJCaVTzIHnnilzwkjlk70ucglUvrQxfOxCaWEhxklckJp6C8337TJAgPzRtnhXgzmBG1A8ZEvnKHDjMrSs555vfWcit2_mB30ToMgi6ep4FSm6tY9ihKKsPV6Cpk1DLDuV9-j4bZk3o8F55jEiHXva6o--HIxPofI0PSbr1QySVa-zwAUxb4Riv2NXlZTQuUOWKlHzQ",
+      "places/ChIJvWqFtvEFlVQRX-oq_aNhvXQ/photos/Af18TIrPKQkrdQpIHv-Z3-r7sPJ8nA_MFrr_Pr_p3UyyXj6sVLKN2p5GcwzLQ9D_CuF-_qc0HZ08YuOhsxk1JxDtrC12mcaGS4mMWA6hjfXf24y_PALr8Bs8PmYKFrpM2vO_S-vYY3T0TLahF6kd77smixfBNWXYM6WeBxvqOlpskv0eeg949nV9RM6vWgtkDnxKKnvSV9f1H0ri-YSKZnyokuVnsLauwW5DRUSehrHFl9cYGT2QrkMmKqvgxBytxJcxTJ_D3tTwly_5Grt9Myf9Srrze4_JE4O54arjncgdlPrtUbDM8z16VsD7Hs_42M66QAPj7yXvZBdTKvNYNtWIWK0ORP0si_yZ_5iCTW3bsFME7mf4bDNp9s4kXFzuiBsoa2S5oX6axMgQWWFCOk-_xExCo-eVL5ZIdUmgtFobQ-1NWA"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 40,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "negative buffet signals in 1 review(s)",
+      "buffet mentioned in 3/5 reviews",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "OR",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Portland / Pearl District",
+    "scraped_at": "2026-12-04T18:33:47.645492Z"
+  },
+  {
+    "place_id": "ChIJY03LemkPlVQRJj8Ky8rUZ3w",
+    "name": "Biryani Corner",
+    "address": "1889 NE 106th Ave, Hillsboro, OR 97006, USA",
+    "lat": 45.533899399999996,
+    "lng": -122.87151589999998,
+    "phone": "(503) 747-4770",
+    "website": "http://www.biryanicorner.net/",
+    "rating": 4.1,
+    "review_count": 1467,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJY03LemkPlVQRJj8Ky8rUZ3w/photos/Af18TIr9sA15ys-DAyfxT4Q_45aBNp7hOgEOb-hAfTdxAymhs7nsWpblwUEh9ffFp5Muzk8BvfcZf9CuOg5b7Ldro4kF0kBM6ksoS9qdVHF30n6WpKcCy5ZRTVlElpgTJ8sAjLBrEhv8TEBuj5kY3rMbA1LqdwSpF4GLvqBXRfl3hX1IQOhRr8lnNDO2MaqrI4vl-Leawt1W8raIaeta18y3eTRjTO979R9_-V-j6wLQyQ4Es6jQUeMgECJ8XsWwA-0oQvhfh2V-dWl6xbRSP2kYdSly5cXkw_Gh18Hv_LH7MXkbctYuVUmv612WLciDVR7l6MY30ixYldS0iAzAybyL4GaO2N1udt7GyqLYMVuSuiRtZfDH-34kY2lo__WZ_iCpdHq4FEo4j-rZudGhs8fItAjDKaH6Zbu-dP7MOBAsxU0QwQ",
+      "places/ChIJY03LemkPlVQRJj8Ky8rUZ3w/photos/Af18TIox165qeUsRJ26XlzZOYP9jp7LbtSnAc1YTAqRtKKV35F4iMDgjpZGkz8MSincDPdv8f_dNWh82eiV1uc2dNlR9r6nK4q3xtuU9sHk5xbSSaGsezRQ1zBSDcx1PCP8gWVTjJ5F8WwZq4rpri4YUGUB5uQxOn4oXmmoh8Z9w-Jb2vHSLROW2aiHAMixDb4cmsLelV-wfEPPoAhC3mEs-3HUS68W5O31KsGYBayXhnAuF6Y8b_kAM3qyao9kNT9EW_JBC3gelC9VLeJy-mk9AAdTLKiLoqJfCqvtT-M6Te_ztk2jQkUKTz0SppWiITI0rmTpjlR1oZjRNDGV7ByN176v9XBDQhuHLlplJyAldyhOaMd7ysNMML-K6P3VNLp-xUDHz6J_f6Dtaks9RDrjRAIUAWJQVQupuEVRbd-QnVA-n",
+      "places/ChIJY03LemkPlVQRJj8Ky8rUZ3w/photos/Af18TIqciZsl5QP-pbxpIzu2Zo3ZOrPPDFRtEkKA2ppATPYPl5RcWy8JuoVrUsvWmU4KrhQ98yWMHR6fAv0ISJZnMGfdHOPkzhOxgfsXoI0y9m1qhYehvA9BvVNS_t3yuasnI9r3-NtQWwIsmiS7WKF3dVTVWAzvMPlSS38jLUkPJoZ6RxxWEyFBwpOzhxCyF-XKEAM15kj-dhoj1oMH2yQzEjqT3fStZRP6xELXW0j0j2A7iz3FdkAqRlGdAGZWPKUPGhkQatOwfg-Fm50oWxn1lcPXIez_Uxvq39Qo8ZyZJu5vs9fyN37CdVBrTksggHOCjg1rJNCgpGMtOGAcopE8ASKYWb20dZSXqeg9ZuxyHD4KgG7w9rdEeHLrtbP1nZdUPz3XrHW2jrjJRgnHqRI75IMwqyifjs12SnEGZCvpfq4pPQ",
+      "places/ChIJY03LemkPlVQRJj8Ky8rUZ3w/photos/Af18TIokoco2owhs0UCrNdaE_09AWNOgrS9FQHRWzZamLtOJDYhhbLVNKvOt_nbKs5cJ1zbqE3KxJy9zsLRU-_4IHVwE1YC2GSttUhLXs7VsBgTRxuOqwjbRr4WtW5a9qzhGK6GBA7o2N36_ZBV_iSh4kHQmqku9yelhpwrF3cTgYluv2X3Hl4nn4aJkgjv9Vms52m-kjdi02sdpSIicu0aJVl2SJ3Yz_My_cHO5P0jvAWOgGXb-M4hEgRB-JHLgScSzSo3lwFA52u4dFattbM7oxDCRIL6C3m2GpymdIBKLIjEEQM0C-A2aqZbSpzKwnEDh6QMxRvWuiNwHTmciNUzNnbMnU4vXlfUYLTvBeBzLJ0KR9tvyHX4ioJO8sq5kZzZydkExyAmeKi8u15X15IhutOGZxQ",
+      "places/ChIJY03LemkPlVQRJj8Ky8rUZ3w/photos/Af18TIof_MV4nlnkkFw7hQyy8kg9en4HhUqQLInhu4ajn_tYxRw_213WAjoTu4boqaqGi7TYKaVmXy3xmnAf7OAmZ8eibpEjBrtqfiV5NO0EelUv83dfkz51GFIXQaETVTkY0Ye6Y_iiYdygMjTHp0GuIWMbn0rONTlWTIYCR3ZFVglh_NOPkEo-Q1PKrR26ubaCvaRrlgr586JUR_CPynq0N92acaIbaS8A1krbO-BQnqGVpgUMlM_ItJSVmb_MM-S8z06CJ1I8S4RymeFnD4Tg6c6IID8N0VCEgEo62YeCKELtgq9O3I2TfTnv9rupVgAuCd_gnU5UF3wrRvTc0mM3m-4hwN8gnV9wL5uR_BxUhuCaX7y73KP7ibfjTGCtbc4e1QfiyWWGdq7DPWHhNNSIPQpJp3yOusG0I6QJgA2d5V_3"
+    ],
+    "types": [
+      "indian_restaurant",
+      "north_indian_restaurant",
+      "south_indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "OR",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Portland / Pearl District",
+    "scraped_at": "2026-12-04T18:33:48.276011Z"
+  },
+  {
+    "place_id": "ChIJ1QbLdL-glVQRFdW_eficGkI",
+    "name": "India Grill",
+    "address": "2924 E Burnside St, Portland, OR 97214, USA",
+    "lat": 45.5227584,
+    "lng": -122.63536529999999,
+    "phone": "(503) 236-1790",
+    "website": "https://india-grill.com/",
+    "rating": 4,
+    "review_count": 392,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20092:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20092:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20092:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20092:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20092:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20092:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ1QbLdL-glVQRFdW_eficGkI/photos/Af18TIpUBCVkIlOpofP-daV2AP-h-btp3yuyA9r64sFv34RFKWMZeOXIeQCNAg6OJC4deXKfOGhR6ntZwcSNsB5psBS0FhI9qpT6TDI21-7LEid8lPVV9XN7vnhMYy_5cyTgCycuyBHFiibgtITBFpt2UvrQMbPjrv44Et1TTTPKtMkKYPXKo7E6_zhKEnakc6sX5NsChzeXTAljm2I2I12i4bLUTaS3UGBXil7mLCAqKeox2CaG_M1uxTgUU0Dv7jAM_QiMI8zYdDr1GMGTjySXaIMWpjv2KOcwX840jpI7UBnpsWYx4SBZPCY-Nollp2mzM6q7f28pQB4dlnZKyCXND9oYFIA_bc81O9nfg5tPClZm0gyFx-3UwRd792s6-WxRpZnA_-Fk2cHf9ytoEv0vzBUxdoLDcBE",
+      "places/ChIJ1QbLdL-glVQRFdW_eficGkI/photos/Af18TIr_95F9n2GQQbDhIpHWnI0yARcRNMflXFN5mlnEIb8RrTfx7EN0_VPYTQVvMIqECuOJQuuoQcY7w34p2VyGYjBSrI_qvJBHSPclDpGBU2K6KdMb8yKoBtsu3E6TTX-cA2Dj6beT7hWKjjKgIAB_JOreEXIoE9co3Pf97O-uj0NlXlME_nVlKxbVemVx33PuPQd2L7ylWzJ6tiEfMTkBQJiqOVFuoQ34NELYJ5r6FYe6U4mpZvJ70WJ1H4txubNEP-SBLSOSrqsg-lLye-OY_N6yiQrlFNo3A5vcjHKAbVMfSt9Mi3i_MTi1T3oc0v0BJRdCv0XSvXUB6Za9R02k8GnxmOXl5VZZg2kmsIa-RvihGf2B26ECq03ipzb8-M7aWhLiT8zx8WIPr6zNeDHAv-KqavfslcmvLkaAqNtLez8rPw",
+      "places/ChIJ1QbLdL-glVQRFdW_eficGkI/photos/Af18TIqJ6ylRn_5TR-j5faU21TIEtzKlpFRrpRxczzO3s6BvvweWV17aBuEwdibZ4DCHeIiofL6-bXIbZj4fDKaWZrCpe625RymTf9PNi810Hs9Pii-szNvAwavsV7mC_OiADd7PeY-ku4ytA6Bgy1L_0mgPRZ8mGB4x0zSdC_BclIhjwvOmWFqfme12mru5Sd8w0DCwBjReB5svDgSVJB1uDSsomIwanJgIrdVvCve7k-GXJdVpN8MQgEA3D6rGtiUl4HpJL1FvQmqNY8pDby9ZstRw_qsrXstqac6qOSw-oiUEk0QINa5NM1CNJA513b0-DwYvkWNG5W-05gAv9l0v3YEP5LNM6G7PsSvj7-2VZw7Mb2CgpSpOAKxdNAxlY7he3Q-TFaoBKaYKD8wyiStIsyKK8fg",
+      "places/ChIJ1QbLdL-glVQRFdW_eficGkI/photos/Af18TIoZZ0V9mn2L3Pz_tiQg6upjQ0-1IgdfadT8TT1AIxAYGW_-JDXOT8iPYodbP-RharMHJNP_-DvNUvi_iRcAji2hPCjUY_1U_Ep17ZCl75wqKYTRHTdNVaPOjBaKWI1AcOftdZpeFr_Vh_nghuvxKj23l_gMmfRyY-0cO_TYO1iLBF5ZL98Av8LJHeEg08drAiNoBr4H4N_HSLu4Mjjs6mB-B_QlSD3Sa9oRfD48CLQmuxzs3_HPjjj_TMQTa_XNAi4AGlLoS10-VZmI4CC3LRt23knJRTF4vW7j-OfFvEP_sRbQnm5ajxKpACiFh_QorTnmAqbaCQmEleGnctIJQtfJsFqJpMzpUiX4FICCl3aWAaJ1o0hDzHUBL3qpGOJQxsS1qxWK2jUNDMKq8mKnR1sh5ciqBTz2v9IBmEyc9Nin",
+      "places/ChIJ1QbLdL-glVQRFdW_eficGkI/photos/Af18TIomJfO2FeGG29JmO9LRwWf46NQdfZbAdMA1HaYFlguj5hGcEDmR8DUpUk2BBQe4Fa6aiwv7kf7ew1xZSYQpWmYxEf-FcTj6dvJBBO1qKLUD45IeU7Fx05X_M4KrFMidmbxeNG25_iZcKfJ1K5QRVLBCytH7yP-zer43cU4UVjrAVacAUz76G1TMuE8lwHLZzw7O-Uo_Bbv-vJHuZaOotOY_bk9DY76Avy0-AUImI6qvPwhhFSnrsE7fiBOyHGXWSQ8xQtkZjvukw9CCbCPYCdZ0fIBn6sHiKcHVN2mhmnIu3_1SuWkJ9LxbMCrvIRocpXrW7_RRld5dazxbZpV30tP99ePz3caXgmGYIBDPG1NQ_2ODncI84Nbeel5rQ2XG9WVlLcAmqz6kbk9yq0ooCR-XvAc"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "OR",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Portland / Pearl District",
+    "scraped_at": "2026-12-04T18:33:49.241910Z"
+  },
+  {
+    "place_id": "ChIJ_bMGPGAFlVQR36DsjphtVTQ",
+    "name": "Slice and Spice",
+    "address": "4950 NE Belknap Ct, Hillsboro, OR 97124, USA",
+    "lat": 45.5300738,
+    "lng": -122.93188760000001,
+    "phone": "(503) 856-4055",
+    "website": "https://www.sliceandspicehillsboro.com/?utm_medium=GMB&utm_source=weblink&utm_content=SliceandSpiceHillsboro",
+    "rating": 4.1,
+    "review_count": 1049,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: Closed",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20097:30\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20097:30\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20092:00\u202fPM, 4:30\u2009\u2013\u20097:30\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20092:00\u202fPM, 4:30\u2009\u2013\u20097:30\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20092:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 19,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 19,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 19,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 19,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ_bMGPGAFlVQR36DsjphtVTQ/photos/Af18TIqf515Z5h3pehjMXqhD1WjM--iYJrJlsxEu_oKsZxRywSRkKsmqmLJgWh5epWu_U_rnq4y89ffhIq_Dto1bLRYj9A5rW2kQbNG3zraTG2HaZOnVy_JFoBZB8SBtOqTH0yLHrrnvYHsrOTspKlkHgAvmJs8B50bvlScRqmE2Q5VpEZDsZ04Rml6z6gOscCqJgHxqsbPENJKf8DJo345IRQSsnH_FEe_X9__yKAbILLINImK8VaAFUIlUrCyRrDlNNMkbxAcocV8L6lO9ngEKWRKUzMyn50Zv2Ct00_DbehXOqG0du16YMZ_54qPdNUnaA6DHEx3ygeD3R1C1TWE9Nkc53syNR0I3kJlBiB6bazRrzpRNXOb69JYpq0SbmT2EJ2t5rjHcnr5r5XLYnbEMnqoW6Mvc",
+      "places/ChIJ_bMGPGAFlVQR36DsjphtVTQ/photos/Af18TIrGiK-wZRkvHBM4Ci0utt8t_H7_alNq0XK2qzOw2ePVbIr0LmjzfvAyQYBFuHFaWerpulNKvECXKrJCeJACoq6XO7ZEp4WiAZWXPfq-6S2S0op4EaOXTERkJ5PLjFt3k7rLaHTA-n1rLrk0YTd_rUvRlgfyBe6TtjWk6_4RPutZHjUB4V0a5iayujewbHAL8gQcG-_4-wZzKpmuBLDc9aWbvmG_aNdS5YTyxmcOZAgVdpQ0QIbDC5p8mA30tL_UkiGfPa44IZg3buC4fJ_1wBvAUHayWDQ_LQue4A2H4BJJDV2QZ-VHsOdECJumCPWVIzRieq1VEXhMW9JBF8n2-J-2-Dp5kwv3yvuBNl5W6S0mPb0RkusFKf0ikQqmZjy8uQzDUteQYX2DH1Q4Zej65k6cBLM4drdpt7INlwUvTIlSaQ",
+      "places/ChIJ_bMGPGAFlVQR36DsjphtVTQ/photos/Af18TIoFzfWJ-DUPFu7h8v5Dn3-1IVAsMutbHrAxSPJ3_hr6i_pF6gHzJKeDrl2mFwB-OhOkAUcldt9SQ0u6IW7yzTq8sPGNzIupQyYGpYvOujV3ACxrSAN8T_vO-s9AgpomH8HPy8wdGGNqhiRJNMguB7EL-h1btRvwRMmnYHCfGzDPHt2OpO0pExM54fr2Qx2jaBBG7mQuUZK3PN1ofzBRbqxzw9eMOenMVSdE90fE9N3YkCjVDCWl4I2QNhwXHrI_Zw0rpqQwdiIPHYMlcxGKCvBK5owge-W3QuYC_VMw757toCsbSCoclNY7ey4LnMYG1BhyoCvHcVdmyFkg-3EckWm096K0NLm52eG-zOE2n0jpxusE-cuDYJqeMWWAN7AmshWqm8eoQexPaIKCDgSWhmSjtQ3NxbO2w5bdf0dZ86Vmsg",
+      "places/ChIJ_bMGPGAFlVQR36DsjphtVTQ/photos/Af18TIrr9i8xCGXRogWi2NV8TgoQi41qpb8R7p-vmnkt97LmcUjsbSjUE3KTp1jlstZBXrEzMHvX4yfb14V052DgxafKazDxYujj9JGwYbQ1SWtKjUpYc2JZgbZSYm_4E8gtORoaFZQppiI1qWY3NMxyhamz73XEpKRv9Zcxo9isyBI-gsS0zyiQSNaOMqmrC1Hz7BR4ZoZmYMwUMf1F_41tuZOmOvXOuRwg9Ubl1CIARiKbCs_ylm7A_lF6Hx6hljoVR3FW_Xsswpnog3m1fz80u4GvMVEZD195r1hWIDzBd_2OlN0NH9cL648C-BAD4u6UXeqfNB61UH-WCfY8UklA67tVS83ydMkzJ1euxb-Cua0oURQn9Ricu9vlASncA_dHE4sFiGTubHanNROR5yzaWGECS0CbUUXnicRpddAOFp18KQ",
+      "places/ChIJ_bMGPGAFlVQR36DsjphtVTQ/photos/Af18TIqyU4LYx6QZRAl7P0Rxdu32aYkIr7vV9g1QoapPLYwvG30qEG-178fvkSSNdK5Gp3i0LjNAzrYxjwt7RsxvieOq_beb8EUljEi5zIiVs-G_2sQCi7z_enrzhMJPSijeLBwq7OCGUvb8NzOs4xMjau2bAbFY2JVWzG1YV6DZaavIpgTGt8qPC-kcaJFK2-OcQ13NovYwU7c2AxCcIS-7rWEZMSYxTk-vTbDIYxkLAot7HQ3WZQ6gHc5TI2BFhWCqZ60f01RO82WhLAH7o0Tqjc7HejJ6mv8eMuW5GfVJ-5WFPuPde_MpF5gd3giiiv2SXYag6eKauVbyaTT52efQgKRaYT14NBjqHmXtHqUk_KwwSgu0kGSsJN4NIVgqyD_e1XdBBC03DgQLKKMdfYuDrhfEJw"
+    ],
+    "types": [
+      "indian_restaurant",
+      "buffet_restaurant",
+      "pizza_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 75,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 4/5 reviews",
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "OR",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Portland / Pearl District",
+    "scraped_at": "2026-12-04T18:33:50.424880Z"
+  },
+  {
+    "place_id": "ChIJLWYOK9QFlVQR8M8Z4_65Fpc",
+    "name": "House Of Biryani",
+    "address": "17235 NW Corridor Ct #12, Beaverton, OR 97006, USA",
+    "lat": 45.5362285,
+    "lng": -122.8541733,
+    "phone": "(503) 647-4403",
+    "website": "https://www.houseofbiryanibeaverton.com/?utm_medium=GMB&utm_source=weblink&utm_content=houseofBiryani",
+    "rating": 4.2,
+    "review_count": 133,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 4:00\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJLWYOK9QFlVQR8M8Z4_65Fpc/photos/Af18TIoYQaUncY-eoc2ziwcZUEfJZkAjgVkNjeXsXbtkQL4aJxYObGtgtrH2GyiFKinMHtmxHu29DqCjqqLyMnN7DrNj_DVdwkvoOcRLWnm2BTXfMkI9PMqsTXZJjk8oOoXdZOkmwP00nXEkDLnPD1FBuaDTu4DgFEB3injk-S_TM-6ueEGuQfZ_YxdUHjt0lwIyC8NY9M61Mg8D1xIzvQVxsdiOkjKMuegSCK8S-DJIBDJFKRdcMdVlYatlxjFn5YMJE4NGY5dGgN9_Ex33LUQKnqOzptpqw9qHQP1I04-MMkD7Bf824WhCfnIsYtW5xRJhjeXJxmlQAP1-s1ZIthCt-XCB-woOg8aMkpHAUe4qNnN0k0WGnGt5tC5W4gdz0Y0tKokGeRpYzS6ErSJU59Dk2jO5d7RuRNdOxpdcmgjtBloVDA",
+      "places/ChIJLWYOK9QFlVQR8M8Z4_65Fpc/photos/Af18TIqNPuoRoYLdc5J_MbT9rrmZ7Uy_xt4Kfcqc3XrhO37yAbBLSX6citKrUDCd9Mx5xa6jJCEX6a7a-lLRry-eeCxeE5dipRNbJ6AAqOq5K4GS6kVPcboqxCPYENLYCW7Lno3rBgkVK2abeucGUYLzgRVcl6qrX2gkbxA_k8wKSS-q-B0X-PmY4Zr3Js-4-Ajj3mAx7m_QgRvwROQ-bjFfAl6_tzy6JaR1h-uFyh2UDu_ngYCK2csThNceXY26wNlPhQ_j126A0qg3Hx4jsi45VPL09Azeb9l36iZ3rYXmZ1d5zn6dXe0npRwfEH8GGtlsNeYx_FOJ-wYCVPRe_j6M9amoSRwP-DqZLekZqPRow71HjFlcIwkesoRQ9E5WxJcQb2ywtSOLZTaURjckmvfwGD5NPds",
+      "places/ChIJLWYOK9QFlVQR8M8Z4_65Fpc/photos/Af18TIrQDQiCzu0V2Q-BsR_nb7r3G4u4_0_zNLSL6nFIF2wqlGohtjRdr2NOOzr4FOfPUCRFzQvStznYROxHB8XC3rteNhABwZDAk9Z3Zjk93v5tML0dXSYuQBUNVh7kVHbe3ADF_7qCkwD9P9vAXCO4peWBHBFtUrfOeCHrhTPXBn4NrjXrXmQEduW_bRQs5sBkaSTxsC2sxrXs4GKmfeRZ47OjnBNTDg1Hlpvb3feHduM5DGPMtn62qXsRuuY9X-WUKSFZSwJngEiRPNg_MYw_Qariv4a6XPaHGFVqWb9tD_NW6UOJkKP1ZMarCTJvpBbaxaRQ3JqbYJ5Gaz-CJtZQVBh2aWStXju6Q2gQB7sUmfgBGgAUw045UtnddVguHKTE71Bcl6WpL3VW75scP9JLHh__3tk",
+      "places/ChIJLWYOK9QFlVQR8M8Z4_65Fpc/photos/Af18TIrIy2ZUNI-49vYlXCrWx4PadUAmNy6wzFwXJozuz6jLj69dnmR5X1vkfbGSZp8sqGH3ID1BRp7JjTcHdKgj93a_S9a97rDTUTWcg_aYkyJUkBUrSaTXHMQopvvI-Va7fxnObKz0FYsyi5KVxD9bf-2pU-3NGivjbLXGa-p8ppvAAJ4O05kdE9QbGUAaIIA28phvooLxg_iVY2FzGaje8-GgkaZb1dcAvP10iAX2_kpjC7cycSS3PcfmnjIhk8N279_hLVoLxeCvz8pvslzCdEdhuQF6IksJRqVMiq5AK6p0AK5bmWTQzaJvpB4-OZlWqavZIPtL6HKE2ygfPU4WGNaeGYwjPDf0KnN4T08REgPAE-iLaA7JrdYEC-mTtPk6AuUKyMFOy8klps-9VLFCJZvKaiWBnWw",
+      "places/ChIJLWYOK9QFlVQR8M8Z4_65Fpc/photos/Af18TIoc-rH1cCSwfOzAOkmbA_vdPVOV1z7AuRqwWgsr1kv7u-fUvWNpngQJT1pml2ist0mUSM1AKkYwZ275riqf7mCaAF5OJdF9bkvIe5Xf1aZwGDzoI8CTCLPFlsKGtHT27dod2WJv36hG0CKHpGNjmSS3qZSFH1gMGH4AZzfRLQoB6fIcz0difcmpVVIkjF0wmvXHnmkURyKVSYYfGZTjsslg44LS1wTxjONHhn33jRCBmFGDx61E7YBAFQbLRx0kin-xiJ4lwyaEECctbNs2oL9r8S-s_6xalB3zOsWjVzI6Bw7SwVmldKubB8iMAoAPkT35N7PFWxyJVEh9ns3S2JuesiKIPGEnmMrZHKfmJTwJvYn0ac-6a2aYD4i_Uv58IJe11bNceu-czPHlUxra6WhlDiTp"
+    ],
+    "types": [
+      "north_indian_restaurant",
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 50,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet on website: unlimited",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "OR",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Portland / Pearl District",
+    "scraped_at": "2026-12-04T18:33:52.876326Z"
+  },
+  {
+    "place_id": "ChIJzfdsrpIPlVQREAW3XVGTQKE",
+    "name": "Hyderabad Hub",
+    "address": "18033 NE Evergreen Pkwy Ste C, Hillsboro, OR 97006, USA",
+    "lat": 45.53617,
+    "lng": -122.86181719999999,
+    "phone": "(971) 371-4149",
+    "website": "https://www.clover.com/online-ordering/hyderabad-hub-beaverton-2",
+    "rating": 4,
+    "review_count": 680,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Tuesday: Closed",
+      "Wednesday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Thursday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Friday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
+      "Saturday: 8:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
+      "Sunday: 8:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 8,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 8,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJzfdsrpIPlVQREAW3XVGTQKE/photos/Af18TIqZ__GvG5y4gRAFmjf_eJa5Im87ptZhhUhG-zJ1ZWX3UevpoC_Q317LxXkqQg_eF9yfruMKc1HxXzcODG4AYROTsCHVwIoCsAbGu4vV_DFnczqXOdFaXq_dKXr6uYGNL92KhBJvZIsVzAnItwnWHWd3ApYjjMuxDwQlFFW8dCd9_I80w57fcWOJYoNexHq8IOOIXA8EhasS8pwmEcqatbpnHQstfvm_UsMdqZACeSIdkIRLhiL5GmatIP22uy9w9OYIo1THxx1D9Cz8KhIrH2ipjm-Shu4QXjIr-K4jGTYax7Z9jHjmW4bv-5tmhFxYTBF5rUzk4_mRTSLCwldu67-RvCyzftuL-81COvixSYoLhGewGu3nto6Gwvg5RGfgo59c-VYWGsZIr6TfmRHAcqC4uw",
+      "places/ChIJzfdsrpIPlVQREAW3XVGTQKE/photos/Af18TIpffYGfNXMBRD0cxw631oBlXTS9mAAnuyL0SQJzRtw8st_5XUezs_-FYRu3opGk05zxVj4h0xjQnpvi6S6eJ3L5BcLoW7I2AJvqnSJ7Xd48yeIf8mLsnqD0uiKdfa9NJ7GiDBaAIX0ZXHIxNe7odVMCNOABsuGImPxYWGe4q9FeFton0CN6NRhiBqqkmAMbw9fJ-B3_bJWM_bYhbIHHDiI0irpXTCeWjEmz810VDx2-syZNTGxEcb4nBOlY-J2flZJF-SiuOlz0FANG7lCnNdQciFgY23_Ha29OgT6wRl1NLdstOROvT09JEjmVdzvRSyoIiXmJbpxC3nZKsRs_DqOoqYJqD0sVkAHp1YQxOqaKDibZGNYPd9lMOeWlKWMWIvDMLu6jEVWRL0KHGXraqywzxx5aVTYHK_UO91Oj2Q3NvQ",
+      "places/ChIJzfdsrpIPlVQREAW3XVGTQKE/photos/Af18TIp0b5cShCMFYZnm0fdCjaVINi9hT3shqrK2DxDuDeb_JvA5ZntmdNtQoNib988YX_O7NQPPP49CVaLOahDzFwNVYZpyg5qEAKeOfpGHApVchDtaPeDNt8Al8s2WPkEsJtfvtVROODzndD8kLfQpyPGkOsDbeK9tr6As47WFPvr6JF0suOmxvvFFK0btgA1ri5T7sKvW714hs5bluRa_fmNuMyTWExK1FCAE0P6awQ1fCdbjFdP2JysLPCwfbKZC9l_K2QAz6TmiYMNcB26UpJcJsurJJF00b1L9iLlmBENA1F1J73zU9tBu8KUh-xqc_gbN2lp9RRfC_ZCWrZygcMkexPxIKvjuBTvd6037EgwidZybn84D5RQErs8i4qwxlQ7o8Cfwj1HPQ9qEdcGoXQtDcmfhI0JiSb5dNGfArSeSIg",
+      "places/ChIJzfdsrpIPlVQREAW3XVGTQKE/photos/Af18TIoQ7HpOXtp8dRqI8luoXiimSBMXMQogMvr5Gm_g9IzqZacqG7-MbUXAS4nzfIQEgnbK9cVR0r7HHCrSA3qfe4u9iD8T-OAZQsWCVT6c7FrgSsxpzHlkSJvDJMeTqGagloUVkABoMxJBWeO1m1Birxe-zHFTABihzhZ5tyBPSRU1hb6EI8jQy0F1LhIk1D7Wf-eLid2DVDT4ZqCR_Hw87wHW32wj65mpukNz8jFgyztfJG9LQgvPKajUW5XWJLcH3gB1L-PqCuxT_PswTmdA_RBQZOJ1bKXvnGdlKQuJNoxueG1OoqnctG2Kuw9Agc1M46fbOcd8yWZNQunLvGtzgvFeSRnF2LNvychjFpANX00ozKKlWjVbu6afFlgmjliLAfCh-18QR704Sg-NHn1T1UE_mw",
+      "places/ChIJzfdsrpIPlVQREAW3XVGTQKE/photos/Af18TIqUTA-Syqv04rnGIYyuBgSxFLReCeUAKQXkZdIXRAo-UQRqlN9EFWlY7TAMxozH33QBsuhN3_Brs7Ui4-EleyDvWMidi99Ilsj-VZ6nZmrJliDmFzv_44GXkvwvzV3xkpYZrx-rgMnVmyjsoGGbQGEHQuDTafB_-p-2Gi4FzlyeKNZzhSJtYF-kA-J4J4JbM3LrHxFZyqaGsxVjiLA6bHairZ5LfTdtBSxoZPzddfLvzmDAyN8Oo1tOP4vUol5ybI9i0hNfhR_8_jG8flYUjc_CUoGRvdl5GY7GVH_gYDJ23S840fe-pS_FGLO1yQgHwpshC5gh8zkNOi8wFwzxRaXekvMbTB_krbVRhXevXGWb8yA9nlQXyHNDI0Vo_x_tqDrWcjVe1j-qGMo2bmN-NajeQus"
+    ],
+    "types": [
+      "north_indian_restaurant",
+      "south_indian_restaurant",
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "OR",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Portland / Pearl District",
+    "scraped_at": "2026-12-04T18:33:53.434094Z"
+  },
+  {
+    "place_id": "ChIJ90D9JMVxlVQRBgyAKNT1IKI",
+    "name": "Oregon City India Grill",
+    "address": "515 Main St, Oregon City, OR 97045, USA",
+    "lat": 45.3571727,
+    "lng": -122.60965999999999,
+    "phone": "(503) 303-4298",
+    "website": "https://oregoncityindiagrill.com/?utm_medium=GMB&utm_source=weblink&utm_content=OcityIndiaGrill",
+    "rating": 4.5,
+    "review_count": 450,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: Closed",
+      "Wednesday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Friday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Saturday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
+      "Sunday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ90D9JMVxlVQRBgyAKNT1IKI/photos/Af18TIqwS2EVpndaa85hvkX8DYtco73Flow1ogrTD1j-72cc6GIWC0qiwjDmhU20lOaw5NgqaFpVcJ4P5PKhu8OWynnwrXT69IYrnB4pOaj4sia88e5VRZnyvTkgo4fcMwAcG5FF5yrqkYRBYGESL0emtGQ0bvK9UWGPW3nJYmEfFVSQfJMdFjKLOHkcYCnghMhUbam_tm-78oXY5mKirGqqwgftl6-_8Fxlo4MBiB96BLZ3qFJytgNakRKZrgr7d4IEElmMMbEtAD9IizwvgO2tD7G1KSP2CVt2lz2kF5emQkj-FGse1648TyQuJCz8TmKVpLzkFp00qrALQrw66NyC-s0T42Pfvl4j1hOnxUrhY06w1yjYyc2QxxkzBPKyTHr1oJwMcDGEY4Fle34vG_lkem5ttaY",
+      "places/ChIJ90D9JMVxlVQRBgyAKNT1IKI/photos/Af18TIrE3WpG-4-R4YSeQt2AzDpLguaGVRpacsaYpcHKuKzc8n_dVqY-IvQ4-XzrlZaR0GseJSnmjtn1pQKjy3jjE8FqVF8O6gz-DqFLgpUSJMuX80Ji4UleMOZXOC6yCeCjPfkRj4k51vZNX_aTb5nOHrIPhzIqZSSf254pSYGlbszxBW8x_wHcrVVTtTQjjRiAr70Bbipiwb_hxH3uBY4IvD-w8DJJvGex-oodM_KS0Nsp2I-CtP1Xg2gHyNDP3bJ9EI0yGXreb54_g1y2TOhOtVbFJ1JcfpRbxwk44NZE_5vgxRnjXIgPmTrSjp5WNlDlH80hUrVhDcF1k_M-PpJRop1Co3gdMKgpXdKJ3VUhyd6v-ZgdXg80K6IVpBDEyge6YlpEni0gtPA96tv7b6VFErdm5k2koPQ",
+      "places/ChIJ90D9JMVxlVQRBgyAKNT1IKI/photos/Af18TIrkMD-yF9Yal4Ek_aDbgUKPYB3lxSDzLYSmWoM7l9TDtlcylFMkAI1i5KLC5YzHbBY8amsJ67X2DMNJ06N1KzFNWCSzezE1Aez0B4RqkwWsKruLb3OdhaWr-wYIN403UQo1DmuTEVER7c9_I2Eycwbn4ax41qbHxmeV7e7RPYvcd5m1qDcCETz8KTEibIF-rsltjxkm0ei3tPFuAR8yiHEdLTLFm2sJFyNUsQXMesRDLVmDdSf5sMyYHFqEwctoEmEpCEO-jAJ0QVC3TPIZnAcsox9T42HDA2kXwGo7tEK7mQsQ51a17pQ7GiuzX_t2DcAH2zu1BkN83psJWqyWp0WXukManr9252QUQNGbpn5L5k3CniaxVz1ds5hZ0oKcyzkAOdocVpRU9q4n8uJIbf1rJaIC_u9PUBhEQ919E2pEjw",
+      "places/ChIJ90D9JMVxlVQRBgyAKNT1IKI/photos/Af18TIq1uH1ZYZOE3owLKhOGiqCsSiM3oawyyDgw6d7USHQgBeyXgO8zi9bKx53wZwPeTWh0KF1y0yVKbKZSckJfw3KGx53ZT8yBqaMg9UDQtgiG6Uq8tYG-IXx4uug5nV9FNgJ3Wdfk5z0FBHfzPGzu71fE2jt0FayasZ2ZBje_fBN06bDrTpOXcIiuCgrBRNZuwHe1rFOnaMwgDPsGD6rlfX6s2bAenY1lfffRNgJG7mtViCT_WPYDLeLt3tw6hq0Eq6In9TlKGVRa-duFqfSQMjjRqaX_HeobbKYImzWq_oPywEo6cTGxUuoLQD4FQgTeVwwwhi6sv6LI5vmSg-mcO7oNRNUoJrX74XrdONynFkTkVh0C17sP-A2zmew03nWuOoLoTWxDRIEMIDklIqj_VZ08CVdTPKBzWaAUG-3SylHXTQ",
+      "places/ChIJ90D9JMVxlVQRBgyAKNT1IKI/photos/Af18TIotVrPf86SlAIem03rkzIy2RafK3IJKD4fVh1lURlbf5oQuLKok-JL_ggAC0zkr-vwpS9yy6eM799kdPG2KK9IbG5fNFqpcGo2cTsNh_GeIakFoNly--cFRYyrVN13vKMDSpT-kjaqh-jTjE5PCOwQEtLlMBo-0RHupEiRcpuVaAOLdUCzb-8r75L0Q6f0ZZhkJJx-bqOXI5P_4ugyGmBKdDWjRgQdG4ELTQOLO9gvVowBlWE2Vp_9uDi4R4xLrDANLfa2rOcBod4coNJ_lOnCwRExVuqJcNJIlP3xykfk3HQi3IkWp-9EmChTAUwUBZcoEdMRYoHz9iLZFPiSba6Vi26IaI_w91FPsVEdFs7SbDJVnPRDI3oy0CFZVEG_rnKrffBCy9F8knBL2fCe0DdenDr8pT8F6BWiaLTz40D65zw"
+    ],
+    "types": [
+      "indian_restaurant",
+      "north_indian_restaurant",
+      "south_indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 90,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 3/5 reviews",
+      "buffet on website: buffet, lunch buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "OR",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Portland / Pearl District",
+    "scraped_at": "2026-12-04T18:33:56.398800Z"
+  },
+  {
+    "place_id": "ChIJcW7-rb6klVQRuzp_-MFJh_g",
+    "name": "Chutneys Indian Restaurant",
+    "address": "3000 SE 164th Ave Suite #100, Vancouver, WA 98683, USA",
+    "lat": 45.5988057,
+    "lng": -122.5043328,
+    "phone": "(360) 254-7254",
+    "website": "https://chutneysindiancuisine.com/?utm_source=google",
+    "rating": 4.2,
+    "review_count": 841,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 10:30\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 10:30\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 10:30\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 10:30\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 10:30\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Saturday: 10:30\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Sunday: 10:30\u202fAM\u2009\u2013\u20098:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 10,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 20,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 10,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 10,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 10,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 10,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 10,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 10,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJcW7-rb6klVQRuzp_-MFJh_g/photos/Af18TIpcaNiaD3HUtHKXx8PXnkaGKykQpT9g966oGdPFmeZWIpd5QXLgwvXr9LagBO5mpYuM-p_RSDHqwRDHuXe7dCFqoqHrcbKoBzX7xdG3sHo7GNkqcoH9bvkTtJpXyK3nvzVCaiJN6ozcxjI3Ez-FrIDDbn8Ful_JqTXcJ0vv0L4_UvMZPYPuFgUqE0X2w1dOCpeSVlN5l7VaDs6L6EuGRdsWkRo7BirpFfTVcp2Iwe6qwW-GusJ-ukV_j_7FbkxiF8VeVmxNgycRbawzf-xXT16F5b5jJf6_OE9tM35J9-HjB8xWN6cxGXRoBu6UGLV--pdTMyD6_WRqzF4Vf3kNeOuV8RJNl_hlj_Snsoxmb9JPAgaAhMDqWI6HYGVd7a4F02ripuUym5FkmVzPe6VMl8sCZP02bvs",
+      "places/ChIJcW7-rb6klVQRuzp_-MFJh_g/photos/Af18TIpR5y5ASOhzd-Ky_rERj3WHFA2Pm-Cy75rUj2zJcn-A_Ib9m_zGum1fulc1YkH8PSuMK_9wXLvrz7j1KHPs0d9tkaJu-OKAaaBn5Jkcwfg0TZyv2upcNSJZOCqKKd0NkTQOqVHjLQIv5OwPiyKt7QNvUrtChzz5Sqte9wak8F_cBPP48YwhwzA5O0VvLx0Slqq5APZ7RRbpUpNPxvYHcBV_lF6VNck9wCJ62zP4X-yBT_SZLDLGX6eHR_qQTlM7NnOQoCLxvG5YpvPIi64GunGYGfs_WehC4-GoVtx_-CFRz_EdC9lB7pFllgLi4ZgYxAPQp2flBkoA2jHvUd6y9wIavb7rhS1HgOw1FfwWDk3ssgli2ESfsgXFcCyjiqkrc86P5eym8dRuaGQZ5ZUJCnOIctrpjs3rpAC0ZacwzopIfg",
+      "places/ChIJcW7-rb6klVQRuzp_-MFJh_g/photos/Af18TIoRrTpvitogQT9ozK1j19bIX0AprrpRR2lBjwjRdmtAmgfQw2XoWzfdBbvtNj4rgrRo3MhsTIzenliItOIrzgtIdyLco6VKQyg8dcjy0erg5cp5v-saVDFXCc8_LL4k-cCOKAEs0Wdtu7VS4KXeQDnDBP7EDndr0M-C9KIccG52fnUth_6oKlvJrx5_O_oJ64Nhp_AXAT1XvLrWwcbv5r9Ykt_8DNAxCmbO3dDRLeeL-R2z38dWfww-Bx25pg53oLR5C7v83vDVYxQm5cbJt2cNO2-8gwATZYDIQcYHmaEedxbInhFJp5QBqwrXVlKZFsxrttNHEUcp3cLqCoipMUaMUlHuIdOd9Le2SYSSMr3HLirY5oSWe8oTYYTl9HrwKN-r6g-Sw03-WYhhwhy6G6FiaA",
+      "places/ChIJcW7-rb6klVQRuzp_-MFJh_g/photos/Af18TIr0zekyJ_jwwYivF_CD2asLoq8jmsIQwp8GrBYbP-jOOZbqN8i8zlP6z8D5m5BkrqnIwsPW1328jYFLqswqAjebQLm0iMZUZMLNsLeQdHvT5nsYyycg-WPmaLaGb2fbrYPuDGDty9t2hF9eh16yeDYqOUzxdF8jrCsboDcQ5KGrYLbq2EX-bNcX0sQjldtzT-7EyQzE35tqMqBtZOK-C1xd6Wk_vCnWE7w1ff-8w971qzd7WttvGfwMRNMMqOksK1wZ250WP-thYK0aknFrKkHrELxTV0rSeESNmJLbIjJhsWV77D4JYYZnk08-MKpp-18aU8TIuiVwjEDCUP8Y-qqZtm-dkwBDGXGAm826YcZ2BtwWrPrkIWuHIXq8nQrkUwJVa31Mfj1VWStu0RPTFcVPTrbRG5Cfle2WIS_1dDykxw",
+      "places/ChIJcW7-rb6klVQRuzp_-MFJh_g/photos/Af18TIotnQDLKkAoGFtwEhzbeNhJJl_VHescrcrOFvLIB6JytT7CXlu5nJuNdP2nW9Gq14HKgyxBX9j4CNgiYV41Cqzi5uw4jDQvlKbSyXKjlrvbcKDvYDcAV1Kb8TYu0hMcM_UMos_Ih6YpBLMqpBczfUebujdPlKG3ieYiJC31Rq2FxAAmJE1PHSBT4r1gXl_lOCg9vsXNc65PQpcUTzlZmAkRQuW1vlhFnE_MfqrDZypmw3IC-VZLd1I6qvbZdqWbDVK0AJz97clrTOHRobJTJmnjg4C1tidMuc_LzzERg7QD4l5WUe-pTWoFqGZNoRRygTXU-oCxBsY2JfOoLhiXUlad6TISMk69TW4o4N1Lh1Bty7rrcRrrcPLdYCBm_fdwzr73-UvZR3P0o33HhfvGxhKiIxZzIsUygvHrmmI1VO9pZA"
+    ],
+    "types": [
+      "indian_restaurant",
+      "buffet_restaurant",
+      "vegan_restaurant",
+      "vegetarian_restaurant",
+      "catering_service",
+      "meal_takeaway",
+      "food_delivery",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "buffet_score": 50,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "WA",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Portland / Pearl District",
+    "scraped_at": "2026-12-04T18:33:56.759191Z"
+  },
+  {
+    "place_id": "ChIJZ7IcJRu9lVQRwgZ8HfIveh4",
+    "name": "Sangam Indian Cuisine",
+    "address": "419 E St, Washougal, WA 98671, USA",
+    "lat": 45.5862098,
+    "lng": -122.37059740000001,
+    "phone": "(360) 835-3859",
+    "website": "https://sangamwa.com/",
+    "rating": 4.5,
+    "review_count": 208,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJZ7IcJRu9lVQRwgZ8HfIveh4/photos/Af18TIodFRv96giggz0qRY7rdslMQFenDxkkncbglGwnQO4p2hTDGJNCNRBdXNRybKZmvERM-0HSfsqkmrgTW7R05CLiPH1EiSnyA2AgEx4-5g0lD2LSMzY4r4gs217x1jKS2fHqATAiyFXBwMvKZq7ie2RHruw33iXruHcASGKqZmti8TFVsw0eaKOdH6PZ6Ll9wb8pOHBXAHNU8FkMhb9hDWTZe0ihEiZA9s_nHqIc213NgA8EzZZM_vIj-1XmR0Yizt075NBrAJknCz1P1g2rw7mgIkAzmPkvIWdjh_7mhrNt_WNAgAoKbyGZ1KI4bW3kI3kIIliNJyl_QTnZeAUFC3dWP_ERtWnnglH5zaHEcP-uLsuOgHIyc3DEVAcrI98CzR03B65hywFgCqnrGjSNO8zhj9wXVpP7dxiLm_no4Gna",
+      "places/ChIJZ7IcJRu9lVQRwgZ8HfIveh4/photos/Af18TIrVeHFXPbi_DWKOKnDyS2BkfrqomTgc6yGTNcWlESmqttsjVwGfbAb3OLn2MFd3NvS2ndv4nSIp1-G1YB3e3NyRT0XfEWe8QlimYZX7iNRCJneO-p2TXUBJnyNVJr1AohUjKK0vJceCyciWL0mlzuT3HqQbeLKSCMvUkl_bqZCg6GiYoUpe9_mqMO5adaK2OsEEP5C6yZwtT-DqEVg22XrJ1kTG02Ejn6gWvWaTshKCU6J8SZN1E-CPyYCrl65lF3D-mGAjzZRFRq5V81FTbVXYUim6xN1cH1eb5DbiPXIY7y3YdD1WdwYU6zWswXyY7oKsQJAjFPPKCzdU9kPLJb-SM0a53mxynTahyL-TsavSn4pYIDBBnw9lbj1X5uymK-DXrcPwKyi8agF0m8iW68LJhO38MdiKR0UkHltyWfdz",
+      "places/ChIJZ7IcJRu9lVQRwgZ8HfIveh4/photos/Af18TIoWR59iOvZQLMADDou0VRlgyJ0c5j5ZVtfV_BrLGoWlRhvcNxuEXguL9OXpve--uIZKSW9y3fgcLxc4BxvP1UCfxLmGLu2L7TJhdEfrkUwX47BMExal4EU7tZ7Ezmu1CJYU9MzO5BmD1kg6-jTeYG1UBjYRAdNVsat14oKG9rWiqaHiKrlLeGayFQdXHneaggLxVHoiENufvMkfnebLRl3vTDnHIQUMdVsuoxGjAb7FSzdQUOfOOLQBzPNOJhvsXarH--I8Z1AC7YmjVX8D5u24hu-zrEoBDlT_C0qi6rXeadsldi2eHrLE8lkUTs8Wuq0eATw2VXJVZcyOcVXaPAJtxybF0iwqq7OHseePPHc2kE-J-K2kMq1MZW-QbomnNpk5EcAHFp8NkIK-snmT3OaOso92ffMMmaHP1UG0DIygVQ",
+      "places/ChIJZ7IcJRu9lVQRwgZ8HfIveh4/photos/Af18TIp2_DAiWiO6C-8S3usTF147z0fPTyXBQvkNsgrE25S0YXIDQOv46m557Fst5VvnmyQUJFze-WBqQ4JlNHkDVeVQFy_58cS0TzwsbcdrR8LToSFH3CkzdkbJHaQOLd8ndyke-59tyJxGfzpN-HMv8htWugjKNA2rKAdasviaO_ZUEEetFCAzh2PvvJkcYZYFxFB9Xnxmq_Dm5vyrTc4FXV3jdgXoMANvOTUXE4vNISEHTBvWOaNAwRBRBNnyAz5Dcx9XFJkF-EOqWpuuNF4NZmcJPZFVYWwMKZxlGMjyPHMdhKxYI_WKvfz_3ll4rOnhHodNbYq_kzFHByNhmX0QTF64gGc10EFwxuHOVO4BLBsSB-d0SmiRcq-Fmju3sNKss4foAuAtCH8VJkOCzRGXdGWXg4KDBRZDkSLbub055Ly_pw",
+      "places/ChIJZ7IcJRu9lVQRwgZ8HfIveh4/photos/Af18TIowSxPtVBCfMeDVbldwayukvA26FJTjzVfXtOC6IG2O0ItFVXv6G2sIQ6goYCAYSIssDSgrNyzxDDMMMlRCsSHgIPJJnQo_iL7uwTca6xPYT-fjq1LAT5FebTkaj4wcdEhL0fZcOBtrjOxFJv0orsea3iLjNjFooWhf5X-jJzLKYw-7gbgmYuP6KR1pFyrEp-4fU2fEIpsdVcQIqz0M7I_EfSJDaNwkUhBf7LyOTug_hcLfgXk1CoW3j2ug2wRUEO6RfO1CxDRMjlVWc0y-_YonMQ8qU-rYjAsIn_Ch1c7VTtqCjSy5T6fUxeTxsOF4GTTJ3_M7DeNoqa---OUxT2aspiZUv1hQMOzYe-gzFKF4QdzGOLS6pDRjtMnsWj-nBZzx97oGCi47zXGgEq1F2kT99v8WLyeuLl7g-Klaem65dA"
+    ],
+    "types": [
+      "indian_restaurant",
+      "north_indian_restaurant",
+      "catering_service",
+      "meal_takeaway",
+      "food_delivery",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "buffet_score": 45,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 2/5 reviews",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "WA",
+    "found_via": "Indian Sunday buffet",
+    "search_location": "Downtown Portland / Pearl District",
+    "scraped_at": "2026-12-04T18:34:10.130968Z"
+  },
+  {
+    "place_id": "ChIJ0T4QfOkPlVQRfFe17UrDP6Q",
+    "name": "Biryani Express PDX",
+    "address": "9253 NE Windsor St, Hillsboro, OR 97006, USA",
+    "lat": 45.5361522,
+    "lng": -122.88418069999999,
+    "phone": "(503) 207-6768",
+    "website": "https://biryaniexpresspdx.com/",
+    "rating": 4.4,
+    "review_count": 250,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:30\u2009\u2013\u20099:30\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:30\u2009\u2013\u20099:30\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:30\u2009\u2013\u20099:30\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:30\u2009\u2013\u20099:30\u202fPM",
+      "Friday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:30\u2009\u2013\u200910:00\u202fPM",
+      "Saturday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:30\u2009\u2013\u200910:00\u202fPM",
+      "Sunday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:30\u2009\u2013\u20099:30\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ0T4QfOkPlVQRfFe17UrDP6Q/photos/Af18TIrwl1HXTP8SlbvQS7USiS8xad_U8fmYaWLwwpAre_RiOL-UnQadr8bYWgFf6Re0hjaSoxI3ho_YQsrHjzsn0fgyY3Fq3JFvc1yHg-zA5n3MhHDryLkQKayB6A0SNdy9jYC34oXUANfa69WF4_mP7eyFPQatj2HvfQ-u5ZNnYiJMJNX4yChXVO0oHOUudm5wORyRuoFZVRxoJjf5bEm0HvOeFWR2dXcmnQ49j3ByFao2RX9aJDipnNW6fAUlpPjN6U4-h29DXRbYsWHdw3gjnYBZ9xcwxANRq4Udwt5WV6bNHVd0fdP6PiNco8n04yyTHGv-gDy0TIM9vu1z6lyROy1O33FiDwpXIC-KbLyTYTPcXrzk_Hn92B2fZfkzF-08DuPQvIHbwRxqyOykwgLHok_IITlhieI",
+      "places/ChIJ0T4QfOkPlVQRfFe17UrDP6Q/photos/Af18TIo8436wHYe5EYQr10mlG0KkVCJm9BXReH7c4O11gQ-ZR_Ng4ocqCF6VQKnylqFpIwZBvBj3grylEtppjlgjyDurG0R_cKpbUk5GqAi2xXwXvGSFxw819uquaZhssUdakKKi8WQinG3oCfOLu-rbWjd3kSS-PGyFa3rd9E75gmEg-iFqk09sARX71p_PsNzmDd8dZBZ5fGuuvDMlfkyr367P-3hOnNM7AHcZkZUfU7Ax6JwOWYzo4E2Sf7hEA6Q3ru1mvvKXRcK6dZ7H6UvO5MK5wofoL-tiyi4mYzxHOmcSfuluL1L6gYK7ou3xGJhgId5sK_ySnInEjJoSow8AI570yaPJ4tKyR2u5YDf9tJAidpwDkJ61rxFkaz0ujCAiUPhUTqtlTSCWv2JOkHh1wXiSVZSLIsw",
+      "places/ChIJ0T4QfOkPlVQRfFe17UrDP6Q/photos/Af18TIqC3h5l07iQHEWb8Q1sqQbTMHpu2uOabOdAJTvW5ojPbvF5pDT1s-3MTg2927_X-yp_UpZWdQumHZNir0WKMlm7jVejI8YjKUbTB1NXGsU-p13EiaeTSg_vKiDLEnd-Tmlv28GupR1bzv1zXfRlD9onC2ygr-Qk7pqrkxtySkmVzGW6bD4yge16z1IaJuntiy_vrf05tdeHTirQ-J0OaZ9KfrI3FGcL35qOtkbqfJvoIyRCGdD-3FtRxIV-9sljJ8sGYzcjeFXR4C7xtH6yLvEsva5urY0niXN-y3N4r67Y6TD6yoBXpfSdfj9IxvUJ0gxZxFwwLPFW_nl1e7BTj6-SMJsGWaxzAXVT6ExDs-S2Qz8IuhNachyWunz2itgT08EdEQaUV4Z385qtfCZD4bZtdriRlLrYKQ8aTf_O_M9zWQ",
+      "places/ChIJ0T4QfOkPlVQRfFe17UrDP6Q/photos/Af18TIrXSuTGX3quFlvZhfujzt0FDEiPMz_TBaAQxlFKoDBGR4oOF18X01QoDDQRmxruKWdZhrB8gH2BybHt0upIaAUL7cYLRUV_VXTRmYgxalbnf7V9AlC0nii3vyhjr8WsDfpI-fdcspsYX7LzIgvVtdcFUzpB7CO76viAVUyhh8wswjLK9R5Dp7ckoC8z8uoH8W6gVLDoH7LlZStLEicIqmZ8lpzD-JRqI45Sd5Qh1-F0aGjlk0MkxOhDPOAQ6Eg0LOQqrxMvxgYJWkHarVrGFs80ppbsVXl48mX4dE0dn-UNEcGRkchxEi2xn647FccjBHOEoNjYXOHR1Nhq8Ixrne1O0oOknB-_uLMcbUVv8WKvkFCMsHvWS1qz14abBNXLuk2iFSKDa401ZfphiOixSH0A4ZUlrtD2oFkJqgLsZoPG7g",
+      "places/ChIJ0T4QfOkPlVQRfFe17UrDP6Q/photos/Af18TIoiuRsgIV902bdYQG927_OnHoTwEIBAwkj8aqyVftFOFV1egnH4alEgqimMUXSGg_D3x2kxazzogR1goHlpLi-Al0goTWe4PxwtUIyxOUJP_NB9uGLFQZniaoxp2V74rBKJFAchPBQJ0zvKrXF1uqzf1JaLynKAkeA28ZZ1QjO2kQx_pGqsIsqdbXAjbFyWLtHvgCXx3So_andeH6sE3BZgdR1kqy0oKT5-1BtM4uuWydFQLuj-DVTRyrVR_fCvqjJOPHhtQy8woHurGsvn0GMrI87UkhNXbdG2XsEKp07mtEN1-h0jfZMrCVeBI25ZNJotLI_yar0o1qgYhU_e3W4lIUYa30ZPskk50NoJso7mrp5auPgZU2jC-APTBPphBVXyoWexy_A9bYotOKuLqg3T90RzyPM"
+    ],
+    "types": [
+      "indian_restaurant",
+      "north_indian_restaurant",
+      "south_indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 50,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet on website: unlimited",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "OR",
+    "found_via": "Indian buffet",
+    "search_location": "Beaverton",
+    "scraped_at": "2026-12-04T18:34:22.553408Z"
+  }
+]

@@ -805,6 +805,128 @@ RALEIGH = [
     {"name": "Chapel Hill / Carrboro",                    "lat": 35.9132, "lng": -79.0558},
 ]
 
+INDIANAPOLIS = [
+    {"name": "Downtown Indianapolis",                     "lat": 39.7684, "lng": -86.1581},
+    {"name": "Broad Ripple / Nora",                       "lat": 39.8700, "lng": -86.1400},
+    {"name": "Castleton / Keystone",                      "lat": 39.9050, "lng": -86.0550},
+    {"name": "Carmel",                                    "lat": 39.9784, "lng": -86.1180},
+    {"name": "Fishers",                                   "lat": 39.9568, "lng": -86.0139},
+    {"name": "Noblesville / Westfield",                   "lat": 40.0456, "lng": -86.0500},
+    {"name": "Zionsville / Northwest Indy",               "lat": 39.9200, "lng": -86.2600},
+    {"name": "Avon / Brownsburg",                         "lat": 39.7700, "lng": -86.3900},
+    {"name": "Plainfield / West Indy",                    "lat": 39.7042, "lng": -86.3994},
+    {"name": "Greenwood / Southport",                     "lat": 39.6137, "lng": -86.1067},
+    {"name": "Lawrence / East Indy",                      "lat": 39.8386, "lng": -86.0253},
+]
+
+PITTSBURGH = [
+    {"name": "Downtown Pittsburgh / Strip District",      "lat": 40.4406, "lng": -79.9959},
+    {"name": "Oakland / Shadyside / Squirrel Hill",       "lat": 40.4450, "lng": -79.9350},
+    {"name": "Monroeville / Murrysville",                 "lat": 40.4312, "lng": -79.7881},
+    {"name": "Penn Hills / Fox Chapel",                   "lat": 40.4850, "lng": -79.8400},
+    {"name": "Ross Township / McCandless",                "lat": 40.5450, "lng": -80.0200},
+    {"name": "Wexford / Cranberry Township",              "lat": 40.6650, "lng": -80.0850},
+    {"name": "Robinson Township / Moon",                  "lat": 40.4550, "lng": -80.1700},
+    {"name": "Greentree / Carnegie / Bridgeville",        "lat": 40.3900, "lng": -80.0900},
+    {"name": "Mt. Lebanon / Bethel Park / South Hills",   "lat": 40.3500, "lng": -80.0400},
+    {"name": "Canonsburg / McMurray",                     "lat": 40.2650, "lng": -80.1400},
+    {"name": "West Mifflin / Pleasant Hills",             "lat": 40.3450, "lng": -79.9350},
+]
+
+PORTLAND = [
+    {"name": "Downtown Portland / Pearl District",        "lat": 45.5152, "lng": -122.6784},
+    {"name": "SE Portland / Hawthorne / Division",        "lat": 45.5050, "lng": -122.6150},
+    {"name": "NE Portland / Lloyd / Hollywood",           "lat": 45.5450, "lng": -122.6150},
+    {"name": "Beaverton",                                 "lat": 45.4871, "lng": -122.8037},
+    {"name": "Hillsboro / Tanasbourne",                   "lat": 45.5350, "lng": -122.9100},
+    {"name": "Tigard / Tualatin",                         "lat": 45.4100, "lng": -122.7700},
+    {"name": "Lake Oswego / West Linn",                   "lat": 45.4150, "lng": -122.6650},
+    {"name": "Milwaukie / Clackamas / Happy Valley",      "lat": 45.4350, "lng": -122.5650},
+    {"name": "Gresham / East Portland",                   "lat": 45.5050, "lng": -122.4400},
+    # Washington suburbs across the Columbia River (state read from each address)
+    {"name": "Vancouver WA",                              "lat": 45.6387, "lng": -122.6615},
+    {"name": "East Vancouver / Camas WA",                 "lat": 45.6100, "lng": -122.5000},
+]
+
+ST_LOUIS = [
+    {"name": "Downtown St. Louis / Central West End",     "lat": 38.6350, "lng": -90.2400},
+    {"name": "University City / Clayton / Delmar Loop",   "lat": 38.6550, "lng": -90.3200},
+    {"name": "South St. Louis / Tower Grove",             "lat": 38.5950, "lng": -90.2500},
+    {"name": "Creve Coeur / Maryland Heights",            "lat": 38.6850, "lng": -90.4400},
+    {"name": "Chesterfield",                              "lat": 38.6631, "lng": -90.5771},
+    {"name": "Ballwin / Manchester / Ellisville",         "lat": 38.5950, "lng": -90.5300},
+    {"name": "Kirkwood / Webster Groves / Sunset Hills",  "lat": 38.5750, "lng": -90.4000},
+    {"name": "South County / Mehlville",                  "lat": 38.5000, "lng": -90.3300},
+    {"name": "St. Charles / St. Peters",                  "lat": 38.7881, "lng": -90.5600},
+    {"name": "O'Fallon MO / Wentzville",                  "lat": 38.8106, "lng": -90.7000},
+    {"name": "Florissant / Hazelwood",                    "lat": 38.7892, "lng": -90.3300},
+    # Metro East Illinois suburbs (state read from each address)
+    {"name": "Edwardsville / Collinsville IL",            "lat": 38.7400, "lng": -89.9900},
+    {"name": "O'Fallon / Fairview Heights / Belleville IL","lat": 38.5900, "lng": -89.9500},
+]
+
+KANSAS_CITY = [
+    # Missouri side
+    {"name": "Downtown Kansas City / Crossroads",         "lat": 39.0997, "lng": -94.5786},
+    {"name": "Country Club Plaza / Westport",             "lat": 39.0410, "lng": -94.5910},
+    {"name": "Northland / Gladstone / Liberty MO",        "lat": 39.2100, "lng": -94.5400},
+    {"name": "Independence / Blue Springs MO",            "lat": 39.0650, "lng": -94.3800},
+    {"name": "Lee's Summit MO",                           "lat": 38.9108, "lng": -94.3822},
+    # Kansas side — Overland Park / Olathe are the major Indian hubs
+    {"name": "Overland Park KS",                          "lat": 38.9822, "lng": -94.6708},
+    {"name": "South Overland Park / Leawood KS",          "lat": 38.8850, "lng": -94.6600},
+    {"name": "Olathe KS",                                 "lat": 38.8814, "lng": -94.8191},
+    {"name": "Lenexa / Shawnee KS",                       "lat": 38.9950, "lng": -94.7500},
+    {"name": "Kansas City KS / Legends",                  "lat": 39.1150, "lng": -94.7200},
+    {"name": "Lawrence KS",                               "lat": 38.9717, "lng": -95.2353},
+]
+
+NASHVILLE = [
+    {"name": "Downtown Nashville / Midtown",              "lat": 36.1627, "lng": -86.7816},
+    {"name": "West End / Sylvan Park / Bellevue",         "lat": 36.1250, "lng": -86.8800},
+    {"name": "South Nashville / Nolensville Pike",        "lat": 36.0750, "lng": -86.7200},
+    {"name": "Antioch / Cane Ridge",                      "lat": 36.0400, "lng": -86.6500},
+    {"name": "Brentwood",                                 "lat": 36.0331, "lng": -86.7828},
+    {"name": "Franklin / Cool Springs",                   "lat": 35.9251, "lng": -86.8400},
+    {"name": "Murfreesboro / Smyrna",                     "lat": 35.9200, "lng": -86.4600},
+    {"name": "Hermitage / Mt. Juliet",                    "lat": 36.1950, "lng": -86.5600},
+    {"name": "Hendersonville / Madison",                  "lat": 36.2850, "lng": -86.6500},
+    {"name": "Clarksville",                               "lat": 36.5298, "lng": -87.3595},
+]
+
+SALT_LAKE_CITY = [
+    {"name": "Downtown Salt Lake City",                   "lat": 40.7608, "lng": -111.8910},
+    {"name": "Sugar House / Millcreek",                   "lat": 40.7100, "lng": -111.8550},
+    {"name": "West Valley City / Taylorsville",           "lat": 40.6800, "lng": -111.9800},
+    {"name": "Murray / Midvale / Cottonwood Heights",     "lat": 40.6300, "lng": -111.8600},
+    {"name": "Sandy / Draper",                            "lat": 40.5500, "lng": -111.8700},
+    {"name": "South Jordan / West Jordan",                "lat": 40.5800, "lng": -111.9700},
+    {"name": "Lehi / American Fork / Silicon Slopes",     "lat": 40.3916, "lng": -111.8508},
+    {"name": "Orem / Provo",                              "lat": 40.2650, "lng": -111.6800},
+    {"name": "Bountiful / Layton",                        "lat": 40.9600, "lng": -111.9100},
+    {"name": "Ogden",                                     "lat": 41.2230, "lng": -111.9738},
+]
+
+CONNECTICUT = [
+    # Fairfield County (Gold Coast)
+    {"name": "Stamford / Greenwich",                      "lat": 41.0534, "lng": -73.5387},
+    {"name": "Norwalk / Westport",                        "lat": 41.1177, "lng": -73.4082},
+    {"name": "Fairfield / Bridgeport / Trumbull",         "lat": 41.1900, "lng": -73.2100},
+    {"name": "Danbury / Bethel",                          "lat": 41.3948, "lng": -73.4540},
+    # New Haven County
+    {"name": "Milford / Orange / West Haven",             "lat": 41.2500, "lng": -73.0200},
+    {"name": "New Haven / Hamden",                        "lat": 41.3150, "lng": -72.9200},
+    {"name": "Waterbury / Cheshire / Wallingford",        "lat": 41.5200, "lng": -72.9300},
+    # Greater Hartford (large Indian community in South Windsor / Manchester / Farmington)
+    {"name": "Hartford / West Hartford",                  "lat": 41.7658, "lng": -72.7100},
+    {"name": "Farmington / New Britain / Avon",           "lat": 41.7200, "lng": -72.8300},
+    {"name": "Glastonbury / Wethersfield / Rocky Hill",   "lat": 41.6800, "lng": -72.6400},
+    {"name": "Manchester / South Windsor / Vernon",       "lat": 41.8000, "lng": -72.5500},
+    {"name": "Windsor / Enfield / Bloomfield",            "lat": 41.8900, "lng": -72.6400},
+    {"name": "Middletown / Meriden",                      "lat": 41.5500, "lng": -72.7100},
+    {"name": "New London / Groton / Norwich",             "lat": 41.4000, "lng": -72.0900},
+]
+
 STATE_MAP = {
     "maryland":      {"locations": MARYLAND,      "abbr": "MD"},
     "virginia":      {"locations": VIRGINIA,      "abbr": "VA"},
@@ -837,4 +959,12 @@ STATE_MAP = {
     "orlando":       {"locations": ORLANDO,       "abbr": "FL"},
     "charlotte":     {"locations": CHARLOTTE,     "abbr": "NC", "state_from_address": True},
     "raleigh":       {"locations": RALEIGH,       "abbr": "NC"},
+    "indianapolis":  {"locations": INDIANAPOLIS,  "abbr": "IN"},
+    "pittsburgh":    {"locations": PITTSBURGH,    "abbr": "PA"},
+    "portland":      {"locations": PORTLAND,      "abbr": "OR", "state_from_address": True},
+    "st_louis":      {"locations": ST_LOUIS,      "abbr": "MO", "state_from_address": True},
+    "kansas_city":   {"locations": KANSAS_CITY,   "abbr": "MO", "state_from_address": True},
+    "nashville":     {"locations": NASHVILLE,     "abbr": "TN"},
+    "salt_lake_city":{"locations": SALT_LAKE_CITY,"abbr": "UT"},
+    "connecticut":   {"locations": CONNECTICUT,   "abbr": "CT"},
 }

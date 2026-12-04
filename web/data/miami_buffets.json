@@ -1,751 +1,5 @@
 [
   {
-    "place_id": "ChIJq9paLF232YgRkuLX3OXcnrw",
-    "name": "Namaste Miami - Indian Cuisine & Restaurant in Miami | Unlimited Thali Lunch in Miami | Catering Services Miami",
-    "address": "221 Navarre Ave, Coral Gables, FL 33134, USA",
-    "lat": 25.7545899,
-    "lng": -80.2591887,
-    "phone": "(786) 534-2161",
-    "website": "https://namastemiami305.com/",
-    "rating": 4.5,
-    "review_count": 1519,
-    "price_level": "PRICE_LEVEL_MODERATE",
-    "business_status": "OPERATIONAL",
-    "hours": [
-      "Monday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Tuesday: Closed",
-      "Wednesday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Thursday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Friday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200911:00\u202fPM",
-      "Saturday: 12:00\u2009\u2013\u200911:00\u202fPM",
-      "Sunday: 12:00\u2009\u2013\u200910:00\u202fPM"
-    ],
-    "hours_periods": [
-      {
-        "open": {
-          "day": 0,
-          "hour": 12,
-          "minute": 0
-        },
-        "close": {
-          "day": 0,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 1,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 1,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 1,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 1,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 3,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 3,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 4,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 4,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 5,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 5,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 5,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 5,
-          "hour": 23,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 6,
-          "hour": 12,
-          "minute": 0
-        },
-        "close": {
-          "day": 6,
-          "hour": 23,
-          "minute": 0
-        }
-      }
-    ],
-    "photo_refs": [
-      "places/ChIJq9paLF232YgRkuLX3OXcnrw/photos/Aa-ngMZxVddi1dgHHSLponk7bJZIemtKsKRoHLHTYvz8B1KMNsGWPLQ1YiZydLhQsSFH8bgYDgZtQ6bFWZZbq7iyVbFx_62Hi-ovOfkzYF6fXciQ3ORBDQA8QRJTwKk7zfIQ2ZhPNREXeurep0fFbOy-Tu85j9Q9cG_OtBE2AsHlIw7GZYf22ABd_j_dmuvL52r6G-wqMtDUcfyYm7i00ylpY9TRvglRXSbCfedKTpF_MpoNApLN0mnoL07-0Sph1xtoFJR4qSGc-_fyYGE_wU_OXZeAJJjCNO5n7VpRrNmGj78aLNJSrmDjbb7EjjSm71c0hR0D-81SuLzhblEWYNqkkAg8LW_yV3n_mbQBTMa-lHiWEuc5crpk0Gy1VANMz28MNoNVF9eBClCFGkiMvrJWBNMr9GCffdMPZCfDflfVYFtbhQ",
-      "places/ChIJq9paLF232YgRkuLX3OXcnrw/photos/Aa-ngMbIsy58rr1Z-ASkn90pVp1wCAYlSX5mw1V2UsewfepKvnlS9-rBRiPKN09KNvjGugkEQbiqGR6AwUT8e4KgR3NAKtAcL67ytqiYVgJXu3BY_D-QD-_avICsvEqVyn8Wev_jiWYLBXRCRqiWH_8qRBW1d4abYiiR-Zj9RIT-5o2QORs5U3BoL-ibtgVELu4vaQL8z1WkhosTfrFOqp-PbgSh_ec15qRhdvboyGOkq1vdOSWfmb9Dxp37WQDkcm8XIRPDXkuI6rnqJHV0LcrVEXCPGtU7fm6fqG19H8YKqPO7D0VpEnUGdbmcNAEbUEHZg6PKUJQRtCqeBhlhT9eg74cxJlhJEhJe1WWj9QSCMg_AshgcnKxTM9An5buR5jFGl4vp5v9yuVXNMgOUai6qVHUELA",
-      "places/ChIJq9paLF232YgRkuLX3OXcnrw/photos/Aa-ngMYZX7pItmWDf3_SIeuPb1gIFa7iDAyuEvdHIs5CWuM7PdzgOKGumlVJHJrbHE7Ti6xRiWoFA5xfRmIFLVIzp94u5bBFHYh9Flt0TSW0wDz2RDC_uhyGBmbk71dZXeO_1-vM0sbJ0nVKDaLbdZV_p6bTBA6oPajO-1dlaxKSn1RGcRZWvhGdRpctLBj8ziPNYNr570D5ltEfzwAhw2aXVk8_m42DNP25B-CaVPHgZ-iuL3yRdWHQ24mhg5v1k-FlkBm2FLSKXfI38XcuBALgFCwSdecO16wIZJSlzJpNRx4el8OIp8T2ZzXBINX4pFFCB5D9It8i6TLMGfXMmZzFxidGUoCjY6OKOnZnaZRmDG8iFklQh0Jle5bVPyQhotfiICtTRganJb_KnWFeWxIaQhI5uAI_MIDVclxVM326qwF0",
-      "places/ChIJq9paLF232YgRkuLX3OXcnrw/photos/Aa-ngMaAoi8MJyPpeSYAlWtmlDMBsNQLaYRUDJkD8HPZYl2tlPguGhkM9mBRcCIxkw5Hua2cSDFpw9GYPsmRF22iW30Oo4Tob-yLRmRbtMTeZP3UVpn58CS91x4jb8x6biGMjykcl8TbhYZ4kkFDQ7j5wJVAOVX-jMMcIHB41iWVUAtMqtrsZX04EZAkQkIwCIpMltqzgNQtGFxQbsehbZs7NKCAjTSvgaA9ovZq-FEO63vUoTuL5RPfhrv43CrBk5RM9oI9xdZB6bRLU-kJWE67bBLx41-MnZFVQ3xhvZ8BaAokXil1nXx_cn-PvZsoh1xkrb21S7eoNf5bjsV8uNvmcVEQeaiv8L8oHTIPzysl1j34UH6ydv69yoZD1sNT0OWHmFHzfnBtdXnj_HRoIBElH8u--hIAEkjlUJ3SCXfgUJZ4-A",
-      "places/ChIJq9paLF232YgRkuLX3OXcnrw/photos/Aa-ngMbHsnnC0hqQXK5-MEdG2noYO8NykRWQpkv6Ptc-rtEGSaYwEYvWh7zyNfC2M26uVYt3xZGKNpOgO9hIBBvKwRUACfCcB4D5yHnIeHqSW68gzpmesdwy0zM_7m9a1p66Oi1hUytfiDZYhGtTX01KRc4qM5Xcf31iwx5KJJ3VMLUG1qWEpJZoieeZvIm5sD-KP8eULgReRTPUIfUqeQyDaFxsy6P8WCPFcK5p28L5YqwN4szV9YQBkTq130RJ8l22uaIl2jqMZbmu-6u2M4aSuV4YjaVFEEjXEXgYeoIW4_R6WP7AV5Pg5SF29UqHmiZXk51bIRJGV-Lq3WAbIOt_ujib5-K6Yp8YguwWvX-ox0Yh27mrz_gHURF3geEH_JqnGU4cE5BIqC4aaC30FXH5GCQ0SHURYu9itRBO-LYOvOPYFA"
-    ],
-    "types": [
-      "indian_restaurant",
-      "south_indian_restaurant",
-      "hotel",
-      "lodging",
-      "manufacturer",
-      "supplier",
-      "store",
-      "restaurant",
-      "food",
-      "point_of_interest",
-      "establishment"
-    ],
-    "buffet_score": 65,
-    "buffet_confidence": "HIGH",
-    "buffet_evidence": [
-      "buffet mentioned in 1 review",
-      "buffet on website: buffet, lunch buffet",
-      "matched 'Indian buffet' search query"
-    ],
-    "is_buffet": true,
-    "state": "FL",
-    "found_via": "Indian buffet",
-    "search_location": "Miami",
-    "metro_rank": 18,
-    "scraped_at": "2026-10-22T23:10:45.197601Z"
-  },
-  {
-    "place_id": "ChIJ6TL93sK72YgRFUXTPfrMRkg",
-    "name": "Bombay Darbar",
-    "address": "8405 NW 53rd St SUITE E101, Doral, FL 33166, USA",
-    "lat": 25.819958999999997,
-    "lng": -80.3347387,
-    "phone": "(786) 741-2222",
-    "website": "https://www.bombaydarbar.com/",
-    "rating": 4.9,
-    "review_count": 2894,
-    "price_level": "PRICE_LEVEL_MODERATE",
-    "business_status": "OPERATIONAL",
-    "hours": [
-      "Monday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 4:00\u2009\u2013\u200910:00\u202fPM",
-      "Tuesday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 4:00\u2009\u2013\u200910:00\u202fPM",
-      "Wednesday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 4:00\u2009\u2013\u200910:00\u202fPM",
-      "Thursday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 4:00\u2009\u2013\u200910:00\u202fPM",
-      "Friday: 11:30\u202fAM\u2009\u2013\u200910:00\u202fPM",
-      "Saturday: 12:00\u2009\u2013\u200910:00\u202fPM",
-      "Sunday: 12:00\u2009\u2013\u200910:00\u202fPM"
-    ],
-    "hours_periods": [
-      {
-        "open": {
-          "day": 0,
-          "hour": 12,
-          "minute": 0
-        },
-        "close": {
-          "day": 0,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 1,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 1,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 1,
-          "hour": 16,
-          "minute": 0
-        },
-        "close": {
-          "day": 1,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 2,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 2,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 2,
-          "hour": 16,
-          "minute": 0
-        },
-        "close": {
-          "day": 2,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 3,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 16,
-          "minute": 0
-        },
-        "close": {
-          "day": 3,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 4,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 16,
-          "minute": 0
-        },
-        "close": {
-          "day": 4,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 5,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 5,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 6,
-          "hour": 12,
-          "minute": 0
-        },
-        "close": {
-          "day": 6,
-          "hour": 22,
-          "minute": 0
-        }
-      }
-    ],
-    "photo_refs": [
-      "places/ChIJ6TL93sK72YgRFUXTPfrMRkg/photos/Aa-ngMaB-yFwiBdmS-UWPZOjhsi1z8WAQu2iGHYssn7oQ_JTE5VWDew4taffJd7ND-Nq8sz4M0ad4tGiQ6Zcq2HOjOpsEApqyFLVuCrewcCvNFl4lIp3YlAJEjieteQJ0oALF-QUNGTIppZ58EAM2ojN_Np_gw1y61ML4BS_LOpOA2f_rNtmVwxz3tpHVN1Mj4_eN8nT6UxisH3xG0Qx_b_ARQH8zceROF78jGOL_DrMbC-C51JlG9p8LLLshO99hHIC5aydTpOxY1FHXLsgualIUNbEeRf_-l8bIiD14MealyrjXin579kcPB-jSgPa8_Uc6qJoOfRN4bGnyK-AmMOca0pJ9yuJv9Mm83WS7RiQIAq1W5_nmVQW0mfS4Ih8Ih4G24JeT1K9x2oJh2DgSZkm_jMDX-0m-g-RjJecLE_X6NSpPQ",
-      "places/ChIJ6TL93sK72YgRFUXTPfrMRkg/photos/Aa-ngMaI4-HFJ7cFmRJWkQCIw5BYmAWtv7oM9oYPQn7Tx5L_9sFFpkSBJ7fAT06ewZ5jptcDmZenHkbjn9WzsHBtAS5f-bJukiY34FyeKZfRqSvbwbTTbWA38Ik0p1dB3GrOu90HGxtalLm_mbZpZ4P1S_3T41SbtpvWaDCT2c7EHi6t_m85709F--BlR4_Xi4l82kzLCa8K0Gu7nrAbyzl5fyiyz6EpQpLknkclUWVlueVVSqeqLoW8C2sow7zCwUnn9Xn6IWmKC0Ct92g4_SJeeZejbbsed4rdlTWjx3n8ByZcuQWtxcKqMAw6Dxjf307SH0PsZX1-XjL0RDQYSP1UwoPlGoCTXpbqc0bO05IIy8Ujin8wKctC3HCSixapHWmU23gBYfNUk6X5pZRzjVP5Ziwef6okR3dmFJB-Szgg9vOaGA",
-      "places/ChIJ6TL93sK72YgRFUXTPfrMRkg/photos/Aa-ngMaQoZ0DvS-oLymiZ9KDW9VmhXBQ0-nYhVtBq-oVMy46nmaXj9rOnhBgM6Mw-qS_K-QuiCBJT7HokMJ7CyuCD7_6llzBowQQW6WNosFcJ9gQNsc7d4wXnG-h6q7qQiabJqTRvVJcREEn1_zyP4xsPbtgqtZjEHL9CGdwX_IfklInZf_23qJqM1AlwTYtLDoCKt_1TG1ODP05rqopSbA07h8OftejQw2Hdo5u68NQuefMwL_kFIJ_IDiiAjHIrqBrOi1c3dSSak9dv0ucA_hCtTupU5XMu5B7e1RDCzEuWXKPmOts4FlPTu4aNBd0vBh-pc6MIuUP23g7koin0iRybPJYECA8aZ9UYVzWZBsG2PzqSApcDk8_J86dkc8bnhpLn4pa6BT3OUMREYYieY23xhDLR22yzlo",
-      "places/ChIJ6TL93sK72YgRFUXTPfrMRkg/photos/Aa-ngMYD2j8cCNyLNmxfvl9qrALl1xf0QNjiUNPjSarp69mPJ9utcV8jeN4VZaraWq7MCUU0FLcD9TpgVefFqSibKH-Sp_BK6KA9mn4NuAp18VRY_vW_9nobVjKhdrMpiceuFQs4K3K6heV6aNwYvDIr4J4qy2sjBqN21vzcAI4HB5UsKnLkyQjiWu6pcTopWRYrs9xFGFoO_wwNEfB5QmgNbUCTzARTCOMuLqv26pA4r-8ub86RNzmmui7A-o5yQ4g82LDjfVTQm3OvCId9-ywNu4gmdXw-UFHctvuldIDku4khR6nmNL0Wmm4L1m-abl5EzjaBaYTTf0uayYCbXHZdN8Xy89QX3qPjC6wO_VOM6a7mm3-ISfd3fy4Sq78-6NrwPdqu0Ir9p3DHrONC-siYlo0B1POTl9FSZmGCIsUnbxEomQ",
-      "places/ChIJ6TL93sK72YgRFUXTPfrMRkg/photos/Aa-ngMbbL7LRpVDdten1egh_sQ17WjIaRpsmA21sIFf9rDIOb7g6ygBB5I4__S2g3r7zLdq-FXM_mH73EDH7Ljcv0SAOjudnLonr1sS6jUBLpafnOQjSt_mqPuwQ6U9Q0gxnRX3_Oagoz6JfQKtC71i6oJq6dEEtkrzcUHSfE1NvCFVNluwmeMetWKX84d0yaFzWxFiCgjwV0s_NTxXu4_S6gBpCYVcBh5EG7oVQuj5w6MH94qrOPfUR9qNzqDTeOocXwMduo_j56cwnJgzPEIRd9INSsi6xnvXSi8qtNBWC2Y-Eo0Ug5jHVq5KywMkisbEEIvHBPJOvRGTZddFnVEPUV2hCCiKLmO-D3dmiTw105o0IubuopKGbdmaFYa4QZ3_9AmOLRYj56ISd6G8Xv4G2hLRGR73mJGEeEwa1kQGbpgVR"
-    ],
-    "types": [
-      "indian_restaurant",
-      "restaurant",
-      "point_of_interest",
-      "food",
-      "establishment"
-    ],
-    "buffet_score": 45,
-    "buffet_confidence": "MEDIUM",
-    "buffet_evidence": [
-      "buffet mentioned in 2/5 reviews",
-      "matched 'Indian buffet' search query"
-    ],
-    "is_buffet": true,
-    "state": "FL",
-    "found_via": "Indian buffet",
-    "search_location": "Miami",
-    "metro_rank": 4,
-    "scraped_at": "2026-10-22T23:10:31.026900Z"
-  },
-  {
-    "place_id": "ChIJMXrEMQCn2YgRTaE-nZUqhUg",
-    "name": "Himalayan Indian Kitchen",
-    "address": "11262 Pines Blvd, Pembroke Pines, FL 33026, USA",
-    "lat": 26.006207399999997,
-    "lng": -80.29759890000001,
-    "phone": "(954) 432-4008",
-    "website": "http://himalayanindiankitchen.com/",
-    "rating": 4.8,
-    "review_count": 608,
-    "price_level": "PRICE_LEVEL_MODERATE",
-    "business_status": "OPERATIONAL",
-    "hours": [
-      "Monday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Tuesday: Closed",
-      "Wednesday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Thursday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Friday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:30\u202fPM",
-      "Saturday: 12:00\u2009\u2013\u200910:30\u202fPM",
-      "Sunday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM"
-    ],
-    "hours_periods": [
-      {
-        "open": {
-          "day": 0,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 0,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 1,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 1,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 1,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 1,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 3,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 3,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 4,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 4,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 5,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 5,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 5,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 5,
-          "hour": 22,
-          "minute": 30
-        }
-      },
-      {
-        "open": {
-          "day": 6,
-          "hour": 12,
-          "minute": 0
-        },
-        "close": {
-          "day": 6,
-          "hour": 22,
-          "minute": 30
-        }
-      }
-    ],
-    "photo_refs": [
-      "places/ChIJMXrEMQCn2YgRTaE-nZUqhUg/photos/AV-0GLc3HN-eXCPzxZVcY0t4WNlYMnfgad-YTLMElV9DmLw7ekv815WMHLpLHQYbpJ20tpdCIWRNFA6wxG1-tP0FDv5UZ7l4OwneVvajNOKtLjNw48MWbKH6_sn7Bwbqg5z6QfeUBh5pPn69j2tM1AaT9JweIWzALPqEuNKrzR0IJgJJPaFqaKm0uSV2Z3-4hdamQMF1yOyd9x9PJ5CKR-F6-uAHVBY_yNWE2kBidhtfXDdXsELC8l4CQrvtdCX0hpVNMt2gPgo5ffX7PiylyJ-adU5hd3guV5FFBGytec10qVMTZK5o_HtwukzfDsWL-tLCnEcWDtAcA6r2Hx6EqEPZcUtcVZLtV5ffMFe0N_s50LhtfQhFZNhUNcSBNgeipCQ9sCVqo8OPiBLoZi3hWljmySFnpsm6lHY",
-      "places/ChIJMXrEMQCn2YgRTaE-nZUqhUg/photos/AV-0GLeNARWxBGDHhZJ4NzVePxbVU0GLiaVY3F8lzloLMTrY1doZADAlo7cyeuS3M8el4OHWF6ZImgL0XRMmiY5MzWdBmta-vf9_h9KGNj_hUORIohcuZz6Y9R8fpU-MUlTH6wAXfIg-tnxzjyNZ4zR-9AxvHsU69FZYRB3l2PT5Y6DuaUZzrj3gEcyuyhXI9V-NWuEs3NABGPFr9pPC8xmPsBJJx4_uWDY4B6vyCHJVJbgSq8khWHV0_CFmKUL2vvsQp3B0lzL1TtY9j1vaunAbwPqFIjzzchMTkwYl0TZj8RcECkECehnwBxjhE9_XkLxLV7-ClVrdINcr7bpkXM74LUKqtPs__n5Psc3KzCUdin6RQNmBCH5wGRT4N7NS397IoNQj_Bez7rTqyAaY4_cN0QpXvEFWxQQ",
-      "places/ChIJMXrEMQCn2YgRTaE-nZUqhUg/photos/AV-0GLcv6dVjbeKliL8N2scLYPItJlxteKs01epZP2YjqdybKqpSwZAYh613KVlrh58YKWIM6DaLsh8ya53x7qc2iMlk8qZqqH_lLeYrdabSijJQErshciylO1viz0rQ6OL3asIUlOK9YhLGZcU9VLpW5sCGqJbwKf57GCk7G0vX2XufBC1t7RnlYOL4Q8cy2ftazMBGMWpBn6hyNgEj9mjCOceFOLGBaZwlY-CwroSELsU1rKcWsA8cbG8x841dZ8YWuL1xPPEd7DTa87GMjAuHQjDaHh5UF1oRpxppqC2JIBYqErM7DXF4QU0Lq6Fjsc-QKq85ap7Q00F_K9i4Qgknc6le8nEFWgY5lojM_-PjCcnWlcf8DjzzPv0GKMSmhT2WIs677iYIMmi1KYRquBtHMDjyizySPh1StBC973X1j5--CQ",
-      "places/ChIJMXrEMQCn2YgRTaE-nZUqhUg/photos/AV-0GLezfonjlrapoDzNhY6WrC6Yqiju4wp4znaaHuwPQ6SXgc8DJo2Iv_UvQiD0SNPM-CgWLFCx5oTL1Tt8VeceswyKgBqIkQac38pMT5Ko_J1wiqePB8CGGW8wodVqDPOvWWIG4IQy7k6UOaDwwp04COdvH5A3YG2WKEPbL9QszWqydhPYSi4L92Y7HZ1UVFI7cB4AS0IiQfXL8fVrICbuobbB73MVzeVixTuqb-PP7Ru4GGypQbP2Am_T1XRLVv66XcAfLxUSAWEDy9Vtv1ub2fKbc4uiNnE7CpIBtw-3VOYf6e0a8U3SpvbPCS7mjiTs_qL1UPjLJRih7FOVdFjBR9DZwXPIzVk__RVcuDNw5_Jr44uGEcul3zNz1mWNDgucHvYh6p8A7B3MMQfdqAWBQjyIYT-WYEJ1SKZkkedViQekTA",
-      "places/ChIJMXrEMQCn2YgRTaE-nZUqhUg/photos/AV-0GLfGOuWPXJx8dOaZdgYtjMjXrXG8Y5v20bvWLyMGdNQeLlmm7mGLFask28O_Pi3i9WGmbf3323aLwFNC0mpsPbX6dppct-7WcuPeR_GftQ32upWSFdoeU95AyhbCTFvf92VUhk86nmxzYrKVXOgQ-26PSJPJ2qIRm5GTAuRrHlL6rZmQYdmEnuJlG8T78MgTs6MNYxwthDNxazMb-iYBWaeRW7g24sjAp94BIxj7AIWN_KNNzJ129FAmRGKNXEq06JTF9KuNfi2fEVrPyTuOo04zRoF6wlSOCipnv6PpSLEnHwp6j7HmbqCKnqKFoBQLZyvYrAX1n4YDEwhH-h3FIDNHjl4QdtlYmNh8_WmmNdXpiYwfMKoI8k8AgptpkMXsaef6BpVuy8Hj7fjYrMKFS3Lo8XWnCxMIXoC4CH8whn2q"
-    ],
-    "types": [
-      "indian_restaurant",
-      "restaurant",
-      "food",
-      "point_of_interest",
-      "establishment"
-    ],
-    "buffet_score": 30,
-    "buffet_confidence": "MEDIUM",
-    "buffet_evidence": [
-      "buffet on website: unlimited"
-    ],
-    "is_buffet": true,
-    "state": "FL",
-    "found_via": "Indian restaurant",
-    "search_location": "Miami",
-    "scraped_at": "2026-11-14T20:27:34.210502Z"
-  },
-  {
-    "place_id": "ChIJA_NTvJ622YgR6YCxCPbNhCY",
-    "name": "Bengal Indian Cuisine",
-    "address": "109 NE 1st Ave, Miami, FL 33132, USA",
-    "lat": 25.775489399999998,
-    "lng": -80.1918701,
-    "phone": "(305) 403-1976",
-    "website": "http://bengalindiancuisine.com/",
-    "rating": 4.4,
-    "review_count": 1237,
-    "price_level": "PRICE_LEVEL_MODERATE",
-    "business_status": "OPERATIONAL",
-    "hours": [
-      "Monday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Tuesday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Wednesday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Thursday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Friday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Saturday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Sunday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM"
-    ],
-    "hours_periods": [
-      {
-        "open": {
-          "day": 0,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 0,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 0,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 0,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 1,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 1,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 1,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 1,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 2,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 2,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 2,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 2,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 3,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 3,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 4,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 4,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 5,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 5,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 5,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 5,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 6,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 6,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 6,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 6,
-          "hour": 22,
-          "minute": 0
-        }
-      }
-    ],
-    "photo_refs": [
-      "places/ChIJA_NTvJ622YgR6YCxCPbNhCY/photos/AV-0GLf1NMDpAyTUYFSYDoApebsOtQROx17HHJ1jqcLvR6HsgvJX_g0qyTmA7ZXJ3HK9QekSYv5cz3UetiiVy449yyGKUEpi7nX_4qc3I6LNRK83PMMx9KkjNc1ZeFM6QWiSfDut1clX3gUKwi7xtquAC_HarbF6k1ycHA_xW97LtYNC_feRZpXr5eWi07LUgDj9ghPZs-LTy_qvQt-hAjQty9LWn0HRgLZP5ZxH_nDBIzMr_7CNN5oIc_C-tKoFc9UWOX3i64xk6mfLMgnZpFq3UVz7uydUgnpXY2qE7tsZKQXz0M0jP3cGoQA8Hky1zOlXZu3_bVrdA8fEgIFhqd3UVmkCG7UEhuOMOpD6HDaQiWZ7nESVqu2yhpQVjl6137tsDulMRDOC56clWGeHnbUmAkYDru8",
-      "places/ChIJA_NTvJ622YgR6YCxCPbNhCY/photos/AV-0GLf0S1sNWfkzJ6lBm0vzPm3lSEYYQqDajzD5m5980pofatFrrmML3v8m-EW-Md77EzQ8xTi5ztxut5pVJ_YTrxoGrRc9mpkxH2VI2v1gDc_USGfAtvRIy0WL0rdI-BWEk5pItjwS7gibuUTiSVFnzjOxFcXN6YtmRP-GhlF2sCHUul3A3iLu42Y-HSmJSj24hyTK5PGXxwD2W788qrMfJif769YQ7_kV5C0YPpeCMMLu7RsKRxA_GkNq-xp02wX2vqmxvrF3eqQDozYcE0APFkKRRPKSArltIy03G4ORPg_XotEO3Zy3dqJ1ZA2DxxSarKkOqbVJEyWxsbVxL9APr3YlKim_YlUSDWcnHmvDsJ3M3InpVNCzKaNP8PYCOvUC2gjmKpQqrBJilZ2ctyPPupEMHw28sj7iS0kvY-59Iies7A",
-      "places/ChIJA_NTvJ622YgR6YCxCPbNhCY/photos/AV-0GLcDHl34zxvmE3rwqN_ELp8wl50BUM5SqZ0ueC72DB_KwOMhKqRiUg7zcxm_W4Y1LGeEodUOIFPZiYTPbpVJv06NG92acZw6xQ0umlrSukcNXNPXXDK3sm4O4SCxhNDZKDBJHD5tOzdGfiVEg9BimeuhdCblJb7et0xGOF1CyTr-ErzYvcZTUjZqQHASIKxvD0FmjIqVqQ6bRTk-0QZzF8b2xn8QULTQipG_tB1rQe0eARtl3Y89l6kInMMXNI_5OrVEVfsPT27n2-HoIBSF7J5PEMr1eEm3p_0A50zx0idgM8fGRyWvNMMsNWNpJPDQvvKTx-pZKSkOAP5nBjLDyW2Nc9dG7XIhptXHMdfcwPLbX2dhT3cRmn1oQOKV5XRz-bPSL0xao0E3JEtUdGXgodW6fAmtE4AHTjCVjtTxuFUt",
-      "places/ChIJA_NTvJ622YgR6YCxCPbNhCY/photos/AV-0GLfMlhNgLm_VXVV2-fQTWpkyp4iIjAcMxBrFlzZkgQpU_DcDzxpJaDICqW0Mim-xD_oS7kPHj5qqlbh-hY8ztFCVRFcOUpHRu86h1zixi_SP9kkL3kkPsFlV1RE2sAw8iVkb0TOOVBRMN6bono5-O90Ikhjptuu-iEA13D-zDLaJxPDPtLYEp4KzlDX09q6K31wMG8q-wGZLIqyOQCp2fsQ5ES9S5QQR0FtL0QCjzZPaH5RPeX4x1WZcnnpObniK1LiTwvseTkFaOrhSBEz9paTUgI96OKTzGbewX1OJbZ2juVNwQcBeTrCL_6QbWXLwhxbiqSJaTm_qw4YhRip9BfVRzyIR0qRcBw7V-bd4vrjnudz6TDU-ZHClG4DP6jR8V3IpcRl6HvXYAUelnI_bUO1GhYkQlioOAPOhLxsufUxT",
-      "places/ChIJA_NTvJ622YgR6YCxCPbNhCY/photos/AV-0GLcgw8WJZC2x5P0n7K8TXkjxi3_K7mK3YprWb31P6tPdj0fIs9atyOhVvFsJcOdGQUAARA72eZCUCe4IdStioz-Et1fHJ71BYyuWrkmMggKpQaG49T3G1moDQ4smAhJsDWgH4ACI1RKYrKp-ShdwR_hsg57Vpdy2Tswzs89ao5bibcdwCbqNOIEBEncf9O0x95SWYfvMCyhg40MwWjcT_aQIneAVhZnKGezta8JawOfr16CGTbMkM9o_LFjH-_HSp6EXdIMDaq4IAfAN2GbVtxCyEEKSW4HuH8vVc9GuNfvZwle7blVwv_85EbaRcNBVzX0GDjRQ5b4OcCR2MggY7hkkLODTJY78qYgHd5Q2BUfHraCPItAe5hIernSaKUzzsThxHIuTn82b0JDQUP3pKNRhKg"
-    ],
-    "types": [
-      "indian_restaurant",
-      "halal_restaurant",
-      "bangladeshi_restaurant",
-      "restaurant",
-      "food",
-      "point_of_interest",
-      "establishment"
-    ],
-    "buffet_score": 45,
-    "buffet_confidence": "MEDIUM",
-    "buffet_evidence": [
-      "buffet on website: buffet, lunch buffet",
-      "buffet in Google summary"
-    ],
-    "is_buffet": true,
-    "state": "FL",
-    "found_via": "Indian restaurant",
-    "search_location": "Miami",
-    "scraped_at": "2026-11-14T20:27:39.454852Z"
-  },
-  {
     "place_id": "ChIJMy1YvPO_2YgRcU7oEiavgTQ",
     "name": "Bawarchi Biryanis - Miami",
     "address": "10720 W Flagler St #15, Miami, FL 33174, USA",
@@ -758,13 +12,13 @@
     "price_level": "PRICE_LEVEL_MODERATE",
     "business_status": "OPERATIONAL",
     "hours": [
-      "Monday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:30\u2009\u2013\u20099:30\u202fPM",
-      "Tuesday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:30\u2009\u2013\u20099:30\u202fPM",
-      "Wednesday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:30\u2009\u2013\u20099:30\u202fPM",
-      "Thursday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:30\u2009\u2013\u20099:30\u202fPM",
-      "Friday: 12:00\u2009\u2013\u200910:00\u202fPM",
-      "Saturday: 12:00\u2009\u2013\u200910:00\u202fPM",
-      "Sunday: 12:00\u2009\u2013\u20099:00\u202fPM"
+      "Monday: 11:30 AM – 3:00 PM, 5:30 – 9:30 PM",
+      "Tuesday: 11:30 AM – 3:00 PM, 5:30 – 9:30 PM",
+      "Wednesday: 11:30 AM – 3:00 PM, 5:30 – 9:30 PM",
+      "Thursday: 11:30 AM – 3:00 PM, 5:30 – 9:30 PM",
+      "Friday: 12:00 – 10:00 PM",
+      "Saturday: 12:00 – 10:00 PM",
+      "Sunday: 12:00 – 9:00 PM"
     ],
     "hours_periods": [
       {
@@ -920,344 +174,18 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 70,
+    "buffet_score": 90,
     "buffet_confidence": "HIGH",
     "buffet_evidence": [
       "buffet mentioned in 3/5 reviews",
-      "buffet on website: buffet, lunch buffet, sunday buffet"
-    ],
-    "is_buffet": true,
-    "state": "FL",
-    "found_via": "Indian restaurant",
-    "search_location": "Miami",
-    "scraped_at": "2026-11-14T20:27:40.323477Z"
-  },
-  {
-    "place_id": "ChIJ3W4afXip2YgRv2rzUbsV13E",
-    "name": "The Mughal Restaurant",
-    "address": "2100 N University Dr, Pembroke Pines, FL 33024, USA",
-    "lat": 26.027551700000004,
-    "lng": -80.2493351,
-    "phone": "(954) 391-9366",
-    "website": "",
-    "rating": 3.8,
-    "review_count": 460,
-    "price_level": "PRICE_LEVEL_MODERATE",
-    "business_status": "OPERATIONAL",
-    "hours": [
-      "Monday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
-      "Tuesday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
-      "Wednesday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
-      "Thursday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
-      "Friday: 11:00\u202fAM\u2009\u2013\u200911:00\u202fPM",
-      "Saturday: 11:00\u202fAM\u2009\u2013\u200911:00\u202fPM",
-      "Sunday: 11:00\u202fAM\u2009\u2013\u200910:00\u202fPM"
-    ],
-    "hours_periods": [
-      {
-        "open": {
-          "day": 0,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 0,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 1,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 1,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 2,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 2,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 3,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 4,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 5,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 5,
-          "hour": 23,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 6,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 6,
-          "hour": 23,
-          "minute": 0
-        }
-      }
-    ],
-    "photo_refs": [
-      "places/ChIJ3W4afXip2YgRv2rzUbsV13E/photos/AV-0GLdSvKzVg_WLI0gE1cZMum1ofgDw-glo_7A8pD7jXLOhoanDIUjUPf7TudZ-0DcNKmbx3R27Ab9OqTMPq76GR8ORr9JM7OhIhs87-Tes-Es7PhgxiuR1Q1bteQ45O5QtK8CaBuMZRvGwZY8QPoLHK00T-a6ayX21ymE1m9b-rUlGR22x4FTBExRsoV9NKYEaT3eNIm2z7Jnf7i5YRASooLzRiVjeNYqxTxWCR8dJPe_UwDNMtvMAeQ7usIqXqy3UMEBfCTInWEji3Ueg2oBjiFgDU0DsEjGN4UjcrCOlESSBpNcF2r4LMHW_stgdbfGfi0mFq7hhBwX1V6j_viH49dMEUeD30gLOPA4ZUzQL2p0yHxkoZbkkPFgHT8lCF7K6DSEQCBhhxuP9lfOKMd0DSCBeByD3ExI",
-      "places/ChIJ3W4afXip2YgRv2rzUbsV13E/photos/AV-0GLfBoIYgUgRBsQvgCeMmZhAlWHnDPlVC_ObTRcXzmE2ncZkEhKRscnpkcYDrWqDq9Xvi3fkR1l20VEWbs-YcVvecMLuqik1jtqRkEVR2XQKIliQFgM8KG__KamG8RqaNyswF4Axro_8uy77HhlxTAgIc9dRFGInVrpAOXADmoD1fiE-eIqU8QftMO0rj9LsE4BCQJf9W2p-sUa2YHqT0DgBiAeq238RklnuZBS9JHZfvoxEvSBVtOzUUBWUlMTbSsKdA_5esDGVczyCkjPopoSHcqILA7PJcXF1r0g9D_9cFs74J63jmMiQYSzBlNaejmQUgUxySKV6iY2MMqx_N6O3RmwSnLADxVDXxyLnd3PeufwOpid2KaMCrNHjjWsfVhDwiXhlYjNbLSn6bgWoHoONrlqE",
-      "places/ChIJ3W4afXip2YgRv2rzUbsV13E/photos/AV-0GLdPnyYH3_ApM_IxmNUAa84Q2r8IZutKpRS6n238rRuquVOekGmNu8rpZjPg0ThHj5iDF8GsxqKzCZ5bDnY4mTK8_lJnLuZCLqGnWFnc3pXpjATvuVl8o0e1Ys1vhmeMwq4VZZDP27pvO8oxzYghfI8_MgAtlbBIdlh1hIWND16aEzktykQtSbxveWRPGNQRQn0d02Uo4lHbt6ufPPjPDcZyNoRe4h5YHp2Jqx_Jb9luBGfAqfdzHNdQWFf_bFVLw-CSus7EmN8jHKWsNGLW-okMRJr6eWTSEbE4c2-HR0GaGOqWuzHeEZRD-Wh5kGsZowlQauSF_pXSbJ2bJJI-dDDgt1QD8meoHa5e1m6XLZfzIfenUr_P0JRhmROACwpwpuH_2Ctwwve5G9fv_VV70IfAQes",
-      "places/ChIJ3W4afXip2YgRv2rzUbsV13E/photos/AV-0GLfojXC89VDA09ev-OKnGADaRZ2q7kcmgs3_389iFR5r0GVN9pZxwoMz38LriGjvbJetFm21IqSHHmdEW91tiftBHLKi3q1GQ9y1FQhibYQPJXQ_bc4s4ZlXQifiP0osFuwq9pIq6dIKnRguZNq6SV4_QfXzGuZLl-MI6OawwS-Z_67Ci3QkdOsJC6HrO2W1XRqR7i5V64z2Om7_tc-xP265lRPN18rRqO-G8iFvh1WRbKYgJKiwX4tbrrgf-8KYJJj4pauDXdB3XAW811BPtKGWdncnFzJnMF5LwnjmuPDPIrTLbs0u7ySG9G62iCJ1EzsASVCeG6A4XQEEU7gWsaqNnKCQUdto3KWrREUU4reVyTHv_RxXtMtOIbxY2y9fmwjXF1rl8rOKj8HoWYOwAufiD_vx",
-      "places/ChIJ3W4afXip2YgRv2rzUbsV13E/photos/AV-0GLfRQkZRvejrHm2n23ci2pbUw3KRUcv82FaOfOP_PbYJBDvyWGHtRz17bC57kkabfWNDpgSaS5RDJS2gCL5kWSavTAm3tzVquqlbFtBkIE0XObuP5GoDdJT0LbyEya8GRkhQ3kgaMdAQGXl9_vo5In8fDG-qc5osDvQPH78lYekoj5Rc6x_KpqD3vz_0hqWgn5yx_6WFbpWs9XMi1eWqFtQAqaGz-93GMzDgyD9N5TxbOOlhiuYH6DO8LG6ATx5_KFhS4JqUXR_3iNH0_8sMgMAEppmKEBAKBNxw4AE623oYhcp6-BFfmBrwXHTDxrKmEgzFEdG6YtBZNS87Qg5JcfwPwsz9OIexLyrbzv9xUzOQxWSDMz_aeP62xm8PvhTG944IMBGwSjPmyvgXAnwOcRTgk9W0PFlHFU5T-iN_qw-g1w"
-    ],
-    "types": [
-      "indian_restaurant",
-      "restaurant",
-      "food",
-      "point_of_interest",
-      "establishment"
-    ],
-    "buffet_score": 60,
-    "buffet_confidence": "HIGH",
-    "buffet_evidence": [
-      "buffet mentioned in 3/5 reviews",
+      "buffet on website: buffet, lunch buffet, sunday buffet",
       "matched 'Indian buffet' search query"
     ],
     "is_buffet": true,
     "state": "FL",
     "found_via": "Indian buffet",
     "search_location": "Miami",
-    "scraped_at": "2026-11-14T20:27:41.924253Z"
-  },
-  {
-    "place_id": "ChIJcaRiarYH2YgRF_-22qj5M8I",
-    "name": "Mantra Express Indian Cuisine",
-    "address": "2100 N University Dr, Sunrise, FL 33322, USA",
-    "lat": 26.1509483,
-    "lng": -80.2564821,
-    "phone": "(954) 910-9999",
-    "website": "https://mantrasunrise.com/",
-    "rating": 4.7,
-    "review_count": 843,
-    "price_level": "PRICE_LEVEL_MODERATE",
-    "business_status": "OPERATIONAL",
-    "hours": [
-      "Monday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Tuesday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Wednesday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Thursday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Friday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Saturday: 11:30\u202fAM\u2009\u2013\u200910:00\u202fPM",
-      "Sunday: 11:30\u202fAM\u2009\u2013\u20099:30\u202fPM"
-    ],
-    "hours_periods": [
-      {
-        "open": {
-          "day": 0,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 0,
-          "hour": 21,
-          "minute": 30
-        }
-      },
-      {
-        "open": {
-          "day": 1,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 1,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 1,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 1,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 2,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 2,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 2,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 2,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 3,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 3,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 4,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 4,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 5,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 5,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 5,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 5,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 6,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 6,
-          "hour": 22,
-          "minute": 0
-        }
-      }
-    ],
-    "photo_refs": [
-      "places/ChIJcaRiarYH2YgRF_-22qj5M8I/photos/AV-0GLcHMx1FWyWV9xQH8vJ67FhiMQP8WXymnribLqoN_BKOprMFgdzXlwckpZ_A_Vrfj6ca4kck5KKf2jTANiNhawYduInWtG7oYKeKmy4FSTtZ3lQKRKyo7q7wcnXS8xZMzhilh2AHnlBIfikgYoanuowrJREUQVw0urmrc1L19JHs7_9sdTr6fowyCm4SVJadX8X8nJ9CwdbEiZalUs2Sy5nphcFjm5hE8OdgUjH6INHsxvoli4r4g23E--xspxqt2DxTCDs980ooebNXrY-d9Ah2xeS3rHPkKLanHbP4HqfxkmPJzQEaImE7gZ1fXdQnUoQPBZpNnwu1bMs5HV73-yGfUhF4nqJGRTn8IZUaG0x4vbVvEdmry43kbbbSh7CiCVt7bhcG5B2hiWq_mcJdn7uqCW4lK9IXhcUTSdtlkfye",
-      "places/ChIJcaRiarYH2YgRF_-22qj5M8I/photos/AV-0GLfVxxgqTQQpUrq-hUel1T0oQ9MqMzPMsT0odC11N-qo5Yj4SHWMs4kDyBrbv0ijcRRxMGPCcKMCWYub65dlXmlz2AYFadgwRHaEp7gzlBEBah7N7jy_v0MVXIbFJibO6XNjTh-v7dJkzzsrF-PtllpCvlusB_QurjV-wCvn7XVt4ae26NacDCYJ7BYh3Sl527qPjihyH9wlexchWQkvhWO6oIWWmCyPplnneCT1Wa5-6vMxdhrdC2IJnrtQLxH3Ra_DKioyqgBR-2xzSY-nNlTYyV-fHwYaMdkeNnIoeapECjwe_0hlxMi1q8NpPS-UBjPFsf9PG9rlpVqsQm57e4xOHsJfn5KFR7kXjrU4alrOcWy8-nqwq3yKlOub9LuAOfI6eAYwp5Y152qxxQm_uLDQt4BdkZZZGWlFszbMAHllag",
-      "places/ChIJcaRiarYH2YgRF_-22qj5M8I/photos/AV-0GLfglJuqoKySlI487S3qSVhM6zYbolnW-ZDkLT0hd_FTq5qFS9IxhjJQcycs7q2oGLJBJA_DDFevgyeYkcz85o8ZDBcNsaEpLtBr5hSTs_jYQt-LKE24ch2zvFufIn3GwwVHTJKPuy5S0V2D3o6yQlAqb8SWUU0kzOAU_cSpCx24jzQFQg9MDk59Z2RxmFNkNDTu2jLNNdF8sS14gawxcTdczZzenPP66XTUBVhFP2TBQtZOrmJWPeqAK2Vr9L-rH93ifhiMc4ktsJgZYd-bfr7UJUEhcv6f7O404jFh5uH9ZbQnjJP1hL7DeCZibYMWE2MuMbxDXwnr88lvTwMaf6ox9rm59dBtHsUqRi45bN2EJcCturykGqkeNwIAgAumb6OrhhTKwSiZqUI1NrjdkTjhcdfhNQmPTRDHDwE0iPIt",
-      "places/ChIJcaRiarYH2YgRF_-22qj5M8I/photos/AV-0GLd7m6hds3mYP_DNR5PimkVD7MTFs4ngdceCVUkRJ1Q6cDpohPb-KBaHJNgqWADX1LGp7yMEu1oxBCkZvKuIOUlHmHCqfMsDxxUOwQdLhfqiLeUJ261TCShnJJT4e-Lb_bhl7OxQ-CnKLI0TFhehcjhYHng_6xNEqSbNgdBke3XywUKx9cBK9D88bincGYgPz3EopJ2jTMjDX1ump9Ph74iV9sQSVqG_T14QSXnq1TAOb1zaH8ZJ23Rzdmaij0AkPm7d4NKMChZz6RD7EkvisEsYQdii7AdgNWkFC5FU4WOuNpiMutDk9MeAZLQfByeWH5r_rvgXZL6Eiuc12P2TVj71c712QkKlIjh41Fcoo8UjG_sujvF4SVNrn0EJQI1sQXTYaGc9tjAnjrD_fdayCRpXOl3i1Ir2VrHYBxv70zpF",
-      "places/ChIJcaRiarYH2YgRF_-22qj5M8I/photos/AV-0GLeF7AAt6LctyzmqXd5i68K-B-4ve155uMuQVCvVqwyvt6TYygjOmOHg6sIEvmJaIlplWJabSoVJbX_-TlDKc7zeoBzFhuifL4pwdOY-PPEFbiYMjJzEAwgkIpMW58BsbkkH4Yecmjlkkqlrx8qrlS9Mj7ulmrV9AMwj16fVxwvxtWcTbSIDQzKWarYIyOZUCRepPeRFqit3SRyELAAvv2RSyAPs20I-r1ZalEwGX5SF_8RUbn2S7m3Cr8RHwRgAaq8Q3Y0lBZRSS53Tm8RK4JpN2d566W5OciMIBsQBDPmJn0SDHsjzUTgPnTYqbRXAirQBlg4TugXTMdPmIoNwjZXTt_4G-L7-ZfcszoixHHNJxmASbaZxQz8Xq8QFZY9eTasCu12932vmdD1G1lGuW6pEDv35Fqm494uhRLyqnWrf"
-    ],
-    "types": [
-      "indian_restaurant",
-      "restaurant",
-      "food",
-      "point_of_interest",
-      "establishment"
-    ],
-    "buffet_score": 65,
-    "buffet_confidence": "HIGH",
-    "buffet_evidence": [
-      "buffet mentioned in 1 review",
-      "buffet on website: buffet, lunch buffet, brunch buffet",
-      "matched 'Indian buffet' search query"
-    ],
-    "is_buffet": true,
-    "state": "FL",
-    "found_via": "Indian Sunday buffet",
-    "search_location": "Miami",
-    "scraped_at": "2026-11-14T20:27:44.453201Z"
+    "scraped_at": "2026-11-14T20:27:40.323477Z"
   },
   {
     "place_id": "ChIJiXcB_6QD2YgRJOXCDS92nfg",
@@ -1272,13 +200,13 @@
     "price_level": null,
     "business_status": "OPERATIONAL",
     "hours": [
-      "Monday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Tuesday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Wednesday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Thursday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Friday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:30\u202fPM",
-      "Saturday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:30\u202fPM",
-      "Sunday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM"
+      "Monday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Tuesday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Wednesday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Thursday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Friday: 11:30 AM – 3:00 PM, 5:00 – 10:30 PM",
+      "Saturday: 11:30 AM – 3:00 PM, 5:00 – 10:30 PM",
+      "Sunday: 11:30 AM – 3:00 PM, 5:00 – 9:00 PM"
     ],
     "hours_periods": [
       {
@@ -1488,6 +416,1179 @@
     "scraped_at": "2026-11-14T20:27:48.218805Z"
   },
   {
+    "place_id": "ChIJCbVlQQnW2IgRjE5EAZAzq3U",
+    "name": "Indus Indian and Herbal Cuisine",
+    "address": "1649 Forum Pl Ste 6-7, West Palm Beach, FL 33401, USA",
+    "lat": 26.726724599999997,
+    "lng": -80.0827102,
+    "phone": "(561) 249-0123",
+    "website": "",
+    "rating": 4.3,
+    "review_count": 1327,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 11:30 AM – 2:30 PM, 5:00 – 9:00 PM",
+      "Wednesday: 11:30 AM – 2:30 PM, 5:00 – 9:00 PM",
+      "Thursday: 11:30 AM – 2:30 PM, 5:00 – 9:00 PM",
+      "Friday: 11:30 AM – 2:30 PM, 5:00 – 9:30 PM",
+      "Saturday: 12:00 – 3:00 PM, 5:00 – 9:30 PM",
+      "Sunday: 12:00 – 3:00 PM, 5:00 – 8:30 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 20,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJCbVlQQnW2IgRjE5EAZAzq3U/photos/AV-0GLegDDGQhgNBYqeAeJ_1QfWUTzj3uLlok6pX-GPeYVpe0k3kZ_ZLXXE2TSpPFVdDtGPfvBZJXLErNlh3HhoFiBnM8blkQbseExYqzz5GQDjgBGAZtB-wBVoygME2rhTtya_cW0u1uIXLTzClrH2Z9izs3FP0eKCnSEijLBF5YiGWszRDhIiJPTU-wOUnvqYMRDyvwWyFtKwaRW3YTydg2SllImUe1evgvABPCU8PDRwth97zC0UApZAc5Jqkcn_QqYrxoP-GLDUkMvmeKRt2F-6x5AbkPEhaSyPYj-t0KduDnh1_lGiHxsW6HRxeEDvQ4rtyjlMzgoed9jDZBNFT4mEy8IOwgWV_aZiQ4aiovlXCo549L99TsFiepqlF_qXMQ6V6OzIvrGkv2vlgYf1_VIQ7soTRiEMOOheoS1LqjJY7GA",
+      "places/ChIJCbVlQQnW2IgRjE5EAZAzq3U/photos/AV-0GLfPFeDxKj5bMju577gBwXAuMFyWodoxewJqiKuc7jgRajKAlU7O8AImaPMLU-hj8iZaSOocLHnldtn6gWvIb7PxIT-YmfO62074D4qouAwRavWkiPgZcjMhObYmhyuDmgmf_bHDsowTOVzLcIYqO5eZ8vuvW2ofO4OisKh4Rn97StI09PiqksAZb5E4eBDo3BRdCECDj9riFSLIp-8gMCgbkSrkLBT4Ql1ZFoyy49tJjCzuwF7BJSc2sc-uDV3BZ0H-Mzt9iW5n92rsnaoBxeE6DJwQpp0oKAhJlh4SmdpfCBaIIX29G545bjpYSNnBvs0npc4MGIEhLPfnnLZi76NudN-PfXZJew8U4YvADif2KrzUHafKN0HKEdszQZu0zBMqTHtUZHqheGaZddsxDivTngk",
+      "places/ChIJCbVlQQnW2IgRjE5EAZAzq3U/photos/AV-0GLecwlLc-J59AzGnV4kjT5s4NL_-m-tf_VivGN3vp5fxPWHtlbN_M8GP0G4KNd4Wq-BNTCoSJT4KuiiEUXIuPrKfB50EdOwzyYepQCNxkm4KYn9oTIam84vTrIfozpN1I1W9hg1L_ZNZ8eR5ucUtHJQPzfTvXTwRtAqmzFpogbq1F_7zmDbx7MkQgJxD-DSWLdEatVJwZCWcdehhL7_yGCJtu6cG5Y410P21LoPQaiLeK9y68EQDFXjPeYXTNHzSXkUQJBN-66rmB-EW7N3pPFYv7sY4hAjMdfMn037r4UDrp5Vx_2gPf3EWbLWK1CDOdgw3rCb1VTGgcqgryhN7-WHPmgMhyXt2FVFgMXK52hdQzlCoW0N2BC4UbXBtgV0cwsO6WCAowOurPpHNfj0FRU5R_YCkpjxR-m7SBnCWJsYgPg",
+      "places/ChIJCbVlQQnW2IgRjE5EAZAzq3U/photos/AV-0GLfmwiricbAVYx1boTRZWxQEVAZEMtQiBcexlW1dAmmoDzDGhSHqzb2fu4raQcQO5txu2q4QKP8XXnAGYU62s66ya6iGFVM6wq6-APqxgIenEZ5ZNuC1pPlhkloWO_aAxbbj_oAcr70po-rb8lbaIjSiiGovfhgG5pEowkExDf1rJAZSUQQE-rVfeZYIs2A9z-zuaoRdo_h-6jNCwdOczPTjQmLYmJLNF6arsIjtMUNkFpJduaqst87KZUC2D1b3PBkemoRr2yM-KiP-g0GqI4hto41ucZuswsk_MNArieAqeahP2gKLRSg9AkJJPjeskyZIWv5Jwed4TIUrh72ZsQtNZr6zDAOczOdFsCYa_Q7VyjNPD23t3bb9tBHtiO2alXGHoyrGODWeOmSfmSoBOBXa5FU",
+      "places/ChIJCbVlQQnW2IgRjE5EAZAzq3U/photos/AV-0GLe-AYnJUrgqmtUEKcgk_kiUvokfTgxy7NxvhWFtA5Vgq7Yainh_6izLSuSII_lhPuWlpTB7LLZ3feHOnIYAAzfHfQMjH4L_pUAZkjPrUiismGwz0qIg4FjKrCz1buv_RpwAN-O9aGJOggaCpflPaLTVjXMAV_cjYXO9tmpJqogyyCrUyOcR6gi4t_ffl4qlU3EGxXyqwwSY2bS1nsQpE2qY86nCU3B7xb6pc4G7ZVcCT2yXVURkB-eL6uNuLfU_O8bB2ygRR9CK58vad3Zeksowq1qRn9_kbZlf49CtJZKgt6OR0qWsuIvzmQmsjwN4STV90faOc7ciU9WdPiDT-2ypIDgvTSDOl-InUpCcwhmy-NFH4OpyJOTaF1Aryt5twY4ilPu-91nxvP8R-zmrZWrYIw8"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 75,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 3/5 reviews",
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "FL",
+    "found_via": "Indian Sunday buffet",
+    "search_location": "Delray Beach",
+    "scraped_at": "2026-11-14T20:29:16.719753Z"
+  },
+  {
+    "place_id": "ChIJ440Aw_Kp2YgRR-eImqpkyAQ",
+    "name": "Royal India Restaurant & Bar",
+    "address": "3801 Griffin Rd, Fort Lauderdale, FL 33312, USA",
+    "lat": 26.063215699999997,
+    "lng": -80.1967392,
+    "phone": "(954) 964-0071",
+    "website": "https://www.royalindiarestaurant-bar.com/",
+    "rating": 3.9,
+    "review_count": 1414,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Wednesday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Thursday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Friday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Saturday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Sunday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ440Aw_Kp2YgRR-eImqpkyAQ/photos/AV-0GLdScQQJXqUTD5ijOuESs0AKB1rXtnk7T-b50KI3OV4wm87q5gWciC6ueJ8YVzd5K-Gx1jmk5qMaZIpv-oGXMEfOx2T2vjP4SB5Cs-xvZIVMmdIBJy3V1cKTc4VynH6ksP49UpZdXlQ0oK0H42KR8jkzrl55k5x9NORQyd3vu6Drzy2S0D0Z6gdYh9Qp-8W_Cs5VCdQBlCBDFx_SAZgbOOCtJxdkKZ7l3ztzKm5BdXtNsnAHueuTujy-o6QN2Mo1WCmQshz7g-8JuNnkM_pdkhNR3RkpKnocXBtT78JQdn_qJm3Lvw2xoHPTCW3zSZmvk0LeqN-Uob9tNfz9Jw9QqUQWUL4fNJ_drNpWKHQwQnewYReyb44FJODULyM3AajHiPTECqCobwikmIUZeigBfUBQAtg",
+      "places/ChIJ440Aw_Kp2YgRR-eImqpkyAQ/photos/AV-0GLfa9oncTWwN5BRwTqBhKncanZ1wpWNkki_vxS-uQ8Z1q7iOWBMORAvIeJjJ1-OsPcqeDSZ_g2Guw4YgKxyQAlol5jHynjgzCHUtVk3_FwOlWn9gXfXFa_odCUSTwtg3Q2mgpJZj18Si2--ISqqX4Exexa-bpMabjMPcS_mZDX-UyAMgVZnRdVGvItP0vh5G3SwyAZF2-Rkt8T7XpjYz-Ky7NWwyBRSw71FQ9zMS69Reqlb25nSJKUT5i6XBGLZB-0TPye2tfmuUo7eiU_Hbd81FbAdVkwAzP1aXNuvX7x5tmEiG4gSKIKapq7WQjTRx1WZ9vrB6Z_Dzf7lsuuEw0JiB2hSRZFQ1yNpLT-6qqlj7H-95A6Z39c_9rJ19-fCrDuQIfZegz8XnYJmY2_RTJNnhvrg",
+      "places/ChIJ440Aw_Kp2YgRR-eImqpkyAQ/photos/AV-0GLd2WVY0PLfjHohoztxbHSReDkC8MXYuArbymLAworqYcE_bhjAM7XhfYtcr8ewvzzj0CCNhbpoalULxhtVCWr-9C6tUYu1pN7rppI26eSWNKZ5hFPu9P6Q7K2nSCuFRs46NoyxkaqFq5MMRAgi9F_7jieuYv3RHvTW3kLzeJtHw4Rc6ItWo_djOXMxUdxSxulbR6hgXUZs6tZHBFBj88XSIkJFL-1oTJ_mezdWMoZDicIPr3_Ci024Nj3XimRyVge2tgvUNiPwWl7wC5XnNdcAwNuitHUXLqJcyAKaqkIz-LrRHxE0-oexN2StvJM08VaYd9pkkWteGJ1d1X79unYQDyvQaA-uhNUoiBzpGhCvP6O0Bz8eJmHry2Io1SEg-hxCDb2c-6BN12cOkD787ZRNg_m4",
+      "places/ChIJ440Aw_Kp2YgRR-eImqpkyAQ/photos/AV-0GLfYLVpNf5_7Xkc2TZUKK05jnmAP2MyITVt6h83ukG1S4Ub2Ez0QHofd85KOHDMpyWlc7pUzOCMOFcz7LSL5eUSswhVy4zkpKYBBmag8K0dt5pKoGi9ykFCKZMve4hEOro33wejgRXnFM2fBYlCGwyol17CnQ3RCcZCjR_f4FtYPawMklPGjzcvHoIt52sELQDDKNLWM9Dz7p3RSCTng7RJqcwyOwCSjJkOuR3OAuw38enOYc_Q_K9iZKwEOEBqEz6cjF6tJnlZsc7oi33P4RFj6_0kMrDjVS1KgLB7Lh8Rm7G5LanTKSHVExtzKvKD3uvVRmDSNnS8EHWrJ4lKXy4EoJMSEYbDTfTr4g0ka7pAMS-n0KFiQWiTe0o1IQg-WBzBn1gjKl7BjiXxaAkEuWShrFQN-8BysoH8m7byr4hLF",
+      "places/ChIJ440Aw_Kp2YgRR-eImqpkyAQ/photos/AV-0GLePfeQnutyOJwlCzOpNfSEWGoa8sLlhRIiG0iUDfNI4J-0Tz-EOZIudN7VtG2x8_mnP6CCm8_lQxKeVAHKzivfSPpaWzmE2Ha-05qTiKrp_EJLyNBYS9BA_kYZMa2Lo4vaUC4E_HcIbcHGivUlpeubZ6BFwS_c7kMUOrdsEgaZrBRs6PjrUSeRfFngABoqZDRpg8-iZPNQndpbwIcMMpKYiSrkaH6SKUqMbIvABhOKQ_CrjuDfVTcSR0gdLPAoxSvzg9MiO21mmD_COns2Gy6zbPqMHcMHXB9JRM2b56u5e6K9NsVgrdUXNtCx9Pmn8-z_m0KWJPBTwM_xYf7vXzQD1rBkG53gtJC4BkayV8XMhmQ2AgHYtTCFkAWKcMG-crZsdIJZUXFR4F6RTZqt0p0tIj9GcHv7fWjt1iYOTA9eiOA"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 75,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 2/5 reviews",
+      "buffet on website: buffet, lunch buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "FL",
+    "found_via": "Indian buffet",
+    "search_location": "North Miami / Aventura",
+    "scraped_at": "2026-11-14T20:28:24.083404Z"
+  },
+  {
+    "place_id": "ChIJcaRiarYH2YgRF_-22qj5M8I",
+    "name": "Mantra Express Indian Cuisine",
+    "address": "2100 N University Dr, Sunrise, FL 33322, USA",
+    "lat": 26.1509483,
+    "lng": -80.2564821,
+    "phone": "(954) 910-9999",
+    "website": "https://mantrasunrise.com/",
+    "rating": 4.7,
+    "review_count": 843,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Tuesday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Wednesday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Thursday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Friday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Saturday: 11:30 AM – 10:00 PM",
+      "Sunday: 11:30 AM – 9:30 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJcaRiarYH2YgRF_-22qj5M8I/photos/AV-0GLcHMx1FWyWV9xQH8vJ67FhiMQP8WXymnribLqoN_BKOprMFgdzXlwckpZ_A_Vrfj6ca4kck5KKf2jTANiNhawYduInWtG7oYKeKmy4FSTtZ3lQKRKyo7q7wcnXS8xZMzhilh2AHnlBIfikgYoanuowrJREUQVw0urmrc1L19JHs7_9sdTr6fowyCm4SVJadX8X8nJ9CwdbEiZalUs2Sy5nphcFjm5hE8OdgUjH6INHsxvoli4r4g23E--xspxqt2DxTCDs980ooebNXrY-d9Ah2xeS3rHPkKLanHbP4HqfxkmPJzQEaImE7gZ1fXdQnUoQPBZpNnwu1bMs5HV73-yGfUhF4nqJGRTn8IZUaG0x4vbVvEdmry43kbbbSh7CiCVt7bhcG5B2hiWq_mcJdn7uqCW4lK9IXhcUTSdtlkfye",
+      "places/ChIJcaRiarYH2YgRF_-22qj5M8I/photos/AV-0GLfVxxgqTQQpUrq-hUel1T0oQ9MqMzPMsT0odC11N-qo5Yj4SHWMs4kDyBrbv0ijcRRxMGPCcKMCWYub65dlXmlz2AYFadgwRHaEp7gzlBEBah7N7jy_v0MVXIbFJibO6XNjTh-v7dJkzzsrF-PtllpCvlusB_QurjV-wCvn7XVt4ae26NacDCYJ7BYh3Sl527qPjihyH9wlexchWQkvhWO6oIWWmCyPplnneCT1Wa5-6vMxdhrdC2IJnrtQLxH3Ra_DKioyqgBR-2xzSY-nNlTYyV-fHwYaMdkeNnIoeapECjwe_0hlxMi1q8NpPS-UBjPFsf9PG9rlpVqsQm57e4xOHsJfn5KFR7kXjrU4alrOcWy8-nqwq3yKlOub9LuAOfI6eAYwp5Y152qxxQm_uLDQt4BdkZZZGWlFszbMAHllag",
+      "places/ChIJcaRiarYH2YgRF_-22qj5M8I/photos/AV-0GLfglJuqoKySlI487S3qSVhM6zYbolnW-ZDkLT0hd_FTq5qFS9IxhjJQcycs7q2oGLJBJA_DDFevgyeYkcz85o8ZDBcNsaEpLtBr5hSTs_jYQt-LKE24ch2zvFufIn3GwwVHTJKPuy5S0V2D3o6yQlAqb8SWUU0kzOAU_cSpCx24jzQFQg9MDk59Z2RxmFNkNDTu2jLNNdF8sS14gawxcTdczZzenPP66XTUBVhFP2TBQtZOrmJWPeqAK2Vr9L-rH93ifhiMc4ktsJgZYd-bfr7UJUEhcv6f7O404jFh5uH9ZbQnjJP1hL7DeCZibYMWE2MuMbxDXwnr88lvTwMaf6ox9rm59dBtHsUqRi45bN2EJcCturykGqkeNwIAgAumb6OrhhTKwSiZqUI1NrjdkTjhcdfhNQmPTRDHDwE0iPIt",
+      "places/ChIJcaRiarYH2YgRF_-22qj5M8I/photos/AV-0GLd7m6hds3mYP_DNR5PimkVD7MTFs4ngdceCVUkRJ1Q6cDpohPb-KBaHJNgqWADX1LGp7yMEu1oxBCkZvKuIOUlHmHCqfMsDxxUOwQdLhfqiLeUJ261TCShnJJT4e-Lb_bhl7OxQ-CnKLI0TFhehcjhYHng_6xNEqSbNgdBke3XywUKx9cBK9D88bincGYgPz3EopJ2jTMjDX1ump9Ph74iV9sQSVqG_T14QSXnq1TAOb1zaH8ZJ23Rzdmaij0AkPm7d4NKMChZz6RD7EkvisEsYQdii7AdgNWkFC5FU4WOuNpiMutDk9MeAZLQfByeWH5r_rvgXZL6Eiuc12P2TVj71c712QkKlIjh41Fcoo8UjG_sujvF4SVNrn0EJQI1sQXTYaGc9tjAnjrD_fdayCRpXOl3i1Ir2VrHYBxv70zpF",
+      "places/ChIJcaRiarYH2YgRF_-22qj5M8I/photos/AV-0GLeF7AAt6LctyzmqXd5i68K-B-4ve155uMuQVCvVqwyvt6TYygjOmOHg6sIEvmJaIlplWJabSoVJbX_-TlDKc7zeoBzFhuifL4pwdOY-PPEFbiYMjJzEAwgkIpMW58BsbkkH4Yecmjlkkqlrx8qrlS9Mj7ulmrV9AMwj16fVxwvxtWcTbSIDQzKWarYIyOZUCRepPeRFqit3SRyELAAvv2RSyAPs20I-r1ZalEwGX5SF_8RUbn2S7m3Cr8RHwRgAaq8Q3Y0lBZRSS53Tm8RK4JpN2d566W5OciMIBsQBDPmJn0SDHsjzUTgPnTYqbRXAirQBlg4TugXTMdPmIoNwjZXTt_4G-L7-ZfcszoixHHNJxmASbaZxQz8Xq8QFZY9eTasCu12932vmdD1G1lGuW6pEDv35Fqm494uhRLyqnWrf"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 65,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "buffet on website: buffet, lunch buffet, brunch buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "FL",
+    "found_via": "Indian Sunday buffet",
+    "search_location": "Miami",
+    "scraped_at": "2026-11-14T20:27:44.453201Z"
+  },
+  {
+    "place_id": "ChIJq9paLF232YgRkuLX3OXcnrw",
+    "name": "Namaste Miami - Indian Cuisine & Restaurant in Miami | Unlimited Thali Lunch in Miami | Catering Services Miami",
+    "address": "221 Navarre Ave, Coral Gables, FL 33134, USA",
+    "lat": 25.7545899,
+    "lng": -80.2591887,
+    "phone": "(786) 534-2161",
+    "website": "https://namastemiami305.com/",
+    "rating": 4.5,
+    "review_count": 1519,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Tuesday: Closed",
+      "Wednesday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Thursday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Friday: 11:30 AM – 3:00 PM, 5:00 – 11:00 PM",
+      "Saturday: 12:00 – 11:00 PM",
+      "Sunday: 12:00 – 10:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 23,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJq9paLF232YgRkuLX3OXcnrw/photos/Aa-ngMZxVddi1dgHHSLponk7bJZIemtKsKRoHLHTYvz8B1KMNsGWPLQ1YiZydLhQsSFH8bgYDgZtQ6bFWZZbq7iyVbFx_62Hi-ovOfkzYF6fXciQ3ORBDQA8QRJTwKk7zfIQ2ZhPNREXeurep0fFbOy-Tu85j9Q9cG_OtBE2AsHlIw7GZYf22ABd_j_dmuvL52r6G-wqMtDUcfyYm7i00ylpY9TRvglRXSbCfedKTpF_MpoNApLN0mnoL07-0Sph1xtoFJR4qSGc-_fyYGE_wU_OXZeAJJjCNO5n7VpRrNmGj78aLNJSrmDjbb7EjjSm71c0hR0D-81SuLzhblEWYNqkkAg8LW_yV3n_mbQBTMa-lHiWEuc5crpk0Gy1VANMz28MNoNVF9eBClCFGkiMvrJWBNMr9GCffdMPZCfDflfVYFtbhQ",
+      "places/ChIJq9paLF232YgRkuLX3OXcnrw/photos/Aa-ngMbIsy58rr1Z-ASkn90pVp1wCAYlSX5mw1V2UsewfepKvnlS9-rBRiPKN09KNvjGugkEQbiqGR6AwUT8e4KgR3NAKtAcL67ytqiYVgJXu3BY_D-QD-_avICsvEqVyn8Wev_jiWYLBXRCRqiWH_8qRBW1d4abYiiR-Zj9RIT-5o2QORs5U3BoL-ibtgVELu4vaQL8z1WkhosTfrFOqp-PbgSh_ec15qRhdvboyGOkq1vdOSWfmb9Dxp37WQDkcm8XIRPDXkuI6rnqJHV0LcrVEXCPGtU7fm6fqG19H8YKqPO7D0VpEnUGdbmcNAEbUEHZg6PKUJQRtCqeBhlhT9eg74cxJlhJEhJe1WWj9QSCMg_AshgcnKxTM9An5buR5jFGl4vp5v9yuVXNMgOUai6qVHUELA",
+      "places/ChIJq9paLF232YgRkuLX3OXcnrw/photos/Aa-ngMYZX7pItmWDf3_SIeuPb1gIFa7iDAyuEvdHIs5CWuM7PdzgOKGumlVJHJrbHE7Ti6xRiWoFA5xfRmIFLVIzp94u5bBFHYh9Flt0TSW0wDz2RDC_uhyGBmbk71dZXeO_1-vM0sbJ0nVKDaLbdZV_p6bTBA6oPajO-1dlaxKSn1RGcRZWvhGdRpctLBj8ziPNYNr570D5ltEfzwAhw2aXVk8_m42DNP25B-CaVPHgZ-iuL3yRdWHQ24mhg5v1k-FlkBm2FLSKXfI38XcuBALgFCwSdecO16wIZJSlzJpNRx4el8OIp8T2ZzXBINX4pFFCB5D9It8i6TLMGfXMmZzFxidGUoCjY6OKOnZnaZRmDG8iFklQh0Jle5bVPyQhotfiICtTRganJb_KnWFeWxIaQhI5uAI_MIDVclxVM326qwF0",
+      "places/ChIJq9paLF232YgRkuLX3OXcnrw/photos/Aa-ngMaAoi8MJyPpeSYAlWtmlDMBsNQLaYRUDJkD8HPZYl2tlPguGhkM9mBRcCIxkw5Hua2cSDFpw9GYPsmRF22iW30Oo4Tob-yLRmRbtMTeZP3UVpn58CS91x4jb8x6biGMjykcl8TbhYZ4kkFDQ7j5wJVAOVX-jMMcIHB41iWVUAtMqtrsZX04EZAkQkIwCIpMltqzgNQtGFxQbsehbZs7NKCAjTSvgaA9ovZq-FEO63vUoTuL5RPfhrv43CrBk5RM9oI9xdZB6bRLU-kJWE67bBLx41-MnZFVQ3xhvZ8BaAokXil1nXx_cn-PvZsoh1xkrb21S7eoNf5bjsV8uNvmcVEQeaiv8L8oHTIPzysl1j34UH6ydv69yoZD1sNT0OWHmFHzfnBtdXnj_HRoIBElH8u--hIAEkjlUJ3SCXfgUJZ4-A",
+      "places/ChIJq9paLF232YgRkuLX3OXcnrw/photos/Aa-ngMbHsnnC0hqQXK5-MEdG2noYO8NykRWQpkv6Ptc-rtEGSaYwEYvWh7zyNfC2M26uVYt3xZGKNpOgO9hIBBvKwRUACfCcB4D5yHnIeHqSW68gzpmesdwy0zM_7m9a1p66Oi1hUytfiDZYhGtTX01KRc4qM5Xcf31iwx5KJJ3VMLUG1qWEpJZoieeZvIm5sD-KP8eULgReRTPUIfUqeQyDaFxsy6P8WCPFcK5p28L5YqwN4szV9YQBkTq130RJ8l22uaIl2jqMZbmu-6u2M4aSuV4YjaVFEEjXEXgYeoIW4_R6WP7AV5Pg5SF29UqHmiZXk51bIRJGV-Lq3WAbIOt_ujib5-K6Yp8YguwWvX-ox0Yh27mrz_gHURF3geEH_JqnGU4cE5BIqC4aaC30FXH5GCQ0SHURYu9itRBO-LYOvOPYFA"
+    ],
+    "types": [
+      "indian_restaurant",
+      "south_indian_restaurant",
+      "hotel",
+      "lodging",
+      "manufacturer",
+      "supplier",
+      "store",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 65,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "buffet on website: buffet, lunch buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "FL",
+    "found_via": "Indian buffet",
+    "search_location": "Miami",
+    "metro_rank": 18,
+    "scraped_at": "2026-10-22T23:10:45.197601Z"
+  },
+  {
+    "place_id": "ChIJ9f7OW1Lf2IgRAYRWGukDw9g",
+    "name": "Victor's Indian Palace",
+    "address": "2222 W Atlantic Ave, Delray Beach, FL 33445, USA",
+    "lat": 26.4584846,
+    "lng": -80.0960395,
+    "phone": "(561) 332-3827",
+    "website": "http://www.victorsindianpalace.com/",
+    "rating": 4.5,
+    "review_count": 326,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Wednesday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Thursday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Friday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Saturday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Sunday: 11:30 AM – 3:00 PM, 5:00 – 9:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ9f7OW1Lf2IgRAYRWGukDw9g/photos/AV-0GLc6AIPOqxrf9MdIY6aMpdF7K8PjL0YH3rSfPvnXjkGmX_DqGojnB3lEo1rVBp737yzOW1xg5P0euITszzODib4nuH6iZUo0z8d5l8r7f1FnwQQCECp3yB0FHGd58T0EOEn5SgNOS3TSu7GFeLRBj5QNcsqBTkXsGubnoM9vXBMNr9b8xIy_eL8VMm1wB9tnVnBsewR2rr7mBU5PZXbKsbBIshuYbKK2bZnKX4bRCDSAHnyTOp1nz0yQxtbJ6PRSh8BTaxt5Nndio9sho3trScVoOLPCk067a_QPjTro36YLbyP4F4vQeDpKAhOcl-kYl9InSNIkL3Ms40iBTM_CdFAH0WMk8FF23qWbKAAe2YoD8WzbqL8nBxYjW33MIA7K9Hp7TS4xkle1zf03BbfOh0xGlDx7lYg",
+      "places/ChIJ9f7OW1Lf2IgRAYRWGukDw9g/photos/AV-0GLfwb71-NE5jgteI6Hv9xfQb2aEcHOQhwQBLlGRBaCOgGiMA7L_UhRKvK1eAf5dAXhWzGNGkh0Fh867rqnVauNLIGVOKuwacHLOCqRoskTE2QUww1suRaLN93sK5dnM1KJXje_qpbm-hZJo10xpzS-5G9hX6fkcM7w3Gr7sSP7lHQoeBVuGSjYAyFUX84Bal6aWqY--gT8pLVM4VTRRj7tSTc3KtRajwM5p1cR0mHjiHMKOrwglv6PoZSPg2C-CbdgDKDT-Jeh_NjpQyLvIQ0WkGMpyrqPWauWv3R2Nc7NhpKNXpRd88Fncb5jeDEf_FEGzFls53y3NAYb3vF7mo8ZF9BmpHS7V9WGGjotuaNAl3EgvZ3aCgaOCzqKbbW2XjqNidFQnKiGkO9dscHNMo_4FMIZhUGUk",
+      "places/ChIJ9f7OW1Lf2IgRAYRWGukDw9g/photos/AV-0GLcyQZOjsHOAvIPFqE5lPc9skGrljIjJuZIqrTQIcmaN6hYKChqHPnY-K9hxOnxx4ocUnMaN6zBkvyZ4p73neWsqs8JgYhURuPhekjBiTVN0yU59KfYP8tNBV5HvjTyZgbNV0Av5hvCmMcvJgcisiWkKirV0uEWcAxC1G3t0N-dvo28n-A6ACu_EvQZX9hFaqLcnSH6fXhUIshTj3G29I40VQnKNKcHrgjeHATdd_mkjGvrvG-yqobs5oOIdbdmNdKJgcDxPwUGRr7fl4kjS-oIbDvIlTUDYfPG1FEDwl_5geKwL51CMb5jZouyOe2J9lbnsVNS44iY-7q5cokGVZPXT34KJ2xKxqkJ8dxj0BQaiGDugSZVdEit5h3aWZ7QPSYLwxJwSmNRYsHSQnJgCai-kVo7O-q9p0wm0CDd5VbCGNQ",
+      "places/ChIJ9f7OW1Lf2IgRAYRWGukDw9g/photos/AV-0GLfpg5DBmHqWQ3bmXOXWG4OUAHzLSaElw0Jo1D3KNDSil7Axe_4XSsEqSvc6bHURs_b_yfap7KaHtKhKkszYk5xhUBjKs8bQbsS3-2El1d8SMR1IK9u8DTxsy6ITG7E8xD620L62qXaz6pD9vVQLFV2EGTEqnDFbE5VWbLRKyJFgpNIvx01ESzSDiqr5I8Ke-6eaLif79QJOIKek56ic_ph1GnfP8zRxEYEsD5SjWpc1oj4DGpamAmgHOXHi7v4z__kgrxTw1KiP_vXAIK3rDnOKMSN5dk26W99nwlsKDzTRyPcxhOswtfBdTWxluA8FLQ8Xt7JBYqRyOjKlJYQNiZ5bFJOOkmYBepzA4HybgBuMhz-WIsqoaBGSmc1b3shmyX3m8IU5wnX7vDrafNeN-u6eggaHeVKIQrhHDSvXHRNkng",
+      "places/ChIJ9f7OW1Lf2IgRAYRWGukDw9g/photos/AV-0GLdP-bQmiw1PTsOlZCax_XJl-IBPTWzEw2BIwwtHAaeNwt-q8PqN9CAmDqO4-aKZPNY0wKNmbJxtRLVwslaEa64PtfLbWHnzt0EvXa4zqtxKvPz32EeK4LS1WkcT-K-kr5YfMYKdzCuxo-tPZT6O--XEmxMjero8aJGCIJLa6zChj83S9S33ZG6iHciZp1Fae-PV5J4cXaXq62snv_YVBTkOeYqddy9sQqltnKdHGuGz_b5I5zaAduz24bsCKnXEIiJ08vkCQrnBnM8sftJ9AKkhgrw4USsxCzlGyBmEQhQBCcGORbWTTs2GX1Wsjz4oPmZAQGSIwNX9zlflBMaHnS_zokgU8Y7LCVIM2BWki_cm96bonX9y77ZmKuPA7JFZZfVFN5L6m_q8lwPP925h_ohsMsc6hQc"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 65,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "buffet on website: buffet, lunch buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "FL",
+    "found_via": "Indian buffet",
+    "search_location": "Delray Beach",
+    "scraped_at": "2026-11-14T20:29:16.034707Z"
+  },
+  {
+    "place_id": "ChIJA_NTvJ622YgR6YCxCPbNhCY",
+    "name": "Bengal Indian Cuisine",
+    "address": "109 NE 1st Ave, Miami, FL 33132, USA",
+    "lat": 25.775489399999998,
+    "lng": -80.1918701,
+    "phone": "(305) 403-1976",
+    "website": "http://bengalindiancuisine.com/",
+    "rating": 4.4,
+    "review_count": 1237,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Tuesday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Wednesday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Thursday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Friday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Saturday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Sunday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJA_NTvJ622YgR6YCxCPbNhCY/photos/AV-0GLf1NMDpAyTUYFSYDoApebsOtQROx17HHJ1jqcLvR6HsgvJX_g0qyTmA7ZXJ3HK9QekSYv5cz3UetiiVy449yyGKUEpi7nX_4qc3I6LNRK83PMMx9KkjNc1ZeFM6QWiSfDut1clX3gUKwi7xtquAC_HarbF6k1ycHA_xW97LtYNC_feRZpXr5eWi07LUgDj9ghPZs-LTy_qvQt-hAjQty9LWn0HRgLZP5ZxH_nDBIzMr_7CNN5oIc_C-tKoFc9UWOX3i64xk6mfLMgnZpFq3UVz7uydUgnpXY2qE7tsZKQXz0M0jP3cGoQA8Hky1zOlXZu3_bVrdA8fEgIFhqd3UVmkCG7UEhuOMOpD6HDaQiWZ7nESVqu2yhpQVjl6137tsDulMRDOC56clWGeHnbUmAkYDru8",
+      "places/ChIJA_NTvJ622YgR6YCxCPbNhCY/photos/AV-0GLf0S1sNWfkzJ6lBm0vzPm3lSEYYQqDajzD5m5980pofatFrrmML3v8m-EW-Md77EzQ8xTi5ztxut5pVJ_YTrxoGrRc9mpkxH2VI2v1gDc_USGfAtvRIy0WL0rdI-BWEk5pItjwS7gibuUTiSVFnzjOxFcXN6YtmRP-GhlF2sCHUul3A3iLu42Y-HSmJSj24hyTK5PGXxwD2W788qrMfJif769YQ7_kV5C0YPpeCMMLu7RsKRxA_GkNq-xp02wX2vqmxvrF3eqQDozYcE0APFkKRRPKSArltIy03G4ORPg_XotEO3Zy3dqJ1ZA2DxxSarKkOqbVJEyWxsbVxL9APr3YlKim_YlUSDWcnHmvDsJ3M3InpVNCzKaNP8PYCOvUC2gjmKpQqrBJilZ2ctyPPupEMHw28sj7iS0kvY-59Iies7A",
+      "places/ChIJA_NTvJ622YgR6YCxCPbNhCY/photos/AV-0GLcDHl34zxvmE3rwqN_ELp8wl50BUM5SqZ0ueC72DB_KwOMhKqRiUg7zcxm_W4Y1LGeEodUOIFPZiYTPbpVJv06NG92acZw6xQ0umlrSukcNXNPXXDK3sm4O4SCxhNDZKDBJHD5tOzdGfiVEg9BimeuhdCblJb7et0xGOF1CyTr-ErzYvcZTUjZqQHASIKxvD0FmjIqVqQ6bRTk-0QZzF8b2xn8QULTQipG_tB1rQe0eARtl3Y89l6kInMMXNI_5OrVEVfsPT27n2-HoIBSF7J5PEMr1eEm3p_0A50zx0idgM8fGRyWvNMMsNWNpJPDQvvKTx-pZKSkOAP5nBjLDyW2Nc9dG7XIhptXHMdfcwPLbX2dhT3cRmn1oQOKV5XRz-bPSL0xao0E3JEtUdGXgodW6fAmtE4AHTjCVjtTxuFUt",
+      "places/ChIJA_NTvJ622YgR6YCxCPbNhCY/photos/AV-0GLfMlhNgLm_VXVV2-fQTWpkyp4iIjAcMxBrFlzZkgQpU_DcDzxpJaDICqW0Mim-xD_oS7kPHj5qqlbh-hY8ztFCVRFcOUpHRu86h1zixi_SP9kkL3kkPsFlV1RE2sAw8iVkb0TOOVBRMN6bono5-O90Ikhjptuu-iEA13D-zDLaJxPDPtLYEp4KzlDX09q6K31wMG8q-wGZLIqyOQCp2fsQ5ES9S5QQR0FtL0QCjzZPaH5RPeX4x1WZcnnpObniK1LiTwvseTkFaOrhSBEz9paTUgI96OKTzGbewX1OJbZ2juVNwQcBeTrCL_6QbWXLwhxbiqSJaTm_qw4YhRip9BfVRzyIR0qRcBw7V-bd4vrjnudz6TDU-ZHClG4DP6jR8V3IpcRl6HvXYAUelnI_bUO1GhYkQlioOAPOhLxsufUxT",
+      "places/ChIJA_NTvJ622YgR6YCxCPbNhCY/photos/AV-0GLcgw8WJZC2x5P0n7K8TXkjxi3_K7mK3YprWb31P6tPdj0fIs9atyOhVvFsJcOdGQUAARA72eZCUCe4IdStioz-Et1fHJ71BYyuWrkmMggKpQaG49T3G1moDQ4smAhJsDWgH4ACI1RKYrKp-ShdwR_hsg57Vpdy2Tswzs89ao5bibcdwCbqNOIEBEncf9O0x95SWYfvMCyhg40MwWjcT_aQIneAVhZnKGezta8JawOfr16CGTbMkM9o_LFjH-_HSp6EXdIMDaq4IAfAN2GbVtxCyEEKSW4HuH8vVc9GuNfvZwle7blVwv_85EbaRcNBVzX0GDjRQ5b4OcCR2MggY7hkkLODTJY78qYgHd5Q2BUfHraCPItAe5hIernSaKUzzsThxHIuTn82b0JDQUP3pKNRhKg"
+    ],
+    "types": [
+      "indian_restaurant",
+      "halal_restaurant",
+      "bangladeshi_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 65,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet on website: buffet, lunch buffet",
+      "buffet in Google summary",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "FL",
+    "found_via": "Indian buffet",
+    "search_location": "Miami",
+    "scraped_at": "2026-11-14T20:27:39.454852Z"
+  },
+  {
     "place_id": "ChIJH7qFcMnj2IgRv9mPP-Jrsqc",
     "name": "Deccan Spice Pompano",
     "address": "1151 S Federal Hwy, Pompano Beach, FL 33062, USA",
@@ -1500,13 +1601,13 @@
     "price_level": "PRICE_LEVEL_MODERATE",
     "business_status": "OPERATIONAL",
     "hours": [
-      "Monday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Tuesday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Wednesday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Thursday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Friday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:30\u202fPM",
-      "Saturday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:30\u202fPM",
-      "Sunday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM"
+      "Monday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Tuesday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Wednesday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Thursday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Friday: 11:30 AM – 3:00 PM, 5:00 – 10:30 PM",
+      "Saturday: 11:30 AM – 3:00 PM, 5:00 – 10:30 PM",
+      "Sunday: 11:30 AM – 3:00 PM, 5:00 – 9:30 PM"
     ],
     "hours_periods": [
       {
@@ -1720,13 +1821,13 @@
     "price_level": null,
     "business_status": "OPERATIONAL",
     "hours": [
-      "Monday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
-      "Tuesday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
-      "Wednesday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
-      "Thursday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
-      "Friday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
-      "Saturday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
-      "Sunday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM"
+      "Monday: 11:30 AM – 2:30 PM, 5:00 – 9:00 PM",
+      "Tuesday: 11:30 AM – 2:30 PM, 5:00 – 9:00 PM",
+      "Wednesday: 11:30 AM – 2:30 PM, 5:00 – 9:00 PM",
+      "Thursday: 11:30 AM – 2:30 PM, 5:00 – 9:00 PM",
+      "Friday: 11:30 AM – 2:30 PM, 5:00 – 9:30 PM",
+      "Saturday: 11:30 AM – 2:30 PM, 5:00 – 9:30 PM",
+      "Sunday: 11:30 AM – 2:30 PM, 5:00 – 9:00 PM"
     ],
     "hours_periods": [
       {
@@ -1949,13 +2050,13 @@
     "price_level": null,
     "business_status": "OPERATIONAL",
     "hours": [
-      "Monday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Tuesday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Wednesday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Thursday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Friday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Saturday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Sunday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM"
+      "Monday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Tuesday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Wednesday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Thursday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Friday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Saturday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Sunday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM"
     ],
     "hours_periods": [
       {
@@ -2162,37 +2263,37 @@
     "scraped_at": "2026-11-14T20:28:19.646832Z"
   },
   {
-    "place_id": "ChIJ440Aw_Kp2YgRR-eImqpkyAQ",
-    "name": "Royal India Restaurant & Bar",
-    "address": "3801 Griffin Rd, Fort Lauderdale, FL 33312, USA",
-    "lat": 26.063215699999997,
-    "lng": -80.1967392,
-    "phone": "(954) 964-0071",
-    "website": "https://www.royalindiarestaurant-bar.com/",
-    "rating": 3.9,
-    "review_count": 1414,
-    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "place_id": "ChIJX_IoAxYp2YgR-aI1iYJwoQQ",
+    "name": "Taste of India West Palm Beach",
+    "address": "7768 Okeechobee Blvd, West Palm Beach, FL 33411, USA",
+    "lat": 26.7076542,
+    "lng": -80.16417899999999,
+    "phone": "(561) 721-8600",
+    "website": "https://tasteofindiawpb.com/?utm_source=GMB&utm_medium=WebsiteLink",
+    "rating": 4.3,
+    "review_count": 1008,
+    "price_level": "PRICE_LEVEL_MODERATE",
     "business_status": "OPERATIONAL",
     "hours": [
       "Monday: Closed",
-      "Tuesday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Wednesday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Thursday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Friday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Saturday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Sunday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM"
+      "Tuesday: 11:30 AM – 2:30 PM, 5:00 – 10:00 PM",
+      "Wednesday: 11:30 AM – 2:30 PM, 5:00 – 10:00 PM",
+      "Thursday: 11:30 AM – 2:30 PM, 5:00 – 10:00 PM",
+      "Friday: 11:30 AM – 2:30 PM, 5:00 – 10:00 PM",
+      "Saturday: 12:00 – 2:30 PM, 5:00 – 10:00 PM",
+      "Sunday: 12:00 – 2:30 PM, 5:00 – 9:00 PM"
     ],
     "hours_periods": [
       {
         "open": {
           "day": 0,
-          "hour": 11,
-          "minute": 30
+          "hour": 12,
+          "minute": 0
         },
         "close": {
           "day": 0,
-          "hour": 15,
-          "minute": 0
+          "hour": 14,
+          "minute": 30
         }
       },
       {
@@ -2203,7 +2304,7 @@
         },
         "close": {
           "day": 0,
-          "hour": 22,
+          "hour": 21,
           "minute": 0
         }
       },
@@ -2215,8 +2316,8 @@
         },
         "close": {
           "day": 2,
-          "hour": 15,
-          "minute": 0
+          "hour": 14,
+          "minute": 30
         }
       },
       {
@@ -2239,8 +2340,8 @@
         },
         "close": {
           "day": 3,
-          "hour": 15,
-          "minute": 0
+          "hour": 14,
+          "minute": 30
         }
       },
       {
@@ -2263,8 +2364,8 @@
         },
         "close": {
           "day": 4,
-          "hour": 15,
-          "minute": 0
+          "hour": 14,
+          "minute": 30
         }
       },
       {
@@ -2287,8 +2388,8 @@
         },
         "close": {
           "day": 5,
-          "hour": 15,
-          "minute": 0
+          "hour": 14,
+          "minute": 30
         }
       },
       {
@@ -2306,13 +2407,13 @@
       {
         "open": {
           "day": 6,
-          "hour": 11,
-          "minute": 30
+          "hour": 12,
+          "minute": 0
         },
         "close": {
           "day": 6,
-          "hour": 15,
-          "minute": 0
+          "hour": 14,
+          "minute": 30
         }
       },
       {
@@ -2329,11 +2430,11 @@
       }
     ],
     "photo_refs": [
-      "places/ChIJ440Aw_Kp2YgRR-eImqpkyAQ/photos/AV-0GLdScQQJXqUTD5ijOuESs0AKB1rXtnk7T-b50KI3OV4wm87q5gWciC6ueJ8YVzd5K-Gx1jmk5qMaZIpv-oGXMEfOx2T2vjP4SB5Cs-xvZIVMmdIBJy3V1cKTc4VynH6ksP49UpZdXlQ0oK0H42KR8jkzrl55k5x9NORQyd3vu6Drzy2S0D0Z6gdYh9Qp-8W_Cs5VCdQBlCBDFx_SAZgbOOCtJxdkKZ7l3ztzKm5BdXtNsnAHueuTujy-o6QN2Mo1WCmQshz7g-8JuNnkM_pdkhNR3RkpKnocXBtT78JQdn_qJm3Lvw2xoHPTCW3zSZmvk0LeqN-Uob9tNfz9Jw9QqUQWUL4fNJ_drNpWKHQwQnewYReyb44FJODULyM3AajHiPTECqCobwikmIUZeigBfUBQAtg",
-      "places/ChIJ440Aw_Kp2YgRR-eImqpkyAQ/photos/AV-0GLfa9oncTWwN5BRwTqBhKncanZ1wpWNkki_vxS-uQ8Z1q7iOWBMORAvIeJjJ1-OsPcqeDSZ_g2Guw4YgKxyQAlol5jHynjgzCHUtVk3_FwOlWn9gXfXFa_odCUSTwtg3Q2mgpJZj18Si2--ISqqX4Exexa-bpMabjMPcS_mZDX-UyAMgVZnRdVGvItP0vh5G3SwyAZF2-Rkt8T7XpjYz-Ky7NWwyBRSw71FQ9zMS69Reqlb25nSJKUT5i6XBGLZB-0TPye2tfmuUo7eiU_Hbd81FbAdVkwAzP1aXNuvX7x5tmEiG4gSKIKapq7WQjTRx1WZ9vrB6Z_Dzf7lsuuEw0JiB2hSRZFQ1yNpLT-6qqlj7H-95A6Z39c_9rJ19-fCrDuQIfZegz8XnYJmY2_RTJNnhvrg",
-      "places/ChIJ440Aw_Kp2YgRR-eImqpkyAQ/photos/AV-0GLd2WVY0PLfjHohoztxbHSReDkC8MXYuArbymLAworqYcE_bhjAM7XhfYtcr8ewvzzj0CCNhbpoalULxhtVCWr-9C6tUYu1pN7rppI26eSWNKZ5hFPu9P6Q7K2nSCuFRs46NoyxkaqFq5MMRAgi9F_7jieuYv3RHvTW3kLzeJtHw4Rc6ItWo_djOXMxUdxSxulbR6hgXUZs6tZHBFBj88XSIkJFL-1oTJ_mezdWMoZDicIPr3_Ci024Nj3XimRyVge2tgvUNiPwWl7wC5XnNdcAwNuitHUXLqJcyAKaqkIz-LrRHxE0-oexN2StvJM08VaYd9pkkWteGJ1d1X79unYQDyvQaA-uhNUoiBzpGhCvP6O0Bz8eJmHry2Io1SEg-hxCDb2c-6BN12cOkD787ZRNg_m4",
-      "places/ChIJ440Aw_Kp2YgRR-eImqpkyAQ/photos/AV-0GLfYLVpNf5_7Xkc2TZUKK05jnmAP2MyITVt6h83ukG1S4Ub2Ez0QHofd85KOHDMpyWlc7pUzOCMOFcz7LSL5eUSswhVy4zkpKYBBmag8K0dt5pKoGi9ykFCKZMve4hEOro33wejgRXnFM2fBYlCGwyol17CnQ3RCcZCjR_f4FtYPawMklPGjzcvHoIt52sELQDDKNLWM9Dz7p3RSCTng7RJqcwyOwCSjJkOuR3OAuw38enOYc_Q_K9iZKwEOEBqEz6cjF6tJnlZsc7oi33P4RFj6_0kMrDjVS1KgLB7Lh8Rm7G5LanTKSHVExtzKvKD3uvVRmDSNnS8EHWrJ4lKXy4EoJMSEYbDTfTr4g0ka7pAMS-n0KFiQWiTe0o1IQg-WBzBn1gjKl7BjiXxaAkEuWShrFQN-8BysoH8m7byr4hLF",
-      "places/ChIJ440Aw_Kp2YgRR-eImqpkyAQ/photos/AV-0GLePfeQnutyOJwlCzOpNfSEWGoa8sLlhRIiG0iUDfNI4J-0Tz-EOZIudN7VtG2x8_mnP6CCm8_lQxKeVAHKzivfSPpaWzmE2Ha-05qTiKrp_EJLyNBYS9BA_kYZMa2Lo4vaUC4E_HcIbcHGivUlpeubZ6BFwS_c7kMUOrdsEgaZrBRs6PjrUSeRfFngABoqZDRpg8-iZPNQndpbwIcMMpKYiSrkaH6SKUqMbIvABhOKQ_CrjuDfVTcSR0gdLPAoxSvzg9MiO21mmD_COns2Gy6zbPqMHcMHXB9JRM2b56u5e6K9NsVgrdUXNtCx9Pmn8-z_m0KWJPBTwM_xYf7vXzQD1rBkG53gtJC4BkayV8XMhmQ2AgHYtTCFkAWKcMG-crZsdIJZUXFR4F6RTZqt0p0tIj9GcHv7fWjt1iYOTA9eiOA"
+      "places/ChIJX_IoAxYp2YgR-aI1iYJwoQQ/photos/AV-0GLfGXbxmv02DRuwcgZNVZLiwa5zcve04sqZDc8OHjm08u-JnBQYCLZJXCBxR5KQmVgNbZTgrqtkI4ziG1x1uvz1Awfmv-nqkVMZ9R7aQojXtHw5hxlnqNkA6xOAEdpWeC_EdfWnuspaG7ieSg5oeCJ4Ay6A1sZ741go4JbK7jnFLbRrfKwg8dJp_HybDbOClniuj_a7hIrEEcd2u69gHwzck1Mt5FPRULyPYHEbI9v21OYhF1Vmj7hchjVVBGsauiHG5I3LmR3r6xhK_MfoU12Mzyj_NxwL8EMxXquhCkzO4tfiOAUDbKeb5GuLKCL-F3JpcCVPB6b9DGqA3ofGlszzgeWd7eXfe6iehgaWaDzDBVR3trVO4NuCGC_A1St3XBPwjQaznjEZQWVaoQkEE0J-ZiV0",
+      "places/ChIJX_IoAxYp2YgR-aI1iYJwoQQ/photos/AV-0GLdsJB9lseyyCbKxqC1ddt5Ji3qHJjaYNJY8XznkoWwoPsy--EMcVKUPA9NfWqN-WIVg0l1J1Bv9NXRUtdHKCzpX4Z-0vGDQhIhAVvBGGod6ooVmd3uhBPUzdqS0xe3UkBDtjnHW1cWoI29w0JXn90suig6NjBk9Mla5foPiCfmBnNhmWAJ-BoD8X-7Un8zGGDNNllhNSu1bq0-MJv4PIdc0CAOskb-zH9vKW1g-YOr2Rg-srd4ozsEy41ST197cPbDp7veAIa3bRegl8lsZGbJ-ZFtQSEuf7TPSH3wyD57awzXvA2i94-JLymB6eN-CeMjzy-OwFFbNc5lF3e-g6l_7Pph26XD2HQNAzyXD_o0zfC49Lp96kzUMdCsZcVVkh27Sa_lwVF_IkcSnybesTusMq8O8AAA",
+      "places/ChIJX_IoAxYp2YgR-aI1iYJwoQQ/photos/AV-0GLeHwLdkXAZzVL4PuXLqBF1Sk63wajXkKCOj0uct8zdHVl7SsozPFKFCuc0ko3XBG9j0g2GjOGKBvN7JkXiQpNnEZ71ox38848RmnzmruG4QMieBuGazTiDhlXUQIGSVPyugrbVe59pRAirdUE7inYQHAwgM_rJ1W8oiJpP8MMuuoBXdxxif8eOS0ySb3ZHwc7NwBa41AyzUQoqOe4NaO0zcyNByvgtaHXontaEXICqbF6A-DuFCVMGtrkOiXfr6MJDOxSnSUOH5M6wCrpg55m6WnQOwKpmbEbvoZuhx0H5J3o4UUAmwru6Luc2yENQqNkBlzrfRYxpiZmSwuORRTmoSeZO2rLeGIhbVTabsNFA5v3mrbh84s5dbBrQdO3YQzbm21NcWvn9eh7kOEqiXZxI04TdY",
+      "places/ChIJX_IoAxYp2YgR-aI1iYJwoQQ/photos/AV-0GLceP6b3UaIik7o014FWIocLPvLMOeIDwnwy646h2jBc1LXNCVLSHT9W_OkJYimMIXF7B8NAEMqimP-oY84PG6dzrMLxh7DGO7E8IP95QESROrtJY4XrKQ_K9bs6XdrXoreAq6gD08C34ZlgM8czIkMPJvYUOaYbxHsMtUmlF8AIrfacyUv222W5eMwZ53tUti5N47zFCSVw3sRHCWdVRow6512W59ED1qLtXpeNL9EedocWjxqJufeXN9X17caloRAypibDE7KgCZW9rlmnuEgATUh_phy-UzdaYsXuxFrFZ1iDVggd6Wm1L0rPbM1IJx8CAFUkLdn9cOwbRT0LbmMKI9jlKW84y2aTY1Vl13l3Kbnngsc-0rarhe9wGGMIPr3jq9efkg9gHa85ymURe3vzaiw-8qMRvem6opVVrW04CA",
+      "places/ChIJX_IoAxYp2YgR-aI1iYJwoQQ/photos/AV-0GLcL7-nwIHOhRGe_c2uZZVgyv3nNhKQnu7ewPhUFnCgACqI41UYAg5ttwQSLSPy8Bz6cBgi7TK-QHTShn5UTKGh-c8EZLQlo1AxqyS2baQKGrsgNbqTQUmd_0Y29pvRn_vj_3xjHzkZNGmSLluqSoK5UhnGm3HG9j1RsW9SWROGyfF7dMnJoZs7xAuATRik2_npCzr1Dz6SChhB5Dziu9WgVBfyp_SD4knwP0encnu6EK9wtK2pSgxB4xefZ5VRtUyL2ykZ0ad6JzgPyHnC3EATlsVBJQQZUKmCXQ5fywhnhw2EW8J9FQ1nFp2n-d5ybNb0YB6ZPcGSzAMXkucpody9x-X1pNZoBoheNJbPpzjSI90ycBqwNiv5JBczGqBIOZZhAVJTqENWVmMV5gthL_O-JEI63v53ENVddj6MxQHuJBg"
     ],
     "types": [
       "indian_restaurant",
@@ -2342,18 +2443,457 @@
       "point_of_interest",
       "establishment"
     ],
-    "buffet_score": 75,
+    "buffet_score": 60,
     "buffet_confidence": "HIGH",
     "buffet_evidence": [
       "buffet mentioned in 2/5 reviews",
-      "buffet on website: buffet, lunch buffet",
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "FL",
+    "found_via": "Indian weekend buffet",
+    "search_location": "West Boca",
+    "scraped_at": "2026-11-14T20:29:11.779862Z"
+  },
+  {
+    "place_id": "ChIJ3W4afXip2YgRv2rzUbsV13E",
+    "name": "The Mughal Restaurant",
+    "address": "2100 N University Dr, Pembroke Pines, FL 33024, USA",
+    "lat": 26.027551700000004,
+    "lng": -80.2493351,
+    "phone": "(954) 391-9366",
+    "website": "",
+    "rating": 3.8,
+    "review_count": 460,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00 AM – 10:00 PM",
+      "Tuesday: 11:00 AM – 10:00 PM",
+      "Wednesday: 11:00 AM – 10:00 PM",
+      "Thursday: 11:00 AM – 10:00 PM",
+      "Friday: 11:00 AM – 11:00 PM",
+      "Saturday: 11:00 AM – 11:00 PM",
+      "Sunday: 11:00 AM – 10:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 23,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ3W4afXip2YgRv2rzUbsV13E/photos/AV-0GLdSvKzVg_WLI0gE1cZMum1ofgDw-glo_7A8pD7jXLOhoanDIUjUPf7TudZ-0DcNKmbx3R27Ab9OqTMPq76GR8ORr9JM7OhIhs87-Tes-Es7PhgxiuR1Q1bteQ45O5QtK8CaBuMZRvGwZY8QPoLHK00T-a6ayX21ymE1m9b-rUlGR22x4FTBExRsoV9NKYEaT3eNIm2z7Jnf7i5YRASooLzRiVjeNYqxTxWCR8dJPe_UwDNMtvMAeQ7usIqXqy3UMEBfCTInWEji3Ueg2oBjiFgDU0DsEjGN4UjcrCOlESSBpNcF2r4LMHW_stgdbfGfi0mFq7hhBwX1V6j_viH49dMEUeD30gLOPA4ZUzQL2p0yHxkoZbkkPFgHT8lCF7K6DSEQCBhhxuP9lfOKMd0DSCBeByD3ExI",
+      "places/ChIJ3W4afXip2YgRv2rzUbsV13E/photos/AV-0GLfBoIYgUgRBsQvgCeMmZhAlWHnDPlVC_ObTRcXzmE2ncZkEhKRscnpkcYDrWqDq9Xvi3fkR1l20VEWbs-YcVvecMLuqik1jtqRkEVR2XQKIliQFgM8KG__KamG8RqaNyswF4Axro_8uy77HhlxTAgIc9dRFGInVrpAOXADmoD1fiE-eIqU8QftMO0rj9LsE4BCQJf9W2p-sUa2YHqT0DgBiAeq238RklnuZBS9JHZfvoxEvSBVtOzUUBWUlMTbSsKdA_5esDGVczyCkjPopoSHcqILA7PJcXF1r0g9D_9cFs74J63jmMiQYSzBlNaejmQUgUxySKV6iY2MMqx_N6O3RmwSnLADxVDXxyLnd3PeufwOpid2KaMCrNHjjWsfVhDwiXhlYjNbLSn6bgWoHoONrlqE",
+      "places/ChIJ3W4afXip2YgRv2rzUbsV13E/photos/AV-0GLdPnyYH3_ApM_IxmNUAa84Q2r8IZutKpRS6n238rRuquVOekGmNu8rpZjPg0ThHj5iDF8GsxqKzCZ5bDnY4mTK8_lJnLuZCLqGnWFnc3pXpjATvuVl8o0e1Ys1vhmeMwq4VZZDP27pvO8oxzYghfI8_MgAtlbBIdlh1hIWND16aEzktykQtSbxveWRPGNQRQn0d02Uo4lHbt6ufPPjPDcZyNoRe4h5YHp2Jqx_Jb9luBGfAqfdzHNdQWFf_bFVLw-CSus7EmN8jHKWsNGLW-okMRJr6eWTSEbE4c2-HR0GaGOqWuzHeEZRD-Wh5kGsZowlQauSF_pXSbJ2bJJI-dDDgt1QD8meoHa5e1m6XLZfzIfenUr_P0JRhmROACwpwpuH_2Ctwwve5G9fv_VV70IfAQes",
+      "places/ChIJ3W4afXip2YgRv2rzUbsV13E/photos/AV-0GLfojXC89VDA09ev-OKnGADaRZ2q7kcmgs3_389iFR5r0GVN9pZxwoMz38LriGjvbJetFm21IqSHHmdEW91tiftBHLKi3q1GQ9y1FQhibYQPJXQ_bc4s4ZlXQifiP0osFuwq9pIq6dIKnRguZNq6SV4_QfXzGuZLl-MI6OawwS-Z_67Ci3QkdOsJC6HrO2W1XRqR7i5V64z2Om7_tc-xP265lRPN18rRqO-G8iFvh1WRbKYgJKiwX4tbrrgf-8KYJJj4pauDXdB3XAW811BPtKGWdncnFzJnMF5LwnjmuPDPIrTLbs0u7ySG9G62iCJ1EzsASVCeG6A4XQEEU7gWsaqNnKCQUdto3KWrREUU4reVyTHv_RxXtMtOIbxY2y9fmwjXF1rl8rOKj8HoWYOwAufiD_vx",
+      "places/ChIJ3W4afXip2YgRv2rzUbsV13E/photos/AV-0GLfRQkZRvejrHm2n23ci2pbUw3KRUcv82FaOfOP_PbYJBDvyWGHtRz17bC57kkabfWNDpgSaS5RDJS2gCL5kWSavTAm3tzVquqlbFtBkIE0XObuP5GoDdJT0LbyEya8GRkhQ3kgaMdAQGXl9_vo5In8fDG-qc5osDvQPH78lYekoj5Rc6x_KpqD3vz_0hqWgn5yx_6WFbpWs9XMi1eWqFtQAqaGz-93GMzDgyD9N5TxbOOlhiuYH6DO8LG6ATx5_KFhS4JqUXR_3iNH0_8sMgMAEppmKEBAKBNxw4AE623oYhcp6-BFfmBrwXHTDxrKmEgzFEdG6YtBZNS87Qg5JcfwPwsz9OIexLyrbzv9xUzOQxWSDMz_aeP62xm8PvhTG944IMBGwSjPmyvgXAnwOcRTgk9W0PFlHFU5T-iN_qw-g1w"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 60,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 3/5 reviews",
       "matched 'Indian buffet' search query"
     ],
     "is_buffet": true,
     "state": "FL",
     "found_via": "Indian buffet",
-    "search_location": "North Miami / Aventura",
-    "scraped_at": "2026-11-14T20:28:24.083404Z"
+    "search_location": "Miami",
+    "scraped_at": "2026-11-14T20:27:41.924253Z"
+  },
+  {
+    "place_id": "ChIJMXrEMQCn2YgRTaE-nZUqhUg",
+    "name": "Himalayan Indian Kitchen",
+    "address": "11262 Pines Blvd, Pembroke Pines, FL 33026, USA",
+    "lat": 26.006207399999997,
+    "lng": -80.29759890000001,
+    "phone": "(954) 432-4008",
+    "website": "http://himalayanindiankitchen.com/",
+    "rating": 4.8,
+    "review_count": 608,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Tuesday: Closed",
+      "Wednesday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Thursday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Friday: 11:00 AM – 3:00 PM, 5:00 – 10:30 PM",
+      "Saturday: 12:00 – 10:30 PM",
+      "Sunday: 11:00 AM – 10:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJMXrEMQCn2YgRTaE-nZUqhUg/photos/AV-0GLc3HN-eXCPzxZVcY0t4WNlYMnfgad-YTLMElV9DmLw7ekv815WMHLpLHQYbpJ20tpdCIWRNFA6wxG1-tP0FDv5UZ7l4OwneVvajNOKtLjNw48MWbKH6_sn7Bwbqg5z6QfeUBh5pPn69j2tM1AaT9JweIWzALPqEuNKrzR0IJgJJPaFqaKm0uSV2Z3-4hdamQMF1yOyd9x9PJ5CKR-F6-uAHVBY_yNWE2kBidhtfXDdXsELC8l4CQrvtdCX0hpVNMt2gPgo5ffX7PiylyJ-adU5hd3guV5FFBGytec10qVMTZK5o_HtwukzfDsWL-tLCnEcWDtAcA6r2Hx6EqEPZcUtcVZLtV5ffMFe0N_s50LhtfQhFZNhUNcSBNgeipCQ9sCVqo8OPiBLoZi3hWljmySFnpsm6lHY",
+      "places/ChIJMXrEMQCn2YgRTaE-nZUqhUg/photos/AV-0GLeNARWxBGDHhZJ4NzVePxbVU0GLiaVY3F8lzloLMTrY1doZADAlo7cyeuS3M8el4OHWF6ZImgL0XRMmiY5MzWdBmta-vf9_h9KGNj_hUORIohcuZz6Y9R8fpU-MUlTH6wAXfIg-tnxzjyNZ4zR-9AxvHsU69FZYRB3l2PT5Y6DuaUZzrj3gEcyuyhXI9V-NWuEs3NABGPFr9pPC8xmPsBJJx4_uWDY4B6vyCHJVJbgSq8khWHV0_CFmKUL2vvsQp3B0lzL1TtY9j1vaunAbwPqFIjzzchMTkwYl0TZj8RcECkECehnwBxjhE9_XkLxLV7-ClVrdINcr7bpkXM74LUKqtPs__n5Psc3KzCUdin6RQNmBCH5wGRT4N7NS397IoNQj_Bez7rTqyAaY4_cN0QpXvEFWxQQ",
+      "places/ChIJMXrEMQCn2YgRTaE-nZUqhUg/photos/AV-0GLcv6dVjbeKliL8N2scLYPItJlxteKs01epZP2YjqdybKqpSwZAYh613KVlrh58YKWIM6DaLsh8ya53x7qc2iMlk8qZqqH_lLeYrdabSijJQErshciylO1viz0rQ6OL3asIUlOK9YhLGZcU9VLpW5sCGqJbwKf57GCk7G0vX2XufBC1t7RnlYOL4Q8cy2ftazMBGMWpBn6hyNgEj9mjCOceFOLGBaZwlY-CwroSELsU1rKcWsA8cbG8x841dZ8YWuL1xPPEd7DTa87GMjAuHQjDaHh5UF1oRpxppqC2JIBYqErM7DXF4QU0Lq6Fjsc-QKq85ap7Q00F_K9i4Qgknc6le8nEFWgY5lojM_-PjCcnWlcf8DjzzPv0GKMSmhT2WIs677iYIMmi1KYRquBtHMDjyizySPh1StBC973X1j5--CQ",
+      "places/ChIJMXrEMQCn2YgRTaE-nZUqhUg/photos/AV-0GLezfonjlrapoDzNhY6WrC6Yqiju4wp4znaaHuwPQ6SXgc8DJo2Iv_UvQiD0SNPM-CgWLFCx5oTL1Tt8VeceswyKgBqIkQac38pMT5Ko_J1wiqePB8CGGW8wodVqDPOvWWIG4IQy7k6UOaDwwp04COdvH5A3YG2WKEPbL9QszWqydhPYSi4L92Y7HZ1UVFI7cB4AS0IiQfXL8fVrICbuobbB73MVzeVixTuqb-PP7Ru4GGypQbP2Am_T1XRLVv66XcAfLxUSAWEDy9Vtv1ub2fKbc4uiNnE7CpIBtw-3VOYf6e0a8U3SpvbPCS7mjiTs_qL1UPjLJRih7FOVdFjBR9DZwXPIzVk__RVcuDNw5_Jr44uGEcul3zNz1mWNDgucHvYh6p8A7B3MMQfdqAWBQjyIYT-WYEJ1SKZkkedViQekTA",
+      "places/ChIJMXrEMQCn2YgRTaE-nZUqhUg/photos/AV-0GLfGOuWPXJx8dOaZdgYtjMjXrXG8Y5v20bvWLyMGdNQeLlmm7mGLFask28O_Pi3i9WGmbf3323aLwFNC0mpsPbX6dppct-7WcuPeR_GftQ32upWSFdoeU95AyhbCTFvf92VUhk86nmxzYrKVXOgQ-26PSJPJ2qIRm5GTAuRrHlL6rZmQYdmEnuJlG8T78MgTs6MNYxwthDNxazMb-iYBWaeRW7g24sjAp94BIxj7AIWN_KNNzJ129FAmRGKNXEq06JTF9KuNfi2fEVrPyTuOo04zRoF6wlSOCipnv6PpSLEnHwp6j7HmbqCKnqKFoBQLZyvYrAX1n4YDEwhH-h3FIDNHjl4QdtlYmNh8_WmmNdXpiYwfMKoI8k8AgptpkMXsaef6BpVuy8Hj7fjYrMKFS3Lo8XWnCxMIXoC4CH8whn2q"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 50,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet on website: unlimited",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "FL",
+    "found_via": "Indian buffet",
+    "search_location": "Miami",
+    "scraped_at": "2026-11-14T20:27:34.210502Z"
+  },
+  {
+    "place_id": "ChIJZYQH4DYD2YgR6_5wLGRSxQg",
+    "name": "BBQ Toni8ht",
+    "address": "1386 S Federal Hwy, Pompano Beach, FL 33062, USA",
+    "lat": 26.2128256,
+    "lng": -80.10619659999999,
+    "phone": "(954) 960-2055",
+    "website": "https://bbqtoni8ht.org/",
+    "rating": 4.7,
+    "review_count": 394,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 4:30 – 11:00 PM",
+      "Tuesday: 4:30 – 11:00 PM",
+      "Wednesday: 11:45 AM – 11:00 PM",
+      "Thursday: 11:45 AM – 11:00 PM",
+      "Friday: 11:45 AM – 11:00 PM",
+      "Saturday: 11:30 AM – 11:45 PM",
+      "Sunday: 11:30 AM – 11:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 45
+        },
+        "close": {
+          "day": 3,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 45
+        },
+        "close": {
+          "day": 4,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 45
+        },
+        "close": {
+          "day": 5,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 23,
+          "minute": 45
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJZYQH4DYD2YgR6_5wLGRSxQg/photos/AV-0GLc2TWCnoB-pnzUfNW6bUxNHHb2EUaa0otru1rXAgm82BYH1lCSFFOxO_aAEc-QFr_-G-c3XaIGZl_Myo6nkW1O8CTODu_bLcsMT0oqBpPQhpyFnyED09_W2Sd28AXO-dn9KFnHOnA6UOL_44PQnmNQqgUoBPmtHnozncitkky6U7UXshqgEayP7XFcRUWCyMhyVnTgf93eymBNTYR0S1ZxAi04_leaBIY9heN2gMRZgfsft0xBeRMxz-8eENmPt9YVOagOPrFDShg3mMlufhGu4un_UTqYiUI4wHcY3EFyPBVHUVF-PORWHHQGbnnMooMZMFQhSgWnGbbhvDdXS692BJSgDS7JsVwq1wmWmMZGPRqfxhEoHNQPMkbWVQkeusCh2A_8iWDIImnfdCXkZDd4fVaIBLSU",
+      "places/ChIJZYQH4DYD2YgR6_5wLGRSxQg/photos/AV-0GLeAkBR4ocS8cvRAXkDGdgboc3_RYkhb0kWE0UT5V6hRZJ1ipreg2Qiz5IjWvciEphyYiwNXl4WItke5QMZz3_a9nE1nyKy9Lo4FVyXc7CoRvit3oe-5zEWmcHiuyWzEtPv7TU9y9SeGXeLDvZLq-k5tQoUF6C9WU3c-JRuU_gsLHN1cZe0gqilKwL9G3NxMRHDCCNSiI3uAZVlxiX01WwPWQLbZBTWWHTPxkZ2VIqIp1hWapC3CaMPjlsiI3cV3hACjJ2tIac2DAXpMAE2hcKgEgbgcd4ghuritnWmTFBjv29zEN_xc7HMw9BPZL8_XN2IiQPPQpkE2SpqIv51usIAIi3dFKu4cPW2uWPq5S3OEx4qIthG9RrVAv95dwZ3KRzGHrzFPllm8FBXQTHHoNcjh3hs",
+      "places/ChIJZYQH4DYD2YgR6_5wLGRSxQg/photos/AV-0GLfODTCXjZTFYuHw344AQysnUC1B-9I3DRWUodoWmFozGwPw6gi7BWi_C5qrU9d7mYzrJ5kZOkxE0nFM937F1coW7Wz7lx6myMuFoDjId38UiPSq9xqNpf6A6lX1R__7KK-oqzHO-XzDnngqxFXuF6faYK-6ZUUZQRFpoiaYnKYvkmhiRhJi7DsdoQe8BN_jnL3c1oeTHl_rhPOQclQexP4qkpOaNYuZwsBQjTZEs501U-_Nza05VXLQIxL3SptgPBkhlxHVGRq06SVkyeA3fZZD69dwQHrP0qtHkAKhq5Yl9-sJv5HfLc6uY69sPCQmo8hH6Cb-Pcehofzr1O65-m0zXDrzmOxjSWIkaVK0CbLNX4m8Vftwe7oSuhqBQRMjO6YUhu_gHYh2463IOniyzzKrwQ",
+      "places/ChIJZYQH4DYD2YgR6_5wLGRSxQg/photos/AV-0GLdEDwkdARgBhuFD8J8dz-GD3MV9Mfdn-HefdPZ65mByzkg9SzE6nLIWdgLMUFJeWXJdnOrAw4sDElnRwymoppPsohk8lY5CW0yFcU2MO97kmcYXJxma3z0gX59Z88H30kcNfFSwJgzjnrpFu71EEHhDOJGwzrCR7MAXnMNzviaWQjNnPld0oGGe6zvFWZDxn5AOKSa23RZnsSn2f5chzocExfb-R9BHis4-pYoZnMA6nZ02sye50E9SKW26ez2fIrlKyMgIyaRuTLNBk_U8W7yFZmhqMhJfX9IWTk4b6op0ool9F5PHB4P3HTmuxGssgCGb1dT-iENT7GOt0eYjrNQoK3Jhlzh1o8Kvrg6PUojE4kDaYaEagdLF5lmPt3PQomjYTUCU5wt2V55FavNCeVzMPLf_HrEBwYiNxZckcK16",
+      "places/ChIJZYQH4DYD2YgR6_5wLGRSxQg/photos/AV-0GLe-wvbAJEm2tZpT3FN60DB-QWVQcUWtrLeyDqqczxvbR5jniR3qRZUs9rZ8e7-iB2iJ44OTkd3bX1wIV5Nuz8dWdj0c_3MiN-a7_t1zu9qC5FcDEegwW9AdW9LVvG8_t12t_XJepKG9YJEd8Bk5SovrlQB6jeioi_xDlzlE9w6HfgdLcDFGLQfds5VW7_8eXtbHE5WNG0C71aLp5kq8pCDtXcxLNTaBMLBdSh07DoatSXAuelyQlCnHEy5Sz41biIk7KxrtyHopm7Y0YXjbz3JexRdvtGCHmXG0OcJb7ZqNdWhT5XXSuOCR3b3QDW8YJuLIrW8fcJepDeG7ftKExAHbIuJfXEk33hMVMu3K-VPFSqwdf93qkjBTxxOB09QgHM9zSB7Rz2h7Q7f7hnRRbLCSAjAf5W4dqqmimxw-N4CF9g"
+    ],
+    "types": [
+      "halal_restaurant",
+      "barbecue_restaurant",
+      "pakistani_restaurant",
+      "indian_restaurant",
+      "kebab_shop",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 50,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "FL",
+    "found_via": "Indian buffet",
+    "search_location": "Pompano Beach",
+    "scraped_at": "2026-11-14T20:28:52.139137Z"
   },
   {
     "place_id": "ChIJIdmZsXkB2YgRqBwJz0QchTI",
@@ -2369,12 +2909,12 @@
     "business_status": "OPERATIONAL",
     "hours": [
       "Monday: Closed",
-      "Tuesday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
-      "Wednesday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
-      "Thursday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
-      "Friday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
-      "Saturday: 1:00\u2009\u2013\u20099:30\u202fPM",
-      "Sunday: 1:00\u2009\u2013\u20099:30\u202fPM"
+      "Tuesday: 11:30 AM – 3:00 PM, 5:00 – 9:30 PM",
+      "Wednesday: 11:30 AM – 3:00 PM, 5:00 – 9:30 PM",
+      "Thursday: 11:30 AM – 3:00 PM, 5:00 – 9:30 PM",
+      "Friday: 11:30 AM – 3:00 PM, 5:00 – 9:30 PM",
+      "Saturday: 1:00 – 9:30 PM",
+      "Sunday: 1:00 – 9:30 PM"
     ],
     "hours_periods": [
       {
@@ -2528,6 +3068,382 @@
     "scraped_at": "2026-11-14T20:28:24.403220Z"
   },
   {
+    "place_id": "ChIJ6TL93sK72YgRFUXTPfrMRkg",
+    "name": "Bombay Darbar",
+    "address": "8405 NW 53rd St SUITE E101, Doral, FL 33166, USA",
+    "lat": 25.819958999999997,
+    "lng": -80.3347387,
+    "phone": "(786) 741-2222",
+    "website": "https://www.bombaydarbar.com/",
+    "rating": 4.9,
+    "review_count": 2894,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:30 AM – 3:00 PM, 4:00 – 10:00 PM",
+      "Tuesday: 11:30 AM – 3:00 PM, 4:00 – 10:00 PM",
+      "Wednesday: 11:30 AM – 3:00 PM, 4:00 – 10:00 PM",
+      "Thursday: 11:30 AM – 3:00 PM, 4:00 – 10:00 PM",
+      "Friday: 11:30 AM – 10:00 PM",
+      "Saturday: 12:00 – 10:00 PM",
+      "Sunday: 12:00 – 10:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ6TL93sK72YgRFUXTPfrMRkg/photos/Aa-ngMaB-yFwiBdmS-UWPZOjhsi1z8WAQu2iGHYssn7oQ_JTE5VWDew4taffJd7ND-Nq8sz4M0ad4tGiQ6Zcq2HOjOpsEApqyFLVuCrewcCvNFl4lIp3YlAJEjieteQJ0oALF-QUNGTIppZ58EAM2ojN_Np_gw1y61ML4BS_LOpOA2f_rNtmVwxz3tpHVN1Mj4_eN8nT6UxisH3xG0Qx_b_ARQH8zceROF78jGOL_DrMbC-C51JlG9p8LLLshO99hHIC5aydTpOxY1FHXLsgualIUNbEeRf_-l8bIiD14MealyrjXin579kcPB-jSgPa8_Uc6qJoOfRN4bGnyK-AmMOca0pJ9yuJv9Mm83WS7RiQIAq1W5_nmVQW0mfS4Ih8Ih4G24JeT1K9x2oJh2DgSZkm_jMDX-0m-g-RjJecLE_X6NSpPQ",
+      "places/ChIJ6TL93sK72YgRFUXTPfrMRkg/photos/Aa-ngMaI4-HFJ7cFmRJWkQCIw5BYmAWtv7oM9oYPQn7Tx5L_9sFFpkSBJ7fAT06ewZ5jptcDmZenHkbjn9WzsHBtAS5f-bJukiY34FyeKZfRqSvbwbTTbWA38Ik0p1dB3GrOu90HGxtalLm_mbZpZ4P1S_3T41SbtpvWaDCT2c7EHi6t_m85709F--BlR4_Xi4l82kzLCa8K0Gu7nrAbyzl5fyiyz6EpQpLknkclUWVlueVVSqeqLoW8C2sow7zCwUnn9Xn6IWmKC0Ct92g4_SJeeZejbbsed4rdlTWjx3n8ByZcuQWtxcKqMAw6Dxjf307SH0PsZX1-XjL0RDQYSP1UwoPlGoCTXpbqc0bO05IIy8Ujin8wKctC3HCSixapHWmU23gBYfNUk6X5pZRzjVP5Ziwef6okR3dmFJB-Szgg9vOaGA",
+      "places/ChIJ6TL93sK72YgRFUXTPfrMRkg/photos/Aa-ngMaQoZ0DvS-oLymiZ9KDW9VmhXBQ0-nYhVtBq-oVMy46nmaXj9rOnhBgM6Mw-qS_K-QuiCBJT7HokMJ7CyuCD7_6llzBowQQW6WNosFcJ9gQNsc7d4wXnG-h6q7qQiabJqTRvVJcREEn1_zyP4xsPbtgqtZjEHL9CGdwX_IfklInZf_23qJqM1AlwTYtLDoCKt_1TG1ODP05rqopSbA07h8OftejQw2Hdo5u68NQuefMwL_kFIJ_IDiiAjHIrqBrOi1c3dSSak9dv0ucA_hCtTupU5XMu5B7e1RDCzEuWXKPmOts4FlPTu4aNBd0vBh-pc6MIuUP23g7koin0iRybPJYECA8aZ9UYVzWZBsG2PzqSApcDk8_J86dkc8bnhpLn4pa6BT3OUMREYYieY23xhDLR22yzlo",
+      "places/ChIJ6TL93sK72YgRFUXTPfrMRkg/photos/Aa-ngMYD2j8cCNyLNmxfvl9qrALl1xf0QNjiUNPjSarp69mPJ9utcV8jeN4VZaraWq7MCUU0FLcD9TpgVefFqSibKH-Sp_BK6KA9mn4NuAp18VRY_vW_9nobVjKhdrMpiceuFQs4K3K6heV6aNwYvDIr4J4qy2sjBqN21vzcAI4HB5UsKnLkyQjiWu6pcTopWRYrs9xFGFoO_wwNEfB5QmgNbUCTzARTCOMuLqv26pA4r-8ub86RNzmmui7A-o5yQ4g82LDjfVTQm3OvCId9-ywNu4gmdXw-UFHctvuldIDku4khR6nmNL0Wmm4L1m-abl5EzjaBaYTTf0uayYCbXHZdN8Xy89QX3qPjC6wO_VOM6a7mm3-ISfd3fy4Sq78-6NrwPdqu0Ir9p3DHrONC-siYlo0B1POTl9FSZmGCIsUnbxEomQ",
+      "places/ChIJ6TL93sK72YgRFUXTPfrMRkg/photos/Aa-ngMbbL7LRpVDdten1egh_sQ17WjIaRpsmA21sIFf9rDIOb7g6ygBB5I4__S2g3r7zLdq-FXM_mH73EDH7Ljcv0SAOjudnLonr1sS6jUBLpafnOQjSt_mqPuwQ6U9Q0gxnRX3_Oagoz6JfQKtC71i6oJq6dEEtkrzcUHSfE1NvCFVNluwmeMetWKX84d0yaFzWxFiCgjwV0s_NTxXu4_S6gBpCYVcBh5EG7oVQuj5w6MH94qrOPfUR9qNzqDTeOocXwMduo_j56cwnJgzPEIRd9INSsi6xnvXSi8qtNBWC2Y-Eo0Ug5jHVq5KywMkisbEEIvHBPJOvRGTZddFnVEPUV2hCCiKLmO-D3dmiTw105o0IubuopKGbdmaFYa4QZ3_9AmOLRYj56ISd6G8Xv4G2hLRGR73mJGEeEwa1kQGbpgVR"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "point_of_interest",
+      "food",
+      "establishment"
+    ],
+    "buffet_score": 45,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 2/5 reviews",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "FL",
+    "found_via": "Indian buffet",
+    "search_location": "Miami",
+    "metro_rank": 4,
+    "scraped_at": "2026-10-22T23:10:31.026900Z"
+  },
+  {
+    "place_id": "ChIJK8uF_34v2YgRft8D3xwV4Ww",
+    "name": "Raja Indian Cuisine & Bar",
+    "address": "12794 Forest Hill Blvd, Wellington, FL 33414, USA",
+    "lat": 26.672616899999998,
+    "lng": -80.2457885,
+    "phone": "(561) 318-5383",
+    "website": "https://rajawellington.com/",
+    "rating": 4.7,
+    "review_count": 448,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 11:30 AM – 2:30 PM, 5:00 – 10:00 PM",
+      "Wednesday: 11:30 AM – 2:30 PM, 5:00 – 10:00 PM",
+      "Thursday: 11:30 AM – 2:30 PM, 5:00 – 10:00 PM",
+      "Friday: 11:30 AM – 2:30 PM, 5:00 – 10:00 PM",
+      "Saturday: 12:00 – 3:00 PM, 5:00 – 10:00 PM",
+      "Sunday: 12:00 – 3:00 PM, 5:00 – 9:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJK8uF_34v2YgRft8D3xwV4Ww/photos/AV-0GLeQ4lQXaFkBk5-by03kBbP5o-1emyyLpUs1qIhPFB4WfkfrYzTgYRpBjjCz6kfkzcTYodkG9L23C1yy0xdOKzaZiX1Y8u8ucIy7qlrCkmLQgcckAG-wlKl8DNho97iq_HKTlOQiNIrudzqRsGocNHQPovmFzbzXttDt4E9QhIwzpuqWcXcnI3GHx-DmIvMHfbU_ogAQ9Jd5DSntq8LNWL7Oa8MT-6QA07PlpfoSdIsXrUIDWQEXK-v3R4Yzx8AENHCBm0PsUCIwv3dgGd5jYzUdI86U9es0hanxyHvSnrPD1TISQWuda_jtQUMy8RN70F75pZvjWXPgv-fmwdYTeMsf1GVTCUdkaJbIJt9ZcRpL8XCTC3gV2RfABA0vGI6Egt-zAyaXeyKqWtLV1i-RBA4sfFeEjbc",
+      "places/ChIJK8uF_34v2YgRft8D3xwV4Ww/photos/AV-0GLfG9wuYAoRVF-N60xKeesOfnq_jS7W-knCWGoZtFScNglAua5O6_JjAyX5Kepz5ufj4ig5JSautCCllHn5Cjgn9yh2W73e_UvKJv00mRHz89XMqopwgn15hmIW1doyYXm36f4JW24XLr1g3e6msCTo2KvqAAxz6N7vmp7ch100O6SZGgNXn-vdSpK0QTkDAFYwoeQSthlElS2Soh-nEQonHx2F8D56BNzRKiU0IX-Uaf-UTNPaDwffF-ifog0d5OaQxqIlJ6EG1M5x37EnaqL8ZRWfBIQfUdUBBELToFXARNutrt23U5i9R3lv_ZWowmoXFFPVbaHLMRAM4Kldv8oVP2syG6Jm8g22eWv0zwaj2CGEzKT9d_CggArtwWQyJ2SJkQrzkY-XJw2mU4oh60iLPt_U",
+      "places/ChIJK8uF_34v2YgRft8D3xwV4Ww/photos/AV-0GLe5FTWC64QFvRxyuRKSSPilacZWmpu4Me2ksw6wTS1Lnk1nbTHZmPnA6uDdynIrelzUDN5Mp2hYhQ06FB9eXJpR1mGlEWGaZfvYrohF55w34JRIFiL20mfEVhEbkKw0X0iNhkNLcAkn1hOXsaNY_vKVQvGoL6LyjF0nKSduwww-8lPgxYePdA6HdGcuKVjidgW63PAjfBwnBdpML9Xsy2Ifuihrw0P5ve7ttXf_YeG_RMC_3JJFnZCu2WE9fLT0NmRKUuGiFPjXP6ixyn9uI3ih12d-svJGjxaK4l0Rzt1ogHAW5FJH7epAxf3gyxN-v445ySIyqKwDSdNzvNRdQGW4_rTK5lFk5kyL-1SvAVYsnIs8OH9UKd0eDS9efyqoAX2bkdJt_Yfaylswve7VNp92YROgtmvf500YpvdCq2yVGQ",
+      "places/ChIJK8uF_34v2YgRft8D3xwV4Ww/photos/AV-0GLcPP4FFh_GeGcbfenSbi0YqOWaz6gNjwvDcYDlNk_2I2Iz9l2d9g8BsL8cBRWd9ffpKwwpGo47GB4qfaaP9y-1gqN05VcZLdUXElMcqGPQIzow-LPgG1_r4-NzoPX5vadIEfjL2z4PdlX8M71DKBgI1o7dykw0do3DKudun2LTPXhkeaGQfRorQNm-tpwZdGONoAHLFrDgnKMeWnNPK25o9IAVq0Wq6edEqaGgyKo9kHSoLsNN74m8gj76icmGrmoSBotiP_VT0pJQ5qzptj_aJivZnVisxpjeRivUz6reAfyJ1y3W_XfUFXXg6bvida1tqfaFAAxTf82f9jPX-5AYobCYCt8KgQtO0r2Fp7yypOgJl_yhLLLxMvC_TYz90QuIuI-RYe5roVXuPvFtTV1HbznmuCSPRbMQDT4Ibr78D",
+      "places/ChIJK8uF_34v2YgRft8D3xwV4Ww/photos/AV-0GLfSC5AMlZfwq577EsExtUQaeATKyg7wsxjtKFMT7YAw2TZROEbmHRf5xQZuPEbDw-1zwHDzqs3QnNPL-s31Aei2baRfO7ndrYvMhIuicSJALYanXwd4wI5eKJtXQZnRbayTnv4mEN5EkKsRgbO21HRw0dYeKk_wywfJ1PSIEcn-7VoSWz3QjUICxdqKCgtyAz_hPup9SG3sxXsQVAKDsrQdBaH-zGjc0dzsUiGsvY-dRS3Ewwf2hPmiPgqaabz8kBf-QC01bKKfyDAgD_7rtLXkA4FEZ2SP27PXMF3-dcZdXaQ0n7EQfzNABG55ps_Aiu2T0zZeBcxXNApEXFS9yqxI9S0QYNL4GcyvG-T5jtJXA5q3IRhhbRhPvbsmUgDup6pUO0eWXztvgJo1qhhvByJOk9MJsSXa0tfysW4XLd-fNQ"
+    ],
+    "types": [
+      "indian_restaurant",
+      "buffet_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 45,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 2/5 reviews",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "FL",
+    "found_via": "Indian buffet",
+    "search_location": "Boynton Beach",
+    "scraped_at": "2026-11-14T20:29:20.626949Z"
+  },
+  {
     "place_id": "ChIJFRoUe5EH2YgRUVX369YwbM4",
     "name": "Khan Baba Plantation Pakistani Indian Bangladeshi Food",
     "address": "1755 N University Dr Service Rd, Plantation, FL 33322, USA",
@@ -2540,13 +3456,13 @@
     "price_level": "PRICE_LEVEL_INEXPENSIVE",
     "business_status": "OPERATIONAL",
     "hours": [
-      "Monday: 12:00\u202fPM\u2009\u2013\u200912:00\u202fAM",
-      "Tuesday: 12:00\u202fPM\u2009\u2013\u200912:00\u202fAM",
-      "Wednesday: 12:00\u202fPM\u2009\u2013\u200912:00\u202fAM",
-      "Thursday: 12:00\u202fPM\u2009\u2013\u200912:00\u202fAM",
-      "Friday: 12:00\u202fPM\u2009\u2013\u20092:00\u202fAM",
-      "Saturday: 12:00\u202fPM\u2009\u2013\u20092:00\u202fAM",
-      "Sunday: 12:00\u202fPM\u2009\u2013\u200912:00\u202fAM"
+      "Monday: 12:00 PM – 12:00 AM",
+      "Tuesday: 12:00 PM – 12:00 AM",
+      "Wednesday: 12:00 PM – 12:00 AM",
+      "Thursday: 12:00 PM – 12:00 AM",
+      "Friday: 12:00 PM – 2:00 AM",
+      "Saturday: 12:00 PM – 2:00 AM",
+      "Sunday: 12:00 PM – 12:00 AM"
     ],
     "hours_periods": [
       {
@@ -2663,530 +3579,6 @@
     "scraped_at": "2026-11-14T20:28:24.601123Z"
   },
   {
-    "place_id": "ChIJfYm1230F2YgRGnINTOkCsvQ",
-    "name": "Tarka Karahi and Kabab House",
-    "address": "7881 W Sample Rd, Coral Springs, FL 33065, USA",
-    "lat": 26.2724701,
-    "lng": -80.2313667,
-    "phone": "(954) 603-6996",
-    "website": "https://tarkakarahiandkababhouse.com/?utm_source=google",
-    "rating": 4.4,
-    "review_count": 1071,
-    "price_level": "PRICE_LEVEL_MODERATE",
-    "business_status": "OPERATIONAL",
-    "hours": [
-      "Monday: Closed",
-      "Tuesday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Wednesday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Thursday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Friday: 11:00\u202fAM\u2009\u2013\u200911:00\u202fPM",
-      "Saturday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200911:00\u202fPM",
-      "Sunday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM"
-    ],
-    "hours_periods": [
-      {
-        "open": {
-          "day": 0,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 0,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 0,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 0,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 2,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 2,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 2,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 2,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 3,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 3,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 4,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 4,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 5,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 5,
-          "hour": 23,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 6,
-          "hour": 11,
-          "minute": 0
-        },
-        "close": {
-          "day": 6,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 6,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 6,
-          "hour": 23,
-          "minute": 0
-        }
-      }
-    ],
-    "photo_refs": [
-      "places/ChIJfYm1230F2YgRGnINTOkCsvQ/photos/AV-0GLfbHMPkbsmQ3kyEpMZFrPjb7_7llej7IxJn04fo4_--iYMj96jxpFyIuF1O2QEAebu_mZ1RDzJLiIVYh1Qw8y-R_z-CWJI3N8NQqwZS4FzB1PLwWCBZjmZ4W2EYbhxQ5z5qNW3J1UXy2Fo7Wh36fZFUaHqRCoQsyFD4d1Uny6AEJruDYMCbkzwQ_BQ3pNAzmVF1kWCBZS9w0FmxOdJbB6r09mV8Iz17hAEBYmmSu2_LtObJlwgExiXDc9Lz9GWlflpm4igCO8TpimGyOKoL6MoVzyzbncMHHh6fCeEnrPrXEcmJ53eUHywHZReFuN2y0aXP_rhbX0aryHq1JkmD3lL_4Zr1pLopQiIrQTdqkzcYj4y30qOPSQPBSBypdpYrpeUSeXrOJC1kDvJs3pkvg3bcA9Xo2uA",
-      "places/ChIJfYm1230F2YgRGnINTOkCsvQ/photos/AV-0GLfDCgD9WVlfE6mYNfa5v_kmlf5E31A6r3978crpEus2jdenlNYA7DocyUdCwBvPDe2y9EuiubOOa2Ndvagcup700KS4mjQaVRQPz098KIRvzjCTG2_4naPtiY6TYfYoUCPMRDdjwVxq7F7Nq2qn1kbornmLg9Jn28gxnQ1veNJB4IA6RO8zrARMr_FEEm6OuTe4_83SIfybwNqQ7bYmKzirnOT-SNvkAhkzgkGHaSg2qQtLXT5cBbognglqeifSS9JxhYsRmpq6ZnOEJzL_Ol8Wo96mZia7OZKZ8Bf1urSB6doDRgg3cZpXJBbJ4C3BA7VhoLVCL8rYS-at5rFr0Cbsd5HwXoeXaIrmLwxZvUgptmsIEmOIUMMvxbhy_odzjB261QFqcJjNwcuxP1lLbV0vj7kXWU5BzKXCHJ749PDYCg",
-      "places/ChIJfYm1230F2YgRGnINTOkCsvQ/photos/AV-0GLfUj877XTNSoBKYvIZlnV0lYL2N51Nmks19yNxhhM8o9pjyPR9Fjg4zX3cMnygi7RAe6gjGg_fGVPVCLETIhmRnAax6BYVyjlzMDeUoUGx59Zbfg6-Ru6YjAu_a7bUfmqoSP0ujxDTUWjcRStMYCPv91FBByHGAHzTAPIZaWu5SySaIIJGAaos5wum5QsS_m6jUgej26IhkdSvdSzd513TZCYlAYuOLoZLjKYBRYz5cSeIJqxGpx5a_gZt2v0CiG7n7lOvWZtDKj1LbGTLT3e27vS4i3I1lxfFUNlRN6NQfz0GxJLM90kPXOP9ufeeT8w8yrplDP4-KC3JDX-MYbNxqAmN2lJ4Qv2QeJ2dtCJm1CivDSsBWC5fq8aKkD_pSMEwX29NPg9BpNXoHumgPIdzD2WADV2vtQky2JCMsSXtLnA",
-      "places/ChIJfYm1230F2YgRGnINTOkCsvQ/photos/AV-0GLddyEYTmi9i5VEt2ycTXSt6P9sQqJHGoXdgXtWbowxBNU9GkTzIhhHoZlCVxEvlAl7lflVLTuZiycL_890rH0d_Ov_f2L4ogGNBq301sOoBhrXEUxnuj1Eet67Q6mgjAesGZd0uLP8HnSrGJu7Hqm-EwRQLeEguJae9YHO1Hc9TYpPyPCXaIudInNb6_EvmM_umFsDUqPrWh32sxCpqERd65tHmC-yMuPjNW5Q9pfRkpTwis_YA5L_DMQh3ZvunlxDg8_1wCfuT8B9MnoBTls7TejXYeiQ6BBHqK14UpmfW_HjcKN9Czx8YCG6iTwAOaV2MX9Rb2vmBGhIt0G6I_3vYdCUPVsSUM8xfUagYXJpkM3gGXYd0vBl7zlgYRqAUEw6FpPgJxNd-51P2zKTFjINNWIQ6NY91Vx9ko7Rva5xQ",
-      "places/ChIJfYm1230F2YgRGnINTOkCsvQ/photos/AV-0GLfo8jaSJWmabFmlSsRa1FEB9QeVg-e8QD_3ZwJ1Axi52V8QueRuYDmBqz5kFR3inIyGbaRRAQiZxm6tc6Nr14Rd98TwaBuUng-mhfJouW2-aoH2IXqPA3K99D_mvaOQUULNkf0ekG4eglVJ9nUdb5eE_JnHPRGCg4P9oaMFBVnm0FZGgstIx0DFykYT8PqimtsdxCgdsJ7KxOLMBGSBQqOcCHEBWidMq6TE7IyaYFBUMYXeYC5FGybUp9zI37go_BS0hSBer1jd4bqdi-rAlRS1TNCUVb1ugkjzjxJVsYk5BLwVKKz5mS9YvV6Vm3qre44aEcHA0lJuHD1Uun1Mv7zT_HYBeEtL3RGFmV2CJbOcJbJULkWKXPofYsVYekLrd1OE6MvxS2F90QIh7UjI4yxMngHAFwCrdzPgUiMHFj6H"
-    ],
-    "types": [
-      "pakistani_restaurant",
-      "halal_restaurant",
-      "buffet_restaurant",
-      "meal_delivery",
-      "food_delivery",
-      "indian_restaurant",
-      "kebab_shop",
-      "restaurant",
-      "food",
-      "point_of_interest",
-      "establishment"
-    ],
-    "buffet_score": 35,
-    "buffet_confidence": "MEDIUM",
-    "buffet_evidence": [
-      "buffet mentioned in 1 review",
-      "matched 'Indian buffet' search query"
-    ],
-    "is_buffet": true,
-    "state": "FL",
-    "found_via": "Indian Sunday buffet",
-    "search_location": "Coral Springs",
-    "scraped_at": "2026-11-14T20:28:51.181093Z"
-  },
-  {
-    "place_id": "ChIJZYQH4DYD2YgR6_5wLGRSxQg",
-    "name": "BBQ Toni8ht",
-    "address": "1386 S Federal Hwy, Pompano Beach, FL 33062, USA",
-    "lat": 26.2128256,
-    "lng": -80.10619659999999,
-    "phone": "(954) 960-2055",
-    "website": "https://bbqtoni8ht.org/",
-    "rating": 4.7,
-    "review_count": 394,
-    "price_level": "PRICE_LEVEL_INEXPENSIVE",
-    "business_status": "OPERATIONAL",
-    "hours": [
-      "Monday: 4:30\u2009\u2013\u200911:00\u202fPM",
-      "Tuesday: 4:30\u2009\u2013\u200911:00\u202fPM",
-      "Wednesday: 11:45\u202fAM\u2009\u2013\u200911:00\u202fPM",
-      "Thursday: 11:45\u202fAM\u2009\u2013\u200911:00\u202fPM",
-      "Friday: 11:45\u202fAM\u2009\u2013\u200911:00\u202fPM",
-      "Saturday: 11:30\u202fAM\u2009\u2013\u200911:45\u202fPM",
-      "Sunday: 11:30\u202fAM\u2009\u2013\u200911:00\u202fPM"
-    ],
-    "hours_periods": [
-      {
-        "open": {
-          "day": 0,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 0,
-          "hour": 23,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 1,
-          "hour": 16,
-          "minute": 30
-        },
-        "close": {
-          "day": 1,
-          "hour": 23,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 2,
-          "hour": 16,
-          "minute": 30
-        },
-        "close": {
-          "day": 2,
-          "hour": 23,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 11,
-          "minute": 45
-        },
-        "close": {
-          "day": 3,
-          "hour": 23,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 11,
-          "minute": 45
-        },
-        "close": {
-          "day": 4,
-          "hour": 23,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 5,
-          "hour": 11,
-          "minute": 45
-        },
-        "close": {
-          "day": 5,
-          "hour": 23,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 6,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 6,
-          "hour": 23,
-          "minute": 45
-        }
-      }
-    ],
-    "photo_refs": [
-      "places/ChIJZYQH4DYD2YgR6_5wLGRSxQg/photos/AV-0GLc2TWCnoB-pnzUfNW6bUxNHHb2EUaa0otru1rXAgm82BYH1lCSFFOxO_aAEc-QFr_-G-c3XaIGZl_Myo6nkW1O8CTODu_bLcsMT0oqBpPQhpyFnyED09_W2Sd28AXO-dn9KFnHOnA6UOL_44PQnmNQqgUoBPmtHnozncitkky6U7UXshqgEayP7XFcRUWCyMhyVnTgf93eymBNTYR0S1ZxAi04_leaBIY9heN2gMRZgfsft0xBeRMxz-8eENmPt9YVOagOPrFDShg3mMlufhGu4un_UTqYiUI4wHcY3EFyPBVHUVF-PORWHHQGbnnMooMZMFQhSgWnGbbhvDdXS692BJSgDS7JsVwq1wmWmMZGPRqfxhEoHNQPMkbWVQkeusCh2A_8iWDIImnfdCXkZDd4fVaIBLSU",
-      "places/ChIJZYQH4DYD2YgR6_5wLGRSxQg/photos/AV-0GLeAkBR4ocS8cvRAXkDGdgboc3_RYkhb0kWE0UT5V6hRZJ1ipreg2Qiz5IjWvciEphyYiwNXl4WItke5QMZz3_a9nE1nyKy9Lo4FVyXc7CoRvit3oe-5zEWmcHiuyWzEtPv7TU9y9SeGXeLDvZLq-k5tQoUF6C9WU3c-JRuU_gsLHN1cZe0gqilKwL9G3NxMRHDCCNSiI3uAZVlxiX01WwPWQLbZBTWWHTPxkZ2VIqIp1hWapC3CaMPjlsiI3cV3hACjJ2tIac2DAXpMAE2hcKgEgbgcd4ghuritnWmTFBjv29zEN_xc7HMw9BPZL8_XN2IiQPPQpkE2SpqIv51usIAIi3dFKu4cPW2uWPq5S3OEx4qIthG9RrVAv95dwZ3KRzGHrzFPllm8FBXQTHHoNcjh3hs",
-      "places/ChIJZYQH4DYD2YgR6_5wLGRSxQg/photos/AV-0GLfODTCXjZTFYuHw344AQysnUC1B-9I3DRWUodoWmFozGwPw6gi7BWi_C5qrU9d7mYzrJ5kZOkxE0nFM937F1coW7Wz7lx6myMuFoDjId38UiPSq9xqNpf6A6lX1R__7KK-oqzHO-XzDnngqxFXuF6faYK-6ZUUZQRFpoiaYnKYvkmhiRhJi7DsdoQe8BN_jnL3c1oeTHl_rhPOQclQexP4qkpOaNYuZwsBQjTZEs501U-_Nza05VXLQIxL3SptgPBkhlxHVGRq06SVkyeA3fZZD69dwQHrP0qtHkAKhq5Yl9-sJv5HfLc6uY69sPCQmo8hH6Cb-Pcehofzr1O65-m0zXDrzmOxjSWIkaVK0CbLNX4m8Vftwe7oSuhqBQRMjO6YUhu_gHYh2463IOniyzzKrwQ",
-      "places/ChIJZYQH4DYD2YgR6_5wLGRSxQg/photos/AV-0GLdEDwkdARgBhuFD8J8dz-GD3MV9Mfdn-HefdPZ65mByzkg9SzE6nLIWdgLMUFJeWXJdnOrAw4sDElnRwymoppPsohk8lY5CW0yFcU2MO97kmcYXJxma3z0gX59Z88H30kcNfFSwJgzjnrpFu71EEHhDOJGwzrCR7MAXnMNzviaWQjNnPld0oGGe6zvFWZDxn5AOKSa23RZnsSn2f5chzocExfb-R9BHis4-pYoZnMA6nZ02sye50E9SKW26ez2fIrlKyMgIyaRuTLNBk_U8W7yFZmhqMhJfX9IWTk4b6op0ool9F5PHB4P3HTmuxGssgCGb1dT-iENT7GOt0eYjrNQoK3Jhlzh1o8Kvrg6PUojE4kDaYaEagdLF5lmPt3PQomjYTUCU5wt2V55FavNCeVzMPLf_HrEBwYiNxZckcK16",
-      "places/ChIJZYQH4DYD2YgR6_5wLGRSxQg/photos/AV-0GLe-wvbAJEm2tZpT3FN60DB-QWVQcUWtrLeyDqqczxvbR5jniR3qRZUs9rZ8e7-iB2iJ44OTkd3bX1wIV5Nuz8dWdj0c_3MiN-a7_t1zu9qC5FcDEegwW9AdW9LVvG8_t12t_XJepKG9YJEd8Bk5SovrlQB6jeioi_xDlzlE9w6HfgdLcDFGLQfds5VW7_8eXtbHE5WNG0C71aLp5kq8pCDtXcxLNTaBMLBdSh07DoatSXAuelyQlCnHEy5Sz41biIk7KxrtyHopm7Y0YXjbz3JexRdvtGCHmXG0OcJb7ZqNdWhT5XXSuOCR3b3QDW8YJuLIrW8fcJepDeG7ftKExAHbIuJfXEk33hMVMu3K-VPFSqwdf93qkjBTxxOB09QgHM9zSB7Rz2h7Q7f7hnRRbLCSAjAf5W4dqqmimxw-N4CF9g"
-    ],
-    "types": [
-      "halal_restaurant",
-      "barbecue_restaurant",
-      "pakistani_restaurant",
-      "indian_restaurant",
-      "kebab_shop",
-      "restaurant",
-      "food",
-      "point_of_interest",
-      "establishment"
-    ],
-    "buffet_score": 30,
-    "buffet_confidence": "MEDIUM",
-    "buffet_evidence": [
-      "buffet on website: buffet"
-    ],
-    "is_buffet": true,
-    "state": "FL",
-    "found_via": "Indian restaurant",
-    "search_location": "Pompano Beach",
-    "scraped_at": "2026-11-14T20:28:52.139137Z"
-  },
-  {
-    "place_id": "ChIJx0ULpXge2YgRjhI0Q1aPhvE",
-    "name": "Maya Flavors of India",
-    "address": "21200 St Andrews Blvd Ste 2, Boca Raton, FL 33433, USA",
-    "lat": 26.3622123,
-    "lng": -80.136507,
-    "phone": "(561) 717-0999",
-    "website": "https://mayaflavors.com/",
-    "rating": 4.4,
-    "review_count": 896,
-    "price_level": "PRICE_LEVEL_MODERATE",
-    "business_status": "OPERATIONAL",
-    "hours": [
-      "Monday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Tuesday: Closed",
-      "Wednesday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Thursday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Friday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Saturday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Sunday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM"
-    ],
-    "hours_periods": [
-      {
-        "open": {
-          "day": 0,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 0,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 0,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 0,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 1,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 1,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 1,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 1,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 3,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 3,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 4,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 4,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 5,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 5,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 5,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 5,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 6,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 6,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 6,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 6,
-          "hour": 22,
-          "minute": 0
-        }
-      }
-    ],
-    "photo_refs": [
-      "places/ChIJx0ULpXge2YgRjhI0Q1aPhvE/photos/AV-0GLfffhqYmA3gxllOMWy5J4yF66ByhMb7f1v83izhhlSARL9U5k-Mjd1ItTroX-p_qmUgMuqd8KNbJ0wrpQ40vByBfyt4o3yWkTxHxTupFeTRNunhoYuPbvo_jS7Rbvd8ZkPPULDXT9AgcqN_1Wog8YRmFC-KZcO2-BxBCYePHbT7MOBXyxaAlQM70WGa8oFfC7b_enGTM0FGlfWLzKPFS4V-KXbNQ8b57MbZ4PEEyeFCWwRz5i7rP26ZIV7eTrZagBVAfS_tKToxnSplQpTtrp5nNi6RwWpg7TaSp67Djx7dWhJop6PxEwvpXj8vYVVkUkprLjP_K_Oym-pFgXcw2JMvNDyDtcLdurxPdbJvdgm7GrQm3YcNpdh_oPJ9OQ1W8TDhK5xLiYmbR_2RcOyMQvAYO7UI-BYEvfKGruFzBgZUlg",
-      "places/ChIJx0ULpXge2YgRjhI0Q1aPhvE/photos/AV-0GLeXU-qCsH7NLMALHM2N8iWskP9TxK9RppCMH19nAKuABkSP0FFMG0bHz1iAssm7V8r4u8n4PAK8mHFq1gSLHCx8U8Zdn5409MYUT2tp_IVAiu4FcibL1Mf6YxyHpbFclkByIS7RN3SurSjd44gYVToQvrk3Wvqt_FUqcfc6_GGsaPPxX-v5grZ8zMwO8WXon0JVkzU62Ev77lIhqII6l0dPvTzWeO9MccmWfTsCXwaNEkTNWT4-M1e7SI8y1pOOT5pkYWrUmWtSe8iIk1LB1ChqFRqSH3vEtWkVUEJpsWyyXZumw90se0Dacs-0hBJwjNunwrGpPKkRHDvJRFtfPaTnWFW3DPdvU5lP24956mYh6dJTtstVFDxjEf83lLHJboxct2mGm93uj_-SQbhwwOfhddw",
-      "places/ChIJx0ULpXge2YgRjhI0Q1aPhvE/photos/AV-0GLfNolX0QXHtTZY888F0NlD78VqPKCBV4HdFDbxGCSORO5Q6q6LF0tb9X4eoUUpmY9OoTDajaqUaD-iOIY3xIRJD7zujUKYwdK7oCMI3AMDafOJtaCjlGGFaudObgPU3iTNXwzM3WHzgyH3_EZQrnDxP-7Y14fVN4faEwsrq5zchnLpdSYIFbhysS_GmoKvOpRH8Oou3poyzyxPm382qF9LRpasUysfLTvrCPhSghq4RUSO8Zoagangfvmh9QdJ1c72aIBwFUIxLSfl0mCNXXSc9auoxOBDJOIyoZvcnexk7uF_eflLLVLw_iGagFroCqdNVRUL1GKtnTLnRVsU0XcM3L0gXBjpM3kuDb40gyCS7-bJNCOdfGiwIYMH0VA9uuSPDJThbxdvYC_tB5-oXp596rWzBML1UBCJpcbkyxgRR",
-      "places/ChIJx0ULpXge2YgRjhI0Q1aPhvE/photos/AV-0GLdB490mqjHwPxHW61I4hNPOBOsrYGa80xx4lBBhfp5QA5ewDyWTJeg5p7PnUFz4wB9sQh4O0gPiBmRNeKu8RUkWKGvX8jX1P-beDp9hE4MulORkZYCi8XyWFBwYKCBaM96iXGyEOsn4a5gFH2H8QVy6WCgF_nlYBLFP0R6ntS-J2qNIt6BKrUiVicE3ifoWRoPMq-xEUGxXkh9TDDSGYk50iEZ-5dkhW5GFQ180H8sLuQG6XlbOMg4_VDmrELIi2W5QkVCZcri4-0_EBkuJpxgFBXWuWEOYTWIDHzvuLJTQBz9VsdydcVR4VlJIG-Gp2yR2Z2KvMG5z0cC_oNprjnbRaDJlCLyMIhvNDuVDh9ajHxl5aGij7fasCmEseCdz2l7gmayrNV9GsddxdRY1fb1qErzNSYsNMbyauK6hNHtd2A",
-      "places/ChIJx0ULpXge2YgRjhI0Q1aPhvE/photos/AV-0GLccW7kf_YPPIQmY1uke4nez6p2BGY6JkdPYw1mpEc7Pd0MhJPeeEs1WcrZoPZ7iCvgtVfw-0jRB0fvITuKbgCj4A2HyzapDh-XPGdY67YqEvA-Hlzf6moWrfoWY0QUVbvx0wNc45UX17YYTTt80NQo56HdENR0zDSvcM8Jp05tWtwRPdgHd7ATu9Q5nH5pDAWIwAGjdNR7WkmwoJfwVzKIls47NUtjfj44_BJyqjO_9CwfRpMPL04llPyJ6IF6jlScFc0YR30bQRzho_X1v74E_C94KgWi9ncY4T78jrjWoeV18Ii69UH2sIvOxqFpPpviBNwuqzynYEq3MtoYEa9BIIe1D9HnZUKoCKKy-uoO8PXdP1SbApJBpGW1m5yjrJA0dyzChqOaLIz1r9m43eAfDDW0pcLOIfxBrmkNDu91nvw"
-    ],
-    "types": [
-      "indian_restaurant",
-      "halal_restaurant",
-      "north_indian_restaurant",
-      "south_indian_restaurant",
-      "event_venue",
-      "supplier",
-      "manufacturer",
-      "restaurant",
-      "food",
-      "store",
-      "point_of_interest",
-      "service",
-      "establishment"
-    ],
-    "buffet_score": 35,
-    "buffet_confidence": "MEDIUM",
-    "buffet_evidence": [
-      "buffet mentioned in 1 review",
-      "matched 'Indian buffet' search query"
-    ],
-    "is_buffet": true,
-    "state": "FL",
-    "found_via": "Indian buffet",
-    "search_location": "Boca Raton",
-    "scraped_at": "2026-11-14T20:29:00.431201Z"
-  },
-  {
     "place_id": "ChIJHx4DWSrY2IgRa9Eb1hkgovk",
     "name": "Flavor Of India",
     "address": "1516 N Dixie Hwy, Lake Worth Beach, FL 33460, USA",
@@ -3199,13 +3591,13 @@
     "price_level": null,
     "business_status": "OPERATIONAL",
     "hours": [
-      "Monday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
-      "Tuesday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
-      "Wednesday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
-      "Thursday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
-      "Friday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Saturday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Sunday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM"
+      "Monday: 11:30 AM – 2:30 PM, 5:00 – 9:30 PM",
+      "Tuesday: 11:30 AM – 2:30 PM, 5:00 – 9:30 PM",
+      "Wednesday: 11:30 AM – 2:30 PM, 5:00 – 9:30 PM",
+      "Thursday: 11:30 AM – 2:30 PM, 5:00 – 9:30 PM",
+      "Friday: 11:30 AM – 2:30 PM, 5:00 – 10:00 PM",
+      "Saturday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Sunday: 11:30 AM – 3:00 PM, 5:00 – 9:00 PM"
     ],
     "hours_periods": [
       {
@@ -3412,219 +3804,25 @@
     "scraped_at": "2026-11-14T20:29:09.024077Z"
   },
   {
-    "place_id": "ChIJX_IoAxYp2YgR-aI1iYJwoQQ",
-    "name": "Taste of India West Palm Beach",
-    "address": "7768 Okeechobee Blvd, West Palm Beach, FL 33411, USA",
-    "lat": 26.7076542,
-    "lng": -80.16417899999999,
-    "phone": "(561) 721-8600",
-    "website": "https://tasteofindiawpb.com/?utm_source=GMB&utm_medium=WebsiteLink",
-    "rating": 4.3,
-    "review_count": 1008,
+    "place_id": "ChIJx0ULpXge2YgRjhI0Q1aPhvE",
+    "name": "Maya Flavors of India",
+    "address": "21200 St Andrews Blvd Ste 2, Boca Raton, FL 33433, USA",
+    "lat": 26.3622123,
+    "lng": -80.136507,
+    "phone": "(561) 717-0999",
+    "website": "https://mayaflavors.com/",
+    "rating": 4.4,
+    "review_count": 896,
     "price_level": "PRICE_LEVEL_MODERATE",
     "business_status": "OPERATIONAL",
     "hours": [
-      "Monday: Closed",
-      "Tuesday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Wednesday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Thursday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Friday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Saturday: 12:00\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Sunday: 12:00\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM"
-    ],
-    "hours_periods": [
-      {
-        "open": {
-          "day": 0,
-          "hour": 12,
-          "minute": 0
-        },
-        "close": {
-          "day": 0,
-          "hour": 14,
-          "minute": 30
-        }
-      },
-      {
-        "open": {
-          "day": 0,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 0,
-          "hour": 21,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 2,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 2,
-          "hour": 14,
-          "minute": 30
-        }
-      },
-      {
-        "open": {
-          "day": 2,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 2,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 3,
-          "hour": 14,
-          "minute": 30
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 3,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 4,
-          "hour": 14,
-          "minute": 30
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 4,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 5,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 5,
-          "hour": 14,
-          "minute": 30
-        }
-      },
-      {
-        "open": {
-          "day": 5,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 5,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 6,
-          "hour": 12,
-          "minute": 0
-        },
-        "close": {
-          "day": 6,
-          "hour": 14,
-          "minute": 30
-        }
-      },
-      {
-        "open": {
-          "day": 6,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 6,
-          "hour": 22,
-          "minute": 0
-        }
-      }
-    ],
-    "photo_refs": [
-      "places/ChIJX_IoAxYp2YgR-aI1iYJwoQQ/photos/AV-0GLfGXbxmv02DRuwcgZNVZLiwa5zcve04sqZDc8OHjm08u-JnBQYCLZJXCBxR5KQmVgNbZTgrqtkI4ziG1x1uvz1Awfmv-nqkVMZ9R7aQojXtHw5hxlnqNkA6xOAEdpWeC_EdfWnuspaG7ieSg5oeCJ4Ay6A1sZ741go4JbK7jnFLbRrfKwg8dJp_HybDbOClniuj_a7hIrEEcd2u69gHwzck1Mt5FPRULyPYHEbI9v21OYhF1Vmj7hchjVVBGsauiHG5I3LmR3r6xhK_MfoU12Mzyj_NxwL8EMxXquhCkzO4tfiOAUDbKeb5GuLKCL-F3JpcCVPB6b9DGqA3ofGlszzgeWd7eXfe6iehgaWaDzDBVR3trVO4NuCGC_A1St3XBPwjQaznjEZQWVaoQkEE0J-ZiV0",
-      "places/ChIJX_IoAxYp2YgR-aI1iYJwoQQ/photos/AV-0GLdsJB9lseyyCbKxqC1ddt5Ji3qHJjaYNJY8XznkoWwoPsy--EMcVKUPA9NfWqN-WIVg0l1J1Bv9NXRUtdHKCzpX4Z-0vGDQhIhAVvBGGod6ooVmd3uhBPUzdqS0xe3UkBDtjnHW1cWoI29w0JXn90suig6NjBk9Mla5foPiCfmBnNhmWAJ-BoD8X-7Un8zGGDNNllhNSu1bq0-MJv4PIdc0CAOskb-zH9vKW1g-YOr2Rg-srd4ozsEy41ST197cPbDp7veAIa3bRegl8lsZGbJ-ZFtQSEuf7TPSH3wyD57awzXvA2i94-JLymB6eN-CeMjzy-OwFFbNc5lF3e-g6l_7Pph26XD2HQNAzyXD_o0zfC49Lp96kzUMdCsZcVVkh27Sa_lwVF_IkcSnybesTusMq8O8AAA",
-      "places/ChIJX_IoAxYp2YgR-aI1iYJwoQQ/photos/AV-0GLeHwLdkXAZzVL4PuXLqBF1Sk63wajXkKCOj0uct8zdHVl7SsozPFKFCuc0ko3XBG9j0g2GjOGKBvN7JkXiQpNnEZ71ox38848RmnzmruG4QMieBuGazTiDhlXUQIGSVPyugrbVe59pRAirdUE7inYQHAwgM_rJ1W8oiJpP8MMuuoBXdxxif8eOS0ySb3ZHwc7NwBa41AyzUQoqOe4NaO0zcyNByvgtaHXontaEXICqbF6A-DuFCVMGtrkOiXfr6MJDOxSnSUOH5M6wCrpg55m6WnQOwKpmbEbvoZuhx0H5J3o4UUAmwru6Luc2yENQqNkBlzrfRYxpiZmSwuORRTmoSeZO2rLeGIhbVTabsNFA5v3mrbh84s5dbBrQdO3YQzbm21NcWvn9eh7kOEqiXZxI04TdY",
-      "places/ChIJX_IoAxYp2YgR-aI1iYJwoQQ/photos/AV-0GLceP6b3UaIik7o014FWIocLPvLMOeIDwnwy646h2jBc1LXNCVLSHT9W_OkJYimMIXF7B8NAEMqimP-oY84PG6dzrMLxh7DGO7E8IP95QESROrtJY4XrKQ_K9bs6XdrXoreAq6gD08C34ZlgM8czIkMPJvYUOaYbxHsMtUmlF8AIrfacyUv222W5eMwZ53tUti5N47zFCSVw3sRHCWdVRow6512W59ED1qLtXpeNL9EedocWjxqJufeXN9X17caloRAypibDE7KgCZW9rlmnuEgATUh_phy-UzdaYsXuxFrFZ1iDVggd6Wm1L0rPbM1IJx8CAFUkLdn9cOwbRT0LbmMKI9jlKW84y2aTY1Vl13l3Kbnngsc-0rarhe9wGGMIPr3jq9efkg9gHa85ymURe3vzaiw-8qMRvem6opVVrW04CA",
-      "places/ChIJX_IoAxYp2YgR-aI1iYJwoQQ/photos/AV-0GLcL7-nwIHOhRGe_c2uZZVgyv3nNhKQnu7ewPhUFnCgACqI41UYAg5ttwQSLSPy8Bz6cBgi7TK-QHTShn5UTKGh-c8EZLQlo1AxqyS2baQKGrsgNbqTQUmd_0Y29pvRn_vj_3xjHzkZNGmSLluqSoK5UhnGm3HG9j1RsW9SWROGyfF7dMnJoZs7xAuATRik2_npCzr1Dz6SChhB5Dziu9WgVBfyp_SD4knwP0encnu6EK9wtK2pSgxB4xefZ5VRtUyL2ykZ0ad6JzgPyHnC3EATlsVBJQQZUKmCXQ5fywhnhw2EW8J9FQ1nFp2n-d5ybNb0YB6ZPcGSzAMXkucpody9x-X1pNZoBoheNJbPpzjSI90ycBqwNiv5JBczGqBIOZZhAVJTqENWVmMV5gthL_O-JEI63v53ENVddj6MxQHuJBg"
-    ],
-    "types": [
-      "indian_restaurant",
-      "restaurant",
-      "food",
-      "point_of_interest",
-      "establishment"
-    ],
-    "buffet_score": 60,
-    "buffet_confidence": "HIGH",
-    "buffet_evidence": [
-      "buffet mentioned in 2/5 reviews",
-      "matched 'Indian buffet' search query",
-      "buffet in Google summary"
-    ],
-    "is_buffet": true,
-    "state": "FL",
-    "found_via": "Indian weekend buffet",
-    "search_location": "West Boca",
-    "scraped_at": "2026-11-14T20:29:11.779862Z"
-  },
-  {
-    "place_id": "ChIJ9f7OW1Lf2IgRAYRWGukDw9g",
-    "name": "Victor's Indian Palace",
-    "address": "2222 W Atlantic Ave, Delray Beach, FL 33445, USA",
-    "lat": 26.4584846,
-    "lng": -80.0960395,
-    "phone": "(561) 332-3827",
-    "website": "http://www.victorsindianpalace.com/",
-    "rating": 4.5,
-    "review_count": 326,
-    "price_level": "PRICE_LEVEL_MODERATE",
-    "business_status": "OPERATIONAL",
-    "hours": [
-      "Monday: Closed",
-      "Tuesday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Wednesday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Thursday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Friday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Saturday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Sunday: 11:30\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM"
+      "Monday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Tuesday: Closed",
+      "Wednesday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Thursday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Friday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Saturday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Sunday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM"
     ],
     "hours_periods": [
       {
@@ -3647,30 +3845,30 @@
         },
         "close": {
           "day": 0,
-          "hour": 21,
+          "hour": 22,
           "minute": 0
         }
       },
       {
         "open": {
-          "day": 2,
+          "day": 1,
           "hour": 11,
           "minute": 30
         },
         "close": {
-          "day": 2,
+          "day": 1,
           "hour": 15,
           "minute": 0
         }
       },
       {
         "open": {
-          "day": 2,
+          "day": 1,
           "hour": 17,
           "minute": 0
         },
         "close": {
-          "day": 2,
+          "day": 1,
           "hour": 22,
           "minute": 0
         }
@@ -3773,417 +3971,224 @@
       }
     ],
     "photo_refs": [
-      "places/ChIJ9f7OW1Lf2IgRAYRWGukDw9g/photos/AV-0GLc6AIPOqxrf9MdIY6aMpdF7K8PjL0YH3rSfPvnXjkGmX_DqGojnB3lEo1rVBp737yzOW1xg5P0euITszzODib4nuH6iZUo0z8d5l8r7f1FnwQQCECp3yB0FHGd58T0EOEn5SgNOS3TSu7GFeLRBj5QNcsqBTkXsGubnoM9vXBMNr9b8xIy_eL8VMm1wB9tnVnBsewR2rr7mBU5PZXbKsbBIshuYbKK2bZnKX4bRCDSAHnyTOp1nz0yQxtbJ6PRSh8BTaxt5Nndio9sho3trScVoOLPCk067a_QPjTro36YLbyP4F4vQeDpKAhOcl-kYl9InSNIkL3Ms40iBTM_CdFAH0WMk8FF23qWbKAAe2YoD8WzbqL8nBxYjW33MIA7K9Hp7TS4xkle1zf03BbfOh0xGlDx7lYg",
-      "places/ChIJ9f7OW1Lf2IgRAYRWGukDw9g/photos/AV-0GLfwb71-NE5jgteI6Hv9xfQb2aEcHOQhwQBLlGRBaCOgGiMA7L_UhRKvK1eAf5dAXhWzGNGkh0Fh867rqnVauNLIGVOKuwacHLOCqRoskTE2QUww1suRaLN93sK5dnM1KJXje_qpbm-hZJo10xpzS-5G9hX6fkcM7w3Gr7sSP7lHQoeBVuGSjYAyFUX84Bal6aWqY--gT8pLVM4VTRRj7tSTc3KtRajwM5p1cR0mHjiHMKOrwglv6PoZSPg2C-CbdgDKDT-Jeh_NjpQyLvIQ0WkGMpyrqPWauWv3R2Nc7NhpKNXpRd88Fncb5jeDEf_FEGzFls53y3NAYb3vF7mo8ZF9BmpHS7V9WGGjotuaNAl3EgvZ3aCgaOCzqKbbW2XjqNidFQnKiGkO9dscHNMo_4FMIZhUGUk",
-      "places/ChIJ9f7OW1Lf2IgRAYRWGukDw9g/photos/AV-0GLcyQZOjsHOAvIPFqE5lPc9skGrljIjJuZIqrTQIcmaN6hYKChqHPnY-K9hxOnxx4ocUnMaN6zBkvyZ4p73neWsqs8JgYhURuPhekjBiTVN0yU59KfYP8tNBV5HvjTyZgbNV0Av5hvCmMcvJgcisiWkKirV0uEWcAxC1G3t0N-dvo28n-A6ACu_EvQZX9hFaqLcnSH6fXhUIshTj3G29I40VQnKNKcHrgjeHATdd_mkjGvrvG-yqobs5oOIdbdmNdKJgcDxPwUGRr7fl4kjS-oIbDvIlTUDYfPG1FEDwl_5geKwL51CMb5jZouyOe2J9lbnsVNS44iY-7q5cokGVZPXT34KJ2xKxqkJ8dxj0BQaiGDugSZVdEit5h3aWZ7QPSYLwxJwSmNRYsHSQnJgCai-kVo7O-q9p0wm0CDd5VbCGNQ",
-      "places/ChIJ9f7OW1Lf2IgRAYRWGukDw9g/photos/AV-0GLfpg5DBmHqWQ3bmXOXWG4OUAHzLSaElw0Jo1D3KNDSil7Axe_4XSsEqSvc6bHURs_b_yfap7KaHtKhKkszYk5xhUBjKs8bQbsS3-2El1d8SMR1IK9u8DTxsy6ITG7E8xD620L62qXaz6pD9vVQLFV2EGTEqnDFbE5VWbLRKyJFgpNIvx01ESzSDiqr5I8Ke-6eaLif79QJOIKek56ic_ph1GnfP8zRxEYEsD5SjWpc1oj4DGpamAmgHOXHi7v4z__kgrxTw1KiP_vXAIK3rDnOKMSN5dk26W99nwlsKDzTRyPcxhOswtfBdTWxluA8FLQ8Xt7JBYqRyOjKlJYQNiZ5bFJOOkmYBepzA4HybgBuMhz-WIsqoaBGSmc1b3shmyX3m8IU5wnX7vDrafNeN-u6eggaHeVKIQrhHDSvXHRNkng",
-      "places/ChIJ9f7OW1Lf2IgRAYRWGukDw9g/photos/AV-0GLdP-bQmiw1PTsOlZCax_XJl-IBPTWzEw2BIwwtHAaeNwt-q8PqN9CAmDqO4-aKZPNY0wKNmbJxtRLVwslaEa64PtfLbWHnzt0EvXa4zqtxKvPz32EeK4LS1WkcT-K-kr5YfMYKdzCuxo-tPZT6O--XEmxMjero8aJGCIJLa6zChj83S9S33ZG6iHciZp1Fae-PV5J4cXaXq62snv_YVBTkOeYqddy9sQqltnKdHGuGz_b5I5zaAduz24bsCKnXEIiJ08vkCQrnBnM8sftJ9AKkhgrw4USsxCzlGyBmEQhQBCcGORbWTTs2GX1Wsjz4oPmZAQGSIwNX9zlflBMaHnS_zokgU8Y7LCVIM2BWki_cm96bonX9y77ZmKuPA7JFZZfVFN5L6m_q8lwPP925h_ohsMsc6hQc"
+      "places/ChIJx0ULpXge2YgRjhI0Q1aPhvE/photos/AV-0GLfffhqYmA3gxllOMWy5J4yF66ByhMb7f1v83izhhlSARL9U5k-Mjd1ItTroX-p_qmUgMuqd8KNbJ0wrpQ40vByBfyt4o3yWkTxHxTupFeTRNunhoYuPbvo_jS7Rbvd8ZkPPULDXT9AgcqN_1Wog8YRmFC-KZcO2-BxBCYePHbT7MOBXyxaAlQM70WGa8oFfC7b_enGTM0FGlfWLzKPFS4V-KXbNQ8b57MbZ4PEEyeFCWwRz5i7rP26ZIV7eTrZagBVAfS_tKToxnSplQpTtrp5nNi6RwWpg7TaSp67Djx7dWhJop6PxEwvpXj8vYVVkUkprLjP_K_Oym-pFgXcw2JMvNDyDtcLdurxPdbJvdgm7GrQm3YcNpdh_oPJ9OQ1W8TDhK5xLiYmbR_2RcOyMQvAYO7UI-BYEvfKGruFzBgZUlg",
+      "places/ChIJx0ULpXge2YgRjhI0Q1aPhvE/photos/AV-0GLeXU-qCsH7NLMALHM2N8iWskP9TxK9RppCMH19nAKuABkSP0FFMG0bHz1iAssm7V8r4u8n4PAK8mHFq1gSLHCx8U8Zdn5409MYUT2tp_IVAiu4FcibL1Mf6YxyHpbFclkByIS7RN3SurSjd44gYVToQvrk3Wvqt_FUqcfc6_GGsaPPxX-v5grZ8zMwO8WXon0JVkzU62Ev77lIhqII6l0dPvTzWeO9MccmWfTsCXwaNEkTNWT4-M1e7SI8y1pOOT5pkYWrUmWtSe8iIk1LB1ChqFRqSH3vEtWkVUEJpsWyyXZumw90se0Dacs-0hBJwjNunwrGpPKkRHDvJRFtfPaTnWFW3DPdvU5lP24956mYh6dJTtstVFDxjEf83lLHJboxct2mGm93uj_-SQbhwwOfhddw",
+      "places/ChIJx0ULpXge2YgRjhI0Q1aPhvE/photos/AV-0GLfNolX0QXHtTZY888F0NlD78VqPKCBV4HdFDbxGCSORO5Q6q6LF0tb9X4eoUUpmY9OoTDajaqUaD-iOIY3xIRJD7zujUKYwdK7oCMI3AMDafOJtaCjlGGFaudObgPU3iTNXwzM3WHzgyH3_EZQrnDxP-7Y14fVN4faEwsrq5zchnLpdSYIFbhysS_GmoKvOpRH8Oou3poyzyxPm382qF9LRpasUysfLTvrCPhSghq4RUSO8Zoagangfvmh9QdJ1c72aIBwFUIxLSfl0mCNXXSc9auoxOBDJOIyoZvcnexk7uF_eflLLVLw_iGagFroCqdNVRUL1GKtnTLnRVsU0XcM3L0gXBjpM3kuDb40gyCS7-bJNCOdfGiwIYMH0VA9uuSPDJThbxdvYC_tB5-oXp596rWzBML1UBCJpcbkyxgRR",
+      "places/ChIJx0ULpXge2YgRjhI0Q1aPhvE/photos/AV-0GLdB490mqjHwPxHW61I4hNPOBOsrYGa80xx4lBBhfp5QA5ewDyWTJeg5p7PnUFz4wB9sQh4O0gPiBmRNeKu8RUkWKGvX8jX1P-beDp9hE4MulORkZYCi8XyWFBwYKCBaM96iXGyEOsn4a5gFH2H8QVy6WCgF_nlYBLFP0R6ntS-J2qNIt6BKrUiVicE3ifoWRoPMq-xEUGxXkh9TDDSGYk50iEZ-5dkhW5GFQ180H8sLuQG6XlbOMg4_VDmrELIi2W5QkVCZcri4-0_EBkuJpxgFBXWuWEOYTWIDHzvuLJTQBz9VsdydcVR4VlJIG-Gp2yR2Z2KvMG5z0cC_oNprjnbRaDJlCLyMIhvNDuVDh9ajHxl5aGij7fasCmEseCdz2l7gmayrNV9GsddxdRY1fb1qErzNSYsNMbyauK6hNHtd2A",
+      "places/ChIJx0ULpXge2YgRjhI0Q1aPhvE/photos/AV-0GLccW7kf_YPPIQmY1uke4nez6p2BGY6JkdPYw1mpEc7Pd0MhJPeeEs1WcrZoPZ7iCvgtVfw-0jRB0fvITuKbgCj4A2HyzapDh-XPGdY67YqEvA-Hlzf6moWrfoWY0QUVbvx0wNc45UX17YYTTt80NQo56HdENR0zDSvcM8Jp05tWtwRPdgHd7ATu9Q5nH5pDAWIwAGjdNR7WkmwoJfwVzKIls47NUtjfj44_BJyqjO_9CwfRpMPL04llPyJ6IF6jlScFc0YR30bQRzho_X1v74E_C94KgWi9ncY4T78jrjWoeV18Ii69UH2sIvOxqFpPpviBNwuqzynYEq3MtoYEa9BIIe1D9HnZUKoCKKy-uoO8PXdP1SbApJBpGW1m5yjrJA0dyzChqOaLIz1r9m43eAfDDW0pcLOIfxBrmkNDu91nvw"
     ],
     "types": [
       "indian_restaurant",
+      "halal_restaurant",
+      "north_indian_restaurant",
+      "south_indian_restaurant",
+      "event_venue",
+      "supplier",
+      "manufacturer",
       "restaurant",
       "food",
+      "store",
       "point_of_interest",
+      "service",
       "establishment"
     ],
-    "buffet_score": 45,
+    "buffet_score": 35,
     "buffet_confidence": "MEDIUM",
     "buffet_evidence": [
       "buffet mentioned in 1 review",
-      "buffet on website: buffet, lunch buffet"
-    ],
-    "is_buffet": true,
-    "state": "FL",
-    "found_via": "Indian restaurant",
-    "search_location": "Delray Beach",
-    "scraped_at": "2026-11-14T20:29:16.034707Z"
-  },
-  {
-    "place_id": "ChIJCbVlQQnW2IgRjE5EAZAzq3U",
-    "name": "Indus Indian and Herbal Cuisine",
-    "address": "1649 Forum Pl Ste 6-7, West Palm Beach, FL 33401, USA",
-    "lat": 26.726724599999997,
-    "lng": -80.0827102,
-    "phone": "(561) 249-0123",
-    "website": "",
-    "rating": 4.3,
-    "review_count": 1327,
-    "price_level": "PRICE_LEVEL_MODERATE",
-    "business_status": "OPERATIONAL",
-    "hours": [
-      "Monday: Closed",
-      "Tuesday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
-      "Wednesday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
-      "Thursday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
-      "Friday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
-      "Saturday: 12:00\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u20099:30\u202fPM",
-      "Sunday: 12:00\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u20098:30\u202fPM"
-    ],
-    "hours_periods": [
-      {
-        "open": {
-          "day": 0,
-          "hour": 12,
-          "minute": 0
-        },
-        "close": {
-          "day": 0,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 0,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 0,
-          "hour": 20,
-          "minute": 30
-        }
-      },
-      {
-        "open": {
-          "day": 2,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 2,
-          "hour": 14,
-          "minute": 30
-        }
-      },
-      {
-        "open": {
-          "day": 2,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 2,
-          "hour": 21,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 3,
-          "hour": 14,
-          "minute": 30
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 3,
-          "hour": 21,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 4,
-          "hour": 14,
-          "minute": 30
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 4,
-          "hour": 21,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 5,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 5,
-          "hour": 14,
-          "minute": 30
-        }
-      },
-      {
-        "open": {
-          "day": 5,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 5,
-          "hour": 21,
-          "minute": 30
-        }
-      },
-      {
-        "open": {
-          "day": 6,
-          "hour": 12,
-          "minute": 0
-        },
-        "close": {
-          "day": 6,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 6,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 6,
-          "hour": 21,
-          "minute": 30
-        }
-      }
-    ],
-    "photo_refs": [
-      "places/ChIJCbVlQQnW2IgRjE5EAZAzq3U/photos/AV-0GLegDDGQhgNBYqeAeJ_1QfWUTzj3uLlok6pX-GPeYVpe0k3kZ_ZLXXE2TSpPFVdDtGPfvBZJXLErNlh3HhoFiBnM8blkQbseExYqzz5GQDjgBGAZtB-wBVoygME2rhTtya_cW0u1uIXLTzClrH2Z9izs3FP0eKCnSEijLBF5YiGWszRDhIiJPTU-wOUnvqYMRDyvwWyFtKwaRW3YTydg2SllImUe1evgvABPCU8PDRwth97zC0UApZAc5Jqkcn_QqYrxoP-GLDUkMvmeKRt2F-6x5AbkPEhaSyPYj-t0KduDnh1_lGiHxsW6HRxeEDvQ4rtyjlMzgoed9jDZBNFT4mEy8IOwgWV_aZiQ4aiovlXCo549L99TsFiepqlF_qXMQ6V6OzIvrGkv2vlgYf1_VIQ7soTRiEMOOheoS1LqjJY7GA",
-      "places/ChIJCbVlQQnW2IgRjE5EAZAzq3U/photos/AV-0GLfPFeDxKj5bMju577gBwXAuMFyWodoxewJqiKuc7jgRajKAlU7O8AImaPMLU-hj8iZaSOocLHnldtn6gWvIb7PxIT-YmfO62074D4qouAwRavWkiPgZcjMhObYmhyuDmgmf_bHDsowTOVzLcIYqO5eZ8vuvW2ofO4OisKh4Rn97StI09PiqksAZb5E4eBDo3BRdCECDj9riFSLIp-8gMCgbkSrkLBT4Ql1ZFoyy49tJjCzuwF7BJSc2sc-uDV3BZ0H-Mzt9iW5n92rsnaoBxeE6DJwQpp0oKAhJlh4SmdpfCBaIIX29G545bjpYSNnBvs0npc4MGIEhLPfnnLZi76NudN-PfXZJew8U4YvADif2KrzUHafKN0HKEdszQZu0zBMqTHtUZHqheGaZddsxDivTngk",
-      "places/ChIJCbVlQQnW2IgRjE5EAZAzq3U/photos/AV-0GLecwlLc-J59AzGnV4kjT5s4NL_-m-tf_VivGN3vp5fxPWHtlbN_M8GP0G4KNd4Wq-BNTCoSJT4KuiiEUXIuPrKfB50EdOwzyYepQCNxkm4KYn9oTIam84vTrIfozpN1I1W9hg1L_ZNZ8eR5ucUtHJQPzfTvXTwRtAqmzFpogbq1F_7zmDbx7MkQgJxD-DSWLdEatVJwZCWcdehhL7_yGCJtu6cG5Y410P21LoPQaiLeK9y68EQDFXjPeYXTNHzSXkUQJBN-66rmB-EW7N3pPFYv7sY4hAjMdfMn037r4UDrp5Vx_2gPf3EWbLWK1CDOdgw3rCb1VTGgcqgryhN7-WHPmgMhyXt2FVFgMXK52hdQzlCoW0N2BC4UbXBtgV0cwsO6WCAowOurPpHNfj0FRU5R_YCkpjxR-m7SBnCWJsYgPg",
-      "places/ChIJCbVlQQnW2IgRjE5EAZAzq3U/photos/AV-0GLfmwiricbAVYx1boTRZWxQEVAZEMtQiBcexlW1dAmmoDzDGhSHqzb2fu4raQcQO5txu2q4QKP8XXnAGYU62s66ya6iGFVM6wq6-APqxgIenEZ5ZNuC1pPlhkloWO_aAxbbj_oAcr70po-rb8lbaIjSiiGovfhgG5pEowkExDf1rJAZSUQQE-rVfeZYIs2A9z-zuaoRdo_h-6jNCwdOczPTjQmLYmJLNF6arsIjtMUNkFpJduaqst87KZUC2D1b3PBkemoRr2yM-KiP-g0GqI4hto41ucZuswsk_MNArieAqeahP2gKLRSg9AkJJPjeskyZIWv5Jwed4TIUrh72ZsQtNZr6zDAOczOdFsCYa_Q7VyjNPD23t3bb9tBHtiO2alXGHoyrGODWeOmSfmSoBOBXa5FU",
-      "places/ChIJCbVlQQnW2IgRjE5EAZAzq3U/photos/AV-0GLe-AYnJUrgqmtUEKcgk_kiUvokfTgxy7NxvhWFtA5Vgq7Yainh_6izLSuSII_lhPuWlpTB7LLZ3feHOnIYAAzfHfQMjH4L_pUAZkjPrUiismGwz0qIg4FjKrCz1buv_RpwAN-O9aGJOggaCpflPaLTVjXMAV_cjYXO9tmpJqogyyCrUyOcR6gi4t_ffl4qlU3EGxXyqwwSY2bS1nsQpE2qY86nCU3B7xb6pc4G7ZVcCT2yXVURkB-eL6uNuLfU_O8bB2ygRR9CK58vad3Zeksowq1qRn9_kbZlf49CtJZKgt6OR0qWsuIvzmQmsjwN4STV90faOc7ciU9WdPiDT-2ypIDgvTSDOl-InUpCcwhmy-NFH4OpyJOTaF1Aryt5twY4ilPu-91nxvP8R-zmrZWrYIw8"
-    ],
-    "types": [
-      "indian_restaurant",
-      "restaurant",
-      "food",
-      "point_of_interest",
-      "establishment"
-    ],
-    "buffet_score": 75,
-    "buffet_confidence": "HIGH",
-    "buffet_evidence": [
-      "buffet mentioned in 3/5 reviews",
-      "matched 'Indian buffet' search query",
-      "buffet in Google summary"
-    ],
-    "is_buffet": true,
-    "state": "FL",
-    "found_via": "Indian Sunday buffet",
-    "search_location": "Delray Beach",
-    "scraped_at": "2026-11-14T20:29:16.719753Z"
-  },
-  {
-    "place_id": "ChIJK8uF_34v2YgRft8D3xwV4Ww",
-    "name": "Raja Indian Cuisine & Bar",
-    "address": "12794 Forest Hill Blvd, Wellington, FL 33414, USA",
-    "lat": 26.672616899999998,
-    "lng": -80.2457885,
-    "phone": "(561) 318-5383",
-    "website": "https://rajawellington.com/",
-    "rating": 4.7,
-    "review_count": 448,
-    "price_level": "PRICE_LEVEL_INEXPENSIVE",
-    "business_status": "OPERATIONAL",
-    "hours": [
-      "Monday: Closed",
-      "Tuesday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Wednesday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Thursday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Friday: 11:30\u202fAM\u2009\u2013\u20092:30\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Saturday: 12:00\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u200910:00\u202fPM",
-      "Sunday: 12:00\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM"
-    ],
-    "hours_periods": [
-      {
-        "open": {
-          "day": 0,
-          "hour": 12,
-          "minute": 0
-        },
-        "close": {
-          "day": 0,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 0,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 0,
-          "hour": 21,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 2,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 2,
-          "hour": 14,
-          "minute": 30
-        }
-      },
-      {
-        "open": {
-          "day": 2,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 2,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 3,
-          "hour": 14,
-          "minute": 30
-        }
-      },
-      {
-        "open": {
-          "day": 3,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 3,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 4,
-          "hour": 14,
-          "minute": 30
-        }
-      },
-      {
-        "open": {
-          "day": 4,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 4,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 5,
-          "hour": 11,
-          "minute": 30
-        },
-        "close": {
-          "day": 5,
-          "hour": 14,
-          "minute": 30
-        }
-      },
-      {
-        "open": {
-          "day": 5,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 5,
-          "hour": 22,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 6,
-          "hour": 12,
-          "minute": 0
-        },
-        "close": {
-          "day": 6,
-          "hour": 15,
-          "minute": 0
-        }
-      },
-      {
-        "open": {
-          "day": 6,
-          "hour": 17,
-          "minute": 0
-        },
-        "close": {
-          "day": 6,
-          "hour": 22,
-          "minute": 0
-        }
-      }
-    ],
-    "photo_refs": [
-      "places/ChIJK8uF_34v2YgRft8D3xwV4Ww/photos/AV-0GLeQ4lQXaFkBk5-by03kBbP5o-1emyyLpUs1qIhPFB4WfkfrYzTgYRpBjjCz6kfkzcTYodkG9L23C1yy0xdOKzaZiX1Y8u8ucIy7qlrCkmLQgcckAG-wlKl8DNho97iq_HKTlOQiNIrudzqRsGocNHQPovmFzbzXttDt4E9QhIwzpuqWcXcnI3GHx-DmIvMHfbU_ogAQ9Jd5DSntq8LNWL7Oa8MT-6QA07PlpfoSdIsXrUIDWQEXK-v3R4Yzx8AENHCBm0PsUCIwv3dgGd5jYzUdI86U9es0hanxyHvSnrPD1TISQWuda_jtQUMy8RN70F75pZvjWXPgv-fmwdYTeMsf1GVTCUdkaJbIJt9ZcRpL8XCTC3gV2RfABA0vGI6Egt-zAyaXeyKqWtLV1i-RBA4sfFeEjbc",
-      "places/ChIJK8uF_34v2YgRft8D3xwV4Ww/photos/AV-0GLfG9wuYAoRVF-N60xKeesOfnq_jS7W-knCWGoZtFScNglAua5O6_JjAyX5Kepz5ufj4ig5JSautCCllHn5Cjgn9yh2W73e_UvKJv00mRHz89XMqopwgn15hmIW1doyYXm36f4JW24XLr1g3e6msCTo2KvqAAxz6N7vmp7ch100O6SZGgNXn-vdSpK0QTkDAFYwoeQSthlElS2Soh-nEQonHx2F8D56BNzRKiU0IX-Uaf-UTNPaDwffF-ifog0d5OaQxqIlJ6EG1M5x37EnaqL8ZRWfBIQfUdUBBELToFXARNutrt23U5i9R3lv_ZWowmoXFFPVbaHLMRAM4Kldv8oVP2syG6Jm8g22eWv0zwaj2CGEzKT9d_CggArtwWQyJ2SJkQrzkY-XJw2mU4oh60iLPt_U",
-      "places/ChIJK8uF_34v2YgRft8D3xwV4Ww/photos/AV-0GLe5FTWC64QFvRxyuRKSSPilacZWmpu4Me2ksw6wTS1Lnk1nbTHZmPnA6uDdynIrelzUDN5Mp2hYhQ06FB9eXJpR1mGlEWGaZfvYrohF55w34JRIFiL20mfEVhEbkKw0X0iNhkNLcAkn1hOXsaNY_vKVQvGoL6LyjF0nKSduwww-8lPgxYePdA6HdGcuKVjidgW63PAjfBwnBdpML9Xsy2Ifuihrw0P5ve7ttXf_YeG_RMC_3JJFnZCu2WE9fLT0NmRKUuGiFPjXP6ixyn9uI3ih12d-svJGjxaK4l0Rzt1ogHAW5FJH7epAxf3gyxN-v445ySIyqKwDSdNzvNRdQGW4_rTK5lFk5kyL-1SvAVYsnIs8OH9UKd0eDS9efyqoAX2bkdJt_Yfaylswve7VNp92YROgtmvf500YpvdCq2yVGQ",
-      "places/ChIJK8uF_34v2YgRft8D3xwV4Ww/photos/AV-0GLcPP4FFh_GeGcbfenSbi0YqOWaz6gNjwvDcYDlNk_2I2Iz9l2d9g8BsL8cBRWd9ffpKwwpGo47GB4qfaaP9y-1gqN05VcZLdUXElMcqGPQIzow-LPgG1_r4-NzoPX5vadIEfjL2z4PdlX8M71DKBgI1o7dykw0do3DKudun2LTPXhkeaGQfRorQNm-tpwZdGONoAHLFrDgnKMeWnNPK25o9IAVq0Wq6edEqaGgyKo9kHSoLsNN74m8gj76icmGrmoSBotiP_VT0pJQ5qzptj_aJivZnVisxpjeRivUz6reAfyJ1y3W_XfUFXXg6bvida1tqfaFAAxTf82f9jPX-5AYobCYCt8KgQtO0r2Fp7yypOgJl_yhLLLxMvC_TYz90QuIuI-RYe5roVXuPvFtTV1HbznmuCSPRbMQDT4Ibr78D",
-      "places/ChIJK8uF_34v2YgRft8D3xwV4Ww/photos/AV-0GLfSC5AMlZfwq577EsExtUQaeATKyg7wsxjtKFMT7YAw2TZROEbmHRf5xQZuPEbDw-1zwHDzqs3QnNPL-s31Aei2baRfO7ndrYvMhIuicSJALYanXwd4wI5eKJtXQZnRbayTnv4mEN5EkKsRgbO21HRw0dYeKk_wywfJ1PSIEcn-7VoSWz3QjUICxdqKCgtyAz_hPup9SG3sxXsQVAKDsrQdBaH-zGjc0dzsUiGsvY-dRS3Ewwf2hPmiPgqaabz8kBf-QC01bKKfyDAgD_7rtLXkA4FEZ2SP27PXMF3-dcZdXaQ0n7EQfzNABG55ps_Aiu2T0zZeBcxXNApEXFS9yqxI9S0QYNL4GcyvG-T5jtJXA5q3IRhhbRhPvbsmUgDup6pUO0eWXztvgJo1qhhvByJOk9MJsSXa0tfysW4XLd-fNQ"
-    ],
-    "types": [
-      "indian_restaurant",
-      "buffet_restaurant",
-      "restaurant",
-      "food",
-      "point_of_interest",
-      "establishment"
-    ],
-    "buffet_score": 45,
-    "buffet_confidence": "MEDIUM",
-    "buffet_evidence": [
-      "buffet mentioned in 2/5 reviews",
       "matched 'Indian buffet' search query"
     ],
     "is_buffet": true,
     "state": "FL",
     "found_via": "Indian buffet",
-    "search_location": "Boynton Beach",
-    "scraped_at": "2026-11-14T20:29:20.626949Z"
+    "search_location": "Boca Raton",
+    "scraped_at": "2026-11-14T20:29:00.431201Z"
+  },
+  {
+    "place_id": "ChIJfYm1230F2YgRGnINTOkCsvQ",
+    "name": "Tarka Karahi and Kabab House",
+    "address": "7881 W Sample Rd, Coral Springs, FL 33065, USA",
+    "lat": 26.2724701,
+    "lng": -80.2313667,
+    "phone": "(954) 603-6996",
+    "website": "https://tarkakarahiandkababhouse.com/?utm_source=google",
+    "rating": 4.4,
+    "review_count": 1071,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Wednesday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Thursday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM",
+      "Friday: 11:00 AM – 11:00 PM",
+      "Saturday: 11:00 AM – 3:00 PM, 5:00 – 11:00 PM",
+      "Sunday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 23,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJfYm1230F2YgRGnINTOkCsvQ/photos/AV-0GLfbHMPkbsmQ3kyEpMZFrPjb7_7llej7IxJn04fo4_--iYMj96jxpFyIuF1O2QEAebu_mZ1RDzJLiIVYh1Qw8y-R_z-CWJI3N8NQqwZS4FzB1PLwWCBZjmZ4W2EYbhxQ5z5qNW3J1UXy2Fo7Wh36fZFUaHqRCoQsyFD4d1Uny6AEJruDYMCbkzwQ_BQ3pNAzmVF1kWCBZS9w0FmxOdJbB6r09mV8Iz17hAEBYmmSu2_LtObJlwgExiXDc9Lz9GWlflpm4igCO8TpimGyOKoL6MoVzyzbncMHHh6fCeEnrPrXEcmJ53eUHywHZReFuN2y0aXP_rhbX0aryHq1JkmD3lL_4Zr1pLopQiIrQTdqkzcYj4y30qOPSQPBSBypdpYrpeUSeXrOJC1kDvJs3pkvg3bcA9Xo2uA",
+      "places/ChIJfYm1230F2YgRGnINTOkCsvQ/photos/AV-0GLfDCgD9WVlfE6mYNfa5v_kmlf5E31A6r3978crpEus2jdenlNYA7DocyUdCwBvPDe2y9EuiubOOa2Ndvagcup700KS4mjQaVRQPz098KIRvzjCTG2_4naPtiY6TYfYoUCPMRDdjwVxq7F7Nq2qn1kbornmLg9Jn28gxnQ1veNJB4IA6RO8zrARMr_FEEm6OuTe4_83SIfybwNqQ7bYmKzirnOT-SNvkAhkzgkGHaSg2qQtLXT5cBbognglqeifSS9JxhYsRmpq6ZnOEJzL_Ol8Wo96mZia7OZKZ8Bf1urSB6doDRgg3cZpXJBbJ4C3BA7VhoLVCL8rYS-at5rFr0Cbsd5HwXoeXaIrmLwxZvUgptmsIEmOIUMMvxbhy_odzjB261QFqcJjNwcuxP1lLbV0vj7kXWU5BzKXCHJ749PDYCg",
+      "places/ChIJfYm1230F2YgRGnINTOkCsvQ/photos/AV-0GLfUj877XTNSoBKYvIZlnV0lYL2N51Nmks19yNxhhM8o9pjyPR9Fjg4zX3cMnygi7RAe6gjGg_fGVPVCLETIhmRnAax6BYVyjlzMDeUoUGx59Zbfg6-Ru6YjAu_a7bUfmqoSP0ujxDTUWjcRStMYCPv91FBByHGAHzTAPIZaWu5SySaIIJGAaos5wum5QsS_m6jUgej26IhkdSvdSzd513TZCYlAYuOLoZLjKYBRYz5cSeIJqxGpx5a_gZt2v0CiG7n7lOvWZtDKj1LbGTLT3e27vS4i3I1lxfFUNlRN6NQfz0GxJLM90kPXOP9ufeeT8w8yrplDP4-KC3JDX-MYbNxqAmN2lJ4Qv2QeJ2dtCJm1CivDSsBWC5fq8aKkD_pSMEwX29NPg9BpNXoHumgPIdzD2WADV2vtQky2JCMsSXtLnA",
+      "places/ChIJfYm1230F2YgRGnINTOkCsvQ/photos/AV-0GLddyEYTmi9i5VEt2ycTXSt6P9sQqJHGoXdgXtWbowxBNU9GkTzIhhHoZlCVxEvlAl7lflVLTuZiycL_890rH0d_Ov_f2L4ogGNBq301sOoBhrXEUxnuj1Eet67Q6mgjAesGZd0uLP8HnSrGJu7Hqm-EwRQLeEguJae9YHO1Hc9TYpPyPCXaIudInNb6_EvmM_umFsDUqPrWh32sxCpqERd65tHmC-yMuPjNW5Q9pfRkpTwis_YA5L_DMQh3ZvunlxDg8_1wCfuT8B9MnoBTls7TejXYeiQ6BBHqK14UpmfW_HjcKN9Czx8YCG6iTwAOaV2MX9Rb2vmBGhIt0G6I_3vYdCUPVsSUM8xfUagYXJpkM3gGXYd0vBl7zlgYRqAUEw6FpPgJxNd-51P2zKTFjINNWIQ6NY91Vx9ko7Rva5xQ",
+      "places/ChIJfYm1230F2YgRGnINTOkCsvQ/photos/AV-0GLfo8jaSJWmabFmlSsRa1FEB9QeVg-e8QD_3ZwJ1Axi52V8QueRuYDmBqz5kFR3inIyGbaRRAQiZxm6tc6Nr14Rd98TwaBuUng-mhfJouW2-aoH2IXqPA3K99D_mvaOQUULNkf0ekG4eglVJ9nUdb5eE_JnHPRGCg4P9oaMFBVnm0FZGgstIx0DFykYT8PqimtsdxCgdsJ7KxOLMBGSBQqOcCHEBWidMq6TE7IyaYFBUMYXeYC5FGybUp9zI37go_BS0hSBer1jd4bqdi-rAlRS1TNCUVb1ugkjzjxJVsYk5BLwVKKz5mS9YvV6Vm3qre44aEcHA0lJuHD1Uun1Mv7zT_HYBeEtL3RGFmV2CJbOcJbJULkWKXPofYsVYekLrd1OE6MvxS2F90QIh7UjI4yxMngHAFwCrdzPgUiMHFj6H"
+    ],
+    "types": [
+      "pakistani_restaurant",
+      "halal_restaurant",
+      "buffet_restaurant",
+      "meal_delivery",
+      "food_delivery",
+      "indian_restaurant",
+      "kebab_shop",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "FL",
+    "found_via": "Indian Sunday buffet",
+    "search_location": "Coral Springs",
+    "scraped_at": "2026-11-14T20:28:51.181093Z"
   }
 ]

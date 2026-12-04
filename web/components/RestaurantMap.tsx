@@ -35,6 +35,14 @@ const REGION_VIEW: Record<string, { center: { lat: number; lng: number }; zoom: 
   orlando:     { center: { lat: 28.52, lng: -81.40  }, zoom: 10 },
   charlotte:   { center: { lat: 35.22, lng: -80.80  }, zoom: 10 },
   raleigh:     { center: { lat: 35.84, lng: -78.82  }, zoom: 10 },
+  indianapolis:{ center: { lat: 39.83, lng: -86.16  }, zoom: 10 },
+  pittsburgh:  { center: { lat: 40.44, lng: -80.00  }, zoom: 10 },
+  portland:    { center: { lat: 45.52, lng: -122.68 }, zoom: 10 },
+  stlouis:     { center: { lat: 38.64, lng: -90.35  }, zoom: 10 },
+  kansascity:  { center: { lat: 39.02, lng: -94.64  }, zoom: 10 },
+  nashville:   { center: { lat: 36.12, lng: -86.78  }, zoom: 10 },
+  saltlakecity:{ center: { lat: 40.66, lng: -111.89 }, zoom: 10 },
+  ct:          { center: { lat: 41.52, lng: -72.85  }, zoom: 9  },
 };
 
 const MAP_STYLE = [

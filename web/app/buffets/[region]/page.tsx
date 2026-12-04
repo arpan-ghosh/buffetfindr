@@ -41,6 +41,14 @@ const REGIONS: Record<string, { label: string; description: string }> = {
   orlando:     { label: "Orlando", description: "Orlando, Kissimmee, Lake Mary, and Central Florida" },
   charlotte:   { label: "Charlotte", description: "Charlotte, Pineville, Matthews, and Fort Mill" },
   raleigh:     { label: "Raleigh–Durham", description: "Raleigh, Durham, Cary, Morrisville, and Chapel Hill" },
+  indianapolis:{ label: "Indianapolis", description: "Indianapolis, Carmel, Fishers, and Central Indiana" },
+  pittsburgh:  { label: "Pittsburgh", description: "Pittsburgh, Oakland, Monroeville, and Western Pennsylvania" },
+  portland:    { label: "Portland", description: "Portland, Beaverton, Hillsboro, and Vancouver WA" },
+  stlouis:     { label: "St. Louis", description: "St. Louis, Chesterfield, Creve Coeur, and Metro East" },
+  kansascity:  { label: "Kansas City", description: "Kansas City, Overland Park, Olathe, and the MO–KS metro" },
+  nashville:   { label: "Nashville", description: "Nashville, Brentwood, Franklin, and Middle Tennessee" },
+  saltlakecity:{ label: "Salt Lake City", description: "Salt Lake City, Sandy, Lehi, and the Wasatch Front" },
+  ct:          { label: "Connecticut", description: "Hartford, New Haven, Stamford, and Connecticut" },
 };
 
 async function getBuffets(region: string): Promise<Restaurant[]> {

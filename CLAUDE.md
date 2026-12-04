@@ -2,7 +2,7 @@
 
 ## Project overview
 
-BuffetFindr finds Indian (and South Asian) buffet restaurants near users across the DMV, Boston, NYC, Philadelphia, New Jersey, Chicago, Seattle, Los Angeles, Dallas, Houston, Miami, Atlanta, the Bay Area, Phoenix, Columbus, Cincinnati, Cleveland, Austin, San Antonio, San Diego, Sacramento, Las Vegas, Detroit, Minneapolis–St. Paul, Denver, Tampa, Orlando, Charlotte, and Raleigh–Durham.
+BuffetFindr finds Indian (and South Asian) buffet restaurants near users across 37 US metros: the DMV, Boston, NYC, Philadelphia, New Jersey, Chicago, Seattle, Los Angeles, Dallas, Houston, Miami, Atlanta, the Bay Area, Phoenix, Columbus, Cincinnati, Cleveland, Austin, San Antonio, San Diego, Sacramento, Las Vegas, Detroit, Minneapolis–St. Paul, Denver, Tampa, Orlando, Charlotte, Raleigh–Durham, Indianapolis, Pittsburgh, Portland, St. Louis, Kansas City, Nashville, Salt Lake City, and Connecticut.
 
 **Domains**: `buffetfindr.com` (primary), `indianbuffetfinder.com` (redirect/SEO)
 **GitHub**: `github.com/arpan-ghosh/buffetfindr` (public)
@@ -46,42 +46,50 @@ scraper/data/*.json  →  web/data/*.json  →  Neon DB (db:seed)  →  web + mo
 ### Scraped regions (current)
 | State | Restaurants | Buffets |
 |---|---|---|
-| Maryland (`MD`) | 217 | 64 |
-| Virginia (`VA`) | ~280 | 57 |
-| DC | ~50 | 12 |
-| Massachusetts (`MA`) | 145 | 42 |
+| Maryland (`MD`) | 200 | 66 |
+| Virginia (`VA`) | 299 | 84 |
+| DC | 59 | 10 |
+| Massachusetts (`MA`) | 200 | 60 |
 | New York (`NY`) | 478 | 54 |
-| Pennsylvania (`PA`) | 173 | 35 |
+| Pennsylvania (`PA`) | 197 | 29 |
 | New Jersey (`NJ`) | 448 | 130 |
-| Illinois (`IL`) | 177 | 47 |
-| Washington (`WA`) | 136 | 30 |
+| Illinois (`IL`) | 303 | 71 |
+| Washington (`WA`) | 246 | 46 |
 | Los Angeles (`CA`) | 424 | 120 |
 | Dallas (`TX`) | 346 | 83 |
 | Houston (`TX`) | 249 | 63 |
-| Miami (`FL`) | 91 | 22 |
+| Miami (`FL`) | 106 | 22 |
 | Atlanta (`GA`) | 205 | 58 |
 | Bay Area (`CA`) | 602 | 131 |
-| Phoenix (`AZ`) | 83 | 21 |
-| Columbus (`OH`) | 68 | 23 |
-| Cincinnati (`OH`/`KY`) | 69 | 15 |
-| Cleveland (`OH`) | 48 | 13 |
+| Phoenix (`AZ`) | 111 | 28 |
+| Columbus (`OH`) | 83 | 26 |
+| Cincinnati (`OH`/`KY`) | 86 | 19 |
+| Cleveland (`OH`) | 58 | 16 |
 | Austin (`TX`) | 136 | 19 |
-| San Antonio (`TX`) | 31 | 8 |
-| San Diego (`CA`) | 77 | 19 |
+| San Antonio (`TX`) | 45 | 9 |
+| San Diego (`CA`) | 98 | 26 |
 | Sacramento (`CA`) | 114 | 39 |
-| Las Vegas (`NV`) | 31 | 16 |
+| Las Vegas (`NV`) | 54 | 20 |
 | Detroit (`MI`) | 149 | 50 |
-| Minneapolis–St. Paul (`MN`) | 60 | 17 |
+| Minneapolis–St. Paul (`MN`) | 76 | 25 |
 | Denver (`CO`) | 135 | 41 |
 | Tampa (`FL`) | 108 | 23 |
-| Orlando (`FL`) | 68 | 21 |
-| Charlotte (`NC`/`SC`) | 68 | 12 |
+| Orlando (`FL`) | 95 | 30 |
+| Charlotte (`NC`/`SC`) | 100 | 16 |
 | Raleigh–Durham (`NC`) | 117 | 30 |
-| **Total (committed snapshot, de-duplicated)** | | **1276** |
+| Indianapolis (`IN`) | 80 | 27 |
+| Pittsburgh (`PA`) | 56 | 21 |
+| Portland (`OR`/`WA`) | 99 | 21 |
+| St. Louis (`MO`/`IL`) | 66 | 13 |
+| Kansas City (`MO`/`KS`) | 54 | 16 |
+| Nashville (`TN`) | 58 | 26 |
+| Salt Lake City (`UT`) | 78 | 25 |
+| Connecticut (`CT`) | 118 | 31 |
+| **Total (committed snapshot, de-duplicated)** | | **1624** |
 
 > Houston/Miami/Atlanta/Phoenix/Columbus/Cincinnati/Cleveland were upgraded from top-20 samples to full grid scrapes in Nov 2026 (merged with the top-20 pass; results >20 km from any grid point and non-South-Asian places dropped). Full-grid mode makes one search call per query (no pagination, max 20 results per query), so dense metros are likely under-covered. Bay Area (34 points), LA (35) and Dallas–Fort Worth (24) are also full grid scrapes; LA/Dallas were merged with their earlier top-20 pass (higher buffet score wins) because a grid scan records a place under whichever query found it first and so can miss the "found via Indian buffet" +20 bonus. Dallas/Houston share `state=TX` (split at lat 31.5°) and LA/Bay Area share `state=CA` (split at lat 36°), Columbus/Cincinnati/Cleveland share `state=OH` (split at lat 39.6° and 40.8°; Cincinnati also includes N. Kentucky, `state=KY`, taken from each address); the API, region pages and restaurant pages split them by latitude.
 >
-> The 12 metros added in Nov 2026 (Austin … Raleigh–Durham) were scraped as full grids (11–16 points each) and all 29 metros are seeded in Neon. In Dec 2026, paginated full-grid re-scrapes (up to 3 pages/query via `nextPageToken` + `--merge --skip-existing` + `_is_south_asian` + 20 km anchor filter) were run for the 13 densest metros (Denver, Detroit, Sacramento, Austin, Tampa, Raleigh, LA, Bay Area, Dallas, Houston, Atlanta, NJ, NYC), growing the dataset from 1,017 to 1,276 unique buffets and routing NY/NJ border places cleanly to their actual states. Metros sharing a state are split by **bounding boxes** (lat and/or lng) defined once in `web/lib/regions.ts` (`REGION_DEFS`): TX = Dallas / Houston / Austin / San Antonio, CA = LA / Bay Area / San Diego / Sacramento, FL = Miami / Tampa / Orlando, NC = Charlotte (+SC) / Raleigh. Boxes within a state must not overlap.
+> In Dec 2026, paginated full-grid scrapes (up to 3 pages/query via `nextPageToken` + `--merge --skip-existing` + `_is_south_asian` + 20 km anchor filter) were completed for all 29 existing metros AND 8 newly added top-tier metros (Indianapolis, Pittsburgh, Portland, St. Louis, Kansas City, Nashville, Salt Lake City, Connecticut), growing the dataset from 1,017 to **1,624** unique buffets across **37 US metros** (39 region files, 0 cross-file duplicates) and routing border places cleanly to their actual states. Metros sharing a state are split by **bounding boxes** (lat and/or lng) defined once in `web/lib/regions.ts` (`REGION_DEFS`): TX = Dallas / Houston / Austin / San Antonio, CA = LA / Bay Area / San Diego / Sacramento, FL = Miami / Tampa / Orlando, NC = Charlotte (+SC) / Raleigh, PA = Philly / Pittsburgh, WA/OR = Seattle / Portland, IL/MO/KS = Chicago / St. Louis / Kansas City. Boxes within a state must not overlap.
 
 ### Adding a new region
 1. Add location grid to `scraper/locations.py` → `STATE_MAP`
@@ -110,7 +118,8 @@ python3 main.py --state maryland
 #               philadelphia / new_jersey / illinois / washington /
 #               los_angeles / dallas / houston / miami / atlanta / bay_area / phoenix / columbus / cincinnati / cleveland /
 #               austin / san_antonio / san_diego / sacramento / las_vegas / detroit /
-#               minneapolis / denver / tampa / orlando / charlotte / raleigh / all
+#               minneapolis / denver / tampa / orlando / charlotte / raleigh /
+#               indianapolis / pittsburgh / portland / st_louis / kansas_city / nashville / salt_lake_city / connecticut / all
 ```
 
 ### Top-N metro scan (new cities, cheap)
@@ -197,7 +206,7 @@ Check results with `vercel ls`; a failed Git build shows as `Error` there with t
 ### Region filters (UI → API mapping)
 | Filter label | States queried |
 |---|---|
-| All | All 29 metros (20 states + DC) |
+| All | All 37 metros (27 states + DC) |
 | DMV | MD, VA, DC |
 | Boston | MA |
 | NYC | NY |
@@ -227,6 +236,14 @@ Check results with `vercel ls`; a failed Git build shows as `Error` there with t
 | Orlando (`orlando`) | FL (lat ≥ 27.2, lng ≥ −81.85) |
 | Charlotte (`charlotte`) | NC + SC (lng < −80.0) |
 | Raleigh (`raleigh`) | NC (lng ≥ −80.0) |
+| Indianapolis (`indianapolis`) | IN |
+| Pittsburgh (`pittsburgh`) | PA (lng < −77.5) |
+| Portland (`portland`) | OR + WA (lat < 46.5) |
+| St. Louis (`stlouis`) | MO + IL (lat < 40.0, lng ≥ −92.5) |
+| Kansas City (`kansascity`) | MO + KS (lng < −92.5) |
+| Nashville (`nashville`) | TN |
+| Salt Lake City (`saltlakecity`) | UT |
+| Connecticut (`ct`) | CT |
 
 ### Key files
 | File | Purpose |
@@ -380,6 +397,6 @@ Tools: `scrape_buffets`, `get_buffet_results`, `check_scrape_status`
 - [ ] Google/Apple Sign In via Clerk (Vercel Marketplace) — sync "Been Here" across devices
 - [ ] AdMob ads (free app monetization) — requires `react-native-google-mobile-ads` + ATT consent
 - [ ] Android app (Google Play) — Expo already configured for Android, just needs Play Console setup
-- [x] Expand to 29 US metros (all 29 full-grid scraped and seeded; top 13 dense metros paginated to 3 pages/query)
+- [x] Expand to 37 US metros (all 37 full-grid scraped, paginated to 3 pages/query, and seeded — 1,624 unique buffets)
 - [ ] Admin dashboard to review/approve user submissions
 - [ ] Weekly email digest of new buffets
