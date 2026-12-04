@@ -2,7 +2,7 @@
 
 ## Project overview
 
-BuffetFindr finds Indian (and South Asian) buffet restaurants near users across 37 US metros: the DMV, Boston, NYC, Philadelphia, New Jersey, Chicago, Seattle, Los Angeles, Dallas, Houston, Miami, Atlanta, the Bay Area, Phoenix, Columbus, Cincinnati, Cleveland, Austin, San Antonio, San Diego, Sacramento, Las Vegas, Detroit, Minneapolis–St. Paul, Denver, Tampa, Orlando, Charlotte, Raleigh–Durham, Indianapolis, Pittsburgh, Portland, St. Louis, Kansas City, Nashville, Salt Lake City, and Connecticut.
+BuffetFindr finds Indian (and South Asian) buffet restaurants near users across 43 US metros: the DMV, Boston, NYC, Philadelphia, New Jersey, Chicago, Seattle, Los Angeles, Dallas, Houston, Miami, Atlanta, the Bay Area, Phoenix, Columbus, Cincinnati, Cleveland, Austin, San Antonio, San Diego, Sacramento, Las Vegas, Detroit, Minneapolis–St. Paul, Denver, Tampa, Orlando, Charlotte, Raleigh–Durham, Indianapolis, Pittsburgh, Portland, St. Louis, Kansas City, Nashville, Salt Lake City, Connecticut, Milwaukee, Jacksonville, California's Central Valley, Upstate NY, New Orleans, and Oklahoma City.
 
 **Domains**: `buffetfindr.com` (primary), `indianbuffetfinder.com` (redirect/SEO)
 **GitHub**: `github.com/arpan-ghosh/buffetfindr` (public)
@@ -85,11 +85,17 @@ scraper/data/*.json  →  web/data/*.json  →  Neon DB (db:seed)  →  web + mo
 | Nashville (`TN`) | 58 | 26 |
 | Salt Lake City (`UT`) | 78 | 25 |
 | Connecticut (`CT`) | 118 | 31 |
-| **Total (committed snapshot, de-duplicated)** | | **1624** |
+| Milwaukee (`WI`) | 51 | 16 |
+| Jacksonville (`FL`) | 32 | 6 |
+| Central Valley (`CA`) | 189 | 32 |
+| Upstate NY (`NY`) | 139 | 53 |
+| New Orleans (`LA`) | 28 | 10 |
+| Oklahoma City (`OK`) | 27 | 11 |
+| **Total (committed snapshot, de-duplicated)** | | **1752** |
 
 > Houston/Miami/Atlanta/Phoenix/Columbus/Cincinnati/Cleveland were upgraded from top-20 samples to full grid scrapes in Nov 2026 (merged with the top-20 pass; results >20 km from any grid point and non-South-Asian places dropped). Full-grid mode makes one search call per query (no pagination, max 20 results per query), so dense metros are likely under-covered. Bay Area (34 points), LA (35) and Dallas–Fort Worth (24) are also full grid scrapes; LA/Dallas were merged with their earlier top-20 pass (higher buffet score wins) because a grid scan records a place under whichever query found it first and so can miss the "found via Indian buffet" +20 bonus. Dallas/Houston share `state=TX` (split at lat 31.5°) and LA/Bay Area share `state=CA` (split at lat 36°), Columbus/Cincinnati/Cleveland share `state=OH` (split at lat 39.6° and 40.8°; Cincinnati also includes N. Kentucky, `state=KY`, taken from each address); the API, region pages and restaurant pages split them by latitude.
 >
-> In Dec 2026, paginated full-grid scrapes (up to 3 pages/query via `nextPageToken` + `--merge --skip-existing` + `_is_south_asian` + 20 km anchor filter) were completed for all 29 existing metros AND 8 newly added top-tier metros (Indianapolis, Pittsburgh, Portland, St. Louis, Kansas City, Nashville, Salt Lake City, Connecticut), growing the dataset from 1,017 to **1,624** unique buffets across **37 US metros** (39 region files, 0 cross-file duplicates) and routing border places cleanly to their actual states. Metros sharing a state are split by **bounding boxes** (lat and/or lng) defined once in `web/lib/regions.ts` (`REGION_DEFS`): TX = Dallas / Houston / Austin / San Antonio, CA = LA / Bay Area / San Diego / Sacramento, FL = Miami / Tampa / Orlando, NC = Charlotte (+SC) / Raleigh, PA = Philly / Pittsburgh, WA/OR = Seattle / Portland, IL/MO/KS = Chicago / St. Louis / Kansas City. Boxes within a state must not overlap.
+> In Dec 2026, paginated full-grid scrapes (up to 3 pages/query via `nextPageToken` + `--merge --skip-existing` + `_is_south_asian` + 20 km anchor filter) were completed for all 29 existing metros plus 14 newly added metros (Indianapolis, Pittsburgh, Portland, St. Louis, Kansas City, Nashville, Salt Lake City, Connecticut, Milwaukee, Jacksonville, Central Valley, Upstate NY, New Orleans, Oklahoma City), growing the dataset from 1,017 to **1,752** unique buffets across **43 US metros** (45 region files, 0 cross-file duplicates) and routing border places cleanly to their actual states. Metros sharing a state are split by **bounding boxes** (lat and/or lng) defined once in `web/lib/regions.ts` (`REGION_DEFS`): TX = Dallas / Houston / Austin / San Antonio, CA = San Diego / LA / Central Valley / Bay Area / Sacramento, FL = Miami / Tampa / Orlando / Jacksonville, NC = Charlotte (+SC) / Raleigh, PA = Philly / Pittsburgh, NY = NYC / Upstate NY, WA/OR = Seattle / Portland, IL/MO/KS = Chicago / St. Louis / Kansas City. Boxes within a state must not overlap.
 
 ### Adding a new region
 1. Add location grid to `scraper/locations.py` → `STATE_MAP`
@@ -119,7 +125,8 @@ python3 main.py --state maryland
 #               los_angeles / dallas / houston / miami / atlanta / bay_area / phoenix / columbus / cincinnati / cleveland /
 #               austin / san_antonio / san_diego / sacramento / las_vegas / detroit /
 #               minneapolis / denver / tampa / orlando / charlotte / raleigh /
-#               indianapolis / pittsburgh / portland / st_louis / kansas_city / nashville / salt_lake_city / connecticut / all
+#               indianapolis / pittsburgh / portland / st_louis / kansas_city / nashville / salt_lake_city / connecticut /
+#               milwaukee / jacksonville / central_valley / upstate_ny / new_orleans / oklahoma_city / all
 ```
 
 ### Top-N metro scan (new cities, cheap)
@@ -206,7 +213,7 @@ Check results with `vercel ls`; a failed Git build shows as `Error` there with t
 ### Region filters (UI → API mapping)
 | Filter label | States queried |
 |---|---|
-| All | All 37 metros (27 states + DC) |
+| All | All 43 metros (30 states + DC) |
 | DMV | MD, VA, DC |
 | Boston | MA |
 | NYC | NY |
@@ -244,6 +251,12 @@ Check results with `vercel ls`; a failed Git build shows as `Error` there with t
 | Nashville (`nashville`) | TN |
 | Salt Lake City (`saltlakecity`) | UT |
 | Connecticut (`ct`) | CT |
+| Milwaukee (`milwaukee`) | WI |
+| Jacksonville (`jacksonville`) | FL (lat ≥ 29.4) |
+| Central Valley (`centralvalley`) | CA (35.0 ≤ lat < 36.0, or 36.0 ≤ lat < 38.2 & lng ≥ −121.45) |
+| Upstate NY (`upstateny`) | NY (lat ≥ 41.8) |
+| New Orleans (`neworleans`) | LA |
+| Oklahoma City (`oklahomacity`) | OK |
 
 ### Key files
 | File | Purpose |
@@ -397,6 +410,6 @@ Tools: `scrape_buffets`, `get_buffet_results`, `check_scrape_status`
 - [ ] Google/Apple Sign In via Clerk (Vercel Marketplace) — sync "Been Here" across devices
 - [ ] AdMob ads (free app monetization) — requires `react-native-google-mobile-ads` + ATT consent
 - [ ] Android app (Google Play) — Expo already configured for Android, just needs Play Console setup
-- [x] Expand to 37 US metros (all 37 full-grid scraped, paginated to 3 pages/query, and seeded — 1,624 unique buffets)
+- [x] Expand to 43 US metros (all 43 full-grid scraped, paginated to 3 pages/query, seeded, and schedule-classified — 1,752 unique buffets)
 - [ ] Admin dashboard to review/approve user submissions
 - [ ] Weekly email digest of new buffets

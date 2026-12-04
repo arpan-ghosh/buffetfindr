@@ -927,6 +927,99 @@ CONNECTICUT = [
     {"name": "New London / Groton / Norwich",             "lat": 41.4000, "lng": -72.0900},
 ]
 
+MILWAUKEE = [
+    {"name": "Downtown Milwaukee / East Side",            "lat": 43.0450, "lng": -87.9050},
+    {"name": "Bay View / South Milwaukee",                "lat": 42.9800, "lng": -87.8950},
+    {"name": "Wauwatosa / West Allis",                    "lat": 43.0350, "lng": -88.0150},
+    {"name": "Brookfield / Elm Grove",                    "lat": 43.0606, "lng": -88.1065},
+    {"name": "Waukesha / Pewaukee",                       "lat": 43.0117, "lng": -88.2315},
+    {"name": "New Berlin / Greenfield / Greendale",       "lat": 42.9650, "lng": -88.0500},
+    {"name": "Oak Creek / Franklin",                      "lat": 42.8850, "lng": -87.9200},
+    {"name": "Glendale / Shorewood / Brown Deer",         "lat": 43.1400, "lng": -87.9400},
+    {"name": "Menomonee Falls / Germantown",              "lat": 43.1800, "lng": -88.1200},
+    {"name": "Mequon / Grafton",                          "lat": 43.2350, "lng": -87.9700},
+    {"name": "Racine / Kenosha",                          "lat": 42.6600, "lng": -87.8400},
+]
+
+JACKSONVILLE = [
+    {"name": "Downtown Jacksonville / Riverside",         "lat": 30.3200, "lng": -81.6650},
+    {"name": "Southside / Baymeadows",                    "lat": 30.2200, "lng": -81.5700},
+    {"name": "St. Johns Town Center / Deerwood",          "lat": 30.2550, "lng": -81.5250},
+    {"name": "Mandarin / San Jose",                       "lat": 30.1600, "lng": -81.6300},
+    {"name": "Orange Park / Fleming Island",              "lat": 30.1450, "lng": -81.7100},
+    {"name": "Westside / Jacksonville",                   "lat": 30.2900, "lng": -81.7600},
+    {"name": "Arlington / Regency",                       "lat": 30.3350, "lng": -81.5550},
+    {"name": "Jacksonville Beach / Ponte Vedra",          "lat": 30.2600, "lng": -81.3950},
+    {"name": "Northside / River City",                    "lat": 30.4600, "lng": -81.6400},
+    {"name": "St. Johns / Nocatee",                       "lat": 30.0950, "lng": -81.4700},
+    {"name": "St. Augustine",                             "lat": 29.8947, "lng": -81.3145},
+]
+
+CENTRAL_VALLEY = [
+    # Fresno / Clovis (heart of Central Valley Punjabi & Indian dining)
+    {"name": "North Fresno / River Park",                 "lat": 36.8450, "lng": -119.7900},
+    {"name": "Central Fresno / Shaw Ave",                 "lat": 36.7950, "lng": -119.7900},
+    {"name": "Clovis",                                    "lat": 36.8252, "lng": -119.7029},
+    {"name": "South Fresno / Selma",                      "lat": 36.6500, "lng": -119.7000},
+    {"name": "Madera",                                    "lat": 36.9613, "lng": -120.0607},
+    # Visalia / Tulare / Bakersfield
+    {"name": "Visalia / Tulare",                          "lat": 36.3302, "lng": -119.2921},
+    {"name": "Central Bakersfield",                       "lat": 35.3733, "lng": -119.0187},
+    {"name": "West Bakersfield / Rosedale",               "lat": 35.3850, "lng": -119.1200},
+    {"name": "South Bakersfield",                         "lat": 35.3000, "lng": -119.0200},
+    # Northern Central Valley (Merced / Turlock / Modesto / Manteca / Stockton)
+    {"name": "Merced",                                    "lat": 37.3022, "lng": -120.4830},
+    {"name": "Turlock / Ceres",                           "lat": 37.5300, "lng": -120.8900},
+    {"name": "Modesto",                                   "lat": 37.6550, "lng": -120.9969},
+    {"name": "Manteca / Lathrop",                         "lat": 37.7974, "lng": -121.2161},
+    {"name": "Stockton",                                  "lat": 37.9750, "lng": -121.3100},
+    {"name": "Lodi",                                      "lat": 38.1302, "lng": -121.2725},
+]
+
+UPSTATE_NY = [
+    # Buffalo / Niagara
+    {"name": "Downtown Buffalo / Elmwood",                "lat": 42.9050, "lng": -78.8750},
+    {"name": "Amherst / Williamsville / Tonawanda",       "lat": 42.9800, "lng": -78.7900},
+    {"name": "Cheektowaga / West Seneca / Orchard Park",  "lat": 42.8400, "lng": -78.7500},
+    {"name": "Niagara Falls NY",                          "lat": 43.0962, "lng": -79.0377},
+    # Rochester
+    {"name": "Downtown Rochester / Brighton",             "lat": 43.1450, "lng": -77.6050},
+    {"name": "Henrietta / Pittsford / Victor",            "lat": 43.0700, "lng": -77.5700},
+    {"name": "Greece / Webster / Irondequoit",            "lat": 43.2200, "lng": -77.6200},
+    # Syracuse / Ithaca
+    {"name": "Syracuse / University Hill",                "lat": 43.0481, "lng": -76.1474},
+    {"name": "DeWitt / Fayetteville / Liverpool",         "lat": 43.0750, "lng": -76.0800},
+    {"name": "Ithaca",                                    "lat": 42.4440, "lng": -76.5019},
+    # Capital Region (Albany / Schenectady / Troy / Saratoga)
+    {"name": "Albany / Colonie / Latham",                 "lat": 42.7100, "lng": -73.7900},
+    {"name": "Schenectady / Niskayuna / Clifton Park",    "lat": 42.8300, "lng": -73.8800},
+    {"name": "Troy / East Greenbush",                     "lat": 42.7000, "lng": -73.6900},
+    {"name": "Saratoga Springs",                          "lat": 43.0831, "lng": -73.7846},
+]
+
+NEW_ORLEANS = [
+    {"name": "Downtown New Orleans / French Quarter",     "lat": 29.9540, "lng": -90.0700},
+    {"name": "Uptown / Mid-City New Orleans",             "lat": 29.9550, "lng": -90.1100},
+    {"name": "Metairie",                                  "lat": 29.9950, "lng": -90.1650},
+    {"name": "Kenner / Harahan",                          "lat": 30.0000, "lng": -90.2400},
+    {"name": "Gretna / Harvey / Westbank",                "lat": 29.9000, "lng": -90.0600},
+    {"name": "Slidell",                                   "lat": 30.2752, "lng": -89.7812},
+    {"name": "Mandeville / Covington",                    "lat": 30.4000, "lng": -90.0800},
+    {"name": "Baton Rouge / LSU",                         "lat": 30.4300, "lng": -91.1500},
+    {"name": "South Baton Rouge / Prairieville",          "lat": 30.3600, "lng": -91.0500},
+]
+
+OKLAHOMA_CITY = [
+    {"name": "Downtown OKC / Midtown / Paseo",            "lat": 35.4800, "lng": -97.5200},
+    {"name": "NW OKC / Penn Square / Warr Acres",         "lat": 35.5350, "lng": -97.5800},
+    {"name": "North OKC / Quail Springs / Memorial",      "lat": 35.6100, "lng": -97.5500},
+    {"name": "Edmond",                                    "lat": 35.6528, "lng": -97.4781},
+    {"name": "Yukon / Mustang",                           "lat": 35.4900, "lng": -97.7500},
+    {"name": "Midwest City / Del City",                   "lat": 35.4495, "lng": -97.3967},
+    {"name": "Moore / South OKC",                         "lat": 35.3395, "lng": -97.4867},
+    {"name": "Norman",                                    "lat": 35.2226, "lng": -97.4395},
+]
+
 STATE_MAP = {
     "maryland":      {"locations": MARYLAND,      "abbr": "MD"},
     "virginia":      {"locations": VIRGINIA,      "abbr": "VA"},
@@ -967,4 +1060,10 @@ STATE_MAP = {
     "nashville":     {"locations": NASHVILLE,     "abbr": "TN"},
     "salt_lake_city":{"locations": SALT_LAKE_CITY,"abbr": "UT"},
     "connecticut":   {"locations": CONNECTICUT,   "abbr": "CT"},
+    "milwaukee":     {"locations": MILWAUKEE,     "abbr": "WI"},
+    "jacksonville":  {"locations": JACKSONVILLE,  "abbr": "FL"},
+    "central_valley":{"locations": CENTRAL_VALLEY,"abbr": "CA"},
+    "upstate_ny":    {"locations": UPSTATE_NY,    "abbr": "NY"},
+    "new_orleans":   {"locations": NEW_ORLEANS,   "abbr": "LA"},
+    "oklahoma_city": {"locations": OKLAHOMA_CITY, "abbr": "OK"},
 }

@@ -25,55 +25,62 @@ export interface RegionDef {
 
 // TX split: Dallas north of 31.5°; south of it Houston is east of −96.5°, and west of
 //   that Austin (≈30.3) / San Antonio (≈29.4) split at 29.85° (San Marcos | New Braunfels).
-// CA split: San Diego south of 33.4° (Camp Pendleton gap), LA up to 36°, Bay Area above —
-//   minus the Sacramento box (north of 38.2° and east of −121.9°, i.e. Davis/Elk Grove
-//   eastwards; Vacaville, Fairfield, Napa and Santa Rosa stay Bay Area).
-// FL split: Miami/South Florida south of 27.2°; north of it Tampa is west of −81.85°
-//   (includes Lakeland) and Orlando east of it (includes Clermont).
+// CA split: San Diego < 33.4°, LA [33.4°, 35.0°), Central Valley [35.0°, 36.0°) +
+//   ([36.0°, 38.2°) east of −121.45°), Bay Area ([36.0°, 38.2°) west of −121.45°) +
+//   (≥ 38.2° west of −121.9°), Sacramento ≥ 38.2° east of −121.9°.
+// FL split: Miami < 27.2°; [27.2°, 29.4°) splits Tampa (< −81.85°) / Orlando (≥ −81.85°);
+//   Jacksonville ≥ 29.4°.
 // OH split: Cincinnati < 39.6° ≤ Columbus < 40.8° ≤ Cleveland. Cincinnati also has N. Kentucky.
 // NC split: Charlotte west of −80.0° (plus its South Carolina suburbs), Raleigh–Durham east.
 // PA split: Pittsburgh west of −77.5°, Philadelphia east.
+// NY split: NYC south of 41.8°, Upstate NY (Buffalo/Rochester/Syracuse/Albany) north.
 // WA/OR split: Seattle north of 46.5°, Portland (OR + Vancouver WA) south.
 // IL/MO/KS split: Chicago north of 40.0° (IL), St. Louis south of 40.0° & east of −92.5° (MO + Metro East IL),
 //   Kansas City west of −92.5° (MO + KS).
 export const REGION_DEFS: Record<string, RegionDef> = {
   dmv:         { states: ["MD", "VA", "DC"], files: ["maryland", "virginia", "dc"] },
   boston:      { states: ["MA"], files: ["massachusetts"] },
-  nyc:         { states: ["NY"], files: ["new_york"] },
+  nyc:         { states: ["NY"], files: ["new_york"],     boxes: [{ maxLat: 41.8 }] },
   philly:      { states: ["PA"], files: ["philadelphia"], boxes: [{ minLng: -77.5 }] },
   nj:          { states: ["NJ"], files: ["new_jersey"] },
   chicago:     { states: ["IL"], files: ["illinois"],     boxes: [{ minLat: 40.0 }] },
   seattle:     { states: ["WA"], files: ["washington"],   boxes: [{ minLat: 46.5 }] },
-  la:          { states: ["CA"], files: ["los_angeles"], boxes: [{ minLat: 33.4, maxLat: 36 }] },
-  dallas:      { states: ["TX"], files: ["dallas"],      boxes: [{ minLat: 31.5 }] },
-  houston:     { states: ["TX"], files: ["houston"],     boxes: [{ maxLat: 31.5, minLng: -96.5 }] },
-  miami:       { states: ["FL"], files: ["miami"],       boxes: [{ maxLat: 27.2 }] },
+  la:          { states: ["CA"], files: ["los_angeles"],  boxes: [{ minLat: 33.4, maxLat: 35.0 }] },
+  dallas:      { states: ["TX"], files: ["dallas"],       boxes: [{ minLat: 31.5 }] },
+  houston:     { states: ["TX"], files: ["houston"],      boxes: [{ maxLat: 31.5, minLng: -96.5 }] },
+  miami:       { states: ["FL"], files: ["miami"],        boxes: [{ maxLat: 27.2 }] },
   atlanta:     { states: ["GA"], files: ["atlanta"] },
-  bayarea:     { states: ["CA"], files: ["bay_area"],    boxes: [{ minLat: 36, maxLat: 38.2 }, { minLat: 38.2, maxLng: -121.9 }] },
+  bayarea:     { states: ["CA"], files: ["bay_area"],     boxes: [{ minLat: 36, maxLat: 38.2, maxLng: -121.45 }, { minLat: 38.2, maxLng: -121.9 }] },
   phoenix:     { states: ["AZ"], files: ["phoenix"] },
-  columbus:    { states: ["OH"], files: ["columbus"],    boxes: [{ minLat: 39.6, maxLat: 40.8 }] },
+  columbus:    { states: ["OH"], files: ["columbus"],     boxes: [{ minLat: 39.6, maxLat: 40.8 }] },
   cincinnati:  { states: ["OH", "KY"], files: ["cincinnati"], boxes: [{ maxLat: 39.6 }] }, // metro straddles the Ohio River
-  cleveland:   { states: ["OH"], files: ["cleveland"],   boxes: [{ minLat: 40.8 }] },
-  austin:      { states: ["TX"], files: ["austin"],      boxes: [{ minLat: 29.85, maxLat: 31.5, maxLng: -96.5 }] },
-  sanantonio:  { states: ["TX"], files: ["san_antonio"], boxes: [{ maxLat: 29.85, maxLng: -96.5 }] },
-  sandiego:    { states: ["CA"], files: ["san_diego"],   boxes: [{ maxLat: 33.4 }] },
-  sacramento:  { states: ["CA"], files: ["sacramento"],  boxes: [{ minLat: 38.2, minLng: -121.9 }] },
+  cleveland:   { states: ["OH"], files: ["cleveland"],    boxes: [{ minLat: 40.8 }] },
+  austin:      { states: ["TX"], files: ["austin"],       boxes: [{ minLat: 29.85, maxLat: 31.5, maxLng: -96.5 }] },
+  sanantonio:  { states: ["TX"], files: ["san_antonio"],  boxes: [{ maxLat: 29.85, maxLng: -96.5 }] },
+  sandiego:    { states: ["CA"], files: ["san_diego"],    boxes: [{ maxLat: 33.4 }] },
+  sacramento:  { states: ["CA"], files: ["sacramento"],   boxes: [{ minLat: 38.2, minLng: -121.9 }] },
   lasvegas:    { states: ["NV"], files: ["las_vegas"] },
   detroit:     { states: ["MI"], files: ["detroit"] },
   minneapolis: { states: ["MN"], files: ["minneapolis"] },
   denver:      { states: ["CO"], files: ["denver"] },
-  tampa:       { states: ["FL"], files: ["tampa"],       boxes: [{ minLat: 27.2, maxLng: -81.85 }] },
-  orlando:     { states: ["FL"], files: ["orlando"],     boxes: [{ minLat: 27.2, minLng: -81.85 }] },
+  tampa:       { states: ["FL"], files: ["tampa"],        boxes: [{ minLat: 27.2, maxLat: 29.4, maxLng: -81.85 }] },
+  orlando:     { states: ["FL"], files: ["orlando"],      boxes: [{ minLat: 27.2, maxLat: 29.4, minLng: -81.85 }] },
   charlotte:   { states: ["NC", "SC"], files: ["charlotte"], boxes: [{ maxLng: -80.0 }] }, // metro crosses into SC (Fort Mill, Rock Hill)
-  raleigh:     { states: ["NC"], files: ["raleigh"],     boxes: [{ minLng: -80.0 }] },
+  raleigh:     { states: ["NC"], files: ["raleigh"],      boxes: [{ minLng: -80.0 }] },
   indianapolis:{ states: ["IN"], files: ["indianapolis"] },
-  pittsburgh:  { states: ["PA"], files: ["pittsburgh"],  boxes: [{ maxLng: -77.5 }] },
+  pittsburgh:  { states: ["PA"], files: ["pittsburgh"],   boxes: [{ maxLng: -77.5 }] },
   portland:    { states: ["OR", "WA"], files: ["portland"], boxes: [{ maxLat: 46.5 }] }, // metro crosses into Vancouver WA
   stlouis:     { states: ["MO", "IL"], files: ["st_louis"], boxes: [{ maxLat: 40.0, minLng: -92.5 }] }, // metro crosses into Metro East IL
   kansascity:  { states: ["MO", "KS"], files: ["kansas_city"], boxes: [{ maxLng: -92.5 }] }, // metro straddles MO/KS border
   nashville:   { states: ["TN"], files: ["nashville"] },
   saltlakecity:{ states: ["UT"], files: ["salt_lake_city"] },
   ct:          { states: ["CT"], files: ["connecticut"] },
+  milwaukee:   { states: ["WI"], files: ["milwaukee"] },
+  jacksonville:{ states: ["FL"], files: ["jacksonville"], boxes: [{ minLat: 29.4 }] },
+  centralvalley:{ states: ["CA"], files: ["central_valley"], boxes: [{ minLat: 35.0, maxLat: 36.0 }, { minLat: 36.0, maxLat: 38.2, minLng: -121.45 }] },
+  upstateny:   { states: ["NY"], files: ["upstate_ny"],   boxes: [{ minLat: 41.8 }] },
+  neworleans:  { states: ["LA"], files: ["new_orleans"] },
+  oklahomacity:{ states: ["OK"], files: ["oklahoma_city"] },
 };
 
 export const REGION_KEYS = Object.keys(REGION_DEFS);

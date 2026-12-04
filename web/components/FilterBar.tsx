@@ -55,6 +55,12 @@ const REGIONS = [
   { value: "nashville",   label: "Nashville" },
   { value: "saltlakecity",label: "Salt Lake City" },
   { value: "ct",          label: "Connecticut" },
+  { value: "milwaukee",   label: "Milwaukee" },
+  { value: "jacksonville",label: "Jacksonville" },
+  { value: "centralvalley",label: "Central Valley" },
+  { value: "upstateny",   label: "Upstate NY" },
+  { value: "neworleans",  label: "New Orleans" },
+  { value: "oklahomacity",label: "Oklahoma City" },
 ];
 
 const CONFIDENCE = [
