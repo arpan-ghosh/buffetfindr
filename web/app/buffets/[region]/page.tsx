@@ -55,6 +55,12 @@ const REGIONS: Record<string, { label: string; description: string }> = {
   upstateny:   { label: "Upstate NY", description: "Buffalo, Rochester, Syracuse, Albany, and Upstate New York" },
   neworleans:  { label: "New Orleans", description: "New Orleans, Metairie, Baton Rouge, and South Louisiana" },
   oklahomacity:{ label: "Oklahoma City", description: "Oklahoma City, Edmond, Norman, and Central Oklahoma" },
+  louisville:  { label: "Louisville", description: "Louisville, St. Matthews, Lexington, and Central Kentucky" },
+  memphis:     { label: "Memphis", description: "Memphis, Germantown, Collierville, and Cordova" },
+  omaha:       { label: "Omaha", description: "Omaha, West Omaha, Lincoln, and Eastern Nebraska" },
+  tucson:      { label: "Tucson", description: "Tucson, Oro Valley, and Southern Arizona" },
+  albuquerque: { label: "Albuquerque", description: "Albuquerque, Rio Rancho, Santa Fe, and Central New Mexico" },
+  birmingham:  { label: "Birmingham", description: "Birmingham, Hoover, Vestavia Hills, and Huntsville" },
 };
 
 async function getBuffets(region: string): Promise<Restaurant[]> {

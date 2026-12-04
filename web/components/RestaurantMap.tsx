@@ -49,6 +49,12 @@ const REGION_VIEW: Record<string, { center: { lat: number; lng: number }; zoom: 
   upstateny:   { center: { lat: 42.90, lng: -76.50  }, zoom: 7  },
   neworleans:  { center: { lat: 30.05, lng: -90.35  }, zoom: 9  },
   oklahomacity:{ center: { lat: 35.47, lng: -97.52  }, zoom: 10 },
+  louisville:  { center: { lat: 38.20, lng: -85.62  }, zoom: 9  },
+  memphis:     { center: { lat: 35.13, lng: -89.86  }, zoom: 10 },
+  omaha:       { center: { lat: 41.20, lng: -96.15  }, zoom: 9  },
+  tucson:      { center: { lat: 32.25, lng: -110.94 }, zoom: 10 },
+  albuquerque: { center: { lat: 35.25, lng: -106.45 }, zoom: 9  },
+  birmingham:  { center: { lat: 33.75, lng: -86.78  }, zoom: 8  },
 };
 
 const MAP_STYLE = [

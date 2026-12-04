@@ -1020,6 +1020,61 @@ OKLAHOMA_CITY = [
     {"name": "Norman",                                    "lat": 35.2226, "lng": -97.4395},
 ]
 
+LOUISVILLE = [
+    {"name": "Downtown Louisville / Highlands / Bardstown Rd", "lat": 38.2350, "lng": -85.7200},
+    {"name": "St. Matthews / Hurstbourne",                "lat": 38.2400, "lng": -85.6100},
+    {"name": "Jeffersontown / Fern Creek",                "lat": 38.1800, "lng": -85.5800},
+    {"name": "Middletown / East End Louisville",          "lat": 38.2500, "lng": -85.5100},
+    {"name": "South Louisville / Okolona / Preston Hwy",  "lat": 38.1400, "lng": -85.6900},
+    {"name": "Prospect / Lyndon / Westport Rd",           "lat": 38.3000, "lng": -85.6200},
+    {"name": "Lexington KY",                              "lat": 38.0406, "lng": -84.5037},
+    {"name": "South Lexington / Nicholasville Rd KY",     "lat": 37.9850, "lng": -84.5200},
+]
+
+MEMPHIS = [
+    {"name": "Downtown Memphis / Midtown",                "lat": 35.1400, "lng": -90.0100},
+    {"name": "East Memphis / Poplar Ave",                 "lat": 35.1150, "lng": -89.8900},
+    {"name": "Germantown",                                "lat": 35.0868, "lng": -89.8101},
+    {"name": "Collierville",                              "lat": 35.0420, "lng": -89.6645},
+    {"name": "Cordova / Wolfchase",                       "lat": 35.1850, "lng": -89.7800},
+    {"name": "Bartlett / Lakeland",                       "lat": 35.2150, "lng": -89.8400},
+]
+
+OMAHA = [
+    {"name": "Downtown Omaha / Midtown / Dundee",         "lat": 41.2600, "lng": -95.9700},
+    {"name": "Central Omaha / Aksarben / 72nd St",        "lat": 41.2450, "lng": -96.0250},
+    {"name": "West Omaha / Regency / 120th St",           "lat": 41.2600, "lng": -96.1050},
+    {"name": "Far West Omaha / Elkhorn / Millard",        "lat": 41.2300, "lng": -96.1900},
+    {"name": "Bellevue / Papillion / La Vista",           "lat": 41.1600, "lng": -96.0000},
+    {"name": "Lincoln NE",                                "lat": 40.8136, "lng": -96.7026},
+]
+
+TUCSON = [
+    {"name": "Downtown Tucson / University of Arizona",   "lat": 32.2300, "lng": -110.9550},
+    {"name": "Midtown Tucson / Speedway Blvd",            "lat": 32.2360, "lng": -110.8900},
+    {"name": "East Tucson / Tanque Verde",                "lat": 32.2400, "lng": -110.8200},
+    {"name": "Catalina Foothills / Casas Adobes",         "lat": 32.3200, "lng": -110.9500},
+    {"name": "Oro Valley / Marana",                       "lat": 32.3900, "lng": -111.0100},
+    {"name": "South Tucson / Airport",                    "lat": 32.1500, "lng": -110.9500},
+]
+
+ALBUQUERQUE = [
+    {"name": "Downtown Albuquerque / Nob Hill / UNM",     "lat": 35.0844, "lng": -106.6200},
+    {"name": "Uptown / Northeast Heights Albuquerque",    "lat": 35.1150, "lng": -106.5600},
+    {"name": "Far NE Heights / Paseo del Norte",          "lat": 35.1750, "lng": -106.5600},
+    {"name": "Westside / Cottonwood / Rio Rancho",        "lat": 35.2200, "lng": -106.6650},
+    {"name": "Santa Fe NM",                               "lat": 35.6870, "lng": -105.9378},
+]
+
+BIRMINGHAM = [
+    {"name": "Downtown Birmingham / Southside / UAB",     "lat": 33.5050, "lng": -86.8050},
+    {"name": "Homewood / Mountain Brook",                 "lat": 33.4750, "lng": -86.7900},
+    {"name": "Vestavia Hills / Hoover / Hwy 280",         "lat": 33.4100, "lng": -86.7850},
+    {"name": "Riverchase / Pelham / Alabaster",           "lat": 33.3300, "lng": -86.8100},
+    {"name": "Trussville / Irondale",                     "lat": 33.5800, "lng": -86.6500},
+    {"name": "Huntsville / Madison AL",                   "lat": 34.7200, "lng": -86.6500},
+]
+
 STATE_MAP = {
     "maryland":      {"locations": MARYLAND,      "abbr": "MD"},
     "virginia":      {"locations": VIRGINIA,      "abbr": "VA"},
@@ -1066,4 +1121,10 @@ STATE_MAP = {
     "upstate_ny":    {"locations": UPSTATE_NY,    "abbr": "NY"},
     "new_orleans":   {"locations": NEW_ORLEANS,   "abbr": "LA"},
     "oklahoma_city": {"locations": OKLAHOMA_CITY, "abbr": "OK"},
+    "louisville":    {"locations": LOUISVILLE,    "abbr": "KY"},
+    "memphis":       {"locations": MEMPHIS,       "abbr": "TN"},
+    "omaha":         {"locations": OMAHA,         "abbr": "NE"},
+    "tucson":        {"locations": TUCSON,        "abbr": "AZ"},
+    "albuquerque":   {"locations": ALBUQUERQUE,   "abbr": "NM"},
+    "birmingham":    {"locations": BIRMINGHAM,    "abbr": "AL"},
 }

@@ -61,6 +61,12 @@ const REGIONS = [
   { value: "upstateny",   label: "Upstate NY" },
   { value: "neworleans",  label: "New Orleans" },
   { value: "oklahomacity",label: "Oklahoma City" },
+  { value: "louisville",  label: "Louisville" },
+  { value: "memphis",     label: "Memphis" },
+  { value: "omaha",       label: "Omaha" },
+  { value: "tucson",      label: "Tucson" },
+  { value: "albuquerque", label: "Albuquerque" },
+  { value: "birmingham",  label: "Birmingham" },
 ];
 
 const CONFIDENCE = [

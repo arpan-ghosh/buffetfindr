@@ -1,0 +1,931 @@
+[
+  {
+    "place_id": "ChIJ9V70OBpu1oYRCsvLUSFMAGs",
+    "name": "Indian Twist",
+    "address": "4660 E Camp Lowell Dr, Tucson, AZ 85712, USA",
+    "lat": 32.264815899999995,
+    "lng": -110.8930879,
+    "phone": "(520) 495-5499",
+    "website": "http://indiantwistaz.com/",
+    "rating": 4.6,
+    "review_count": 1719,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: Closed",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ9V70OBpu1oYRCsvLUSFMAGs/photos/Af18TIqUDEhbJr9g2j5xB4hJ7v1Dta9faB_lxNO8evLIlNInxo4bINwci2K82TbWHfizbEER40drp-xs33AiljukcrP7HB1sJU36zFCcOJ8iwp7BkutrpxP7fehxEFpUWn-F_HzH0_9q5pb9nB9rRYLLzn22j8qhKgsufvtuOiLQ8NjXSq1b96fHJXk2fHsvBX3CLTbWqFER6BWOGUGyIeSqisKL4I_X9FTpoIkWJIKvmnH_LqzIa0IXV7H6szPvJo3tJdaIfz39UY6hJY4VJ58wfUY7c3NUsAc-ryyjo_-Nnk5UEYP4vA65dVRjypGq1J3-98GWeSxiHEkX1bBmIdE67jnVupjcli01yzMrRiQR-kFvYj3hmK_d-w7w9NNG06ylIwgEq10ho7tPFu0s9K82x6fo0w",
+      "places/ChIJ9V70OBpu1oYRCsvLUSFMAGs/photos/Af18TIod-bQFe7PVKlI_nGoEfVCPRXskn-nne-N1s0EqxIX-6y0kQRG2B5dVQeDuIzOTRet_TMz46YNBXQYRb8idn6bOZTimjk_W-DXt9It5wKQC8a0JT6G5AcDtWGprbUMSjDOI2Yxo83oUtMvOvtkskEFcXyQ1FFpg1jjPHzYAbZXDXk1BmtbcSeF6BUcrimVUe-xe7lizr16l3CjYyZH0MwOvsk8_4C2aUJpYh9IUL3dX63YsXmQjxe5YZDSM23MQU0DmdmkLLT9dUUIpTbpmDQzreJyQOKwFsgH_VF73iprQcGEQ1vYDyn9j0PkueIvvLnQOaT0xs6JLJiOtqz8KkO7pjDzkDeldReikbRCCQ16A6xgzkdMnLI_XnvwGf8cw3aC0pOck2Kbfo0HWTm0L8S5Y1w",
+      "places/ChIJ9V70OBpu1oYRCsvLUSFMAGs/photos/Af18TIplWsxegwokQc9RCt94lu3jLn0pVjQsdbGuu8GT4iT1KGQKJFyFXZNn4UKsNMrQ6tuFTAHJJzplwIxmMhjmGdPtAervs6-shVx_8rc2Gi92rtUyu9XkS6WQWfdFRGVrIthgHyM0VjJKDsqQFBPJ-IXcYZnZ8Y6ud5cePNNViYKU5gVxape42hXzG2qEB7LN-RyLCaboKR8cWhuCSXrk7yS8Z9C0pSYqccNxtsUsLJUeWjGqvekM_3T3TuJMJehoPNGgYQoSKFCPe60CujORLqHTDKpAmzkI-1ggp1CgshhfRBP81PhUZbkonYN7vUsnOFkCuA5b_8yVbD59vzezrETy_ufdZ6KWrTbrsEwAAnj1PxNiDFFLjaX8LQEzbTuicEx_I7oOJK4tJg5aql5I74BINGAoX6adyNVvzxINneOV",
+      "places/ChIJ9V70OBpu1oYRCsvLUSFMAGs/photos/Af18TIrxRavgqH8hk73fWip-rJxSQbGI57kjqCBPv_kWQpNG-RVY_JKMF-My5eBcOaenBL1YU8ViCQBw9QVgH55pc8q4MA9r9X1fUAMINdaTZ2R8ksneMcrKx6oyOfa4YvKoNBa5nkcxKOmI7ozI4n4UmrdXkF47fL_pJ72zSJHaPbNpJYUmjd1H8aO50pZ9R9JX5mgKk6leY4HFtsnsjRZ3R4N_iTRbeaLrbxr8yu5sTXVOUNTV1YxwKqEeOJZ_5bLNZLDJfWMzLfnnpI7bTo43AdZRnInTFEa0nwDirfCdJb7PWgFFTorlJyX2qZLf_vFtQbfFWMzGeHuR_6a7wsebvNDffi7xRpRaJ0gPbdSgAj9_pKSDw5umS_1Iq2el11je9FxlGj-3QkL3xFQ1G9svm2jGqgGOOc-3cQ7xuDOBcJCArA",
+      "places/ChIJ9V70OBpu1oYRCsvLUSFMAGs/photos/Af18TIrr73XKBxuKweoTB080w47smpLe2BYvh0VJ32fxRudbgbu-oCKzbGhVqKo3m09jX0xC9KmAiRrxUWVKMb93VMATElHuPJ4Ipmq5wavgIYWDdfMizYnyiE19CCF6gPc1hp52oUlg73riaiTBe0nxdE9oIlyI9YyHUli2eLRF8rOdAri1Ae8EsJh0oaKf1J6ZV1Io_5kEQ4YSqcgq-kqrTadlEt3l-gq3RM8dbmaA5DHydsBdFkowfbdK0em8ycqXnMEJtoihelO5vUq6HzBInzPzK8J4UZev4Uv716fJlBy7u8QhcwNJ_sfyt8rkXgUR2O9_0EfHRF1ZeKXky5ULBsK6PugCVoYXwc2k0uBOILO5YAoQ7bTKPi-y-LjMMMqGnvJ_UrevTZwVKoabr3M9lO2WyVFuEZDlsmBOV9CJhEne"
+    ],
+    "types": [
+      "indian_restaurant",
+      "north_indian_restaurant",
+      "pakistani_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 65,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet on website: buffet, lunch buffet",
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "AZ",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Tucson / University of Arizona",
+    "scraped_at": "2026-12-04T19:39:04.522829Z"
+  },
+  {
+    "place_id": "ChIJKcbGkZtx1oYRy7PalvRN8Xk",
+    "name": "India Oven",
+    "address": "2727 N Campbell Ave, Tucson, AZ 85719, USA",
+    "lat": 32.256512,
+    "lng": -110.944126,
+    "phone": "(520) 326-8635",
+    "website": "https://indiaoventucson.com/",
+    "rating": 4.4,
+    "review_count": 837,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20092:45\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20092:45\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20092:45\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20092:45\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20092:45\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20092:45\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20092:45\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 14,
+          "minute": 45
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 14,
+          "minute": 45
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 45
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 45
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 45
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 45
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 45
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJKcbGkZtx1oYRy7PalvRN8Xk/photos/Af18TIqd6OTh2p2-h4uTUmoxZxd4oiCvdw6yk00pq1wTe05l9Vhhl3wh26PFuqJ867qNvC3KIYZmFC9iPROHm1hnNOKcJbVU0jqInTRulCxBBQO0zpO-IEJ3WoPMPc_0ScTkCA3I1QkFJloru7_EVbpT5BKTHlMnMPBuxb99R1NDdFuCiWocnGf25tMPt5A8EiGDjLWaIGAlfBtD3wscyaCoMl2l1nSGnMxV2LqwuURkijoN5adqBfBjLu4nwsQL2CLxmL1xsUxTMjkIaZTLhBuDlYJq3WtYqixDewc2keXgWSScmqh1nX7rWqnZF4X7BndnifYZxobGO3L01vAwuCOI6SOzlSEjVfmmG9ub6J509wYKkrDJe2BJp0OReRWjcKbVGRo25CWjtFcSvF4QX4x0pweISNYMwgE",
+      "places/ChIJKcbGkZtx1oYRy7PalvRN8Xk/photos/Af18TIr-ncY1FLQHha8S8ak1XBOhNNebC__shtSR8VrCPm2k9jCn9U_Skn9JrqhdJ0SUGf-EoxGCGT1EuOxQuk8IDa6o_e1atbuqeDZEuijTY3lv-O0DRpN4qCB1mrl7YBBX-p3H_D580jmI7qGNL-rqERwRXGVNnTnjNXiOOwmHa7SE21JIEV4SfbGO8qyOS8dtJAwwTNiIlvZi2LORz5a__EEnV9sO-Yrj2KZpPEkT-4nKytEc9WMesPDCSJ5qzx7vauOGmxzC-VCPH70iLlddELT5ptmbW_J7NHgim8cGMEyOc5dTLeWv0hehiINEA4sQfEbfrkmHvc_G46CAKulWwPYoalzTUZqMAOESyUk3xuz8re2jM-kGmoxSiLJHg8W9NFvVsr8fJxkViS7ud-IhXlcTlbY",
+      "places/ChIJKcbGkZtx1oYRy7PalvRN8Xk/photos/Af18TIqT-3lNbDc0wDBjAHBoEQ7eLJrAO_13nRTgVSXc-hLDpbpEfihbuXgz6IiQxF0q_brCa0qEJhAJ3RZVG9LwVRQiZv6HEcU3P9d1x3hz9ZkeIKFuPf7wfF3_ODIQw68ExfyiUqUe1tdR4On8ay_EnGD1p-NrzyEPq8ggQnlxrHKTF7vGDnUkNRLHM-Pt5Ui8JRZwoQjJRsj8kv3t7xSJkeUcu41M3vVlTbAB9Ol47Da2R6c6Bo6JlCUeClUXPbDRlzzdzDCXDu9kLEr7lCOlyNOQ0Ky1qHYAqC46RHu7cn6g4e2XCvxe7bXRa_XBd44Wy30REgzk9de2gxQRDgSUY8PNMkVMVMg5s76bUJWOtLl17eMNz9-rTTBVcMOUGZny3YXWzLwQ8aBNoppPWk0F-JW64LJJHyo",
+      "places/ChIJKcbGkZtx1oYRy7PalvRN8Xk/photos/Af18TIrbTtiSfbrDmf1A37Ro2VDzP9pBcFsYQZHMrdygjnkiCvbXDUYIP22lJhNJ4xYvvat2remOxlKUCMP61lBJHV0jeHJ_mFIpd-Pm0pYApsDz7Ym0vlnuBfkyj201O_q7FKEb-srvbwS2ut4w5txXTYI7AupecxHV2xcxd3DboJpPtmSWGm8dbxely_QIl4EKNsI7KNIvlDUF9fcJxsFkuDuIU1Y2JRmSoyVD0rR1adkZQJbQp_FtbxB93N5fgkl1gOVB4XgD8imdAB2nq_LFdLgLjAU0343ZNLbpjp_PVfmIrToQA4l7G_spRJXcGiQnD4LwZTk-der-b0a4mibU939v978wyTjAPy5eDrX1F4E0CDjy8blVemKpwq50NoDL26hAVHJQxX4iI-fYwOkwmTha-PM",
+      "places/ChIJKcbGkZtx1oYRy7PalvRN8Xk/photos/Af18TIp8VosoRMTGnoIdc8ayH04hdSpr0ICVGc9fpv7bdupPKVjYFpxL3UrqAnQ-MYk3LfNTOdoTAvxDFjPxmjX_evZvXA0iffyVavuTpujhr0EpXiJ0XZl0fvOOs8Zjwy1j9sPTey0_GFgiLw-xEd4SQ6SY0JUnbLqT5nSYZPDscsdg2JHHyZd2T5ScPvVMWsLVW7m3k0EIoVEwcMSJ-y15Ai-CzGMBZOfiGR6M3aK4u2O8I0gh20pFoLOyy4bfHRUSGe1R4yB0R9t3ynzauHYFvwxpsoYDqEWsv5lthch0WBMY3Ova6svEili0GlDsZoIUF3nsfzp9G0Ex-fF7iN0R0ZB08YXVe--5xtOeHv9HYYD3KFJVjMDJyP1y5T8f33D4QMgfZnQOMDvS2PrfNpDj20SUEwC9Mt_-1TEZMOO_VDp2_g"
+    ],
+    "types": [
+      "indian_restaurant",
+      "meal_takeaway",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "AZ",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Tucson / University of Arizona",
+    "scraped_at": "2026-12-04T19:39:04.983013Z"
+  },
+  {
+    "place_id": "ChIJoxOHaQRx1oYRlqZX2oL7b6M",
+    "name": "saffron indian bistro",
+    "address": "7607 N Oracle Rd #101, Oro Valley, AZ 85704, USA",
+    "lat": 32.344936499999996,
+    "lng": -110.97768590000001,
+    "phone": "(520) 742-9100",
+    "website": "https://saffronindianbistro.net/",
+    "rating": 4.5,
+    "review_count": 1387,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: Closed",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:30\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJoxOHaQRx1oYRlqZX2oL7b6M/photos/Af18TIqqZisiC38qEGHf-Z8aOqKcejpnoCXyDZOjzj5RQfxhufubreITsP_aBoDSo9QDZeNKD77tSWvNaETcEW-9HlgTUAGLYhotS05ZX9yfWHwTADixzlCiF7T8w-15l2lgEqXNx5RZJNZFgcbj8QM3zxzv9s1oME81Zj6ZdDXQylxLftu33mbn_0O2zyNYov0xKjvuenzp3r-IYUc9CELddv6FoTCLVl23Rvc-BnoykFGsz9vgpQGukRMf-eYlPLHHKT_8xPuAkIU6kaFqXYCVOMgdJhV-xHX8jV6o1c8N1K8-pW_tXWL-jAggLFkRWii55IRh67LvtLtptIbQKtN550s4FJ7EMvvrS8CkTmh9Q1ujV9c532O-R9pu6Of88logqI-s3bhsFpmPXwwvH7u-EBugVDpF7uMrzid66wqXshVakA",
+      "places/ChIJoxOHaQRx1oYRlqZX2oL7b6M/photos/Af18TIocmyVCAkmGsuTj5fq8RUhKPUNQlhtUxOT9d9QmNO1seu5J83uHdxxE8flm1buuGOf_bTUQeEDPBtzJi_OFTsEO-IvUQR0muFIJrTliBFt6Dd_z9cSA6pb-3W-huHP89vXdZydadtMi2Q-LgqmzO6hy17d-w-525TtIr97Wrxr1MOJ50OhLj4mQ9d554HxkDZUnXRn_OMJTHc9SGzK4FOUmMdYr3ISaPMNCAbTuV3IJsQxBnLxV-O2hhgFMYe50PGzocwt_b7msXhz5hc87SLujcbNIsN7IpFEB-8FH49nrREk8XpACiPhsCpKnZZ07FP9TbWPIlNSuiSdrnKiwRyfbFR0CgywZ6Yp3l8bBGkyaNkECyuoPldMEoVwME70qqoF016QWeXRxQEfGJrGgW4teyZ3DFoac9fyY6cDrRadS8w",
+      "places/ChIJoxOHaQRx1oYRlqZX2oL7b6M/photos/Af18TIoXZacp5-Vf5H1jrL2CYo3CS3g_-zC-I9SDmp9CTRdaL0u_NAz8ACV0_waX3XLtZ7TPTfyO1b-ALBEa3CVGYyMe3tUntbFXAJJ2RW9FRe9zMw9lDXrQeCKTyYM8U_c89IiOZS5tVAJUJGmLOGyb86XrDPXPtCLwsuqPkMdgRZKjCtoAP_Vd6F3mtcOpMSXujWBvYzaqN_5Hc6ziFhvdlTY5GPyeLKSGdG218NdQH_Yj6rIjiTBdXivq1JoGUJJVlkFwpm9zJinb_Txj2Ei-xrXxNqCff7hh5NMUH_lX-007cwpDMxjI6Ig0B1bY5YGHjAbP_TR3iyxAVTHS8i89dS7RQQ7U_DAVBXScrMRcWj68UiIjdlphE2DyPo8n58CG772qP33K_dGagUju_ceSq_nozlFBsknNnWci0CRW7rnMBQ",
+      "places/ChIJoxOHaQRx1oYRlqZX2oL7b6M/photos/Af18TIpAQTInHYI48f9H-wcSHGQQ2B_erislx_QyvS8k1K8gsEOZ1__N8WIWUPat1kyWHP4tCKrb0uWXFvfX-eVfs00nCBJVL6hhYn8isWWDgV3aI4jLt8frcJfD7CMtl8B5bQGfLB_kMGgFhWXOFztEVKeGVEseBEqqPQjKf2DGAgHGgLnHLO7nBFtVBwa9RFC92zsUwFHHrgacNg27BNvNhgyW6Q_3PMNxkOEQXpwWE3ffDZvZtXoemQMq8rG2pb-Wx5ki8btz_nB2rLe4uESqA-yM5_Z5cEr0FpMmtEZxtBIbWhHcDa8pP40TQk1zLEzl0uTKN0-WQHHGa1ZFdI62It8xS_rns11Hb7H56JL8Mb5EHiYFcwUE99OjHZRgQZ2VUiVt6h9fDhgaNkKJlFthq8DF3fXojribqBgpUfd_P8q1tw",
+      "places/ChIJoxOHaQRx1oYRlqZX2oL7b6M/photos/Af18TIpLe5H-tRmidsTZf_xsFK48717nDIB57Cwm82U7fjhkc6ni2-4_Lvf1iG6QcXa6c3SK3b7iySe5U_x1QVq-LNvbNoFGTl6OZMBvOf-LHCQfyhNpO82CIp9rn04CYk6VMJdLUS8WbMHfiCpUQ4DB54B2vrje1tfFn43pURrjOG3Dj4pk9jdeIPJqtpWF0afwcU0KZSc-g8GhTSxlbJbwDpbTEattSMUgFSEwyCAcnHlqD5DzT-4bysm4foxlQ3ZuUQrBjEzovGmjKcdM6FqSwIXtdR1QDoQW9LeXUezOBPcf6ztxx4E_AL05OCrFucb-c72_5NCw-JiRIUmb47-X2m5C0STBVvei5JUCaMDwJBMOFDy5WJrad9uwA495TPm6_4Gi5fT57q_bvrdlpbEmPpELqIfRtqa6hB2dlBoLpI2CsQ"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 80,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "AZ",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Tucson / University of Arizona",
+    "scraped_at": "2026-12-04T19:39:06.176366Z"
+  },
+  {
+    "place_id": "ChIJpYJTXnNv1oYRSO9bMikSItM",
+    "name": "New Delhi Palace-Cuisine Of India",
+    "address": "6751 E Broadway Blvd, Tucson, AZ 85710, USA",
+    "lat": 32.2217189,
+    "lng": -110.84874429999999,
+    "phone": "(520) 296-8585",
+    "website": "http://newdelhipalacetucson.com/",
+    "rating": 4.1,
+    "review_count": 814,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20092:45\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20093:00\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20092:45\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20092:45\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20092:45\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20092:45\u202fPM, 5:00\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: Closed"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 14,
+          "minute": 45
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 45
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 45
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 45
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 45
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJpYJTXnNv1oYRSO9bMikSItM/photos/Af18TIrBCTRZUydvymDw0_3DrLMDxXW06qehMqVvtiLsIqiJ1bpBQjvz1IPfPSR8pc3bEzDaDzGNLCYmgc5XorQl-MVIIMk-LOCDYv3mJr_zG7xRsTIJkyhB39Avnz0pmTmQxsgkD9XGgRKcXz7KadoRum3xnIDdAdIJtGobYU7N_EwQBCl2feqkyHYkP2h5SK8vTfPb6_zvykoixB4n-R-kqMezBPZHZLKeisxZJhi4ZBUxSHy1vtP9dbHVZCJIoWcY_J0LkmRcA3JuthgnMzpYJ5_YeTQbCBSClxJxPY459BFuHykUpEQTP15a5n35xakVAYasPNXVOqOgdE-YPZZfEmzvy0SXUTGQM3GegWjXDF1p_9D3cNCatui7C7YbtHRQGWsraNhwQmPJypkPRd-fo9kHHtu8",
+      "places/ChIJpYJTXnNv1oYRSO9bMikSItM/photos/Af18TIpWqfkQMt_i_d__hOSP_nixQWVniu28_aq736DVfkco7H8OY0XG0HknI7RY7aLbWhcvG9TSBNY1ZWBi0bE0QbVEFdN-tfD-RDVL75Fhan6jDnIZIYQuS1CoMt2TCKNGZSM2Hda_1EHpEUMg2Nt14y-_H-QJtpzNquTFjF1NI9vhtI-8UoueNXCYmaJULWImUx84-2QtSzlErjVHSFRtYrRGJCxnny9ES_fJN6d6K4Cf0Fc0ctuh8JCbCvWUYpFKXFdMSyODPoSc2NfllzwPHvMUcBoiCv_IubaPw9xSUTcRtIAQbyMLAOWwB-rW3EccjGY-5YJKf0asFwpEUTbi5Ucuu0KNaR-tNbhz0Wsv0P46n0GOVBCls7oya75TtATzdBMpcUHZawTF-TIuEeD7zFlWnAyqnqQ-GBe0JuLKfZrD",
+      "places/ChIJpYJTXnNv1oYRSO9bMikSItM/photos/Af18TIrFJ58AyXghp-6GGnRgtSYso7pb-AsxtpaV7aRKOs_VEatWTlTHj-fnpkBmrY1Egy9M5ulGCAIgQdVqgRbL8Ank01xQiWUpri3ws14MH6udLXCpt0it3YBadCVGXG5YJeYYLQaDxXcTolEyLe6TIAtRKGHBVyuy-S_Uhc9CSfAjdki_oH_uuGx1VD84bEIvdHaCJBM74Th4AVOZ_zzVzEePoFUU_WRnN_8nL5XzyGTJXWdPd5vzdsjVuXqVJCnLnGrxS5-baYqwaCq_9zuF50n9LxLyIpoa3wrV9r7wCTKwhSFQwQhiORZQvUr64DzLIIBv8DN4DNmoQTX_G7bnpFlG4WSmEVGFqtKqMs-SA_dUumXoSITDViF2Z2_m1mQN4Uril_cfiQfDowfuS-aBO_2rudkd_oY",
+      "places/ChIJpYJTXnNv1oYRSO9bMikSItM/photos/Af18TIobTVZTs3PyK1RacCSNhrdcxzroGQsYbT7GMXs2OgZP9zyrJEbLL-oR5Po_7bOg4ufDfz2mvaBXNyFhxYMkJyJxNxBGui-2v2g9oPJJMW_yigcSSFJnHonYdTDPZR-nydmi2VOmP0ErwcKO65LJbeFnjgiSGdXqcYsvhV1WwIlG6ESqdFCFD30xWPgvJH3bAC7pekGjAJVH2xkwxHZs35oPgDS78bPtGgEzYdVplDn-NqRCyzw1Hi5wRBbJt3g2wAPF6ggH15STq59eLO43SbSxUjh9XxTDSjszVMvXXHNuabg4jmNlzEF-1VhJvSIFcxFLzhgaYdwh8lVb0e2ivOxRURvTMFH9RR8TG6V86N3R7egQr8I859LrJ2-x4aNSKuWNRVJuWTjN-Wr123_PKjmaYfQ",
+      "places/ChIJpYJTXnNv1oYRSO9bMikSItM/photos/Af18TIr8fLfPZ1rLWMcpZJS3__UMMJP1mpVQmnrHezx51mmrpdA4YcujP6_uu4C7lGOXM6TpMsLw8HZs_VUZ03rBKihnqzgYyNCjwmqR47cafJgQMakP5zJX7YSsDr1idatvo9cvOxAzp7bOyTgrw5WviMOwrGfo4GNODd4Y0op3FODeWgsFoQ0-1Ia85BatxFgirFWcU4MdnyXzup5sfag-3lpMqP95hI5oe8Vt2bOS9J-SU-foZcZGLwU45J2d4649c2g1Be8PxJ240J1dAFj1BMw6Q-uZqq3WPCjMmXKAEzVbwLSpiDbkKP0zXGnamTAexwAgwUcIK0BXmFC3idnx44O7QThquEc7YkKvDzfZiqWsKF3iB_vPcLF2h5-hUhOJzmis10xJwbQv5Zwxlgp2Kol35IM"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "AZ",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Tucson / University of Arizona",
+    "scraped_at": "2026-12-04T19:39:07.566439Z"
+  },
+  {
+    "place_id": "ChIJN3KCE2Bx1oYR64XzZ4Tt1Vw",
+    "name": "Gandhi Cuisine of India",
+    "address": "150 W Fort Lowell Rd, Tucson, AZ 85705, USA",
+    "lat": 32.265337699999996,
+    "lng": -110.97382139999999,
+    "phone": "(520) 292-1738",
+    "website": "http://www.gandhicuisineofindia.com/",
+    "rating": 4.3,
+    "review_count": 827,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJN3KCE2Bx1oYR64XzZ4Tt1Vw/photos/Af18TIquupCf0Cdhx251SSrFakHg-o7IezfA6cc14x1nk8TM3pSr2W1OhFLaGQB7W9xf74zqD52i2OiJCJSkOH2DuXyGig2wwklSm3AIhKLR_LI7CFACSBU1MwOg1b1zwx7HWRits65TEtlSVzPzo6r0sJZeIINdnU2mehmaGj-YcA54k8kxKAO1G1IUskl0MORPtsJzJPPxlGjaT6JpyxTeHlJNcV0Q0xRrqXn_KqY_wTMP3RLLFnhNF2gLmm_34UGC-_f71k-jyIMmPbGoBwRlqBCOmSz-jH4L1fb50Bah3FMmukl-H_jEmkW73K-sOsr9GeTTjSQ71bZqUw2wTu7fFgCE_VQiZXp4X-jSgBaHl5BBEVz-eFQbBO2tyxrTqBTmPHcbafFZr_xZoeodilWfHrbi57UkdC0",
+      "places/ChIJN3KCE2Bx1oYR64XzZ4Tt1Vw/photos/Af18TIp2xqjcsFPQIpd3iFwP3rGRBqeV3ny0jUqh3l-pHZYOsLvWerIGaaeHtXwdSXRouDQQ4Xu_einWwkmaVBgJXCELgLTjnF4EFHFp3VRx5aZpIlecURQJ6vjw3nAGigs2WTGmoJ-pVONJvy3S-EuAzmt4Y-_0ZM3NaZ0nhNpj2FfQ4teRoPJTMrQTvEEJWekH0ifiV4G1RYQHPJO-ZudqQAI3hIBluK1LYwKJFjymOwAbylBfC-fnJmNeJZ0eFKPj_PWOrYSzDAh_lxTDKK7f_9fD-j0DBZ4nHpsSgaQ5HWwAfAPWZW51kdbl9WvCnVWL3mvwDDNNAEw0knwWzqAwSG5AhNOjRkGPBBV8JQ5rBJNsRbluXlbmZq4UcJ1l5u_AcCNZob0rRHGr_F_tVXE4lXEg0uU",
+      "places/ChIJN3KCE2Bx1oYR64XzZ4Tt1Vw/photos/Af18TIrzbb1vDWPeWf6SrXaPl-56I4_f2w0SuzXlrxxSsjYT-E21v3YMH8PTzwp92xBtBX1ZjHdNp2LEg-TiJmdVufvISCTWd7sX-LNTMTJfxo533r4cIrluYFblXD_HIweETnCK-YvtFw2xygn4jTzJ3w1KtaKBvee-bikayHd31DxIhDeELV5eSUyi6yJz90tZ1os7SX09iaLa3KrN1xbB8UgHXDAzNimkzz6HFq9XsoAZ0BjGrsqlbCH3QNaPsrT1dgPgW63rsTa5X0E8FyyR-tNyOgzxVg3veF39HuCA_89Rwp6guaXdeNka0kp7841fszO9ey48-3_BglqS2tUnGkAkI_ghg_fxvneNMbcKHNmSykHKPLg9U3rboa81P-FIbqCrNBnZp2QymTFOHZI2J3fQdcatQ3s9p3TgoImRBbZRjA",
+      "places/ChIJN3KCE2Bx1oYR64XzZ4Tt1Vw/photos/Af18TIrv4dq4mBxUZryW4h_l-wCWKPJezum_sgSergAsUiRiiqRghkyEESAN2pBy1b0pGuC0EJPhWeYvY_DxtSLqpy391P6r9UdEPh9QNp3w4NWPBIdB-rKtXjvejN8ImeG9vqAtXDr09Gj39uqrYKchhLf_LcVtYPIoGGsOEVHFeskr4TaBWa2f5PsF8PpuLVLonMfnF97oss6NZQDRAs-AVi0va6vR802Nz6SBfqQDXbWpe16A3xDxJ7Fns3D4EB_QvZFzHTeYpQN_BSmaeK2FXY2_4HXJCPNKIdLXKeYbQ6f0Q4GXnqy0QzGHFXuetmRYAr8MkoLtzX49MHJAFISIWp4L3mn17pH3PzLqHGHIj75h8y_WUvx8K3LvYEZOuqy-PiwHhLGqJJIRY2LDtp5LoR_K7NIjvXeiUdn6VFxUYl_OWA",
+      "places/ChIJN3KCE2Bx1oYR64XzZ4Tt1Vw/photos/Af18TIqSaNVem0cjflLR2auAxOXd2U5BSSFF42KwbRLu_4MjpkVk4dSyHYT3FsHe2bxPUrPswbK5ALLEhcCH7C8V74nhJJVJU-mMYCckV-wKqR7-opQlbGB2g_Uy1EfeEQVndQviDHiVG1GC6mCenfSKUzvI8zSFk6XHhUMV2ehcyQAzQ8ONOazF2lGC7E7GVypE_wbo0NDA_eTU1lfSFdKWoLOP9E7abo6hAeq_ReWFb8VW-mFUa477e3pOXm5wkHaxxdzxGEYG8iIvnLdx1TF8Q-73TZZ84VTFE6LeVOFWI79OcfNpVuVyeSR54DO1CW-DQMFuaYGSuApRALrox-BrYOyO8UUYz99cTCKV7QYoJHxJNgPcmH69gXmSL0t5gtaD5tB1Pak4eAT-XsC5OLJBIBNGPegB0N79-1N89wnn0bTvYA"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 85,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "negative buffet signals in 1 review(s)",
+      "buffet mentioned in 3/5 reviews",
+      "buffet on website: buffet, lunch buffet",
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "AZ",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Tucson / University of Arizona",
+    "scraped_at": "2026-12-04T19:39:07.866682Z"
+  },
+  {
+    "place_id": "ChIJB02oJjEM1oYRN246rosmbS0",
+    "name": "Flavor of India",
+    "address": "12112 N Rancho Vistoso Blvd #100, Oro Valley, AZ 85755, USA",
+    "lat": 32.4259804,
+    "lng": -110.9591627,
+    "phone": "(520) 544-3005",
+    "website": "https://flavorofindia-az.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+    "rating": 4.3,
+    "review_count": 468,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Tuesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Wednesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Thursday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Friday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Saturday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Sunday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJB02oJjEM1oYRN246rosmbS0/photos/Af18TIrDNTXurRhG5ovR4-SC-gwijQPPWi8kjhWFNycCnJSPkEMxzj0yXw5NEOFhyEjwbO5bivYlF0mXaQ6YQ6tPJ1StodnneiMJsp2fD9oxHWU7zuIH5h_eLeac5rCFtlg7fXej5Qf2D23c6saVIt_gi0wZy7MlzjBkVeVRgPkB7dOGvgL2DiKvTaGmNFp_ACmR9u8EBYHMATic0OGCF2UhUVzr--sVfYsyhFxQVFLyO6KlTDxR2e0ob2D4Au5QLomIK3Ght09DYqUvG4yJVWiEOBCaTYIrMW4hpf-7zm1oWqhq-GMhVtxTfPZ4RVkoR46wdEbmyi4uFfHB5sd7S08WI2aYCFUBgtr0RWlyctzz1CUbXcTmUVFBh1Avnk_06hfYqSxE2WkTwhXRFuUza6vvlZThVKI",
+      "places/ChIJB02oJjEM1oYRN246rosmbS0/photos/Af18TIo_f2mG6FsdeWWhqz0qdKAWcFqPm8tbTScv2KgHweHspy9Ex3GODgD_EUv_c02ulWz_coGUbHdtxe_gpFWa7E_8OWya0llUwe8YCEIipuo23TVn6685bVuwJwR2EOsw-LA8Lt0Kyh2CvfRpAUhucCMsmUa5Nb9X-vKC0eB3T_xjL3SFCMTI99WDIGiRlsmGSnF2e_0Gq8BRTphhAn9VxrrPaYdMnUYh6iG3-074F9U0ErwMVX9tKKF4QeA-oO0npowda465Mek7Omia4homJRmeEeCznPHnynxFh4SCG-td-1t6SILMEZaGY1vnJfy2dKhoN5iX46HUPvR77wwRV5TkMea30jN3UwqQSIioDV53sLIfRnMR1WIh9Z-81FKZNYjMQRfe6F2TXGEodgzKj-te3-uCR0o",
+      "places/ChIJB02oJjEM1oYRN246rosmbS0/photos/Af18TIqOMwyT2IoWftxaBADgx5g71qlmifqpgObJlNDjEjrCWkfehv_i3Ae5lwJu66pMccsRJqgdfU3eeXO0UOggd5_FxtYjRk0RIkBklNriC4BQhW5O9KlwWymPb253k7v4JXrQ0VsQf8ree_K-DTzwx75geOItyxYd_4Dsc8fAY7udFZxeHwjpeqNqNoRFxf7NmsNn19ou4diP49l8HP8RSeXy1TGELM6dIySf5HTwIorHoO-ylDRTEChicrJ9zfIpvMB2rXUQBDCOULZTkuOmQKYmsgsQMjr69Qv-QPORCoSY4-Il825L-y0ZGZEjVKQ1y3CHb7OBmjmkIvNDzqhaW0fR9iAWoIJlg6m8RcEYQANJOJuijzMoM5nEnmPXaCmIHf8j9Zfe1By15ZjG_cTwSDzpInNiaXZEgpqGpA58A3bO",
+      "places/ChIJB02oJjEM1oYRN246rosmbS0/photos/Af18TIoWtlBcVmsIGTBV3fUVl__uK_Pu6KlC_9QZ4ubogKh_rnbKrSfzFkF2-gY1UYPuB_DufRsv_SEDXeVgsbKTcykWC_gYKbvQ1nk-7iPRtQqYaZ7M_n9bSznT7ZAr-oY4h4YIcVNSdwwsvA8dSXXYxsYGtFaqgtzbR0kPhxjKeK6_6m4C7QSpgGIQhje_R_WsikS2NxEtsb3afcvw98sEYk4aqzVUKcdD9Xtsj5h3si7_DbbWBUAGGQeTP2M7OlNzBGpyCaUctNy1nlzJQ5L4uINThiWdScXSJeRow9U_3L5NkeHjr2ZxKP3cnwA_SulYlGzS1lpkAO2niAmyE7gsGZA4jiYdaYu6G3kOAv7tcdZNiYE7y6RFBAOYvVtzqEiaziNFhE7ZUZK06aFRRpNi0lk3PNQ",
+      "places/ChIJB02oJjEM1oYRN246rosmbS0/photos/Af18TIrITF1Tsp9CScNom1M3eetoFgYzaol4uNcHPDhcl3IWh0zc6-35IcxArZteS_uI0YO5FvsVe2ZbYo8zXTENSJJAIPBCveHz26JMm7LWIyDWRgq8IBtShdF120Br_CbSQd3a_Jks02bAqhYTb3PGxmlz7hYUNQgRY3TZkPOJmy3orbPQb2MkD6ycHRu_dZp5JYFtkf08D7Tqm9PYMXvx_3VMDc7W8PWXUgagXv3RAkhJzdbivZ8I6-rvLazIa9Hm6aY0_27ycQcajuhmqJoqO-suKyvKD0_RJ08IpeNNV5ggOzED7VU-4sXfuyqbPeaKxM3fcwDZv0b65EqD1wUotp2fTp30K7OGZ4zy_GWfGSy2S9m_jekJ_11yruYC6bE3B0AgxCiNfhBfBvN5-ubDsv1IKqYarmdzkckZwyUgwbFpQw"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 90,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 2/5 reviews",
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "AZ",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Tucson / University of Arizona",
+    "scraped_at": "2026-12-04T19:39:19.709901Z"
+  }
+]

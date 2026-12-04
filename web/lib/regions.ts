@@ -30,13 +30,15 @@ export interface RegionDef {
 //   (≥ 38.2° west of −121.9°), Sacramento ≥ 38.2° east of −121.9°.
 // FL split: Miami < 27.2°; [27.2°, 29.4°) splits Tampa (< −81.85°) / Orlando (≥ −81.85°);
 //   Jacksonville ≥ 29.4°.
-// OH split: Cincinnati < 39.6° ≤ Columbus < 40.8° ≤ Cleveland. Cincinnati also has N. Kentucky.
+// OH/KY split: Louisville (< 38.6° KY), Cincinnati ([38.6°, 39.6°) OH+KY), Columbus ([39.6°, 40.8°) OH), Cleveland (≥ 40.8° OH).
 // NC split: Charlotte west of −80.0° (plus its South Carolina suburbs), Raleigh–Durham east.
 // PA split: Pittsburgh west of −77.5°, Philadelphia east.
 // NY split: NYC south of 41.8°, Upstate NY (Buffalo/Rochester/Syracuse/Albany) north.
 // WA/OR split: Seattle north of 46.5°, Portland (OR + Vancouver WA) south.
 // IL/MO/KS split: Chicago north of 40.0° (IL), St. Louis south of 40.0° & east of −92.5° (MO + Metro East IL),
 //   Kansas City west of −92.5° (MO + KS).
+// TN split: Memphis west of −88.5°, Nashville east.
+// AZ split: Tucson south of 32.8°, Phoenix north.
 export const REGION_DEFS: Record<string, RegionDef> = {
   dmv:         { states: ["MD", "VA", "DC"], files: ["maryland", "virginia", "dc"] },
   boston:      { states: ["MA"], files: ["massachusetts"] },
@@ -51,9 +53,9 @@ export const REGION_DEFS: Record<string, RegionDef> = {
   miami:       { states: ["FL"], files: ["miami"],        boxes: [{ maxLat: 27.2 }] },
   atlanta:     { states: ["GA"], files: ["atlanta"] },
   bayarea:     { states: ["CA"], files: ["bay_area"],     boxes: [{ minLat: 36, maxLat: 38.2, maxLng: -121.45 }, { minLat: 38.2, maxLng: -121.9 }] },
-  phoenix:     { states: ["AZ"], files: ["phoenix"] },
+  phoenix:     { states: ["AZ"], files: ["phoenix"],      boxes: [{ minLat: 32.8 }] },
   columbus:    { states: ["OH"], files: ["columbus"],     boxes: [{ minLat: 39.6, maxLat: 40.8 }] },
-  cincinnati:  { states: ["OH", "KY"], files: ["cincinnati"], boxes: [{ maxLat: 39.6 }] }, // metro straddles the Ohio River
+  cincinnati:  { states: ["OH", "KY"], files: ["cincinnati"], boxes: [{ minLat: 38.6, maxLat: 39.6 }] }, // metro straddles the Ohio River
   cleveland:   { states: ["OH"], files: ["cleveland"],    boxes: [{ minLat: 40.8 }] },
   austin:      { states: ["TX"], files: ["austin"],       boxes: [{ minLat: 29.85, maxLat: 31.5, maxLng: -96.5 }] },
   sanantonio:  { states: ["TX"], files: ["san_antonio"],  boxes: [{ maxLat: 29.85, maxLng: -96.5 }] },
@@ -72,7 +74,7 @@ export const REGION_DEFS: Record<string, RegionDef> = {
   portland:    { states: ["OR", "WA"], files: ["portland"], boxes: [{ maxLat: 46.5 }] }, // metro crosses into Vancouver WA
   stlouis:     { states: ["MO", "IL"], files: ["st_louis"], boxes: [{ maxLat: 40.0, minLng: -92.5 }] }, // metro crosses into Metro East IL
   kansascity:  { states: ["MO", "KS"], files: ["kansas_city"], boxes: [{ maxLng: -92.5 }] }, // metro straddles MO/KS border
-  nashville:   { states: ["TN"], files: ["nashville"] },
+  nashville:   { states: ["TN"], files: ["nashville"],    boxes: [{ minLng: -88.5 }] },
   saltlakecity:{ states: ["UT"], files: ["salt_lake_city"] },
   ct:          { states: ["CT"], files: ["connecticut"] },
   milwaukee:   { states: ["WI"], files: ["milwaukee"] },
@@ -81,6 +83,12 @@ export const REGION_DEFS: Record<string, RegionDef> = {
   upstateny:   { states: ["NY"], files: ["upstate_ny"],   boxes: [{ minLat: 41.8 }] },
   neworleans:  { states: ["LA"], files: ["new_orleans"] },
   oklahomacity:{ states: ["OK"], files: ["oklahoma_city"] },
+  louisville:  { states: ["KY"], files: ["louisville"],   boxes: [{ maxLat: 38.6 }] },
+  memphis:     { states: ["TN"], files: ["memphis"],      boxes: [{ maxLng: -88.5 }] },
+  omaha:       { states: ["NE"], files: ["omaha"] },
+  tucson:      { states: ["AZ"], files: ["tucson"],       boxes: [{ maxLat: 32.8 }] },
+  albuquerque: { states: ["NM"], files: ["albuquerque"] },
+  birmingham:  { states: ["AL"], files: ["birmingham"] },
 };
 
 export const REGION_KEYS = Object.keys(REGION_DEFS);
