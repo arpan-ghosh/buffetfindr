@@ -1,0 +1,1956 @@
+[
+  {
+    "place_id": "ChIJfdnQzMlze0gRA2pHlehp_QE",
+    "name": "Cosmo All You Can Eat World Buffet Restaurant | Preston",
+    "address": "Unit 8, Animate, Tenterfield St, Preston PR1 2BL, UK",
+    "lat": 53.760897299999996,
+    "lng": -2.6999448000000004,
+    "phone": "01772 888833",
+    "website": "https://www.cosmo-restaurants.co.uk/restaurants/preston?utm_source=local&utm_medium=organic&utm_campaign=gmb_preston",
+    "rating": null,
+    "review_count": null,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 4:30 – 9:30 PM",
+      "Tuesday: 4:30 – 9:30 PM",
+      "Wednesday: 4:30 – 9:30 PM",
+      "Thursday: 4:30 – 9:30 PM",
+      "Friday: 2:30 – 10:00 PM",
+      "Saturday: 12:00 – 10:00 PM",
+      "Sunday: 12:00 – 9:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 14,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJfdnQzMlze0gRA2pHlehp_QE/photos/Af18TIpVxJen6ZPhvfTd7Z55b2YjvsikqfinKyxrTXK5ZS52J8QX1ZuyfbJ2EgoAaWLwRM3aWVmOmaDPenpnkpwfOKoBfPTXGLdGTufYFggeFhqWqXzAkzsh1lzZG684HGSCdZ2xB3ot1rJ0ZbDgHNrAnkp3fu_nLd7QwrD-nj3BJIrqzS5db8p1QROgprgGqTpwTvaawhhcnNaYmBIXshCdVtgS4pz-JGL0o6TAP1ertFIOV3oELg19HLtpF9BsVjk61r7GYwIu3n5BILr3WWBHtmwpCSMXZCLw1DDm0xpbZMcvdNPyfD-eDJwFX7HJxlx0JaWi3rAAJZGWBpkDplYrNr4u-eef1o_VK6zxUZb0WjPWkL6lIrYb6sI-8EywiCrK61OzDpsJhpxajU50AwgRLhXaOB_L0belRJ-WjX3WaqKyfw",
+      "places/ChIJfdnQzMlze0gRA2pHlehp_QE/photos/Af18TIqqzIC3JqkA5wBH-E2eT3NxBVVD312bRWyTGMcs4yb3T_WPRwkysxzS8gIiNH3oSmFP0LEta9H54wZ9ytBPEFtIbixTyvgMEgbyYfrRRcjTdVWoKcEaK6GmkThGQNnpvrU9NyOiNYyPrIzlyJANLa5xJthi-kiblMc4nnA8z58X8ISH81U6giPSRy1GPOH9tiAbN8guxYLq1e1XfQAvMTqI0waZJCaUs9wSfhEM3mf6-nNgRrzO7evV_b5PvyrSmCazznjMSQ8fqxavJKZ6D-myh-KW1rRFOZOP07a_9Gp8rHdMr_n4x1TQcqrDPbq2ioF5NfoR8WWBAtyM4sDDDWoSrjnO62_TKhc7JqUB4wf64fpHFmI-6PRSdQfbWz0qycjewEj_L4fMePoGXh3u0VhThDdO7RFWXcGC-LfZyYsKeg",
+      "places/ChIJfdnQzMlze0gRA2pHlehp_QE/photos/Af18TIqq7kbEU3WuxQB7W1K3XEv2346Y8EkCLUexI-qTBs6HgMkNQ5j0vzymlkG3QhuoP15U_0bZG7sphK-wbjGI49S19rZDtSfQYIefETfIHm5oeGW2m5Wi6mHW1m7Lg3dWc5xc9Ryw4IyqWID5fDsWk4M4mHhO1lkMdT8ZhPdviB8Zrs6Dg7qO22ma6rw2yY4NVjgwMsVlPm8OhGm1DkG7Q4DpXa0kjDSTWIk_KfXwxHSxmBlUyMgxVLR1WBzGYZemNuYHJOd6GwVYBm-kXjLX-bYk7aPge_iybuljNTbaxVLTabQDHoobLwoFCkyVY6WMFVLR6sFPvCo6hYcaek0bUAMGqI6pC6Nt0KZSDgzAlCDJx4ocmnbE1J7qUbOFj0Tekj_pOyK-Y3kxCglcTp8utXQBDL8IS33qiyZQN-f7n8tNBQ",
+      "places/ChIJfdnQzMlze0gRA2pHlehp_QE/photos/Af18TIoVROgvk3cXKd-AkIhA0skPLyWuXhWPP8N81XOUTfx0mfBf2BS_4BaVhKuBj_DQem_GGCvZgGBxNc1THOD77CotCFAH4CMbvtQRY_K1KWBq5BQiiYZ2viOgD_8HiVZu3sinwR6fL02aLUu2g9Lj6Hn-I0J0Kc0DwvHdCe5QhHMyp5YRlzwoldfsKj_9kD4Zw2PFELvOJoRLyajqvF_V73aBzpJ5RXCiT87VxBKGBr9PlQJlF7emTiZBCBrbS2rxjUD1i3GoZI83r5YBew3Lw0yB5kYVzCt-t4BogSN4sVzAlblkt1AXPtgrf-2KUr5CN4yXBZbbG6ye5ygcskCGCkzWX7NdBcj71cwf2wKk7rweVV5lNZ-wRS-9t6IgRmxONZMe4KF3WmlH7REonNvBcrtSPoQw8ebb5_eIbzadU4I1",
+      "places/ChIJfdnQzMlze0gRA2pHlehp_QE/photos/Af18TIpStKPtfYvSr4ChVEXzf1-epLtbeLTHDvHd5gwliquknl_a1yaM68NI_nXOnIURqVU5B9FjkVJKuizrcHZdCwwFbFgnjNVwQ_925nXMc_kp9pSdGDwNXu51vCAzho4RiVlCS9Z8kbyYo5TEiFAiy8EwPxmceGJsT4glYIyxL4YSbCS9iRKS4IyqYrYSwcYDI5NdiOBlaW6GihBVCh4qCnYgkN7mWCZhXgw3AS5j-0w8q5iFEc0dAQdZB-DwJb6XHul7SmEAcG5gfDW__kxSi67oKSkSQSsYi5la_de7M3cRD1YYUs4An2iHP8OH0L2p6jhDLJU0lve3Co5BMi4CLAZS4cH-b2B8iidxfCAxXSdT6J5GkGJEjXeWbSbDVRYDZRtiTn_5afjLjD--HuYgW4pjx1jX6jzGAAlxZzSHAc7N"
+    ],
+    "types": [
+      "buffet_restaurant",
+      "chinese_restaurant",
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 100,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "'buffet' in restaurant name",
+      "buffet on website: buffet, all you can eat, all-you-can-eat",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "UK",
+    "found_via": "Indian weekend buffet",
+    "search_location": "Blackburn / Accrington",
+    "scraped_at": "2026-12-05T17:31:10.342219Z"
+  },
+  {
+    "place_id": "ChIJDbr-yhQhe0gRReQzHIajX3k",
+    "name": "SK Little India - Authentic Indian Thali Buffet",
+    "address": "The Metquarters, 35 Victoria St, Liverpool L1 6BG, UK",
+    "lat": 53.4071187,
+    "lng": -2.9867222,
+    "phone": "07453 283988",
+    "website": "http://www.sklittleindia.co.uk/",
+    "rating": 4.5,
+    "review_count": 419,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 12:00 – 10:00 PM",
+      "Tuesday: 12:00 – 10:00 PM",
+      "Wednesday: 12:00 – 10:00 PM",
+      "Thursday: 12:00 – 10:00 PM",
+      "Friday: 12:00 – 10:00 PM",
+      "Saturday: 11:30 AM – 10:30 PM",
+      "Sunday: 12:00 – 9:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJDbr-yhQhe0gRReQzHIajX3k/photos/Af18TIqgsxPh1qjRQPHhjICVFjS30B_NQ0Lki1lj_vZRye8g3MiIQpj4a-GkC38iJ0geYAF70GXK1Qod2CdDeBDGQmlUFMQeBHDcZFi7GFKNlopVyoicOyvfzY9QnIXzro50UYLlq3Xv9lOAFNVnbZZZTKiUCHrU3RHE3nnLOPL7hgwk70Bm9dd2ed-PvMipUuRKwIWx7f5cXNEvCYjfVoRS0oaDZ9wD6Cd25eTDI6fy232M7Pdx6thT4ikwL2hIyh8D8HdLLbk1gjuqpHdfQdZHQbugTNIqKpXDErwuRqICbaEXX02AHOPCTL3T6cj0rrYS2jtaBEYHZNUYQJt0r-ztMtfqiaJci126H7Iizdxy8C4i6vt-pRcT34byNbamCc6VPfaDNyi5gxiP0W_xIgtYT0GSdjXHotM",
+      "places/ChIJDbr-yhQhe0gRReQzHIajX3k/photos/Af18TIoyIalrfR6st02ennPl5K74z9e7GTYsZmhDQrJc-lMQwqRgjPjYmK2jd5BbXAHP5TkYPvRZiH1SW0iQGTgV3eSKvGTMjHRJZl7HPL8cMG0jycWvgEYfBzLjxwp-Bxtbgfv7hRdfffU441EuDYxJ1olQvxz0Q8MmbD9ajL7diiNOB0xlYHme7XHWojlN-AjQ9KdESXQFmcAmIlYRiTSXeT8Bcx2wPX-vq1IpmCsqh_sO7UCp4ah4xkC1EI7DztMN7dU7BMBig0aiLGX5ijcJG0FQp0nQL-QaUojYo6dWzGVcDs6zFPfYIUJLFLl5J4q60U6bkGcNQcmqMfsmKi1ZVtYtWENV0zUUVO5j0eobPjHFTp4U_yx9B3_ZH5S9zbntPIvLaCoAhzoKtjVVgJDLFQToIYUS9GwM4QHw1uKpu0PuGg",
+      "places/ChIJDbr-yhQhe0gRReQzHIajX3k/photos/Af18TIojvcXQqotJteaIn432GNGM-Yw9RCyklol7xcYrWbHj_uv0ZcvfzREwviBw4bPePCKv3UTyqDWODVLOwQ2rrkuazxHuDdSoVQJew7LTwPRshUc1WRhqW3WnXuyCUo0jazpskZzssuMOv7oqB9TKrrJY8yOkeCzAIf9E8PIbyJ4rYzJfrgEq0eubeoUDYovGVn_SwOhELzJ7OjzOIbPN8wDzWPhxo0NHRP3CxnSC3QB58GX5pVqlPZEWPRxZLvCClX0cjCX_PkrAvhwGDMKIcP2XFxNoXxuoauIOO6-jOzbAE9AKh0FxEtW_3kpgxnI11ZVGZeaQvF-oAzFoI5uWSgdcRCvSvW9fHyfj1w7ry04RNzAwc32M3xI4tJM5cosrSo600bfsHc36aigH_rjWt7y-8g",
+      "places/ChIJDbr-yhQhe0gRReQzHIajX3k/photos/Af18TIrZ4Do7rQSQxkjfrAwh88RwiLqkBic_5eaWtdAdq6Q3lmdz-xbP90pxhT2MkMTHEsgsTTs53Qiq1EghRCW7_YqNFSquNcPJLnzdbgJMjZUEm4GeiryjedZtPTN4Zu8GadiBhDdPor06EgksXuvBwUaJxEE16Z72yfJYdP6jqGkXIOYfOkFPaoJRkOClKrg61CsGSqfpBgYlCH0eQZLCw7UmZbpjn7xqBRXuPg4c4TG5uptaK0e_r3U13AmRDDH-copwsAG5xYUfa-thOjbh9UchBypFfTW-o5qDW-1UhpKobdlwd4tshTtrdB4n9PXxVc8GX75YvYWyt_wylzHoQYY6AzPuhKCSrg6VV4vJ2IyRhGg4Su8kuo3n7GJ2uB5iGwqPQeNYW-IhiLtl2mHZ8p-3OyMtiJUZlWbHzoUWWlP9UQ",
+      "places/ChIJDbr-yhQhe0gRReQzHIajX3k/photos/Af18TIp-4ndJG0PbpWzSj1NRkrj763iHsrS8KOF9hGeyfod0KTCTHaGaPFCNgLZHJaA3QONLyilISNcJ5JBWEN-KhteiHgggDGKmUgYP4VK799OtUP0T0T3SL4gX3wLalgbtnVdRZbamNTPMwMypUPDf61PVO2PNJxMhl-3gjdLYJji4gKizjG6VAkLHGOmGMUZNvSb-upwoJwJst6LlhDXILTgq_qIN6QQnG1Johg6lv7Jm9RIV1r5d_j7-FmGxutrW_ZohgGWEA58Hjy0c7OeawLAeC2_DwrV-U_g8it5eTj43IhrfHXQQnlz1TECISFKICXh-TDqLW37rpfS_KMoINdG6hHxSuaUYQHJ3dg8aYxEKoCMH0OBjUyH186iMW1YPTTDYd2bno-gw2jQDlTI4P2HdoQOYQls"
+    ],
+    "types": [
+      "indian_restaurant",
+      "buffet_restaurant",
+      "meal_takeaway",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 95,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "'buffet' in restaurant name",
+      "buffet mentioned in 2/5 reviews",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "UK",
+    "found_via": "Indian buffet",
+    "search_location": "Central Liverpool / Baltic / Wavertree",
+    "scraped_at": "2026-12-05T17:20:49.896179Z"
+  },
+  {
+    "place_id": "ChIJfeOKXXPbekgRuZN1sH3uxi4",
+    "name": "The Amantola - Indian Restaurant, Bar & Delivery",
+    "address": "Welsh Rd, Deeside, Chester CH5 2RF, UK",
+    "lat": 53.217861199999994,
+    "lng": -3.0014312,
+    "phone": "",
+    "website": "https://amantola.co.uk/",
+    "rating": 4.1,
+    "review_count": 760,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 4:30 – 10:00 PM",
+      "Tuesday: 4:30 – 10:00 PM",
+      "Wednesday: 4:30 – 10:00 PM",
+      "Thursday: 4:30 – 10:00 PM",
+      "Friday: 4:30 – 10:00 PM",
+      "Saturday: 12:00 – 11:00 PM",
+      "Sunday: 12:00 – 10:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 23,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJfeOKXXPbekgRuZN1sH3uxi4/photos/Af18TIoVyDCrW1Zi0dCObcoJg2_IosSL9izeq3QFbgN8YHc5ty2dZdavo_HAn7AU8GizFKMnjH1saq7YTqEQ6octKtgQwe_TYTmqTpQEJwxMZi_8_kHg2DvQmeDJEPY87f-BZbzT-2kGtBmvZ-Ie-_lWzH0sBzQ0JE3LgoT94nmt1__SxsoA6NBtIVNbJ64eix61WpmnifULJtZ7h1BCmS2qyXACdTPTKbwjbnNLe6rGSHAzPlX42spNzAGYaU26QdbuR7gONqRRiVuwbEw9MeHEubciepnskEQhWkorkUZ5vHggciNmObU2FV8AXU6-MdbwICl0l_dG6dRVoBxU_7-pkVz04C0QY-IOLv_KKgbzeaK31Clrfn7tO83FRSaZxyAY8E4kpF1-9jSRTovvvZlv4KXKh1ni1NFUPp7AH3qqZBrF",
+      "places/ChIJfeOKXXPbekgRuZN1sH3uxi4/photos/Af18TIoOY-Qhmw6GXHcLFaiiMjLUXB4fKNCm1q2Ibi2ktkzrT0IfgQm2kS8lllTLpWo4b2puakjQykQpPZK2t1DhjNC7YOqUVfaLO1WIrx6mY1pDR6u0JEHr6q8-apD-5KWPAKDT7TGv5mZ_bOKY14Gam8lKGTHz65uHq0BuN0wFOs5JFuyizAsfVXiLAncCDuR7lzfYPIHZaAeFr3rb6ajSuL9FQokPU1BA7h519HEjIzhboBDHoJPWMis0mgRED0Kibryou7nD5okDQzRDjBgMgYrwiBszwFm3gDdsFKuLgb8WlxkFKiH6_rDcEgmjglc_Wj4qMeY1AJ5JyEhXU8LvjojIWYsPgDbcWIwBaxfP5kFbt8cQz6t0NKX2mwykpnu6WZk6SKNbfZQTraHtaPRaAXruID0",
+      "places/ChIJfeOKXXPbekgRuZN1sH3uxi4/photos/Af18TIooe4ctlcaZFJ5OOAZS01i3DMv6ai096oOkgQdlJbBkrX7FQwS7Ql2qnt-7OxnQw9GVf6mUAB_QlFqpQOapc7uXovv8gMM37bLb_kQygky3KJhpIETIfWZXLQbL_ngHAUa1swR8DMtTiHr8MR3OnXYDlILewCKifW3N-28RNoGNqiI8qFLB6e06WaTBhgBoVRbcs2IB5-Rq5VkExrWA8SdIQu4pw4f-5zAG3iB9as_FFWeA6LfkQKNcHHk6FrRpLpWjtGWhyiAeQgBF5oQEIsqd0r8btOkwBD0pqj3giwBrLz4a5TScOYHWkKqIQrdYs4MzPzZbaZcjyKzRL1Ef9AG4-p5KcgW6oAN55aBvDkWNS2pzRHUub5mScB3HI-1Bg64x0tKjC4Ol0CbQVUFjqCKOf2rT2zo",
+      "places/ChIJfeOKXXPbekgRuZN1sH3uxi4/photos/Af18TIpt3MaivS5TwtW6spEYl7PU5tRWZis545vBUrZymZ_5vmOu0LbiJu751VCyUenEfx05rI5g-E1UT8cpyxFAascKmnA4SxO8bhgPkI4gTgquFFuf8Dm5B0GeLsbWd68CKVzfPvfn1LjeqKICDVNjhDyKLDQa45Kubk8uW8JCyIGr_pA4EqRRwO-_aESXJe1fph-8tX4iNWhpcqKNwBqr31zRk7-ZmWOZptkM1roPUKEKSg414pzZ7Vr-Q6UdY9DA40vOVKwi1_qMV-0o29jdkB6cVmFeNAdEWDv9QW5HLXpbtlLzElqtROXyQk1hYUYO7xzbY7U7iBHYH6Gc74V-zt9J2asta1Gn88nn60SlsAl2iZ1r8lXVN09RANyfxXfhL0FVp4Qa2SUPgWvzb_5A8FhKlj4hWXaO9b3qR9t0Cb-y5Q",
+      "places/ChIJfeOKXXPbekgRuZN1sH3uxi4/photos/Af18TIrSiwkFJSyS2ucXSS-n-UyqAfP07IoK6WA9mFYMDEzq5eL8afMM5vcwBe07MGDbnpYU_YYF5EWwHj8VNLYfBN5PKjyDtNJMOWMXqeoPvc52w5ljTAJi1GIg51uuThuAnh8IEYhqWSoHOEenFJ7EGjd_gbsoBF7nHIKLa8LBgCmX1XISrVUNtwToCHJjncsjw5NiH2WhtXYujDG8KaiuUrg8Dc2LKOChQkZbeaCUnJRy6fcSuvj4rh072ZXwDQdkEQ-y5k-P5sNnauqPv1rGYFvjDiqPVWOYJrYBcD8IUfv2i42WRN5p-XVxJCC09nYgbLfQD4Exp4C0maCauCCbxyaTizKcLmqF76WJQSv3En-T-27_ZilAunnGazWJEZvUGpyxIvnyH1Nx11XlJ4fx74UT4pSbOmRPJuMLl1_CAvu6iA"
+    ],
+    "types": [
+      "indian_restaurant",
+      "asian_restaurant",
+      "buffet_restaurant",
+      "meal_takeaway",
+      "event_venue",
+      "bar",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "buffet_score": 90,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 2/5 reviews",
+      "buffet on website: buffet, all you can eat, all-you-can-eat",
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "UK",
+    "found_via": "Indian buffet",
+    "search_location": "Central Liverpool / Baltic / Wavertree",
+    "scraped_at": "2026-12-05T17:21:40.532548Z"
+  },
+  {
+    "place_id": "ChIJ_87o9A3eekgRt3lqdzvdO3M",
+    "name": "Essence Of Spice",
+    "address": "59-61 Whitby Rd, Ellesmere Port CH65 8AB, UK",
+    "lat": 53.279688,
+    "lng": -2.899494,
+    "phone": "0151 355 9596",
+    "website": "https://essenceofspiceonline.com/",
+    "rating": 4.3,
+    "review_count": 234,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 5:00 – 10:30 PM",
+      "Tuesday: 5:00 – 10:30 PM",
+      "Wednesday: 5:00 – 10:30 PM",
+      "Thursday: 5:00 – 10:30 PM",
+      "Friday: 5:00 – 11:00 PM",
+      "Saturday: 5:00 – 11:00 PM",
+      "Sunday: 1:00 – 10:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 13,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 23,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ_87o9A3eekgRt3lqdzvdO3M/photos/Af18TIqLlxj9nlSJe7GbN0HmMcM0jzQ6YL5pDvO2ivdYK9q4WqDRyqAlYU9WpMXwgwpKuKsIzebBHIAJ68LEW7STvCEZ70cvLY10yjmtjSHru_4NEhUii_k-CMrnVDeQcBX33KhnDQCaq8dvPENTGX4fzSFkGVOWRLAbvERXuJ13avUpG8hR6f60hxm72aq05yyb7dFdVGUkCoLgXH9_nxQUaelDt7UzUwlY-LdHvd1MXv-Ylzjnmtqe1S5z6Xj7bc9ZnMlOgbVQJcvE2fdS4X8KtxP2l4ynBEgqIQstYSKbqCXVgQTS71P9RobWvyn5S9PcMxicAl6NBZiy6XbJEWbs1jdF__kMbXDvVC8BbY9Adx1JnG4jFeaydaTyxjGetH-T9vYPmRvlSerkgyRnrtNXZJRsScIJ",
+      "places/ChIJ_87o9A3eekgRt3lqdzvdO3M/photos/Af18TIpEAwGu1d7Y1ihIjH2wCdiatV1fL4rdwKg7LSzY9IFpXWXYYRBYMBOm_G5JGWjbJaQs9l83BxlS_nXK96U1lDFRInHytC8LoGpT_3zyGKnP7IC5LRjsFtKU6OT5vEnYN53ljCYbhjuXaYFcnBKFmvIF0ItST0fNJsAW6X6tHRDU68GrvzASRnwTAODPQeX5dVvzInqu_r8fgJt3D_J5WHYQ5ErMo6yT-Y1ecZdjm0u_q_Boy8_sbT3v1LhdJ92vksG1n0GnL7Y9Da1iLtYHb5D9DLaj8lJZO6Tg2bwOeTC3HUzzf_lGm__ayIKGVsRc0q5kbIEuoNY7JTtBGvSYT12PlJ7dk_FIGtSXAdyPq2IBmoXefNjndrMc07B1DkagQEaaH-Cm3tPxlMjDQ3bc1SJDUw",
+      "places/ChIJ_87o9A3eekgRt3lqdzvdO3M/photos/Af18TIr2cp76Y-fTrUAK2e-fD5vlkitArQ2pGDFCFulYdGwKBG-GKqc9p8XQn8CBF9eNZLSkwAu2I-i_wXf0Ox6OljOsR0gWlE4ZOos1aBffDIELHcETdLEY8fNN7qeHF_7UVdoJJu9uvCW8B-UQBDnYj6M2_M7-AVLVATubzFuOx7d7K93t0tzo_JYZccYAh139q-dKxhclzTiIdGyAZd-RmGdUMr7OPhDVzYEbdm-OeFwSEYU5dB37P9GS70UpgWwuvKc6Z0q1uHv7U9RtX9Aq4i-RStjcEjUe7KmCNiBRNs8yOVZJcJyNukymUCDbVITyQxLqqTv7Muk8hamOsQZR-wLEehlnifccTB5H7wwFMrfZc1tMWJeXL1YdCB8l8CAoPTFyWw6fP2dNvgbDpQ9AAPAa6_s",
+      "places/ChIJ_87o9A3eekgRt3lqdzvdO3M/photos/Af18TIp2NaBVJiFMffZmOTHSNwM9gZF49_069rkiE5R9xRjHYwtwW4v5bcigFmsTAzhYYoK32SK9ky2FivvosAS7KCBbSc46P7cOl8WRORI4IK-X5u388OfZAX6uZ3vYebsp4_-xJz6ymD7hcNxye3fJ2yUAv8RlOS8t9SVv-Cu-dO-YR2MMZCmvcT3kt6IrRapEHV2KmagpboNsDBkHRf_PnX3-SABv2ong_neDaIOPJkLjicIgwpU6rwQH4K-KQ05XrRNPA9doUGw08oMnJcRUvZmnGj3Fm4aEcGTiU2nQ2Aw6h2Vkgcb5L0C3VFUlBFieVT_lZkU8a1nEiH6zfVNG_j65Iq5JnrbcCHuVrwr-QsTC-sjlC1_t_2bOQIkkJEfcfTAJbEWqDnGS3FjcFl91rE7zXJA3QhpuFDBOtOFgOv3wVQ",
+      "places/ChIJ_87o9A3eekgRt3lqdzvdO3M/photos/Af18TIp3o7-b9_YAwON-u3UqkK2l_QftCbNLGZEdPnewRssYR3Hcrd_olqvqHLywEXRkELUPEsJ1SuOQ1U32gylYE1imY_TKNH6IAqr8lMWn79QhGec9kHb3eQHfFTKA81pGVz7Cwjr9hD3y1cSXtfkxqdqF62FiblmA80CMj_dJB34KC6INhXgue4Tq6lBjCzT1KNtPD-FVM97Jy2RiCFXStj5TbBcWQ6VC8BKU3s_LPBDTESwN5LZ6WeYx9YAZYUbhRZrArbQ83qWPzMidq5X5mQJeKOECibUWtVqSebVLA9uF0s02NHdSFGzID2EwSGh6jU8xxTign4Ea94UkxXtb_8pMz0dIin6ecSPaS9-uOUGq9ipyyzAmTwInbWS0_a7xPxfcwLQiAe7JldZlObiGOUlaxac7tX9F1SKvH7plJa7IpA"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 60,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 3/5 reviews",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "UK",
+    "found_via": "Indian buffet",
+    "search_location": "Central Liverpool / Baltic / Wavertree",
+    "scraped_at": "2026-12-05T17:21:41.925984Z"
+  },
+  {
+    "place_id": "ChIJR_wQqC8he0gRo3zE58zW1cM",
+    "name": "White Tiger Restaurant",
+    "address": "King's Dock, Port of Liverpool, Keel Wharf, Liverpool L3 4FN, UK",
+    "lat": 53.3976719,
+    "lng": -2.9901302,
+    "phone": "0151 669 0525",
+    "website": "https://www.whitetigeruk.com/",
+    "rating": 4.8,
+    "review_count": 370,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 5:00 – 10:00 PM",
+      "Wednesday: 5:00 – 10:00 PM",
+      "Thursday: 5:00 – 10:00 PM",
+      "Friday: 5:00 – 10:00 PM",
+      "Saturday: 12:30 – 10:00 PM",
+      "Sunday: 12:30 – 10:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 12,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 12,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJR_wQqC8he0gRo3zE58zW1cM/photos/Af18TIohcJKaKjpvjZfVHHOcs9zqpQklz9XRGapzVRroZCu7O1u7MT_p7DT4CQRHlXRXRYrWzkySz-ycqf9v07OGfOafVw5s8yPeY1GBVOB_aZEXdMoJWoSZTJeLrqbg4MyOGbX7nj0PT3JoOag8kkRO7qYT8qdwEFgLiDL6k--eXdI45veNJhU9eNHHx3XEJjMSHdr5PDIJC8VaNIix2NdpuFYmPxTpf3Ya0qD7n93HxHmdGsRPA3sKGvfdESOVQ_W66dWjIQ2VeUBgYLw7vitP94WJhEDy2rWIJEm6Vthy3qN7GePn31iV32ouy2OAP0d9fiFAwqEsMq4PBA99cdfE1VtIXzI0JNJgkXqzs-CycTD443i9t6osaazWdkiQfGR23hIXaJbrTOo7gh0rtCuZ9XuiHuNJIqeYgZ0ekUnEU0OXHw",
+      "places/ChIJR_wQqC8he0gRo3zE58zW1cM/photos/Af18TIp6tZWFgJ7gDPfO7RJrHZUjFmXlT429tgxRvVsDaRgvHw4liJSidZ9QK8O42lrLflhqNtKlUccapjbhFjfwF9p9HjhiKGfqDTDcjrmHfq5z2EtFYzVg9_MQNswgxjgdrUG6vvvbtRudWMItwPUlBGwX-4c7hTxjB6wklE_3KipomTXnV-jbOoRk2W_i4EkQ-qm_VqBVXHANWKKawxJbv8Q5EjFCns3_vqyApWFpROlJL4U_J4A4u3haioRreXOKOPbAe1irgcfMDVH2NHI4YiJg6FdRp47YdefXqUvoFi0lJaPiaVUV0EE-eP1D_1EQqzOk9k0xq8DbsAQ3LxjpomSqKL50dRpaYKdIU89zHELM227UgXIWv90oRg0Z3r0InFmWTcySr-pCTS1dgerNtNtWiB6-0ZbesYU1FMBofRDa-Q",
+      "places/ChIJR_wQqC8he0gRo3zE58zW1cM/photos/Af18TIqTqLZk4WEmDRPTtTbA41PlV0ycpK3tB2JxwmAn3DJJPyR8Ad8DW-jXCvA1HmRkiAUET55mGymOrDzHlBltT777eHqh4lvs2jIIvPZkxs-jUFIqT1r9eM1YBaIXMzxni8Bw92o2dvls4E2ulx5XF5ZI_CZQw7eRKCg4RwmxU5RyeYzAqi14_eqZRmULKRJKBWZ9WfLDMmIcaWvta5KwoVBqk0Fs6SknOR7SQJRp8kftiq7z3kur-G-XLN2lUXXlTtpjFdfofG2AZct9qeuYCZsR_G3f28tQaC3pTJHy6kUAOgJZxBw_YuEqK8ki2sePPVFPFzMSv5C5H5tieZi4HTm0NEyOdabY4lNbX-5k1YccjCHLNYCl6EAEEeOGk1lLR4CKqNrc8zfSfWVJQu3hsDrHc5rdf1ARkQndIeZFxKzx",
+      "places/ChIJR_wQqC8he0gRo3zE58zW1cM/photos/Af18TIooQCldzwP0zFSduXm-Jp_YUCzBUvIAzfFBBSeyylL_n1NXhXL1V4kRGQCtuaL_4B7jffQ7ennU4IXcQP9pGub5ia6ciEQ51xF71jY0F9bao3ZdOIg_n8eGa2rpGPoDbsjSmJulqGFm1w9kt8jiMuy8aporyqB04YagdBqyR2DfayQqh2YcyoPNn0WY95PAGO3p4bpqsoLU4T6kP9EctO1ZiAVpV4Ok2I_JSztLX49vegELU3XEGZN8AsetfZtwHFnnzdYHCedqQBBAMwlr2tVdZZeiO6NkmqHzyZjYDyai9-4QWgsIBULgVJCmLgkmmkvlhQbWgAM2lIl8GuEzyps-mYbvHEm0nKtTc0bXe9VO119kyDmx-7rKkpQb-aKqpfGYxbQ3WY8OKHDS45GMxEaUc6gyRsSIOpIvwHngr2XA",
+      "places/ChIJR_wQqC8he0gRo3zE58zW1cM/photos/Af18TIqpbh9xV_bEAXN4wxL5TZnDUGZ984vsgRMeEy6x8nzyaIFg52sSyDnUpDiPmBGyrD4Sa0ELu5dHLZRcWMImUPirubsxC6YUgwUyH_3CFOE03Bm1hvE2Mxr46isTgdzSwsvjk9Ix0nwGKV_r5rBPT4VZdL7I-vnZFCqXKJ3gVZI2sJRyboEPEDCe_oXloy13lrq7VbdoeooeJhSmqzwvq-_ZJZoQfU6LoS6qfj1YmZTDVXBMABE1_Hy06LsY4hHaqyb_dTKAhmEML_h9e6HebPHpK9zrTlhDydxHYIijyRQfsNDUZ5ziG4b05K8ig_c7g0QQ8vXMAhBY3yQrXy0E9UAZvlvwuO0U6pF0Q7xpLCpYOGK-U8bjt4qeBj7FAwcB4AcJcR9Qt7AaTeea0M3Pd_2rhgjoHajdYGxVH092fsFGHQ"
+    ],
+    "types": [
+      "indian_restaurant",
+      "event_venue",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 50,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "UK",
+    "found_via": "Indian buffet",
+    "search_location": "Central Liverpool / Baltic / Wavertree",
+    "scraped_at": "2026-12-05T17:20:50.448840Z"
+  },
+  {
+    "place_id": "ChIJldVutgFye0gRm8qycuW1Nd0",
+    "name": "Sai Surbhi, Indian Restaurant, Fulwood Preston",
+    "address": "323-325 Garstang Rd, Fulwood, Preston PR2 9UP, UK",
+    "lat": 53.7916062,
+    "lng": -2.7140185999999997,
+    "phone": "01772 715000",
+    "website": "https://linktr.ee/saisurbhi",
+    "rating": 4.5,
+    "review_count": 750,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 5:00 – 10:00 PM",
+      "Wednesday: 5:00 – 10:00 PM",
+      "Thursday: 5:00 – 10:00 PM",
+      "Friday: 5:00 – 10:30 PM",
+      "Saturday: 5:00 – 10:30 PM",
+      "Sunday: 5:00 – 10:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJldVutgFye0gRm8qycuW1Nd0/photos/Af18TIq0lIu9LdnlTKE6tbPxhRSsYikPI196qHTqlIp1Qr2yJ_K0PscGPRTBAlcvCn1suXFCeXOuG9XZ0NZp8xdXtd-6qr3Mlt8h7tEPsI74983VTGETbaMHVZ-8hARz8vpJPEU7sex7a5rDyql2-hmdNXCF329YGJBdhFQG-Rd4_PriI4z06gDdJ72CkOzz1EdCSe5w3RyuCq1Q3coI7BL_S46JuuNzSUiDZuY3Uji5BAmRCCK9gxSXkuj35NcRZuS8Gq6W5RvuYEvJBtJaaAyOQeK3qCp-i6VcrWNK1--yuvC-aiH4PxpSac-0SQoNz69v3Me-dDB433MyN09E7Hm0xrzc1zgP10y4dsaBTwv4vcQOrgl1urfx_PYrnPdaepOoPwVp5eh1AWRl2xxsVkEkTCo_p7I",
+      "places/ChIJldVutgFye0gRm8qycuW1Nd0/photos/Af18TIoPLfpxQnlvr4flC5B8J2nnsRa0KLeRfihIXEEB90t1WQlFKjEH-ySw8nJlJrgb1LN09vpBRkJWRZaKhzKhYdOU79RiBQe3Xa7-HCfQ5abA4yYBL1k23ecH86TEIPiz0hN5-sn6E-PByL1iDz8Nk2YFNgj94gqYxDmmoQlwxdRmzUc3KKstOZxZlgVI3kRpZmjqAS09eMONQCbqJSBGh6WjOt_KK-VFZzHdxylohL3UclnSe44rffCx-pbUWwd9eBrHtgg9ChJzP5kasRWwBwMCEH8JN4JiOQo9HSfyJchQzhvMXE-bedFDpUsx7F_YA3SsgLMuETsf8GIpD_S7B4x6rNDCne0u1Hp33TovvqyT-XXlRkQECJSp-kDDTrPQjEelXgYtgDIe2qBr9KUQFouVesw",
+      "places/ChIJldVutgFye0gRm8qycuW1Nd0/photos/Af18TIoVqMQWJn7n6XvL1OuvQTY2qxNtPfXzDP-DeZx2jvEL_Xt7GxkUY8BBYLsEU9XgpnxP-f-3bsKRZDAiAR9SZoVGu4crmUw_6VRYP2hnJZH4iz9sTlmcsiuiWqeXfRwFIjjc_0Ot-sq3CeOUddyDlgd4vqZoY7OrDDDrd6eYQFURmc-3suAhE_E1SHcVmpmLMZbEEcXWuVrgL6GOwz4436WgIpzP3vvFxM5XO_SAOHnCRtwftt3avhyVRBnxUUsZrmDRKQkn4ZzcVt-BYJpQ-1Jcd4w5EUHfptTNxf1n0sfPJw9DZPOFZudqTKvkY9tHa5zwaZ9G0pYC-0z72oGGklmo1aaYY5YsPYkL_XIGk47G_eqZCbtIBWaNEc2tRzmQq0Gzb2XPHBxqrynCJE-9QomnyRey3B0OZPCzNDurxaji",
+      "places/ChIJldVutgFye0gRm8qycuW1Nd0/photos/Af18TIp7vbMOcn_A0yL-QusIHqkb-p5lAax2hJH2KbrLASp6RoCWZG8eKKkg8x1sMu5TofIpjmpvfBDFzF46KmbjVtI5SHp4e5FqgOnJutPQ97H6yAgVPO7MhPiwALGzcFqCrkjn2MjEGv4KRq8LICPKi4Y9xw20wb_aXggpldHqyXVsyJ1BBegROdxqc4VOfZBYKB09fv3N_4fioep9-ZBANA2F0mPFPkJ9GYJvWZ6DNV-JKQXY_9ThGFfl2Y5tpSkEVtNN-0LSYDrXhNhG1iXCc77SJAYs8XaysBsa2AqikjbTuwkL2hoqMtoSKd9eZLWtZ-BZxFG-7HSjzoEHWfz2wVp61bZOx6lYTkAK-MJ0GjRCT60h2aSl4LyjT5DT3ciaVRuWEIMRbFPcoCTephFqOXiNu_nCfzef2DOTSMl8EnaN",
+      "places/ChIJldVutgFye0gRm8qycuW1Nd0/photos/Af18TIr4jB_yUlmQfRuVwDuuC9VoMTO07ruX5oXbHQf2zzcr_zpn_puXn4rsUdcJrAZn2xlKTCXleKmYuBEBCu8vDWqQfBu02RKeWdvBlIe1AU9zakhPq4JdzKh85U0e5jgNDRiu1kWOXt-AYXt3mB1aihOTH52hAlh7NrKL7pw8xdam9MaWRxCjyqJNjNRPqILhauZzG93YiFfmlBCGw05RTpovNvs9-7PNKHgeG8GDSGE55oRuGN9rAt01PPzObT9z_dtUwrKeuyTNSABcrqK-MDaUp0cpFRya8HviUzRJHtlKqyKFhJ5cJAhhKFGyJg5sYPDzFLr-5ZelOrEgqbHMVfU5qy0Br1O8JxJuqo9Z5yQOWLPPpIWauaJdgBK9DF3Mny53fpump3bTc-zthHQuCFXAS_v7BuaCx6ciDq6Gqg5Kmg"
+    ],
+    "types": [
+      "indian_restaurant",
+      "asian_restaurant",
+      "catering_service",
+      "meal_takeaway",
+      "food_delivery",
+      "event_venue",
+      "bar",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "buffet_score": 50,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet on website: ayca",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "UK",
+    "found_via": "Indian buffet",
+    "search_location": "Blackburn / Accrington",
+    "scraped_at": "2026-12-05T17:30:59.710705Z"
+  },
+  {
+    "place_id": "ChIJLUv36yFqe0gRzOVINIUUIq4",
+    "name": "Buraq Indian Restaurant",
+    "address": "7 Blackpool Rd, Kirkham, Preston PR4 2RE, UK",
+    "lat": 53.783812,
+    "lng": -2.9013595,
+    "phone": "01772 681515",
+    "website": "https://www.buraq-kirkham.co.uk/",
+    "rating": 4.5,
+    "review_count": 646,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 4:30 – 11:00 PM",
+      "Tuesday: Closed",
+      "Wednesday: 4:30 – 11:00 PM",
+      "Thursday: 4:30 – 11:00 PM",
+      "Friday: 4:00 PM – 12:00 AM",
+      "Saturday: 4:00 PM – 12:00 AM",
+      "Sunday: 3:00 – 11:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 15,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 0,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJLUv36yFqe0gRzOVINIUUIq4/photos/Af18TIq5imW_u_pzuPs1_v_QO8HmOeu5-Yw5t4Ke9_JuB-guk6s79lChDkRN1_3OniPnL5rOjkT2o-0SjKSZZWzztkfJ3QVkHsB227I86fPvdWvYgoOS-e1azSPD0fMTOtw8dxvJvGxM0009tQ6dmUPrzHdOUjsYaCqwinhplz-s9uBjR-TPgUzuzstQP9apS61_ZMtOF6QD1TM32MwqXzUYUL1B5GvJMEHIXUqfV3j4QjDoFM1jUa3RzUuXp0qx5Mp0Ng8N-oZ0wyQ7ovNiheLzDpIMw6Ck78pBs0SpMeY2T8VXeWo5HKxq_R1E9ZCbPg3Nji2uGOWgm38hu9PL33jwRd98SC11yPZH4l499ghITkjKHjTxJXNNgX3HbUhYQfHfIdRECevAmTZblanKS9DEFKGsIyQqZqY",
+      "places/ChIJLUv36yFqe0gRzOVINIUUIq4/photos/Af18TIqqM2vgcfnHBHWUB0pO5KcvxLyppMEB7-b22a_UBozGLE9tFdVce14bxuI5ZYvvxFQ2iKobWJcK6GoGSMwY3dpJElzbs2GOxUI3O6-RgIIzx9wAt6pvyuqVDBuNp0NuTmwxo6teCi7CrzN0IOL6eMcUnT2wzfQB6Fr1-1kUysEwT_ws3vr0hRHqrS7S1tUJFWPnJdQnOqUASFiISZ9xzHsmCNsHGEzie88lD3gGd88xSoddaUzbKhS8aRPBPBwxYXwav0IqQmOZt4vFNFq7TahoEEPrbZSn1Jiym78BfFm3zE_3mr9hzeQfCiOT21-lu1TtWivayayHdpF1ZdekQabqPjmnI0zZOvIK2ongy2kMMeI5qb_R39IE1DulTHu8nl7SH96ZyE490oLsd7TMdPci2bE",
+      "places/ChIJLUv36yFqe0gRzOVINIUUIq4/photos/Af18TIqMos6k7RPHTG4bidxy1AG_kqeIqlscNidRWPwnigYnHgBlXE4MczD-fjEyZq2FjKH4vhPHizEehRgJ7E9jATJEbCFN9KM8mP_TzhaO7JiYN5aB2evnHdlPwio5SAIg7AE7Cp3lSZQ3maE_D4gAgacrxRP8NFyWRyD7jSdzfF1x2VInmNhDCAFztgIEvIneSV2br-A6YEfD_igIxUwNL1B90AgkNIb4FH7BP6JWdG_AawYmmu2_-Gix64xp8hU274QxfGaewkAAatIP59VIgG9rMwGcTE8umu52LdtrmyOson-D8SSM6Ccfg-vAw3AregwRXzF9XJ2wUaK4576c0LFm6RJkosu4bAZYUcpfXPiEzA5Kv65w6bFSDynOUFc1CXoY3MabGH-zxTNinV3aoYKooxXk02NYXmkZsWeFB0wOdw",
+      "places/ChIJLUv36yFqe0gRzOVINIUUIq4/photos/Af18TIodZq-NFExAEPdu2lqrRapjNN39IMf3Dflo8nSAr1ClVIZHvkrQjHtjuEoomAAQwOOqhPJ8fXgwFOi5VRL9bJwnmn-1vtE_dSk4w9fz6Zr19qbd17kRuYhYtdsb-DK8kFqA-dHxErGyRgEGuOFhrJjQCM3cVWw9WK8neW8B0hAL9yQxRMk-2fLZkzYJd9Cp3v8w2sU4snEHDN9Fm4bx-aOLIF_hWkh1wIt0Dvc__zPhxupCsdM3cqCWHgMvhThd-Pu52FPP4QOsW5MKavqsfBgeMgvf743RkUkt0mX8mkvB1nhJBTaiP0x7AzxbaGc4oe4SZBkG88XJZ7ICC8QC7WPZdqsUJcznLhM78Yelh_9sX7h13mQiwPHB_BWeGaIW2CxL23dVyY8xJS8CEs7hOyf3QZ0Di8DAE9jT_DJu9vnn",
+      "places/ChIJLUv36yFqe0gRzOVINIUUIq4/photos/Af18TIpI7LCYxYielXZYcGZtcz7G5zALzwyz-9_7H3eK9fCYegjl9SarzIQjTuVlin4yRnyrAEsx150u_PFEkk4Q38uQkyCUpRaYh_sGy9JYZDOPSE9huI0vdAfI3XOG31uGuhx7ez1arptBOgdbWSRe4ATe4YoHHL6TR9Ywth_ZkeZLE_Hz-KeFIt9Ur38VDy1fRN1ROxUwDP6qe1A_xcDNukWSQ9n_cyxo6gvIdwG9Ss6MZy86aDhXHru4XoSfm_n0VWMicj6LvncS4iXKxLs2kYaD14otXpn2MfQCuAokURyg3AnWTgMSWSI9C6iuz8ioJ8Bm5woOiv9wfl1F9ScaxJEtCXEvyrWsHoYUoo0uRaxaRkT7OpSVKuIF6Gt5Mr3gqIsByiv_-7mXCXAGk5Nq6kE3orsA5GlreKPuohXiZIx6Ig"
+    ],
+    "types": [
+      "indian_restaurant",
+      "asian_restaurant",
+      "pakistani_restaurant",
+      "meal_takeaway",
+      "meal_delivery",
+      "food_delivery",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 50,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet on website: buffet, all you can eat, all-you-can-eat",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "UK",
+    "found_via": "Indian weekend buffet",
+    "search_location": "Central Liverpool / Baltic / Wavertree",
+    "scraped_at": "2026-12-05T17:22:32.536143Z"
+  },
+  {
+    "place_id": "ChIJnfP6d-wfe0gRc4jkc9o7Pxk",
+    "name": "Khaja Indian takeaway woolton village",
+    "address": "41 Allerton Rd, Woolton, Liverpool L25 7RE, UK",
+    "lat": 53.3743728,
+    "lng": -2.8682846,
+    "phone": "0151 428 9859",
+    "website": "http://khajaindianliverpool.co.uk/contact.html",
+    "rating": 4.8,
+    "review_count": 274,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 5:00 – 10:00 PM",
+      "Tuesday: 5:00 – 10:00 PM",
+      "Wednesday: 5:00 – 10:00 PM",
+      "Thursday: 5:00 – 10:00 PM",
+      "Friday: 5:00 – 10:00 PM",
+      "Saturday: 5:00 – 10:00 PM",
+      "Sunday: 5:00 – 10:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJnfP6d-wfe0gRc4jkc9o7Pxk/photos/Af18TIrITHugAHGTt5LKrBT-EBYO_egS5gcdhnokC8ouo88UfCKDTlM2wINMgQBzRrDk33j-mVfDQ2eS_clFMqVCDMtmgijWY3Tesj6-2RBInQgeNSY0mrCSvzYcZ0yybPBorm21OrUEZfp4LSHIZ7zqxqijUjZXXVhH8aXzmbb7siA_oNDBy482ppx5JQ8U_AbV--w0eBEFCAspwdLxVLt22InhMg7H9-N5uHAHvXJS_x7IMkY28A4QRqy7x-5MDDQkZSqmrTkFHiqt5COj4gGzdgYS6yRjvUT2rjNk5o5395IlxJHuqX90bMTbKlif_u1cTV-c6LvHG0k0vAnKUwIWtzF2awOEkCQxzaJmkyTJa9CfZbGJoXuzE7xFNNsB6uyMKfHYNRW15ajxe-Z_b07WooX4BOzthLY",
+      "places/ChIJnfP6d-wfe0gRc4jkc9o7Pxk/photos/Af18TIrh_EFb5zlo4E7dw1J9m7ApRZF3RCHRX3HSA4jQyOAY6mPp-9PKfVEqUREMog6v_3Ds983ZqCQf-v0vdkgjPwUSDv77M2wQ0Y3krP_u_QcxQo5yQqv3xSlsVQE125ZkWueIAWFWFN2JZdOeuIfZikg7_60TiR3h1podo9jt7DuBe8gjMQ5mnkZuuQUxO5XlkUyPVRTz4ZdVw-yC83ltwJSE5LTg3HZepyV_8L1-8qjikcEi-9dusHq65qSyg7Tc-I9AGKMlceW8uBVnSssbIVELfIH8cjEKR3PlMlUUBLZM6hnUxcW-EdvSnQHWBtddOV1YpLqwv3m7XkMGyRGZ_ROtDvQXtNPy38QZm7WijJyEtCspjUmawt7pAv-xFZOShX8zJyGz3XSwlap99CoGt7b224c",
+      "places/ChIJnfP6d-wfe0gRc4jkc9o7Pxk/photos/Af18TIowt9ew99r9F5ZhptoFbxiNOWkoFAT3JdDUGa0M4csEIYRzRmpAKePvNw-fkhFlQYQlrw7sYlPVU8YF0Ifvcwe4GluU8stULeTfE9ibp6y635SerzuA70GBmLd5ycPyTt98TTWmUMQymPejP-YZkyQZ8TxFycVfkfdiA9cRGLzMpbaCS1f_Wrlcr989iEbxKagOdRtuuPvGJPYuERua5x0y0Ob1c7Ie4mpj-j-Ah1VeiltpJDKZ65lb3pP5nJztanwMWR3wULdwxlTqs9JmrYCdRvPMn5i-R4fH_1R2cTBTORqWJC2ofq8gHgXB7z4QSK2b8bxRzMVSQT83LITxXW6LwpBO3PTqH8FmcDYIU-I2pFq9PIr2Ekjj7y8NrKtUlzVv1dfdu2LjQiy0fu6d0KWV1a3sJEU",
+      "places/ChIJnfP6d-wfe0gRc4jkc9o7Pxk/photos/Af18TIqtkGof86G0S1U3sSobdh1LP5zLkKXcQZfWZt3V3r2gngXO75tTuBOeDZyuLoIux8HL5nBh-0ELw2jNXkYEtU0XBEJQOgc9Yvoes5Qpskkcrk81UZehdnsarv8dwwPqoeTJHdenH3LWdpQLUVC5f_n4jOS6QNIC1YY0QhfTq_VoiVRD1gDV62HmiSK9QSO_sjQ5Rygfg45E5BgixqyIFj12g08mLovoU_46g7PNxpL2HoroL4aUqgKhpj7CD0WFY-cd5NiNxxARiVm5XrHxXbxHRV4IQreagmYhSpEZjnG3JDyaLAK0MFXPM4RKF_BIN4zvJUZ1adYvCkYkVeCIssTnxlD2_F1UR9RW1wKDHDVkIX49fUZ4Yevm53dACHqiyqLh0IWQjEaD_ScyWSF5nBHeS5P5tY0",
+      "places/ChIJnfP6d-wfe0gRc4jkc9o7Pxk/photos/Af18TIqLD6aSETpwXGPhmQz3ESxih4gHgWK_fCki-1Exuh7JUHCuzcIf44SUSHzwiDqu8kcnQHWh4fOQ4Mf0XRQDoyvqnLadT9d45sdJR0AFIHlQjZZSU-1seHyFWVrqVCTUQz_L9Egz2fZmh-uxtfGIcCEkyHaKGzY7LuaBSS1tQTC2RqtfmdVKO4tpLdTAuj6y68HXhgXYMdzH8__GYJcUA_W8fLQiTZCYydovjEe3bjz9NPigg-FMDnCZF_Ky5cs4_oIKQUTjhE6_FBR_ZPV1Ty2kzVhogZeX7zAfH9FFmZY6DZu04CNs7IxSm3_dQ1vel5_IDW1lpC1sUSiYD4gPPgVal7TjgK10aFb3cokyWoDX4fyoGVmiDiFJjsptad6toWghQJihwR-AZmuEiTPUzqZBMHA"
+    ],
+    "types": [
+      "meal_takeaway",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "UK",
+    "found_via": "Indian Sunday buffet",
+    "search_location": "Central Liverpool / Baltic / Wavertree",
+    "scraped_at": "2026-12-05T17:21:32.188826Z"
+  },
+  {
+    "place_id": "ChIJi6CK6Upre0gR2VN97wqvelg",
+    "name": "NAAZ | Indian Cuisine",
+    "address": "140 Station Rd, Hesketh Bank, Preston PR4 6SR, UK",
+    "lat": 53.704737099999996,
+    "lng": -2.8407819,
+    "phone": "01772 811509",
+    "website": "https://naazindiancuisine.co.uk/23659657-09af-4ca2-b2a3-07cb6de7e927",
+    "rating": 4.6,
+    "review_count": 257,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 5:30 – 10:30 PM",
+      "Tuesday: 5:30 – 10:30 PM",
+      "Wednesday: 5:30 – 10:30 PM",
+      "Thursday: 5:30 – 10:30 PM",
+      "Friday: 5:30 – 11:00 PM",
+      "Saturday: 5:30 – 11:00 PM",
+      "Sunday: 1:30 – 11:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 13,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 23,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJi6CK6Upre0gR2VN97wqvelg/photos/Af18TIr8bexWhAVVZiFp3JgFxYMHqcpmF5V7s4QqGBP06GTEGh0FOkqE1qpfA8__EShQVEJuRbGn_svf1p1P0Mv_RKAyGgj7I1I5AL3-wRV1OQCNhXr68Xrtpshz06FxQ8pZliuQla2nKETzDBKVPqGkSbzshvrNX3pFDxN9-5ximFeSOnO78ZHlTJLCXsstRFKJpYsdY5e1VFLDN-cuzCYndHatjYKHGZnBoixJdfQvpta25VRw9AovskriXUEn2ee9PtNw3R134DN_EyuE9ejkznHgp5Yq_BB8ZIln-UJua1AiO6srr4BFPNWe113WJ1jdWtuKO-2uLt6tgN_dhRNxTgBmJaLNLfFrySPS-vM89qc4CDl9qdx2U3OPO1CiQsVBIxOGJH_BCytV2DBYn0xzZvDftkvNrH4",
+      "places/ChIJi6CK6Upre0gR2VN97wqvelg/photos/Af18TIqmp3BG77pDffQfSZ2tTcjNsP8tJjkLzOEDzFbJKvu-lxnz0MlLWsdK91B3IjG1Rv3S79TW4RWr_hhLYdfKTJ8apbpJnu0agoD8sTZolqB5dMK4rsvtbOORd7Rd779przBGevdao-u17m1Ag7L-g8b2O2U7rEc57ljg7qcdou9-9BY66bkK_K0ngux_i22DdBcBtOKtgOCijj8zi9QCIYaPM2WRNoHpGprBolLk9lKM2D_I05nVrAsKxAZQb21nEACZwuOyJOYCE-AUyO-P9fg10V1RiUGHBNCHSQSrDbJm6OwVAT1OyoIZJJluELybvTLsgVCn9vxGZT_3FGsJCA4RNznH3FgLhsNG_C3VRketpAxCNhII8YRDLE3wplZU4ZVyLX8zY45w3oetri1KdvdYMMPc",
+      "places/ChIJi6CK6Upre0gR2VN97wqvelg/photos/Af18TIoRCueIE0ITtQ9VcURXpJ-Cxa2G2HlT0Vhaw3gvSQlRuRDFFR-IB4GwAkElwqr9N0vOy2kkE-zBGiYb-I6OIbvIgazTRofHyYb0p1-NIOhBd2UBDGY45K6V_ZGVj-iieVGc8rO1XLwQoqW7kUxbtqsq60nHJEq46djR2l-qVJBMKW0e0x6PiD2x6cZiqtV2Cwh3CddrpQcSucWn0Rqfokpr9bpT6_IUCwjsGXUSZQBZ6RoXSdEq_pruNoaF5fx7wGLcTijnraZ7jxKp07PhRxakSf_LTNkPsJieXJ_rzgV9TNmAu-B7lNmFmwi5JJygOE28jJLS1JoI8JRRXvm8gGkEzgsjY4HA0xVFAZpoLZHYAAXIiAFwDlU5b9jEghovZPEJmJacJtQkPIFQRUwzuF4q1-LjTr6w6p2av0zxz-ULiQ",
+      "places/ChIJi6CK6Upre0gR2VN97wqvelg/photos/Af18TIrT_yBHNIvbEIMXuWOJl_ZdWhz67N6-qE_Ko4PxfaSpN2CdGdZQF2tuCIbTHQvVfUSmbHNCu4xq5gDHPUa0Gx2vjZBcVQg-N7ae9FrpyyAjgJOF4qJA0_XHrCWXyDfydQfu3JXBzCbCDMv77UuZhQRWhmiQtppI-M3L0ZYuxeWkYmB71WsYFENgeJF462GfD0WVQlwa6sLgGEE-osP338j1U6Taazv97adTu9GcotZEsof6an-MsVbpm4yWFFKSXsZOeshEal3tNT7QU2WzedXg1JLe29ZOJPRn2Kl46Nd5opkvnG-iSxtqmbsXy01uEI9zQ2j1pTa9kjL3iQC1FjYr0GRBJ2vw4kHC2iJCZKOtuNpRXnSIsNSO5NQaG9GmcrymfQ6REjV6v7tiju6KeqMX59A",
+      "places/ChIJi6CK6Upre0gR2VN97wqvelg/photos/Af18TIrwKf9A1DEzjU4kMbLPjZBhUGXnYc-CtflNO65HtwEAKBIW_ddqYouYKlDlV-xYsqbZ83EzTsX20-dswcDb4dbOObuhd6oPJKzjgTtnr2nHHClcS-iM90J-90MuZwQotPc4HJGDdU8Me_iOYqjYT-l9L5ggjH98HOGOuj325Lj9qfQzn3ZzYoDNBc3IkledGGTC3AEhGY7mxd_R7d6IlmphZ8AIXZXD6CS20TSBEjjCAr0r8Gw8ompcTMIwOMXgzV7RmJ8rdCGoA0YdmDUAx53J2_rqyzLT8tuJwi_Pv3MhzBU458PQ0ogQOojlZ1n3OGeDzOhuGoPePK3ShhZvIaUzIQdeas3KIaKAapmUX5O9jovMKGdBCNc_31l63EzPYxRM3-Grru0UT3YZ6h46h2h22tpzn1xAyHMMsVocBGurZg"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "UK",
+    "found_via": "Indian buffet",
+    "search_location": "Preston",
+    "scraped_at": "2026-12-05T17:26:00.954300Z"
+  },
+  {
+    "place_id": "ChIJBU_C8-IRe0gRaW4X4Y5v9tg",
+    "name": "Shri Rama spice",
+    "address": "278 Mossy Lea Rd, Wrightington, Wigan WN6 9RN, UK",
+    "lat": 53.606704699999995,
+    "lng": -2.7016017999999997,
+    "phone": "01257 426648",
+    "website": "https://rivaj-online.co.uk/",
+    "rating": 4.5,
+    "review_count": 567,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 5:00 – 9:00 PM",
+      "Tuesday: 5:00 – 9:00 PM",
+      "Wednesday: 5:00 – 9:00 PM",
+      "Thursday: 5:00 – 9:00 PM",
+      "Friday: 5:00 – 9:30 PM",
+      "Saturday: 4:00 – 9:30 PM",
+      "Sunday: 4:00 – 9:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJBU_C8-IRe0gRaW4X4Y5v9tg/photos/Af18TIoSMESN16h5G4OBMhR6PNKeIL7Ud_nEbnzCGqza_vH03oA3ulfJLXM9BaXjBX0CPfCjXKMXmdWy0nmaNIwUey1t3JFp5uVbGYhdST5mzAt8OccnKPNXXjvbfYcEbDc4VXFim7LPvBqp5sMPSEFJbdtuWw5bvCm0l5lbNwlH7XyOvvtw9PH6uOspMBIUneB6s8n9lStj3eHtt3yc4_U3hhm1IWFhDNgGSR931IRrnYRlDBh80soON6JedhJf40rxGD_LIlBAOnP78lud2Jjoy4R4Mj1NxgDQjN56KBEDblO6ubCUy2TYNbkEXrUypIg6TwV3bANmXRUg-oLbNlV2C6rAuf4YT5330Zz817ngZvjYfJoQE9bipDaXEnFUYeez2UbvzLe7lXfnCkstBrnmF03nGiHr",
+      "places/ChIJBU_C8-IRe0gRaW4X4Y5v9tg/photos/Af18TIodgqFEckXCyaPdkKoObvgZaP2avB_Tlz9j6dzJQGyO72ES33ZE4tYvCVK8RQdap0JGOGFvRzsHqmS10AB2OOGDR5bR0iml-smQzi49J5CUyCIUGQ7zEw4tDgmzflOfIEjIqV0qBtHqFF6Vln6jKKVDa00wETO9_skr4LJvR9xm1sNH09sJ0pj5ZCZh3K1KFelpmLJfinfnxfCtTZHH4TtlUCYFIasbGF9ubcwQvHoUfcEppaoCa0aTMN8VRyLrIgUwlH11oMb55VHfy-zhEueCCj8RMogoyIU_BHK4roF8W7Ywh3_sFLfmSMQjnmiISLayE5haEfT3P1bB40az46dWN2G6aY79fLU9KSpAPul79bbkPr2mZewsmAn-IvwQ08IgPXMa-PV-qS4it5xz8w4pT8aWtqA",
+      "places/ChIJBU_C8-IRe0gRaW4X4Y5v9tg/photos/Af18TIqwGtZ-N67-9ptm6BAyzG7scwgRDjand9gqpQC9LdXWjo4KRlunEx6h_IgAib6MNaGz0vhDTadw0xYouF3RkKTlMLk4BxfGahX8mA39ZfYv_MT-rMCBSQViVu-mAaerzXF43Pu-kMbKqEZTmqgYE8zLyg5E6Cwm-xhz-vbI_Ydt1zgTha65c2Ec5-ZJO6jU7nAofe19VAowgngLhRp1_rVoR1lHeWL6GKquTi3ljM86TqI5RDz_crZetu08sqlyKQihfcOAm0U67JaL-iYB-E4QR-0lmqOEhP6RKoFEk2gvtH4dhgdwDF6bmNK1CZ-KVqddtFzyhJgDFEpFkAwY706CMOCsPhbJzVR3oneBtjlP6hUn1_22_JTs7Uw4FD_zImaeUnkX8PDQWkbhwNT0i6k1V4G0ZnB3bg1pN_8_K50G2Q",
+      "places/ChIJBU_C8-IRe0gRaW4X4Y5v9tg/photos/Af18TIpPJthvRTDY_R7rq0_RtYCLW3tO-RkXPxWuJ3hHW9uOOq2ZHwe5MzQuvzTHFzjSh4fwQzrcvSx4xbeKdBirQLUQGLZfcVfbNPSM2aLhs2nI7r32kS4XQBvElGkVvjytC5tbOsVtBqDOyqvCg6CUZh2AL-s6zNuGQ266eqWCAEQpB65YOErhheHMP-sJYN6ngXZ2YrqmPCBjCi3DsfmZuXdIKD6uzNeZy0kfimSLHD76qcTIHdheUF5cAMfM5Idy4Gfj2wNX7T7wrYqZPsR2e8YoQvwRjyyY5kNOTZKx7T7VOc4Rl3mPp86P8oI7d1Y432Bnu4DPHNftuclzLGPhfPzrcIpGslt4R6SmouEJxutu8IaKj9qVFfpOXhwDUTClpQaPJbdt7-BhH61SQ3SZc6gSwGY",
+      "places/ChIJBU_C8-IRe0gRaW4X4Y5v9tg/photos/Af18TIqluF0m2rzs9wcYutNMfWKPDSfYnYdrRiqyfiDS-7-P50TZBDnUnRklcZxwATzVhksAABoo2y42Jrgol1nUuhC3QEf7IgHsyw4kJSnXfVtBnvMMdk0-rQ07HFkNAasIldUmonbWJq0xkl5dvja6xO3PR9RncM206o1Q1ihr_Npt23VxHFf2B7B3K8P6Hxc_YOGt6qLM5jbaXwbD6dTF3W3c5Sc9JpjyEMdOdDiLe3heN8IBBYmMdNQs0Tjym4ICDjmS6eFlXyrieYCCfOmNDfiVc7YUJ35XWh92uRHIOoMWdQamhgBrmPGQYGFYcR6atz5oez86e4Qmk56vEY1MrA6qT2n3wzZ9lwz04A6sbJUdJszVCVcJ7Rb8jt0QddGr5xsG4dcfkIyeF11kYfoyRmOBjes"
+    ],
+    "types": [
+      "indian_restaurant",
+      "asian_restaurant",
+      "meal_takeaway",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "UK",
+    "found_via": "Indian weekend buffet",
+    "search_location": "Bolton",
+    "scraped_at": "2026-12-05T17:29:39.913980Z"
+  },
+  {
+    "place_id": "ChIJp-q4aQAhe0gRnSoFZBdZi-s",
+    "name": "Royal Shenpagham Bar & Restaurant",
+    "address": "12 Wavertree Rd, Edge Hill, Liverpool L7 1PQ, UK",
+    "lat": 53.405646999999995,
+    "lng": -2.9556432999999998,
+    "phone": "07345 338915",
+    "website": "https://www.royalshenpagham.co.uk/",
+    "rating": 4.5,
+    "review_count": 165,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00 AM – 11:00 PM",
+      "Tuesday: 11:00 AM – 11:00 PM",
+      "Wednesday: Closed",
+      "Thursday: 11:00 AM – 11:00 PM",
+      "Friday: 11:00 AM – 11:00 PM",
+      "Saturday: 11:00 AM – 11:00 PM",
+      "Sunday: 11:00 AM – 11:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 23,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJp-q4aQAhe0gRnSoFZBdZi-s/photos/Af18TIqR_afEow-q4w9_4IyNHmw3AwE9Dp0COHrFq8dsc8QdHst386xS_QHPpFCqbiEdv2-foS_Jqr1fmJwBm3CJkh6OzAuSo3ricS5QuUsqwpi1tsAQrHTyYpnw2wqFwwOCgVvK5MkKYO1b6tLQhnHTHzquBOc7_O1dwQXPi_1wZXvDYR_T4wV412kRjEQRXtw7HerVG0Z-vkSWhLcMeniR1VchYHINSr-RAFyJ7gKX2eSaPw1Rgjso9qaS3zOFLGz-EGI3qyPT4a_deZSLX9A0BaRTH37Kiy3AQfPjkjVHp65Nlp8tKrK_FwGaTlzPe6TjK55JX3lN222zcXJylucob9XCdv0ll3hXc3wzKDjDa-rPgLw1t0vSNacjN7ZtAeqg2stfj5FZ0CEcGDwZA3njWO86lKS8hft5B5h0AF6ST77Qaw",
+      "places/ChIJp-q4aQAhe0gRnSoFZBdZi-s/photos/Af18TIrDU5lTvQhO344elGUQ4UVbDJ2fa5UxSvB7KB6WAD5X1gxF1deCukL_pFBieln1Ktz2e2TPn075b4xq7hHR-nkXXLsBkxTo68WBMU-68GhIhDGoFSI2JdLtsOsAgWbsYFMvlg6x4b_OM3SuLaTSLni7N8HUDQgNeswxuPszWX_9bNAIktG4_x0rfvK61UV1rMHp2rQv-WxZgEoueERrDP_WdyWiTPUaVqdbr7NiOYwX9lDUa5aeIlml7nX1V4WD4YnTCiZBV41pnDIwRxbCQA9I2Bnqvartv0VGhK21MDD-rWyqVUb5icNIYgO_y1Ow2XljXRqqcvQYKlUZf1p7ErpXPV-YamV8z5x1UnUnWDlxJc8Wi7SZS7W1bApqki1nIejZpk3mwJSVvKPwwxY4cD03wXH4scnVE0d_kMwmbj6-bw",
+      "places/ChIJp-q4aQAhe0gRnSoFZBdZi-s/photos/Af18TIqe1nyG4GuwTx0PMROLG7SWTxpvewaAKSFL5W9LRXif4nypZHw4dhSg-uHS24-YZR8wKWBtEa8FeGS1ZbZ6IPcWPuQk0JAnu6axlDHoobBFs80M4fiM1QMz-9qtfXBXA9BAATxxHkwjp9wKEl8rJLg7pkJqa7IenEusPDEUSvgVSbTyAIyGnwkgfTXDRCRzj5wH-ScCy04LNaXn5HD4QLLNs2LGvrPH1tNkoUJgUBIafhr8wS7xQJEsCMLx5JV0-mNgNmlv8Ar1GX6HgA34ftsQdlpzKJUiXjIYc2YNgA3d2AwSb8je2W04LflajpAWuDjC0MT-YFW4XfNz_Xl5e7HxpgubDz8W-EyczW80XswI6SKZTR6NVQ8QE-OLQKvlpWl5YqdyPepXMi6nCu6-ZyE-tDRy9jdls7mLRpKQA32uQg",
+      "places/ChIJp-q4aQAhe0gRnSoFZBdZi-s/photos/Af18TIozqctXBcpR4FMcoYN90uDUdLKpTpbYnUxgwYtO9Dlaj29SL8U_t2Y3jIPRvzR4fb8GG9rrlOU6Ij6xBa_wEcuqpyQFwSHIh5KWcWVze7CkX8s61ik0pXE35Gftu6-3M8L85fFZ3SiKKQNWdGQ6RzxH9WbGKvDzHPlIZVobDTRBe0kQOCybcai0_OKDPSWM1fsFL0DGE-gBk-fn9PRzQSLT_VxTQarZ-EJRSv_wWxUmR3ySje7wxjli6Bh7WxNYbi0HlR9ClD_QRkxMNW0KS_ZP_u8bMYeZgn5KgmFBfSG4Yne-7z7cNYVLOwdn7hkyWWXVaaf4bSQqq5n4V2pSVB2NoA3htrfwc6w7TA6BYVD-jXvUI4XW0XYHdgdK-Ht-xUTRaWMhfUFymMy646Skxr-TcA45dXBlWJwKBFv7kv8o",
+      "places/ChIJp-q4aQAhe0gRnSoFZBdZi-s/photos/Af18TIq0QHouholw9KPpVnpT8yrZlOIQRBlJVn8XzBQv2x8uNFbCyYolVRlA2FS1NAjCLUXvYuVjW26TbGsR1j4rQVXfebAY9BX0_3BgkVC2OiWa18OJdYOzWmEQU5h8bdcjp2MM_wUKBDxQADYEpIQcHrkKm896sQfVffP6r4Ilf0SmtVlk2GIfsDbK0e6IMhzIS9lIBcrNs2pj_ZPywIzIBJl3WihNHD7ybwO_30c5zC5rRoSeaW3tDH7HjmgYXm_YsrGOdDl1mnLosMewWoFdvGBmC18JfNoklq15bDiW4mX7I75jzhRfJO83-Rdz4cAlsxi5jAa5Ku1-mRa8mPcH_Oo_arN-4uNPLJAR2SeSyCT1AA8h4fvoLiHXtyLAZCBFAE5MljgnoanPTumz_KFdT2ReJ2tjkIYjlILtL9FReMeY"
+    ],
+    "types": [
+      "sri_lankan_restaurant",
+      "south_indian_restaurant",
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "UK",
+    "found_via": "Indian buffet",
+    "search_location": "Central Liverpool / Baltic / Wavertree",
+    "scraped_at": "2026-12-05T17:21:03.928811Z"
+  },
+  {
+    "place_id": "ChIJYb40spTFekgR00JqrZAIAFQ",
+    "name": "Ocean Bangladeshi Restaurant &Takeaway",
+    "address": "95 Hawarden Rd, Hope, Wrexham LL12 9NP, UK",
+    "lat": 53.112316799999995,
+    "lng": -3.0331251,
+    "phone": "01978 809245",
+    "website": "https://oceanbangladeshirestaurant.com/?utm_source=GMBwebsite&utm_medium=organic&utm_campaign=Google%20My%20Business",
+    "rating": 4.5,
+    "review_count": 86,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 5:00 – 10:00 PM",
+      "Tuesday: 5:00 – 10:00 PM",
+      "Wednesday: Closed",
+      "Thursday: 5:00 – 10:00 PM",
+      "Friday: 5:00 – 10:00 PM",
+      "Saturday: 5:00 – 10:00 PM",
+      "Sunday: 3:00 – 9:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 15,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJYb40spTFekgR00JqrZAIAFQ/photos/Af18TIpZm0XxmUOinJP2-wqbFgeccXZEYn8maqL95hKW4dIo0U9oWc4_anfVYdrZvYqTfHevVHx37_nhwSI5JWnP4FhT7yNmqk6IrfDR7PtApM9-DRcqVuwYT8uk87ot3zAZMvaFimNk_Bt2j6Wt6m_vDvOsb9sowCiNv3SZggF2JzvhXys_CaN5plDkZOQE538kQcamAaGQEDEcXBmzjf74JBMxI_cdpm7JtC0LpyZy20UYlU2S0Hgyqi_2yoaifz5nH_1ohpUyMFiD-DB1nVniVg2HwALLNv_L8Pu5YmU3NNF1HXctBIcGlAivLDR65nE0_NSq7ILekZgUM4qOhaukpcVH9OWmrFmVr_kh51VMa0x9hL2aIuJB-t0ixiUu1UWt7xSxfwpfHCJNyfREyvR8rDu-gg",
+      "places/ChIJYb40spTFekgR00JqrZAIAFQ/photos/Af18TIoXxpo70WMaS2KwSBMd9xvpUjMXx8mhZ47llfl88O-QtGGZvzpCpSdR7ewHgypM_qvDyaOPUeWuH7u_Q1mdIf2xu6kiU6pdoeAhtq2FZEOgWjLC5kXJ9seXJXtFSBqBaUtMuJoCcjJq4tN4aKowg6Pk986FZG-0pHktkHAy1_Rx4_iRX0rY4AQd39lKcWM63AwjI9ivhAqguH3U_EAsJtXpSQynrinZ2zkovyTaWycfE8ahELewyP6griKdyk9ZYDnBPDkrqt0pyt8EXYsjFpiXSgOT7McF9so1H1WLDxQfkVj5ZYaCWslJZ1vBinozZm8z9GjRp9lbvFwRAhZelT3zEmeZHD0KA21ADrJ9Mc3KJ8OK67RmrF0jg2TLQ7sbHA3EHe9L9CO2v5sjne3kdmF3aTE",
+      "places/ChIJYb40spTFekgR00JqrZAIAFQ/photos/Af18TIqx7WkCHbDIA6MNa4igdRW-h0XGQEVTRnscnUfnrMC9cA2X-ReYHnhZPWAalqiBTnb-hsykbIs1OYaM_Fn3xJt2pxT6jxYFFtUwVJ_HY3lnbim3ewYqieIn-3lFw4cgLNILzvX1BDYEq_742by97uKMIRJvYLy3WBpVweN9FaVH1NTauyfD9oMN74hhGX3wXpUtRX6lz5ZCNG6Rn2XF0Qsn1qP6thlcLZq83N6YO2F2_R3-MLL5A2m1Ds8BMcTDrFzeAgCnB_Pp1gyb31U6JdjmginwOdHjtH5tX86oOff6ZKJ75ikfzMZJtfgl7gpZ4Z353VCu0l1jeYUYVMHnee70e11kE4o5j6dtSlD3gJ6ZU3LWERSDIIcXdhqtHwHy1LP68mh41vdjATW2Ray40mZqufo",
+      "places/ChIJYb40spTFekgR00JqrZAIAFQ/photos/Af18TIrlZMzST3lWoNKfAKzimCikp-YR5yxfWoCnFCSfojCPkeRUzFiJCMmbnALE9Zu8JdWcLNJqvoHQdrFTMTGVKfw-sqhymimukhGRegUxUBiedtChQskSRv5R7tsKprt-mtfEZQ_Oy5UWAmX3a64SPOQrGfyKPWFKWoyY4w2-qqUrzOV3_DnPR92eKAW214To878bFJG0EB3jFQiG1qPSEWQEPi1JfNsoZu6fZFd0dV54PWTzcNCuV5NsuspbIsNstGIYzdFLYktpyJPrY2TrfnuAgjMASPNNLAW_4rfrtHTiVqmpRxh1DkTcPu02aP95r8G1yMLCw4jtkGjE0etCqhpImi_OyddGvr8ZURH5VMWJpfMHvpBnsbAKWoWDuny23KuTEyXdsQslViWQxuV5u2MARyEVjBk",
+      "places/ChIJYb40spTFekgR00JqrZAIAFQ/photos/Af18TIrPAK_b0vgU79NEbjsCRqLtS8aYlMoApXS00oVLOmzztM76ke73NcPlYb7Fan70tl8FkMHavHRgtPtjUv0lKsDKE6W9KROWLmqcFZ09cgt1poQz-q2fZ3XkJOAaoyMZJqngzkU5bnm0_qa6ClLUuMH0Q8p3hLRciz0kPfmP5Tw7G9rmblOAwW73Ckl-xhJl4va45acCMW1OUkWhxuZxF0nNlv9MnkTcE5PKMa99KTQGAXE1o0lDMXZnSP3f1bDClhnLf1tAIWkqgcbmAUBnhS_uwhDpICy63bXxs2yb1MI2zzfk4Sj0g5nlC1M28UBy7f3n54AO90cFNXIQTUAlkS92_iF4fUyca0Onz2kUE12ryEld_mrbSR-rUy2oZDjivAJxj5YKLnAE_1YZofCiKXdSRRhl"
+    ],
+    "types": [
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "UK",
+    "found_via": "Indian Sunday buffet",
+    "search_location": "Central Liverpool / Baltic / Wavertree",
+    "scraped_at": "2026-12-05T17:22:06.373287Z"
+  },
+  {
+    "place_id": "ChIJ5XEsN5sme0gRd7SJECbT6XE",
+    "name": "Magic Spices Indian Restaurant & Takeaway",
+    "address": "225 Seabank Rd, New Brighton, Wallasey CH45 1HE, UK",
+    "lat": 53.431315999999995,
+    "lng": -3.039776,
+    "phone": "0151 691 1919",
+    "website": "http://www.magicspices.co.uk/",
+    "rating": 4.4,
+    "review_count": 520,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 5:00 – 11:00 PM",
+      "Tuesday: 5:00 – 11:00 PM",
+      "Wednesday: 5:00 – 11:00 PM",
+      "Thursday: 5:00 – 11:00 PM",
+      "Friday: 5:00 PM – 12:00 AM",
+      "Saturday: 5:00 PM – 12:00 AM",
+      "Sunday: 5:00 – 11:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 0,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ5XEsN5sme0gRd7SJECbT6XE/photos/Af18TIrABV_tFkfDzVFI8Wh531c7OFnTZuliyNZQu4HrrFUZdtCNHYIm8ve0IMmCDwELgg91U4JeKwkB8oeqjU0mU9gDSV5YfCK0JjkgfUIrcFqtJuOf2qDgHmXm_Ri_YAom50QK5BhmbO2ZWJw5g-VC1vd2M4byBot8q5mZz67AOl7sgrjdHUCO2fDKLyX2BWmSxZecWQbIx791bJO2xu5AydgpCFVFSO_142hcmrtlm8FLNSRV3sXtz3xc8x-hTlpBM-b7C2hx8OLsdKT-B8ZVpWqeAVBQp_RPQmjQkgCiGRBf4Lv8Lptgq_dg-Y198uAqQqBpCyjn_CbKm77F4u_mGfXO3fgBTneVB2t_u3M35AdSmhqX1KSYZjvncR56YK3rg0DLv8GT9Vcy5X2CZqbLayPhp5Q",
+      "places/ChIJ5XEsN5sme0gRd7SJECbT6XE/photos/Af18TIpjhM5MjRDZt2H7J7jxDu6FGCNQuH0WMbtv3bghs-FeLGKXxjnU9Z4CT0-z55EZwjazTCeefj1cNItnqLoxqy4v0AwlIhT-3FWcvrOpFLUumNhLNU-q-IpkYVmirvB2sBnm4NzW9avJ3p_oJ_lJjvVK6XaJ6XtdwHTHunbSJYTLoZQAblBpyOqAScCCrmyOLOlAbqFUAXzDi8tjHiaKOZw-DWhpszj4vaDIhKkrP7xrf1LgJW_6MOhCmY7IXUsRuIM2Pga7CBxPe_WLLgndc12NYfVPt8D3G-iQLN51LRMJijXa2FRaxuUVL_-2_tAWYIoN7TvWPr_Xsh7BEI3zQFWOPQDmb2nINjInQcdyx7i6xPGGbIHBr32FleEr4wdKIp2L1-56WTuGi63B_tSdeYHUibHE5wuo3fdSqMweVXB4gA",
+      "places/ChIJ5XEsN5sme0gRd7SJECbT6XE/photos/Af18TIo053yzQKC32sE4KOmsVxuwmbdnUcoB8dYKDkw49rAFaXw-FudgSAUu1jpbL1EiDtbrP7MKHsllR5FhswqHYbOODGMQ9rvF3OxPE2wbRU_gkfo8Qhh2SoTRywmxNpoF55Q6g9RbUm4tEKHWunTK_5pwJMDRSf-0l-F5F_H3fQCUCPi38BZh2Ey_mQ3CYtzU7cvLgfQaODCtUwPoRBINxYNPuqmSoAQZGitUh7diShdY5QM6GYhhwmXEbIeVVpG7k2GP5cH0sYOFL4VdVDkZ95Wt9jMGjUGLHFRFe39tjjboOzGZ5eitm5JVQbZR1Z-Fmj1bBFW7ekVl80QvAmAx2fq1hpclLPLXs5aH7WGI6poKsdcB0YovYcKilm9EwJjUC2P-nEhX4pFZUWbUxInqH7jlKTcEx_XCLx79XgfC5Ks7UA",
+      "places/ChIJ5XEsN5sme0gRd7SJECbT6XE/photos/Af18TIpeROnOgPKvd0iGj1uWwUXLwPPha7cdTTAAJbRUZOYYJ7VgwOvKBqOp3rgh4ZVA4VIc1j08m90nZrOZ6de_U352pCkhKOB0KNvsuLFv2luWTx76k2sLdzOT8Dc6usprhr3jzVeh1n1Z8tbyX68_FnxstlPXYlFBC-anDUcIFIX-t4bbnNK9bvYil0zM7HdsH4k5Da7A77CnCbI99ioLevygftlnOBH4dKGLCLCEa_O7W4y_QBUh7mx1TsC1rUWVnt6ndpelaMmn0i3i-1xqQVZGuDyyPhsNoZerKzE8W6XJyQbfUNFoK3uFiePCnXNeeAsKt3marxfuj1jTYUXpEGmRI2EYBvDUjAf2S0HuP9O1ZEEGfKXlrbFPkqoQTYYk0gw4qCer3TjOYo5dUaGYW1O5SWLFv7D05HmKELT34-wjIw",
+      "places/ChIJ5XEsN5sme0gRd7SJECbT6XE/photos/Af18TIomD2kY5r1lO8kZcFn6PUI-Wt68K20qrXSHi-pc-D8DDqSj53o6bSNkpDmy4UF5uO5gVE7qFyXE3lkUwfcScbuoyhZATEFmMrBzdGkPS4ve9DhRmml1usLbzX5RzCta0Awv3hWtrxPmSmTyd-WoeDXdJCkHDXFaJURCufeeQAton72YES-3V8EkjkjwZpDdAYUWJqJi3UsAr4FY2Qd9kuF3j5Rtjocib_OsoUQ4a6C-_gh5o2fFopv9K1BgVa76sUd8RihFlVdpcUUJvLXTO2V7YlCr5cCMvFsLfvbuxHgBNmL4deffsTKUZSqflmu6UkpwKX5QjkdHzrqCRNeGv1Py-JrbNQLjvMq-lT1Oum-yw6-QSxyxqDQF870feTIItLX5HiDomQKGdQqF246zcjzzpoeRB26CSNWCfzelBrxMTA"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "UK",
+    "found_via": "Indian buffet",
+    "search_location": "Central Liverpool / Baltic / Wavertree",
+    "scraped_at": "2026-12-05T17:21:44.121874Z"
+  },
+  {
+    "place_id": "ChIJXwoYmesfe0gRZYrxic5xHzQ",
+    "name": "Dostana",
+    "address": "9-11 Allerton Rd, Liverpool L25 7RA, UK",
+    "lat": 53.374762399999994,
+    "lng": -2.8668952,
+    "phone": "0151 421 1264",
+    "website": "https://dostanaliverpool.co.uk/",
+    "rating": 4.3,
+    "review_count": 315,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 5:00 – 11:00 PM",
+      "Wednesday: 5:00 – 11:00 PM",
+      "Thursday: 5:00 – 11:00 PM",
+      "Friday: 5:00 – 11:00 PM",
+      "Saturday: 5:00 – 11:30 PM",
+      "Sunday: 5:00 – 11:30 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 23,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 23,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 23,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJXwoYmesfe0gRZYrxic5xHzQ/photos/Af18TIqhodAsr0PHW1DosmDXe4o0qkUcAwht8PHX-U87J67Pa7FGmLU0KF8I33vBK90rL_qXs1tVI8mbqCZ9QZDupp7XyPbnFoPJXvzFjSBueqVNyaQBeY6veIjb3n5kMOhzZKAcOfWDQUSInjR00RvIIYhqsXLtbj6W_5o7B6VyR2AV2X33E7MU1tjBXuNClBTmdcdaDw5I3bsMhASBKHWK0OJ589Fmp1a5q-abMh6pxppuLYq3mG-bSNFm0BFfcplRSXpvbU9Fsb9U1s0sd0bLDmU72bjl7UbBXtHakqSs_SSk1zF0K0oIeWqy7ousGx0TW1ozdk13z14eTySjezH4gntftfDKnaDZHZQj25IUUYaGU3sy-gYWKalpdKwwpZadUDOIHWInfUnYOlTR5pWama6qp0Mk",
+      "places/ChIJXwoYmesfe0gRZYrxic5xHzQ/photos/Af18TIpoyvEffEK4BQqYdKi7OLgmIP5Pr6lJmnILeFr8p9oXCI061O_JpT-M4djA_eHo56p2Y6RJ0AMhSa4ZzOS9f01hdzHiiLhe-nAJH0w24xRAlvxMBdmaeSlsF0UftG3UMY9lC1ujzlJSc9reYPbhRemPMUofcp6Ho69sMA6edV2cm5Ic7T05B5e-AUm0ymtzKzgjJJE6VUquT93dJJqCB-uBfa5Mje-_2z6wWlgZEsdlKvF3vrxCH1WhGarn-FhSw1ceVZc0b06e73lnD1OHFUPhUYQQ4MtRcXhuGcU39_oYo688IvG8FXtfVncmluR3cGHiZIMAgZIyV_LYB8p6_tZoWCINmQMyR7FLOMeMUJrH1Xyr8pkmUVJ5seuAERgqqqiUvXxlFfIhqd0J6m_JCHTYAmLEcqA",
+      "places/ChIJXwoYmesfe0gRZYrxic5xHzQ/photos/Af18TIp7311E_zhCE_2YkXeGqquMwXzsuhmPI2RVoinXVBOGg8tR2j_C8uNXXIcU6d603HPobSi5wAQam3b_FcleilfFTsbkAzgpTuN-OJO0rBk7yeM0GKBR_NlYIu93QUBQ8ZG0HyiDm_3X5eYlZ-xpgXkQNbztw2SO4tqpIXMU3bUAB9_gTtUfe9MDlUlJwCRXC9LWb8h443NMNKYFl8BU_r63vqaL_-HErjtR8NPB3lJuco9ynt6Z-M-Y-CQ8mXrJumnLlAOkVuu9NXT_3ReUTWi_qDF7SOcyAzWA51FLOk9PhR_W5LoS3xHFh9sVjbvcohdCNIXb_3ptx8Kn1XOiIYaXGKiXMbY-7-3qXt07OqD0X4vJbiCngBxptDHagqaDno9pMR1B3A114QA3tZPeQnKJP5UeXrpx_zpjPCgGyirERg",
+      "places/ChIJXwoYmesfe0gRZYrxic5xHzQ/photos/Af18TIruI1lOToe4E_zDUsGZm5vGIw4sHGBqCP_lwYxcYVreAH3o690uGpQdAf_QgN0shMO3OqLAwwtFcoPu9jOtdfKjWO1FX7qRuS_g0RxzAD1lPkJ9xSybQLh8dV2K4vQw3K7xaWIZjD1yq1Y-B2SgAZRY6kzzvCepKWG3B4at7yEMTrzLCTjAoz0uwncgcpWhWfKPLBXrafnhaNYO_Ji6buG6AgNy-b2NgO9JAy7xmMQsfhS-eepeGEUNItxQ8U6KSF495gDpizbE6XgcX4kmYzv6ihNIKXr1COdQlZ-W9jeoGtnApXdBEZOe3ssVEyMoJe8fV-z7C_3tYc4ehfLdKEZB3Qd6ZqlwsPVhIZ8COKMMfddWhPDW8Fa1MHAHBIpqKjb9enLsQHoUFl7iWu9SD3LGStbdZiHxsfukgvO0mL_z9w",
+      "places/ChIJXwoYmesfe0gRZYrxic5xHzQ/photos/Af18TIpHJQcnC1lbb9c4X1KHYHRVK0VV8mY7KNPuM8gArun-0WB2-91y85pmpf2600BJRR00GunN3qUudPfpd0snyCfq7aB49Cfh97Ln4rG5kow3diHQktDW78JydQITMl3GW36hwg8yOC_08wav8oSJLJOb0D4tI89zRGPppV0xRLMVLcTAFkCcYExweGFicJIIkxoaM7RePStoTydqIjibyBXSBeQB0PutDfO_cxHV44c3tyq4wQhWuB9ZCnpCiifjg3Ywv4HVEUPPmkrR42suD6ab55myB1ZPqrz5kwU_kvs2EqPtIyOpBGe_YRDG0LVKkoH5Jzoa-d9BcD16EVcDP0DLRr6BwhQKcXUpgMlFqfZRL0j5uzw6IJLoit8OnCRB7DEP7IHvQ8jhFAoWWFP5QrjWPj3I"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "UK",
+    "found_via": "Indian buffet",
+    "search_location": "Central Liverpool / Baltic / Wavertree",
+    "scraped_at": "2026-12-05T17:21:58.204283Z"
+  },
+  {
+    "place_id": "ChIJrf90kEXdekgRgb3oOjyPJ18",
+    "name": "The Chester Tandoori",
+    "address": "Chester Tandoori, 39-45 Brook St, Chester CH1 3DZ, UK",
+    "lat": 53.1946373,
+    "lng": -2.886641,
+    "phone": "01244 347410",
+    "website": "https://chester-tandoori.co.uk/",
+    "rating": 3.5,
+    "review_count": 462,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 5:00 PM – 12:00 AM",
+      "Tuesday: 5:00 PM – 12:00 AM",
+      "Wednesday: 5:00 PM – 12:00 AM",
+      "Thursday: 5:00 PM – 12:00 AM",
+      "Friday: 5:00 PM – 12:00 AM",
+      "Saturday: 5:00 PM – 12:00 AM",
+      "Sunday: 1:00 PM – 12:00 AM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 13,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 0,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJrf90kEXdekgRgb3oOjyPJ18/photos/Af18TIqvtwqH9MJaWN1-3qEl_LIAhqXHP1ntFkA74zP90Pz9yCs5x9Kz2OBKGK65fPKODqXXwIOeWoDwR5M6QRHuT_URG50ksfuJCOcrgdYTxLj5fufEgST92ga-wBCLaTtyI91IupW3spVVq1_RvTVbO4COdv6o6MxZXoGMfxUQtkaV95sAKHGUFaltC91IVBlRN3V_ZSiiF-vOPtJrsb08SoJqB-MntbdMgXJxoAZtFJ1kAndfIWTOe0E1XRr5rzPZ6Nj0hbmsI7pDtUv5GTFmpUs5L0E8UAPzN-G0kj_TUS0rCFkB2-G4fnjxpRzBConsSuaizRHNM2yUs2HR2KefARrRAS9Yy3zd7Up85RMnwthttaI45nHJjcGFweVR-ZuqN4MlMHIfmH2kNi9urfZVdeUEIEpcn7Ic-4qvUrvMsEbWLQ",
+      "places/ChIJrf90kEXdekgRgb3oOjyPJ18/photos/Af18TIrTWjvxrxga67DzGdw8b5gLv094zVa1-ygECVLsSxO1UqC9ta0lE5KlT_Ht_3s4DUGJRPynT0-SWlGl74Pl5-tUGHxsVvO-aVeKQ7ewB_1nkZgVt1UO_ijHmafpvyjausOpFrPpKaaKi4pTinuLBBDJgqjQkrrSFjVLCAJHpVw1VjDB5j5p9uYT2sGM3S7TCScJWu6anOqQG2cVvqUXuscqL5j7EBIcl_kYdBbpYmOkF5poiP-_05J8Klk8pipiKHmeBHI3VokYEcG4_McvQTH8BGZVGrYIvBPPEO2h-ok-Zf_B4wFKAkjEtozJqhG0FyntfbDtpe8ittsFjgDrWyPS2fQDVDLaH1Ib5_E1Ly7tu8juwYvO8Rq_fu7FbTBa1EEQna3aWsuS-H7r9ENzoajACdb92odwvomLEbz_9TcnvA",
+      "places/ChIJrf90kEXdekgRgb3oOjyPJ18/photos/Af18TIqw6AQ8_aQBSDwDeYAm_Ga4HQlvp15Vc10GD98zhrAPh14kJfxvPVIHZkjSKlb4SKA_jjSpHbk8Nj6x_uoBQWFLh54ikNNOM4eZoBc6bOk7zj91JSJ3ycd8UTGo2shIfFkGb5KqXnstgvT2FL08U66vx-HG55z2QDTY727OdKb8NlLzH5II87gdZ32Ef-qNAgwKzSGw1Se7nUCwdOsE3YrLrz4H1ps5fVCEsOn55BSwUQT5co0ozF5r9AUS_2mnbf6rJvpAVI9s4qVaRH25hHMb-BtY-YuqoTVpuLSK-iQfvFsuStGrQ4bXS66cGv1fFxYa2X9eQS4hiysz3B6wiTNrK3PRGfx-Tuoq-c2PTn_TuQi1TtjZte0H2qrhd4i9_Uw7zRB3IwZhaqOQtD2dikrWzKjOApKl8KyTeh5I7DlH",
+      "places/ChIJrf90kEXdekgRgb3oOjyPJ18/photos/Af18TIocyoWBkUwdbXn2zQFZTjOh-oaGmGJTG_4Zf4YDWJ7uTo7KmGYCQncF0RY5iIJGevdSrBvuXsY7uFwxTAnQ7x8qe9WAl0qXE0jVkQAjIMGfsC0XNqtMO3nG07TyTFyvTih2vDM4Jx1MClXv65IL837uo5ZLahcNjQxQqy_RzVKsLF5QKOSgGgazDmSuj96DRPwe10dm3p22P7OhTnlWBVgoFIPaTukyfPaROQYcaA58D7o6lF3o4d72yvqUt0J2G7lDMC2nkmihAoNKfLORXaBxc-H8oEUpzco78k0Z0KpgR4ywuxeJacS_KYofhXoFbQUrBDJHMDRIL9e5h5HRJ9roMc-yqdUBEpQn_o5DyuxgLb5dPmFjTSDKtRurnPo3ZnmcI-Jc0r__LOCRFFn0ZpGhClZjEG7_aJ1iAsd3dNb4Vw",
+      "places/ChIJrf90kEXdekgRgb3oOjyPJ18/photos/Af18TIp0_r-Qvobh-tgOYoomW-XP6ypPKBr1SSaheO96IfW24ftQlhTGQ-xc3hx03COZ623reBDbllPLb6gL0deUUnDfoAqsFiyr10Vg4jXY2Lonn0OZDEiEgmYVFyxRjaeP5FhX98sdyi3g3sWGP492glzWMscZbZVglwpKjHBlH1fxOK7Gf__xpgkFtQ41fNyecHMYAkjSVrluDLTH6LL7DM79iKtyrdWxlvKCLUCuaKiF-BRyQ5LTqyaJjK5DeMVBbIKzMZcrsWjpJKxib5fFT22Y3j-xD0kwC8Bv8CCOolfr4a9Mr7jte54_nI8Sp99ykHQn7g3hirHdUiBa7e_ulqmpF_kFBPPRoSjZOag_v53V_OqMXm82R0zUWx4MO4iFTqhcxf4HRPT5Sesa8KqnDcFqV4uf0xE"
+    ],
+    "types": [
+      "indian_restaurant",
+      "asian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "UK",
+    "found_via": "Indian buffet",
+    "search_location": "Central Liverpool / Baltic / Wavertree",
+    "scraped_at": "2026-12-05T17:21:56.846800Z"
+  }
+]

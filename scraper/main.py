@@ -60,14 +60,14 @@ NON_SOUTH_ASIAN_TERMS = [
 
 # Name hints for South Asian places Google doesn't type as indian_restaurant
 SOUTH_ASIAN_NAME_HINTS = [
-    "indian", "india", "nepal", "himalaya", "bangladesh", "pakistan", "lahori",
+    "indian", "india", "nepal", "himalaya", "bangladesh", "pakistan", "lahori", "lahore",
     "sri lanka", "biryani", "tandoor", "tandoori", "curry", "masala", "dosa",
-    "desi", "punjab", "mughal", "tikka", "naan", "saffron", "bombay", "delhi",
+    "desi", "punjab", "mughal", "mogul", "tikka", "naan", "saffron", "bombay", "delhi",
     "mumbai", "chennai", "hyderabad", "kolkata", "bengal", "kebab", "chaat",
     "taj", "indo-", "indo ", "tiffin", "haveli", "namaste", "sherpa", "everest",
-    "gurkha", "maharaja", "nawab", "bawarchi", "darbar", "pakwan", "thali",
+    "gurkha", "maharaja", "nawab", "nawaab", "bawarchi", "darbar", "pakwan", "thali",
     "udupi", "madras", "kerala", "karachi", "kashmir", "jaipur", "chutney",
-    "kathmandu", "dhaka", "lucknow", "deccan", "nizam",
+    "kathmandu", "dhaka", "lucknow", "deccan", "nizam", "balti", "karahi", "dhaba", "shahi",
 ]
 
 SOUTH_ASIAN_TYPES = {
@@ -77,6 +77,7 @@ SOUTH_ASIAN_TYPES = {
     "pakistani_restaurant",
     "bangladeshi_restaurant",
     "sri_lankan_restaurant",
+    "nepalese_restaurant",
 }
 
 # locationBias is only a hint — Google can return places hundreds of miles away
@@ -404,7 +405,9 @@ def _is_south_asian(place: Dict) -> bool:
 
 
 def _state_from_address(address: str, default: str) -> str:
-    """Metros can straddle a state/province line — trust the US ZIP or Canadian postal code."""
+    """Metros can straddle a state/province line — trust the US ZIP, Canadian postal code, or UK suffix."""
+    if address.endswith(", UK") or address.endswith(", United Kingdom"):
+        return "UK"
     m = re.search(r", ([A-Z]{2}) (?:\d{5}|[A-Z]\d[A-Z]\s?\d[A-Z]\d)", address)
     return m.group(1) if m else default
 

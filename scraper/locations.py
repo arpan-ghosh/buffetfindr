@@ -1167,6 +1167,130 @@ WINNIPEG = [
     {"name": "East Winnipeg / St. Vital / Transcona",     "lat": 49.8750, "lng": -97.0650},
 ]
 
+# ── United Kingdom ────────────────────────────────────────────────────────────
+
+LONDON = [
+    # Inner & Central London
+    {"name": "Central London / Brick Lane / Whitechapel", "lat": 51.5190, "lng": -0.0720},
+    {"name": "West End / Soho / Drummond St / Euston",    "lat": 51.5230, "lng": -0.1380},
+    # West & NW London — massive South Asian hubs
+    {"name": "Southall / Hayes",                          "lat": 51.5090, "lng": -0.3760},
+    {"name": "Wembley / Alperton / Kingsbury",            "lat": 51.5560, "lng": -0.2960},
+    {"name": "Harrow / Kenton / Pinner",                  "lat": 51.5800, "lng": -0.3350},
+    {"name": "Ealing / Acton / Greenford",                "lat": 51.5130, "lng": -0.3050},
+    {"name": "Hounslow / Feltham / Twickenham",           "lat": 51.4680, "lng": -0.3620},
+    # East & NE London
+    {"name": "East Ham / Forest Gate / Stratford",        "lat": 51.5390, "lng":  0.0480},
+    {"name": "Ilford / Gants Hill / Barkingside",         "lat": 51.5630, "lng":  0.0760},
+    {"name": "Barking / Dagenham / Romford",              "lat": 51.5550, "lng":  0.1550},
+    {"name": "Enfield / Wood Green / Finchley",           "lat": 51.6150, "lng": -0.1150},
+    # South London
+    {"name": "Tooting / Wimbledon / Balham",              "lat": 51.4280, "lng": -0.1680},
+    {"name": "Croydon / Thornton Heath / Sutton",         "lat": 51.3760, "lng": -0.0980},
+    {"name": "Kingston / Surbiton / New Malden",          "lat": 51.4100, "lng": -0.2950},
+    {"name": "Lewisham / Greenwich / Woolwich",           "lat": 51.4750, "lng":  0.0250},
+    # Home Counties & M25 commuter belt (all lat < 52.1, lng >= -1.55)
+    {"name": "Slough / Windsor / Maidenhead",             "lat": 51.5105, "lng": -0.5950},
+    {"name": "Watford / Borehamwood / St Albans",         "lat": 51.6565, "lng": -0.3903},
+    {"name": "Reading",                                   "lat": 51.4543, "lng": -0.9781},
+    {"name": "Luton",                                     "lat": 51.8787, "lng": -0.4200},
+    {"name": "Milton Keynes",                             "lat": 52.0406, "lng": -0.7594},
+    {"name": "Oxford",                                    "lat": 51.7520, "lng": -1.2577},
+    {"name": "Brighton / Crawley",                        "lat": 50.8225, "lng": -0.1372},
+]
+
+BIRMINGHAM_UK = [
+    {"name": "Central Birmingham / Balti Triangle / Sparkbrook", "lat": 52.4680, "lng": -1.8780},
+    {"name": "Moseley / Kings Heath / Hall Green",        "lat": 52.4350, "lng": -1.8650},
+    {"name": "Handsworth / Aston / Perry Barr",           "lat": 52.5120, "lng": -1.9150},
+    {"name": "Smethwick / West Bromwich / Bearwood",      "lat": 52.5020, "lng": -1.9850},
+    {"name": "Solihull / Shirley",                        "lat": 52.4118, "lng": -1.7776},
+    {"name": "Sutton Coldfield / Erdington",              "lat": 52.5550, "lng": -1.8250},
+    {"name": "Wolverhampton",                             "lat": 52.5862, "lng": -2.1288},
+    {"name": "Walsall",                                   "lat": 52.5860, "lng": -1.9829},
+    {"name": "Dudley / Stourbridge / Halesowen",          "lat": 52.4950, "lng": -2.0900},
+    {"name": "Coventry",                                  "lat": 52.4068, "lng": -1.5197},
+    {"name": "Stoke-on-Trent",                            "lat": 53.0027, "lng": -2.1794},
+]
+
+MANCHESTER = [
+    {"name": "Central Manchester / Rusholme Curry Mile",  "lat": 53.4580, "lng": -2.2280},
+    {"name": "Cheetham Hill / Salford / Broughton",       "lat": 53.5050, "lng": -2.2500},
+    {"name": "Stockport / Cheadle / Didsbury",            "lat": 53.4050, "lng": -2.1850},
+    {"name": "Altrincham / Sale / Trafford",              "lat": 53.4150, "lng": -2.3450},
+    {"name": "Oldham / Ashton-under-Lyne",                "lat": 53.5350, "lng": -2.1050},
+    {"name": "Bolton",                                    "lat": 53.5769, "lng": -2.4282},
+    {"name": "Rochdale / Bury",                           "lat": 53.6050, "lng": -2.2250},
+    {"name": "Blackburn / Accrington",                    "lat": 53.7486, "lng": -2.4849},
+    {"name": "Wigan / Warrington",                        "lat": 53.4700, "lng": -2.5900},
+]
+
+LEEDS = [
+    {"name": "Bradford / Manningham / Leeds Road",        "lat": 53.7960, "lng": -1.7520},
+    {"name": "Central Leeds / Chapeltown / Headingley",   "lat": 53.8050, "lng": -1.5490},
+    {"name": "South Leeds / Dewsbury / Batley",           "lat": 53.7050, "lng": -1.6250},
+    {"name": "Huddersfield / Halifax",                    "lat": 53.6650, "lng": -1.7950},
+    {"name": "Wakefield",                                 "lat": 53.6833, "lng": -1.4977},
+    {"name": "Sheffield",                                 "lat": 53.3811, "lng": -1.4701},
+    {"name": "Rotherham / Doncaster",                     "lat": 53.4650, "lng": -1.2750},
+    {"name": "York",                                      "lat": 53.9591, "lng": -1.0815},
+    {"name": "Hull",                                      "lat": 53.7457, "lng": -0.3367},
+]
+
+LEICESTER = [
+    {"name": "Leicester / Golden Mile / Belgrave Rd",     "lat": 52.6420, "lng": -1.1280},
+    {"name": "South Leicester / Oadby / Wigston / Evington","lat": 52.6050, "lng": -1.0950},
+    {"name": "Loughborough",                              "lat": 52.7721, "lng": -1.2062},
+    {"name": "Nottingham",                                "lat": 52.9548, "lng": -1.1581},
+    {"name": "Derby",                                     "lat": 52.9225, "lng": -1.4746},
+    {"name": "Northampton",                               "lat": 52.2405, "lng": -0.9027},
+    {"name": "Peterborough",                              "lat": 52.5695, "lng": -0.2405},
+    {"name": "Cambridge",                                 "lat": 52.2053, "lng":  0.1218},
+]
+
+GLASGOW = [
+    {"name": "Central Glasgow / West End / Finnieston",   "lat": 55.8642, "lng": -4.2680},
+    {"name": "Southside Glasgow / Pollokshields / Shawlands","lat": 55.8380, "lng": -4.2750},
+    {"name": "East Glasgow / Dennistoun / Bearsden",      "lat": 55.8900, "lng": -4.2400},
+    {"name": "Paisley / Renfrew",                         "lat": 55.8456, "lng": -4.4239},
+    {"name": "East Kilbride / Hamilton",                  "lat": 55.7700, "lng": -4.1100},
+    {"name": "Motherwell / Coatbridge",                   "lat": 55.8150, "lng": -3.9950},
+]
+
+EDINBURGH = [
+    {"name": "Central Edinburgh / Old Town / Newington",  "lat": 55.9480, "lng": -3.1880},
+    {"name": "Leith / Stockbridge / Dalry",               "lat": 55.9620, "lng": -3.1950},
+    {"name": "Livingston / West Lothian",                 "lat": 55.8850, "lng": -3.5150},
+    {"name": "Dunfermline / Fife",                        "lat": 56.0717, "lng": -3.4522},
+    {"name": "Dundee",                                    "lat": 56.4620, "lng": -2.9707},
+]
+
+LIVERPOOL = [
+    {"name": "Central Liverpool / Baltic / Wavertree",    "lat": 53.4050, "lng": -2.9650},
+    {"name": "South Liverpool / Allerton / Lark Lane",    "lat": 53.3750, "lng": -2.9150},
+    {"name": "Birkenhead / Wirral",                       "lat": 53.3900, "lng": -3.0250},
+    {"name": "St Helens / Widnes",                        "lat": 53.4100, "lng": -2.7400},
+    {"name": "Chester",                                   "lat": 53.1934, "lng": -2.8931},
+    {"name": "Preston",                                   "lat": 53.7632, "lng": -2.7031},
+]
+
+BRISTOL = [
+    {"name": "Central Bristol / Clifton / Stapleton Rd",  "lat": 51.4600, "lng": -2.5850},
+    {"name": "East & North Bristol / Filton / Fishponds", "lat": 51.4950, "lng": -2.5450},
+    {"name": "Bath",                                      "lat": 51.3758, "lng": -2.3599},
+    {"name": "Swindon",                                   "lat": 51.5558, "lng": -1.7797},
+    {"name": "Cardiff",                                   "lat": 51.4816, "lng": -3.1791},
+    {"name": "Newport",                                   "lat": 51.5842, "lng": -2.9977},
+    {"name": "Gloucester / Cheltenham",                   "lat": 51.8800, "lng": -2.1600},
+]
+
+NEWCASTLE = [
+    {"name": "Central Newcastle / Jesmond / Westgate Rd", "lat": 54.9783, "lng": -1.6178},
+    {"name": "Gateshead / South Shields",                 "lat": 54.9620, "lng": -1.5500},
+    {"name": "Sunderland",                                "lat": 54.9069, "lng": -1.3838},
+    {"name": "Middlesbrough / Stockton-on-Tees",          "lat": 54.5742, "lng": -1.2350},
+]
+
 STATE_MAP = {
     "maryland":      {"locations": MARYLAND,      "abbr": "MD"},
     "virginia":      {"locations": VIRGINIA,      "abbr": "VA"},
@@ -1226,4 +1350,14 @@ STATE_MAP = {
     "ottawa":        {"locations": OTTAWA,        "abbr": "ON"},
     "montreal":      {"locations": MONTREAL,      "abbr": "QC"},
     "winnipeg":      {"locations": WINNIPEG,      "abbr": "MB"},
+    "london":        {"locations": LONDON,        "abbr": "UK"},
+    "birmingham_uk": {"locations": BIRMINGHAM_UK, "abbr": "UK"},
+    "manchester":    {"locations": MANCHESTER,    "abbr": "UK"},
+    "leeds":         {"locations": LEEDS,         "abbr": "UK"},
+    "leicester":     {"locations": LEICESTER,     "abbr": "UK"},
+    "glasgow":       {"locations": GLASGOW,       "abbr": "UK"},
+    "edinburgh":     {"locations": EDINBURGH,     "abbr": "UK"},
+    "liverpool":     {"locations": LIVERPOOL,     "abbr": "UK"},
+    "bristol":       {"locations": BRISTOL,       "abbr": "UK"},
+    "newcastle":     {"locations": NEWCASTLE,     "abbr": "UK"},
 }

@@ -1,4 +1,4 @@
-export const REGION_GROUPS = ["Northeast", "Midwest", "South", "West", "Canada"] as const;
+export const REGION_GROUPS = ["Northeast", "Midwest", "South", "West", "Canada", "United Kingdom"] as const;
 export type RegionGroup = (typeof REGION_GROUPS)[number];
 
 export interface RegionMeta {
@@ -48,7 +48,7 @@ export const REGION_META: Record<string, RegionMeta> = {
   louisville:   { label: "Louisville", description: "Louisville, St. Matthews, Lexington, and Central Kentucky", group: "South" },
   neworleans:   { label: "New Orleans", description: "New Orleans, Metairie, Baton Rouge, and South Louisiana", group: "South" },
   oklahomacity: { label: "Oklahoma City", description: "Oklahoma City, Edmond, Norman, and Central Oklahoma", group: "South" },
-  birmingham:   { label: "Birmingham", description: "Birmingham, Hoover, Vestavia Hills, and Huntsville", group: "South" },
+  birmingham:   { label: "Birmingham, AL", description: "Birmingham, Hoover, Vestavia Hills, and Huntsville, Alabama", group: "South" },
 
   // West
   bayarea:      { label: "San Francisco Bay Area", description: "the San Francisco Bay Area, Silicon Valley, and the East Bay", group: "West" },
@@ -73,4 +73,16 @@ export const REGION_META: Record<string, RegionMeta> = {
   ottawa:       { label: "Ottawa", description: "Ottawa, Nepean, Barrhaven, Kanata, and Orleans, Ontario", group: "Canada" },
   montreal:     { label: "Montreal", description: "Montreal, Parc-Extension, West Island, Laval, and Brossard, Quebec", group: "Canada" },
   winnipeg:     { label: "Winnipeg", description: "Winnipeg, Pembina Highway, and Manitoba", group: "Canada" },
+
+  // United Kingdom
+  london:       { label: "London", description: "Greater London, Southall, Wembley, Harrow, Ilford, Tooting, Brick Lane, Slough, and Reading", group: "United Kingdom" },
+  birminghamuk: { label: "Birmingham, UK", description: "Birmingham's Balti Triangle, Wolverhampton, Coventry, Walsall, Solihull, and the West Midlands", group: "United Kingdom" },
+  manchester:   { label: "Manchester", description: "Manchester's Curry Mile, Rusholme, Oldham, Bolton, Stockport, Blackburn, and Greater Manchester", group: "United Kingdom" },
+  leeds:        { label: "Leeds & Bradford", description: "Bradford, Leeds, Sheffield, Huddersfield, Dewsbury, Wakefield, and Yorkshire", group: "United Kingdom" },
+  leicester:    { label: "Leicester & East Midlands", description: "Leicester's Golden Mile, Nottingham, Derby, Loughborough, and Northampton", group: "United Kingdom" },
+  glasgow:      { label: "Glasgow", description: "Glasgow, Pollokshields, West End, Paisley, and West Scotland", group: "United Kingdom" },
+  edinburgh:    { label: "Edinburgh", description: "Edinburgh, Leith, Livingston, Dundee, and East Scotland", group: "United Kingdom" },
+  liverpool:    { label: "Liverpool", description: "Liverpool, Birkenhead, Wirral, Chester, and Preston", group: "United Kingdom" },
+  bristol:      { label: "Bristol & Cardiff", description: "Bristol, Cardiff, Bath, Newport, Swindon, and the Southwest", group: "United Kingdom" },
+  newcastle:    { label: "Newcastle", description: "Newcastle upon Tyne, Gateshead, Sunderland, and Middlesbrough", group: "United Kingdom" },
 };

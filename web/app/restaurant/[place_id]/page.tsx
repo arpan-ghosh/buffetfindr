@@ -24,9 +24,19 @@ async function getRestaurant(placeId: string): Promise<Restaurant | null> {
 }
 
 const CANADA_PROVINCES = new Set(["ON", "BC", "AB", "QC", "MB", "SK", "NS", "NB", "NL", "PE"]);
+const UK_POSTCODE_CAPTURE_RE = /\b([A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2})$/i;
 
 function parseAddress(address: string) {
-  const parts = address.split(",").map(s => s.trim());
+  const parts = address.split(",").map(s => s.trim()).filter(Boolean);
+  const last = parts[parts.length - 1] ?? "";
+  if (last === "UK" || last === "United Kingdom") {
+    const street = parts[0] ?? "";
+    const townPart = parts[parts.length - 2] ?? "";
+    const m = townPart.match(UK_POSTCODE_CAPTURE_RE);
+    const postalCode = m ? m[1] : "";
+    const city = (m ? townPart.slice(0, m.index).trim() : townPart) || parts[parts.length - 3] || "";
+    return { street, city, state: "UK", postalCode };
+  }
   const street = parts[0] ?? "";
   const city   = parts[1] ?? "";
   const stateZip = parts[2] ?? "";
@@ -42,6 +52,7 @@ const REGION_LABELS: Record<string, string> = {
   IN: "Indiana", OR: "Oregon", MO: "Missouri", KS: "Kansas", TN: "Tennessee", UT: "Utah", CT: "Connecticut",
   WI: "Wisconsin", LA: "Louisiana", OK: "Oklahoma", NE: "Nebraska", NM: "New Mexico", AL: "Alabama",
   ON: "Ontario", BC: "British Columbia", AB: "Alberta", QC: "Quebec", MB: "Manitoba",
+  UK: "United Kingdom",
 };
 
 const REGION_NAMES: Record<string, string> = {
@@ -57,9 +68,13 @@ const REGION_NAMES: Record<string, string> = {
   milwaukee: "Milwaukee", jacksonville: "Jacksonville", centralvalley: "Central Valley",
   upstateny: "Upstate NY", neworleans: "New Orleans", oklahomacity: "Oklahoma City",
   louisville: "Louisville", memphis: "Memphis", omaha: "Omaha",
-  tucson: "Tucson", albuquerque: "Albuquerque", birmingham: "Birmingham",
+  tucson: "Tucson", albuquerque: "Albuquerque", birmingham: "Birmingham, AL",
   toronto: "Toronto & GTA", vancouver: "Vancouver & Surrey", calgary: "Calgary",
   edmonton: "Edmonton", ottawa: "Ottawa", montreal: "Montreal", winnipeg: "Winnipeg",
+  london: "London", birminghamuk: "Birmingham, UK", manchester: "Manchester",
+  leeds: "Leeds & Bradford", leicester: "Leicester & East Midlands",
+  glasgow: "Glasgow", edinburgh: "Edinburgh", liverpool: "Liverpool",
+  bristol: "Bristol & Cardiff", newcastle: "Newcastle",
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ place_id: string }> }): Promise<Metadata> {
@@ -109,7 +124,12 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
       addressLocality: addr.city || city,
       addressRegion: r.state,
       postalCode: addr.postalCode,
-      addressCountry: CANADA_PROVINCES.has((r.state ?? "").toUpperCase()) ? "CA" : "US",
+      addressCountry:
+        (r.state ?? "").toUpperCase() === "UK"
+          ? "GB"
+          : CANADA_PROVINCES.has((r.state ?? "").toUpperCase())
+            ? "CA"
+            : "US",
     },
     ...(r.phone   ? { telephone: r.phone }   : {}),
     ...(r.website ? { url: r.website }       : {}),

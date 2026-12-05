@@ -98,6 +98,17 @@ export const REGION_DEFS: Record<string, RegionDef> = {
   ottawa:      { states: ["ON"], files: ["ottawa"],       boxes: [{ minLng: -77.5 }] },
   montreal:    { states: ["QC"], files: ["montreal"] },
   winnipeg:    { states: ["MB"], files: ["winnipeg"] },
+  // ── United Kingdom (all state="UK", partitioned by disjoint lat/lng boxes) ──
+  london:       { states: ["UK"], files: ["london"],        boxes: [{ maxLat: 52.1, minLng: -1.55 }] },
+  birminghamuk: { states: ["UK"], files: ["birmingham_uk"], boxes: [{ minLat: 52.1, maxLat: 52.75, maxLng: -1.40 }, { minLat: 52.75, maxLat: 53.1, maxLng: -1.65 }] },
+  manchester:   { states: ["UK"], files: ["manchester"],    boxes: [{ minLat: 53.1, maxLat: 54.5, minLng: -2.65, maxLng: -1.92 }] },
+  leeds:        { states: ["UK"], files: ["leeds"],         boxes: [{ minLat: 53.1, maxLat: 54.5, minLng: -1.92 }] },
+  leicester:    { states: ["UK"], files: ["leicester"],     boxes: [{ minLat: 52.1, maxLat: 52.75, minLng: -1.40 }, { minLat: 52.75, maxLat: 53.1, minLng: -1.65 }] },
+  glasgow:      { states: ["UK"], files: ["glasgow"],       boxes: [{ minLat: 55.2, maxLng: -3.7 }] },
+  edinburgh:    { states: ["UK"], files: ["edinburgh"],     boxes: [{ minLat: 55.2, minLng: -3.7 }] },
+  liverpool:    { states: ["UK"], files: ["liverpool"],     boxes: [{ minLat: 53.1, maxLat: 54.5, maxLng: -2.65 }] },
+  bristol:      { states: ["UK"], files: ["bristol"],       boxes: [{ maxLat: 52.1, maxLng: -1.55 }] },
+  newcastle:    { states: ["UK"], files: ["newcastle"],     boxes: [{ minLat: 54.5, maxLat: 55.2 }] },
 };
 
 export const REGION_KEYS = Object.keys(REGION_DEFS);

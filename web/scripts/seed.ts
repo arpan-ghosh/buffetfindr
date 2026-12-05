@@ -72,7 +72,8 @@ async function seed() {
     "indianapolis", "pittsburgh", "portland", "st_louis", "kansas_city", "nashville", "salt_lake_city", "connecticut",
     "milwaukee", "jacksonville", "central_valley", "upstate_ny", "new_orleans", "oklahoma_city",
     "louisville", "memphis", "omaha", "tucson", "albuquerque", "birmingham",
-    "toronto", "vancouver", "calgary", "edmonton", "ottawa", "montreal", "winnipeg"];
+    "toronto", "vancouver", "calgary", "edmonton", "ottawa", "montreal", "winnipeg",
+    "london", "birmingham_uk", "manchester", "leeds", "leicester", "glasgow", "edinburgh", "liverpool", "bristol", "newcastle"];
   // Optional: `npm run db:seed -- houston dallas` seeds only those states
   const only = process.argv.slice(2);
   const states = only.length ? all.filter(s => only.includes(s)) : all;

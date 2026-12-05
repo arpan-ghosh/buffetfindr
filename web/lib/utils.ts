@@ -45,7 +45,20 @@ export function isOpenNow(restaurant: Pick<Restaurant, "hours">): boolean | null
   return cur >= parse(match[1]) && cur <= parse(match[2]);
 }
 
+const UK_POSTCODE_SUFFIX_RE = /\s+[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i;
+const UK_POSTCODE_ONLY_RE   = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i;
+
 export function cityFromAddress(address: string) {
-  const parts = address.split(",");
-  return parts.length >= 2 ? parts[parts.length - 3]?.trim() ?? parts[0] : parts[0];
+  const parts = address.split(",").map(s => s.trim()).filter(Boolean);
+  if (parts.length === 0) return "";
+  const last = parts[parts.length - 1];
+  if (last === "UK" || last === "United Kingdom") {
+    const townPart = parts[parts.length - 2] ?? "";
+    if (UK_POSTCODE_ONLY_RE.test(townPart)) {
+      return parts[parts.length - 3] ?? townPart;
+    }
+    const stripped = townPart.replace(UK_POSTCODE_SUFFIX_RE, "").trim();
+    return stripped || parts[parts.length - 3] || parts[0];
+  }
+  return parts.length >= 3 ? parts[parts.length - 3] : parts[0];
 }

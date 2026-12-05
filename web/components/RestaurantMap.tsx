@@ -63,6 +63,16 @@ const REGION_VIEW: Record<string, { center: { lat: number; lng: number }; zoom: 
   ottawa:      { center: { lat: 45.38, lng: -75.70  }, zoom: 10 },
   montreal:    { center: { lat: 45.51, lng: -73.62  }, zoom: 10 },
   winnipeg:    { center: { lat: 49.88, lng: -97.15  }, zoom: 10 },
+  london:       { center: { lat: 51.51, lng: -0.15  }, zoom: 10 },
+  birminghamuk: { center: { lat: 52.50, lng: -1.89  }, zoom: 10 },
+  manchester:   { center: { lat: 53.50, lng: -2.25  }, zoom: 10 },
+  leeds:        { center: { lat: 53.72, lng: -1.55  }, zoom: 9  },
+  leicester:    { center: { lat: 52.68, lng: -1.15  }, zoom: 9  },
+  glasgow:      { center: { lat: 55.86, lng: -4.25  }, zoom: 10 },
+  edinburgh:    { center: { lat: 55.95, lng: -3.19  }, zoom: 10 },
+  liverpool:    { center: { lat: 53.41, lng: -2.96  }, zoom: 10 },
+  bristol:      { center: { lat: 51.48, lng: -2.65  }, zoom: 9  },
+  newcastle:    { center: { lat: 54.90, lng: -1.50  }, zoom: 10 },
 };
 
 const MAP_STYLE = [

@@ -9,7 +9,7 @@
 //   lat/lng/delta — map centre and span (degrees) to fly to when selected
 //   aliases — optional extra search terms ("sf", "maryland", …)
 
-export const REGION_GROUPS = ["Northeast", "Midwest", "South", "West", "Canada"] as const;
+export const REGION_GROUPS = ["Northeast", "Midwest", "South", "West", "Canada", "United Kingdom"] as const;
 export type RegionGroup = (typeof REGION_GROUPS)[number];
 
 export interface RegionDef {
@@ -58,7 +58,7 @@ export const REGIONS: RegionDef[] = [
   { key: "nashville",    label: "Nashville",     hint: "Tennessee",          group: "South", lat: 36.12, lng: -86.78, delta: 0.8, aliases: ["tn", "tennessee", "brentwood", "franklin"] },
   { key: "memphis",      label: "Memphis",       hint: "West Tennessee",     group: "South", lat: 35.13, lng: -89.86, delta: 0.8, aliases: ["tn", "tennessee", "germantown", "cordova"] },
   { key: "louisville",   label: "Louisville",    hint: "Kentucky",           group: "South", lat: 38.20, lng: -85.62, delta: 1.2, aliases: ["ky", "kentucky", "lexington"] },
-  { key: "birmingham",   label: "Birmingham",    hint: "Alabama",            group: "South", lat: 33.75, lng: -86.78, delta: 1.6, aliases: ["al", "alabama", "hoover", "huntsville"] },
+  { key: "birmingham",   label: "Birmingham, AL", hint: "Alabama",           group: "South", lat: 33.75, lng: -86.78, delta: 1.6, aliases: ["al", "alabama", "hoover", "huntsville"] },
   { key: "miami",      label: "Miami",       hint: "South Florida",   group: "South", lat: 25.85, lng: -80.25, delta: 0.8, aliases: ["fl", "fort lauderdale"] },
   { key: "dallas",     label: "Dallas",      hint: "Dallas–Fort Worth", group: "South", lat: 32.92, lng: -96.85, delta: 0.9, aliases: ["tx", "texas", "dfw", "plano", "irving", "frisco"] },
   { key: "houston",    label: "Houston",     hint: "Texas",           group: "South", lat: 29.72, lng: -95.50, delta: 0.9, aliases: ["tx", "sugar land"] },
@@ -94,6 +94,17 @@ export const REGIONS: RegionDef[] = [
   { key: "ottawa",       label: "Ottawa",         hint: "Eastern Ontario",          group: "Canada", lat: 45.38, lng: -75.70,  delta: 0.8, aliases: ["on", "ontario", "kanata", "barrhaven", "nepean", "orleans", "canada"] },
   { key: "montreal",     label: "Montreal",       hint: "Greater Montreal, Quebec", group: "Canada", lat: 45.52, lng: -73.62,  delta: 0.8, aliases: ["qc", "quebec", "laval", "brossard", "parc-extension", "canada"] },
   { key: "winnipeg",     label: "Winnipeg",       hint: "Manitoba",                 group: "Canada", lat: 49.89, lng: -97.14,  delta: 0.7, aliases: ["mb", "manitoba", "canada"] },
+  // ── United Kingdom ──
+  { key: "london",       label: "London",         hint: "Greater London, Southall & Wembley", group: "United Kingdom", lat: 51.51, lng: -0.15,  delta: 0.9, aliases: ["uk", "england", "southall", "wembley", "harrow", "ilford", "tooting", "brick lane", "slough", "reading", "croydon"] },
+  { key: "birminghamuk", label: "Birmingham, UK", hint: "Balti Triangle & West Midlands",     group: "United Kingdom", lat: 52.50, lng: -1.89,  delta: 0.8, aliases: ["uk", "england", "west midlands", "wolverhampton", "coventry", "walsall", "solihull", "balti"] },
+  { key: "manchester",   label: "Manchester",     hint: "Curry Mile, Oldham & Bolton",        group: "United Kingdom", lat: 53.50, lng: -2.25,  delta: 0.8, aliases: ["uk", "england", "rusholme", "curry mile", "oldham", "bolton", "stockport", "blackburn"] },
+  { key: "leeds",        label: "Leeds & Bradford", hint: "Bradford, Leeds & Sheffield",      group: "United Kingdom", lat: 53.72, lng: -1.55,  delta: 1.0, aliases: ["uk", "england", "yorkshire", "bradford", "sheffield", "huddersfield", "york"] },
+  { key: "leicester",    label: "Leicester",      hint: "Golden Mile, Nottingham & Derby",    group: "United Kingdom", lat: 52.68, lng: -1.15,  delta: 1.0, aliases: ["uk", "england", "east midlands", "nottingham", "derby", "northampton", "loughborough"] },
+  { key: "glasgow",      label: "Glasgow",        hint: "West Scotland & Paisley",            group: "United Kingdom", lat: 55.86, lng: -4.25,  delta: 0.6, aliases: ["uk", "scotland", "pollokshields", "paisley"] },
+  { key: "edinburgh",    label: "Edinburgh",      hint: "East Scotland & Dundee",             group: "United Kingdom", lat: 55.95, lng: -3.19,  delta: 0.6, aliases: ["uk", "scotland", "leith", "dundee"] },
+  { key: "liverpool",    label: "Liverpool",      hint: "Merseyside, Wirral & Preston",       group: "United Kingdom", lat: 53.41, lng: -2.96,  delta: 0.8, aliases: ["uk", "england", "merseyside", "wirral", "birkenhead", "chester", "preston"] },
+  { key: "bristol",      label: "Bristol & Cardiff", hint: "Southwest England & South Wales", group: "United Kingdom", lat: 51.48, lng: -2.65,  delta: 1.0, aliases: ["uk", "england", "wales", "cardiff", "bath", "newport", "swindon"] },
+  { key: "newcastle",    label: "Newcastle",      hint: "Tyneside, Sunderland & Teesside",    group: "United Kingdom", lat: 54.90, lng: -1.50,  delta: 0.8, aliases: ["uk", "england", "gateshead", "sunderland", "middlesbrough", "tyneside"] },
 ];
 
 const BY_KEY = new Map(REGIONS.map(r => [r.key, r]));

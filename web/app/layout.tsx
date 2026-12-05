@@ -7,9 +7,9 @@ const geist = Geist({ subsets: ["latin"], variable: "--font-geist-sans" });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.buffetfindr.com"),
-  title: "BuffetFindr — Find Verified Indian Buffets Across US & Canada",
+  title: "BuffetFindr — Find Verified Indian Buffets Across US, Canada & UK",
   description:
-    "Map and compare 2,000+ verified Indian and South Asian buffet restaurants across 56 metro areas in the US & Canada. Filter by Daily, Weekend-Only, and Weekday lunch buffets with hours, ratings, and directions.",
+    "Map and compare 2,500+ verified Indian and South Asian buffet restaurants across 66 metro areas in the US, Canada & UK. Filter by Daily, Weekend-Only, and Weekday lunch buffets with hours, ratings, and directions.",
   keywords: [
     "indian buffet",
     "indian buffet near me",
@@ -20,25 +20,27 @@ export const metadata: Metadata = {
     "south asian buffet",
     "toronto indian buffet",
     "brampton indian buffet",
-    "vancouver indian buffet",
+    "london indian buffet",
+    "birmingham indian buffet",
+    "manchester indian buffet",
   ],
   icons: {
     icon: "/favicon.png",
     apple: "/icon.png",
   },
   openGraph: {
-    title: "BuffetFindr — Find Verified Indian Buffets Across US & Canada",
+    title: "BuffetFindr — Find Verified Indian Buffets Across US, Canada & UK",
     description:
-      "Map and compare 2,000+ Indian & South Asian buffet restaurants across 56 metro areas in the US & Canada, tagged by Daily vs. Weekend-Only schedules.",
+      "Map and compare 2,500+ Indian & South Asian buffet restaurants across 66 metro areas in the US, Canada & UK, tagged by Daily vs. Weekend-Only schedules.",
     url: "https://www.buffetfindr.com",
     siteName: "BuffetFindr",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "BuffetFindr — Find Verified Indian Buffets Across US & Canada",
+    title: "BuffetFindr — Find Verified Indian Buffets Across US, Canada & UK",
     description:
-      "2,000+ Indian & South Asian buffet restaurants across 56 US & Canada metros — with verified scores, Daily vs. Weekend schedules, hours, and maps.",
+      "2,500+ Indian & South Asian buffet restaurants across 66 US, Canada & UK metros — with verified scores, Daily vs. Weekend schedules, hours, and maps.",
   },
   alternates: { canonical: "https://www.buffetfindr.com" },
 };
