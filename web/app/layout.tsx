@@ -6,26 +6,36 @@ import "./globals.css";
 const geist = Geist({ subsets: ["latin"], variable: "--font-geist-sans" });
 
 export const metadata: Metadata = {
-  title: "BuffetFindr — Find Indian Buffets Near You",
-  description: "Find every Indian buffet restaurant in DC, Maryland, Virginia, Boston, NYC, Philadelphia, New Jersey, Chicago, Seattle, Los Angeles, Dallas, Houston, Miami, Atlanta, the Bay Area, Phoenix, Columbus, Cincinnati, Cleveland, Austin, San Antonio, San Diego, Sacramento, Las Vegas, Detroit, Minneapolis–St. Paul, Denver, Tampa, Orlando, Charlotte, and Raleigh–Durham. Lunch and dinner buffets with hours, ratings, and directions.",
-  keywords: ["indian buffet", "indian buffet near me", "indian restaurant buffet", "DMV", "DC", "Maryland", "Virginia", "Boston", "NYC", "lunch buffet", "dinner buffet"],
+  metadataBase: new URL("https://www.buffetfindr.com"),
+  title: "BuffetFindr — Find Verified Indian Buffets Across 49 US Metros",
+  description:
+    "Map and compare 1,800+ verified Indian and South Asian buffet restaurants across 49 US metro areas. Filter by Daily, Weekend-Only, and Weekday lunch buffets with hours, ratings, and directions.",
+  keywords: [
+    "indian buffet",
+    "indian buffet near me",
+    "indian lunch buffet",
+    "sunday indian buffet",
+    "weekend indian buffet",
+    "indian restaurant buffet",
+    "south asian buffet",
+  ],
   icons: {
     icon: "/favicon.png",
     apple: "/icon.png",
   },
   openGraph: {
-    title: "BuffetFindr — Find Indian Buffets Near You",
-    description: "Find every Indian buffet restaurant in DC, Maryland, Virginia, Boston, NYC, Philadelphia, New Jersey, Chicago, Seattle, Los Angeles, Dallas, Houston, Miami, Atlanta, the Bay Area, Phoenix, Columbus, Cincinnati, Cleveland, Austin, San Antonio, San Diego, Sacramento, Las Vegas, Detroit, Minneapolis–St. Paul, Denver, Tampa, Orlando, Charlotte, and Raleigh–Durham.",
+    title: "BuffetFindr — Find Verified Indian Buffets Across 49 US Metros",
+    description:
+      "Map and compare 1,800+ Indian & South Asian buffet restaurants across 49 US metro areas, tagged by Daily vs. Weekend-Only schedules.",
     url: "https://www.buffetfindr.com",
     siteName: "BuffetFindr",
-    images: [{ url: "https://www.buffetfindr.com/icon.png", width: 1024, height: 1024 }],
     type: "website",
   },
   twitter: {
-    card: "summary",
-    title: "BuffetFindr — Find Indian Buffets Near You",
-    description: "Find every Indian buffet restaurant across DC, MD, VA, Boston, NYC, Philly, NJ, Chicago, Seattle, Los Angeles, Dallas, Houston, Miami, Atlanta, the Bay Area, Phoenix, Columbus, Cincinnati, Cleveland, Austin, San Antonio, San Diego, Sacramento, Las Vegas, Detroit, Minneapolis–St. Paul, Denver, Tampa, Orlando, Charlotte, and Raleigh–Durham.",
-    images: ["https://www.buffetfindr.com/icon.png"],
+    card: "summary_large_image",
+    title: "BuffetFindr — Find Verified Indian Buffets Across 49 US Metros",
+    description:
+      "1,800+ Indian & South Asian buffet restaurants across 49 US metros — with verified scores, Daily vs. Weekend schedules, hours, and maps.",
   },
   alternates: { canonical: "https://www.buffetfindr.com" },
 };

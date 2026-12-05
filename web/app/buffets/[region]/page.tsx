@@ -7,6 +7,7 @@ import Link from "next/link";
 import type { Restaurant, RestaurantSummary } from "@/lib/types";
 import { REGION_DEFS, REGION_KEYS, inRegion } from "@/lib/regions";
 import { REGION_META } from "@/lib/region-meta";
+import { groupSuburbs } from "@/lib/suburbs";
 import { RegionBuffetList } from "@/components/RegionBuffetList";
 
 export const revalidate = 86400;
@@ -41,6 +42,7 @@ export async function generateMetadata({ params }: { params: Promise<{ region: s
     title,
     description,
     openGraph: { title, description, type: "website", siteName: "BuffetFindr" },
+    twitter: { card: "summary_large_image", title, description },
     alternates: { canonical: `https://www.buffetfindr.com/buffets/${region}` },
   };
 }
@@ -75,6 +77,8 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
   const relatedRegions = REGION_KEYS
     .filter(k => k !== region && REGION_META[k]?.group === config.group)
     .slice(0, 8);
+
+  const topSuburbs = groupSuburbs(summaries, 3).slice(0, 14);
 
   const itemListLd = {
     "@context": "https://schema.org",
@@ -160,6 +164,26 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
             </div>
             <ChevronRight size={18} className="group-hover:translate-x-0.5 transition-transform" />
           </Link>
+
+          {/* Popular suburbs / cities inside this metro */}
+          {topSuburbs.length > 1 && (
+            <div className="mb-6">
+              <p className="text-[11px] font-bold uppercase tracking-wider text-[var(--muted)] mb-2">
+                Browse by City &amp; Suburb
+              </p>
+              <div className="flex flex-wrap gap-1.5">
+                {topSuburbs.map(s => (
+                  <Link
+                    key={s.slug}
+                    href={`/buffets/${region}/${s.slug}`}
+                    className="rounded-full bg-white border border-[var(--border)] px-3 py-1 text-xs font-medium text-[var(--text)] hover:border-brand-300 hover:text-brand-600 transition-colors"
+                  >
+                    {s.city} <span className="text-[var(--muted)]">({s.count})</span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          )}
 
           {/* Interactive filtered list */}
           <RegionBuffetList buffets={summaries} />
