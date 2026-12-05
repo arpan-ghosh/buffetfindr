@@ -103,6 +103,7 @@ export function RestaurantMap({ restaurants, selected, region, onSelect, onBound
   });
 
   const mapRef = useRef<google.maps.Map | null>(null);
+  const initialView = REGION_VIEW[region] ?? REGION_VIEW.dmv;
   const onLoad = useCallback((map: google.maps.Map) => { mapRef.current = map; }, []);
 
   const onIdle = useCallback(() => {
@@ -156,8 +157,8 @@ export function RestaurantMap({ restaurants, selected, region, onSelect, onBound
     <div className="map-container">
       <GoogleMap
         mapContainerStyle={{ width: "100%", height: "100%" }}
-        center={REGION_VIEW.dmv.center}
-        zoom={REGION_VIEW.dmv.zoom}
+        center={initialView.center}
+        zoom={initialView.zoom}
         onLoad={onLoad}
         onIdle={onIdle}
         options={{

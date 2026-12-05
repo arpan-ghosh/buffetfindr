@@ -128,6 +128,10 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
             <img src="/icon.png" alt="BuffetFindr" className="w-6 h-6 rounded-lg object-cover" />
             <span className="font-semibold">BuffetFindr</span>
           </Link>
+          <span className="text-[var(--border)]">/</span>
+          <Link href="/buffets" className="text-sm text-[var(--muted)] hover:text-[var(--text)] transition-colors">
+            Cities
+          </Link>
           {region && (
             <>
               <span className="text-[var(--border)]">/</span>
@@ -153,6 +157,10 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
             {open === true  && <span className="badge-open shadow">Open Now</span>}
             {open === false && <span className="badge-closed shadow">Closed</span>}
             {r.buffet_confidence === "HIGH" && <span className="badge bg-brand-500 text-white shadow">Verified Buffet</span>}
+            {r.buffet_schedule === "BOTH" && <span className="badge bg-green-600 text-white shadow">Buffet Daily</span>}
+            {r.buffet_schedule === "WEEKEND_ONLY" && <span className="badge bg-[var(--gold)] text-white shadow">Weekend Buffet Only</span>}
+            {r.buffet_schedule === "WEEKDAY_ONLY" && <span className="badge bg-amber-500 text-white shadow">Weekday Buffet Only</span>}
+            {r.buffet_schedule === "DISCONTINUED" && <span className="badge bg-red-600 text-white shadow">Buffet Discontinued</span>}
           </div>
         </div>
 

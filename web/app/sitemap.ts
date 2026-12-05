@@ -46,6 +46,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   return [
     { url: BASE,               changeFrequency: "daily",  priority: 1.0 },
+    { url: `${BASE}/buffets`,  changeFrequency: "weekly", priority: 0.9 },
     { url: `${BASE}/privacy`,  changeFrequency: "yearly", priority: 0.2 },
     ...regionUrls,
     ...restaurantUrls,

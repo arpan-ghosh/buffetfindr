@@ -4,6 +4,7 @@ const nextConfig: NextConfig = {
   // The restaurants API falls back to these JSON files when the database is unavailable.
   outputFileTracingIncludes: {
     "/api/restaurants": ["./data/*.json"],
+    "/buffets": ["./data/*_buffets.json"],
     "/buffets/[region]": ["./data/*_buffets.json"],
     "/restaurant/[place_id]": ["./data/*_buffets.json"],
     "/sitemap.xml": ["./data/*_buffets.json"],

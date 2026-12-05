@@ -3,11 +3,14 @@
 import { useState, useEffect, useCallback, useMemo, useRef } from "react";
 import dynamic from "next/dynamic";
 import { motion, AnimatePresence } from "framer-motion";
-import { Map, List, Loader2, Info, X, ChevronLeft, ChevronRight } from "lucide-react";
+import Link from "next/link";
+import { Map, List, Loader2, Info, X, ChevronLeft, ChevronRight, Globe2 } from "lucide-react";
 import { RestaurantCard } from "@/components/RestaurantCard";
 import { FilterBar } from "@/components/FilterBar";
 import { RestaurantDetail } from "@/components/RestaurantDetail";
 import { SubmitRestaurantModal } from "@/components/SubmitRestaurantModal";
+import { REGION_DEFS, REGION_KEYS } from "@/lib/regions";
+import { REGION_META } from "@/lib/region-meta";
 import type { MapBounds, RestaurantSummary, RestaurantWithDetails } from "@/lib/types";
 
 const RestaurantMap = dynamic(
@@ -77,6 +80,20 @@ export default function Home() {
   const [detail, setDetail] = useState<RestaurantWithDetails | null>(null);
   const loaded = useRef<Loaded | null>(null);
   const requestSeq = useRef(0);
+
+  // Sync `?region=` from URL on mount (e.g. "View on interactive map" from /buffets/[region]).
+  useEffect(() => {
+    const param = new URLSearchParams(window.location.search).get("region")?.toLowerCase();
+    if (param && REGION_DEFS[param]) setState(param);
+  }, []);
+
+  const handleStateChange = useCallback((next: string) => {
+    setState(next);
+    const url = new URL(window.location.href);
+    if (next === "all") url.searchParams.delete("region");
+    else url.searchParams.set("region", next);
+    window.history.replaceState(null, "", url.pathname + url.search);
+  }, []);
 
   // "All" loads by map area. A text search is the exception: it should find a restaurant
   // anywhere, not just on screen. Specific regions are small and load whole, as before.
@@ -229,8 +246,14 @@ export default function Home() {
           </button>
         </div>
 
-        {/* Right side: submit + view toggle */}
+        {/* Right side: cities + submit + view toggle */}
         <div className="flex items-center gap-2">
+        <Link
+          href="/buffets"
+          className="hidden sm:flex items-center gap-1 rounded-full border border-[var(--border)] bg-white px-3 py-1.5 text-xs font-semibold text-[var(--text)] shadow-sm hover:bg-gray-50 transition-colors"
+        >
+          <Globe2 size={13} className="text-brand-500" /> {REGION_KEYS.length} Cities
+        </Link>
         <button
           onClick={() => setSubmitOpen(true)}
           className="flex items-center gap-1 rounded-full border border-[var(--border)] bg-white px-3 py-1.5 text-xs font-semibold text-[var(--text)] shadow-sm hover:bg-gray-50 transition-colors"
@@ -280,7 +303,7 @@ export default function Home() {
                 confidence={confidence}
                 search={search}
                 buffetsOnly={buffetsOnly}
-                onStateChange={setState}
+                onStateChange={handleStateChange}
                 onConfidenceChange={setConfidence}
                 onSearchChange={setSearch}
                 onBuffetsOnlyChange={handleBuffetsOnlyChange}
@@ -332,7 +355,7 @@ export default function Home() {
                 confidence={confidence}
                 search={search}
                 buffetsOnly={buffetsOnly}
-                onStateChange={setState}
+                onStateChange={handleStateChange}
                 onConfidenceChange={setConfidence}
                 onSearchChange={setSearch}
                 onBuffetsOnlyChange={handleBuffetsOnlyChange}
@@ -410,7 +433,7 @@ export default function Home() {
                   <img src="/icon.png" alt="BuffetFindr" className="w-8 h-8 rounded-xl object-cover" />
                   <div>
                     <h2 className="text-base font-bold text-[var(--text)]">Buffet Findr</h2>
-                    <p className="text-[11px] text-[var(--muted)]">DMV · Boston · NYC · Philly · NJ · Chicago · Seattle · LA · Dallas · Houston · Miami · Atlanta · Bay Area · Phoenix · Columbus · Cincinnati · Cleveland · Austin · San Antonio · San Diego · Sacramento · Las Vegas · Detroit · Twin Cities · Denver · Tampa · Orlando · Charlotte · Raleigh</p>
+                    <p className="text-[11px] text-[var(--muted)]">{REGION_KEYS.length} US metro areas · 1,800+ Indian &amp; South Asian buffets</p>
                   </div>
                 </div>
                 <button
@@ -421,9 +444,17 @@ export default function Home() {
                 </button>
               </div>
 
-              <p className="text-sm text-[var(--text)] leading-relaxed mb-5">
-                Buffet Findr maps every Indian restaurant buffet across the DMV, Boston, NYC, Philadelphia, New Jersey, Chicago, Seattle, Los Angeles, Dallas, Houston, Miami, Atlanta, the Bay Area, Phoenix, Columbus, Cincinnati, Cleveland, Austin, San Antonio, San Diego, Sacramento, Las Vegas, Detroit, Minneapolis–St. Paul, Denver, Tampa, Orlando, Charlotte, and Raleigh–Durham. Restaurants are sourced from Google Places and scored based on reviews, website mentions, and search signals.
+              <p className="text-sm text-[var(--text)] leading-relaxed mb-4">
+                Buffet Findr maps Indian and South Asian buffet restaurants across {REGION_KEYS.length} US metro areas including {REGION_KEYS.slice(0, 12).map(k => REGION_META[k]?.label ?? k).join(", ")}, and more. Restaurants are sourced from Google Places and scored based on reviews, website mentions, and search signals.
               </p>
+
+              <Link
+                href="/buffets"
+                onClick={() => setInfoOpen(false)}
+                className="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-500 hover:underline mb-5"
+              >
+                Browse all {REGION_KEYS.length} metro areas →
+              </Link>
 
               <div className="flex flex-col gap-4">
                 <Section title="Confidence levels">

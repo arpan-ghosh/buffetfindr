@@ -3,6 +3,7 @@ import fs from "fs";
 import path from "path";
 import { randomUUID } from "crypto";
 import { Resend } from "resend";
+import { checkAdminRequest } from "@/lib/admin-auth";
 
 const FILE = path.join(process.cwd(), "data", "submissions.json");
 const USE_DB = !!process.env.DATABASE_URL;
@@ -74,7 +75,9 @@ export async function POST(req: NextRequest) {
   return NextResponse.json({ success: true, id: submission.id });
 }
 
-export async function GET() {
+export async function GET(req: NextRequest) {
+  const auth = checkAdminRequest(req);
+  if (!auth.ok) return NextResponse.json({ error: auth.error }, { status: auth.status });
   if (USE_DB) return NextResponse.json(await dbList());
   return NextResponse.json(fileLoad());
 }
