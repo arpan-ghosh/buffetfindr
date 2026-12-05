@@ -1,9 +1,11 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
+import Link from "next/link";
 import {
   X, MapPin, Phone, Globe, Star, Clock,
   Navigation2, ChevronDown, CheckCircle2, Circle, Loader2,
+  Share2, Check,
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import type { RestaurantWithDetails } from "@/lib/types";
@@ -14,6 +16,7 @@ interface Props {
   /** Opens straight away from the list's summary row; the page swaps in the full row when it arrives. */
   restaurant: RestaurantWithDetails | null;
   onClose: () => void;
+  onVisitedChange?: (placeId: string, visited: boolean) => void;
 }
 
 const DAY_ORDER = ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
@@ -77,8 +80,9 @@ function HoursTable({ hours }: { hours: string[] }) {
   );
 }
 
-export function RestaurantDetail({ restaurant: r, onClose }: Props) {
+export function RestaurantDetail({ restaurant: r, onClose, onVisitedChange }: Props) {
   const [visited, setVisited]           = useState(false);
+  const [copied, setCopied]             = useState(false);
   const [evidenceOpen, setEvidenceOpen] = useState(false);
   const [reviews, setReviews]           = useState<Review[]>([]);
   const [reviewsLoading, setReviewsLoading] = useState(false);
@@ -86,6 +90,7 @@ export function RestaurantDetail({ restaurant: r, onClose }: Props) {
   const [localSchedule, setLocalSchedule] = useState<string | null | undefined>(undefined);
   const fetchedFor = useRef<string | null>(null);
   const scheduleFetchedFor = useRef<string | null>(null);
+  const copyTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const open   = r ? isOpenNow(r) : null;
   const apiKey = process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY ?? "";
@@ -98,9 +103,20 @@ export function RestaurantDetail({ restaurant: r, onClose }: Props) {
     : "#";
 
   useEffect(() => {
+    return () => {
+      if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
+    };
+  }, []);
+
+  useEffect(() => {
     if (!r) return;
     setVisited(localStorage.getItem(`visited_${r.place_id}`) === "true");
     setEvidenceOpen(false);
+    setCopied(false);
+    if (copyTimerRef.current) {
+      clearTimeout(copyTimerRef.current);
+      copyTimerRef.current = null;
+    }
 
     if (fetchedFor.current === r.place_id) return;
     fetchedFor.current = r.place_id;
@@ -141,6 +157,40 @@ export function RestaurantDetail({ restaurant: r, onClose }: Props) {
     const next = !visited;
     setVisited(next);
     localStorage.setItem(`visited_${r.place_id}`, String(next));
+    onVisitedChange?.(r.place_id, next);
+  };
+
+  const handleShare = async () => {
+    if (!r) return;
+    const shareUrl = `https://www.buffetfindr.com/restaurant/${r.place_id}`;
+    const shareText = r.address
+      ? `Check out ${r.name} on Buffet Findr (${r.address})`
+      : `Check out ${r.name} on Buffet Findr`;
+
+    const isTouchDevice =
+      typeof window !== "undefined" &&
+      (window.matchMedia?.("(pointer: coarse)").matches || navigator.maxTouchPoints > 0);
+
+    if (typeof navigator !== "undefined" && typeof navigator.share === "function" && isTouchDevice) {
+      try {
+        await navigator.share({ title: r.name, text: shareText, url: shareUrl });
+        return;
+      } catch (err) {
+        if ((err as { name?: string })?.name === "AbortError") return;
+      }
+    }
+
+    try {
+      await navigator.clipboard?.writeText(shareUrl);
+      setCopied(true);
+      if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
+      copyTimerRef.current = setTimeout(() => {
+        setCopied(false);
+        copyTimerRef.current = null;
+      }, 2000);
+    } catch {
+      // Clipboard unavailable or denied
+    }
   };
 
   return (
@@ -258,14 +308,14 @@ export function RestaurantDetail({ restaurant: r, onClose }: Props) {
                 <div className="flex gap-2">
                   <a
                     href={directionsUrl} target="_blank" rel="noopener noreferrer"
-                    className="flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-brand-500 px-4 py-2.5 text-sm font-semibold text-white hover:bg-brand-600 transition-colors"
+                    className="flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-brand-500 px-3 py-2.5 text-sm font-semibold text-white hover:bg-brand-600 transition-colors whitespace-nowrap"
                   >
                     <Navigation2 size={14} /> Directions
                   </a>
                   {r.phone && (
                     <a
                       href={`tel:${r.phone}`}
-                      className="flex items-center justify-center gap-1.5 rounded-xl border border-[var(--border)] bg-white px-4 py-2.5 text-sm font-semibold text-[var(--text)] hover:bg-gray-50 transition-colors"
+                      className="flex items-center justify-center gap-1.5 rounded-xl border border-[var(--border)] bg-white px-3.5 py-2.5 text-sm font-semibold text-[var(--text)] hover:bg-gray-50 transition-colors whitespace-nowrap"
                     >
                       <Phone size={14} /> Call
                     </a>
@@ -286,6 +336,20 @@ export function RestaurantDetail({ restaurant: r, onClose }: Props) {
                       <Globe size={14} />
                     </a>
                   )}
+                  <button
+                    type="button"
+                    onClick={handleShare}
+                    title={copied ? "Link copied!" : "Share restaurant"}
+                    aria-label={copied ? "Link copied" : "Share restaurant"}
+                    className={cn(
+                      "flex items-center justify-center gap-1 rounded-xl border px-3 py-2.5 text-xs font-semibold transition-colors whitespace-nowrap",
+                      copied
+                        ? "border-green-200 bg-green-50 text-green-700"
+                        : "border-[var(--border)] bg-white text-[var(--text)] hover:bg-gray-50"
+                    )}
+                  >
+                    {copied ? <><Check size={14} /> Copied!</> : <Share2 size={14} />}
+                  </button>
                 </div>
 
                 {/* Community feedback */}
@@ -441,7 +505,15 @@ export function RestaurantDetail({ restaurant: r, onClose }: Props) {
                   </div>
                 )}
 
-                <p className="text-[10px] text-[var(--muted)] pb-2">Data sourced from Google Places · {r.state}</p>
+                <div className="flex items-center justify-between gap-2 text-[10px] text-[var(--muted)] pb-2">
+                  <span>Data sourced from Google Places · {r.state}</span>
+                  <Link
+                    href={`/restaurant/${r.place_id}`}
+                    className="font-semibold text-brand-600 hover:underline whitespace-nowrap"
+                  >
+                    Full page →
+                  </Link>
+                </div>
 
               </div>
             </div>
