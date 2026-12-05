@@ -10,13 +10,13 @@ import { CitiesDirectory, type CityEntry } from "@/components/CitiesDirectory";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "Indian Buffets by City — 49 US Metro Areas | BuffetFindr",
+  title: "Indian Buffets by City — 56 US & Canada Metro Areas | BuffetFindr",
   description:
-    "Browse verified Indian and South Asian buffet restaurants across 49 US metro areas. Compare daily, weekend, and weekday lunch buffets with hours, ratings, and maps.",
+    "Browse verified Indian and South Asian buffet restaurants across 56 metro areas in the US & Canada. Compare daily, weekend, and weekday lunch buffets with hours, ratings, and maps.",
   openGraph: {
-    title: "Indian Buffets by City — 49 US Metro Areas | BuffetFindr",
+    title: "Indian Buffets by City — 56 US & Canada Metro Areas | BuffetFindr",
     description:
-      "Browse 1,800+ Indian buffet restaurants across 49 US metro areas with schedules, ratings, and interactive maps.",
+      "Browse 2,000+ Indian buffet restaurants across 56 US & Canada metro areas with schedules, ratings, and interactive maps.",
     type: "website",
     siteName: "BuffetFindr",
   },
@@ -80,8 +80,8 @@ export default async function BuffetsDirectoryPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Indian Buffets by US Metro Area",
-    description: `Directory of ${totalBuffets} Indian buffet restaurants across ${cities.length} US metro areas.`,
+    name: "Indian Buffets by US & Canadian Metro Area",
+    description: `Directory of ${totalBuffets} Indian buffet restaurants across ${cities.length} US & Canadian metro areas.`,
     url: "https://www.buffetfindr.com/buffets",
     mainEntity: {
       "@type": "ItemList",
@@ -127,7 +127,7 @@ export default async function BuffetsDirectoryPage() {
         <main className="max-w-4xl mx-auto px-4 py-8">
           <div className="mb-6">
             <h1 className="text-2xl sm:text-3xl font-bold text-[var(--text)] mb-2">
-              Indian Buffets Across {cities.length} US Metro Areas
+              Indian Buffets Across {cities.length} US &amp; Canada Metro Areas
             </h1>
             <p className="text-sm text-[var(--muted)] leading-relaxed">
               Explore {totalBuffets.toLocaleString()} Indian and South Asian buffet restaurants ({totalVerified.toLocaleString()} verified) with daily &amp; weekend schedules, ratings, hours, and maps.

@@ -6,7 +6,7 @@ import type { MapBounds, RestaurantSummary } from "@/lib/types";
 import { clusterWebRestaurants, type MapClusterGroup } from "@/lib/cluster";
 
 const REGION_VIEW: Record<string, { center: { lat: number; lng: number }; zoom: number }> = {
-  all:     { center: { lat: 39.8,  lng: -90.0  }, zoom: 4  },
+  all:     { center: { lat: 42.5,  lng: -96.0  }, zoom: 4  },
   dmv:     { center: { lat: 38.95, lng: -77.1  }, zoom: 10 },
   boston:  { center: { lat: 42.36, lng: -71.06 }, zoom: 11 },
   nyc:     { center: { lat: 40.73, lng: -73.95 }, zoom: 11 },
@@ -56,6 +56,13 @@ const REGION_VIEW: Record<string, { center: { lat: number; lng: number }; zoom: 
   tucson:      { center: { lat: 32.25, lng: -110.94 }, zoom: 10 },
   albuquerque: { center: { lat: 35.25, lng: -106.45 }, zoom: 9  },
   birmingham:  { center: { lat: 33.75, lng: -86.78  }, zoom: 8  },
+  toronto:     { center: { lat: 43.68, lng: -79.55  }, zoom: 10 },
+  vancouver:   { center: { lat: 49.18, lng: -122.90 }, zoom: 10 },
+  calgary:     { center: { lat: 51.06, lng: -114.05 }, zoom: 10 },
+  edmonton:    { center: { lat: 53.52, lng: -113.50 }, zoom: 10 },
+  ottawa:      { center: { lat: 45.38, lng: -75.70  }, zoom: 10 },
+  montreal:    { center: { lat: 45.51, lng: -73.62  }, zoom: 10 },
+  winnipeg:    { center: { lat: 49.88, lng: -97.15  }, zoom: 10 },
 };
 
 const MAP_STYLE = [

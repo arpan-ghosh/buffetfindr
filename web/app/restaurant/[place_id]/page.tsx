@@ -23,13 +23,15 @@ async function getRestaurant(placeId: string): Promise<Restaurant | null> {
   }
 }
 
+const CANADA_PROVINCES = new Set(["ON", "BC", "AB", "QC", "MB", "SK", "NS", "NB", "NL", "PE"]);
+
 function parseAddress(address: string) {
   const parts = address.split(",").map(s => s.trim());
   const street = parts[0] ?? "";
   const city   = parts[1] ?? "";
   const stateZip = parts[2] ?? "";
-  const [state, postalCode] = stateZip.split(" ");
-  return { street, city, state: state ?? "", postalCode: postalCode ?? "" };
+  const [state, ...postalParts] = stateZip.split(" ");
+  return { street, city, state: state ?? "", postalCode: postalParts.join(" ") };
 }
 
 const REGION_LABELS: Record<string, string> = {
@@ -39,6 +41,7 @@ const REGION_LABELS: Record<string, string> = {
   NV: "Nevada", MI: "Michigan", MN: "Minnesota", CO: "Colorado", NC: "North Carolina", SC: "South Carolina",
   IN: "Indiana", OR: "Oregon", MO: "Missouri", KS: "Kansas", TN: "Tennessee", UT: "Utah", CT: "Connecticut",
   WI: "Wisconsin", LA: "Louisiana", OK: "Oklahoma", NE: "Nebraska", NM: "New Mexico", AL: "Alabama",
+  ON: "Ontario", BC: "British Columbia", AB: "Alberta", QC: "Quebec", MB: "Manitoba",
 };
 
 const REGION_NAMES: Record<string, string> = {
@@ -55,6 +58,8 @@ const REGION_NAMES: Record<string, string> = {
   upstateny: "Upstate NY", neworleans: "New Orleans", oklahomacity: "Oklahoma City",
   louisville: "Louisville", memphis: "Memphis", omaha: "Omaha",
   tucson: "Tucson", albuquerque: "Albuquerque", birmingham: "Birmingham",
+  toronto: "Toronto & GTA", vancouver: "Vancouver & Surrey", calgary: "Calgary",
+  edmonton: "Edmonton", ottawa: "Ottawa", montreal: "Montreal", winnipeg: "Winnipeg",
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ place_id: string }> }): Promise<Metadata> {
@@ -104,7 +109,7 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
       addressLocality: addr.city || city,
       addressRegion: r.state,
       postalCode: addr.postalCode,
-      addressCountry: "US",
+      addressCountry: CANADA_PROVINCES.has((r.state ?? "").toUpperCase()) ? "CA" : "US",
     },
     ...(r.phone   ? { telephone: r.phone }   : {}),
     ...(r.website ? { url: r.website }       : {}),

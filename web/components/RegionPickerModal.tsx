@@ -159,7 +159,7 @@ export function RegionPickerModal({
                   Choose a region
                 </h2>
                 <p className="text-xs text-[var(--muted)] mt-0.5">
-                  Browse Indian buffets across {REGION_KEYS.length} US metro areas
+                  Browse Indian buffets across {REGION_KEYS.length} US &amp; Canadian metro areas
                 </p>
               </div>
               <button
@@ -184,7 +184,7 @@ export function RegionPickerModal({
                   type="text"
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
-                  placeholder={`Search ${REGION_KEYS.length} metros, cities, or states...`}
+                  placeholder={`Search ${REGION_KEYS.length} metros, cities, states, or provinces...`}
                   className="w-full rounded-xl bg-white border border-[var(--border)] pl-9 pr-9 py-2.5 text-sm text-[var(--text)] outline-none focus:ring-2 focus:ring-brand-500/25 focus:border-brand-400 transition-all placeholder:text-[var(--muted)]"
                 />
                 {searching && (
@@ -283,7 +283,7 @@ export function RegionPickerModal({
                         All Regions
                       </span>
                       <span className="block truncate text-xs text-[var(--muted)]">
-                        {REGION_KEYS.length} US metro areas
+                        {REGION_KEYS.length} US &amp; Canadian metro areas
                       </span>
                     </span>
                     {!nearMe && selected === "all" && (

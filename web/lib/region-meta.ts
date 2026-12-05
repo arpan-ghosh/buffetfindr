@@ -1,4 +1,4 @@
-export const REGION_GROUPS = ["Northeast", "Midwest", "South", "West"] as const;
+export const REGION_GROUPS = ["Northeast", "Midwest", "South", "West", "Canada"] as const;
 export type RegionGroup = (typeof REGION_GROUPS)[number];
 
 export interface RegionMeta {
@@ -64,4 +64,13 @@ export const REGION_META: Record<string, RegionMeta> = {
   lasvegas:     { label: "Las Vegas", description: "Las Vegas, Henderson, and Southern Nevada", group: "West" },
   saltlakecity: { label: "Salt Lake City", description: "Salt Lake City, Sandy, Lehi, and the Wasatch Front", group: "West" },
   albuquerque:  { label: "Albuquerque", description: "Albuquerque, Rio Rancho, Santa Fe, and Central New Mexico", group: "West" },
+
+  // Canada
+  toronto:      { label: "Toronto & GTA", description: "Toronto, Brampton, Mississauga, Scarborough, Markham, and Hamilton", group: "Canada" },
+  vancouver:    { label: "Vancouver & Surrey", description: "Vancouver, Surrey, Burnaby, Richmond, Langley, and Abbotsford", group: "Canada" },
+  calgary:      { label: "Calgary", description: "Calgary, Saddleridge, Sunridge, and Airdrie, Alberta", group: "Canada" },
+  edmonton:     { label: "Edmonton", description: "Edmonton, Mill Woods, St. Albert, and Sherwood Park, Alberta", group: "Canada" },
+  ottawa:       { label: "Ottawa", description: "Ottawa, Nepean, Barrhaven, Kanata, and Orleans, Ontario", group: "Canada" },
+  montreal:     { label: "Montreal", description: "Montreal, Parc-Extension, West Island, Laval, and Brossard, Quebec", group: "Canada" },
+  winnipeg:     { label: "Winnipeg", description: "Winnipeg, Pembina Highway, and Manitoba", group: "Canada" },
 };

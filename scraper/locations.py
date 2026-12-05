@@ -1075,6 +1075,98 @@ BIRMINGHAM = [
     {"name": "Huntsville / Madison AL",                   "lat": 34.7200, "lng": -86.6500},
 ]
 
+# ── Canada ────────────────────────────────────────────────────────────────────
+
+TORONTO = [
+    # Toronto proper (Little India / Gerrard St E, Downtown, North York, Scarborough, Etobicoke)
+    {"name": "Downtown Toronto / Gerrard India Bazaar",   "lat": 43.6620, "lng": -79.3550},
+    {"name": "Midtown / North York Toronto",              "lat": 43.7600, "lng": -79.4100},
+    {"name": "Etobicoke / Rexdale",                       "lat": 43.7100, "lng": -79.5650},
+    {"name": "Scarborough West / Warden",                 "lat": 43.7400, "lng": -79.2850},
+    {"name": "Scarborough East / Malvern",                "lat": 43.7900, "lng": -79.2100},
+    # Peel Region — Brampton & Mississauga (highest Indian buffet density in North America)
+    {"name": "Downtown Brampton / Queen St",              "lat": 43.6900, "lng": -79.7550},
+    {"name": "North Brampton / Bramalea / Sandalwood",    "lat": 43.7450, "lng": -79.7600},
+    {"name": "West Brampton / Mount Pleasant",            "lat": 43.6800, "lng": -79.8250},
+    {"name": "Central Mississauga / Square One",          "lat": 43.5930, "lng": -79.6440},
+    {"name": "East Mississauga / Dixie / Malton",         "lat": 43.6450, "lng": -79.6250},
+    {"name": "West Mississauga / Erin Mills / Meadowvale","lat": 43.5750, "lng": -79.7250},
+    # York, Durham, Halton, Hamilton
+    {"name": "Vaughan / Woodbridge",                      "lat": 43.8050, "lng": -79.5350},
+    {"name": "Markham / Richmond Hill",                   "lat": 43.8550, "lng": -79.3550},
+    {"name": "Pickering / Ajax / Whitby",                 "lat": 43.8550, "lng": -79.0200},
+    {"name": "Oakville / Burlington",                     "lat": 43.4100, "lng": -79.7400},
+    {"name": "Hamilton",                                  "lat": 43.2557, "lng": -79.8711},
+]
+
+VANCOUVER = [
+    {"name": "Downtown Vancouver / Punjabi Market",       "lat": 49.2500, "lng": -123.1050},
+    {"name": "East Vancouver / Fraser St",                "lat": 49.2350, "lng": -123.0700},
+    {"name": "Burnaby / Metrotown",                       "lat": 49.2350, "lng": -122.9800},
+    {"name": "Richmond BC",                               "lat": 49.1666, "lng": -123.1336},
+    {"name": "North Vancouver / West Vancouver",          "lat": 49.3200, "lng": -123.0700},
+    # Surrey & Delta — massive South Asian culinary hub
+    {"name": "Surrey Central / Whalley / Guildford",      "lat": 49.1900, "lng": -122.8400},
+    {"name": "Newton / Scott Road Surrey",                "lat": 49.1350, "lng": -122.8700},
+    {"name": "Fleetwood / Cloverdale Surrey",             "lat": 49.1400, "lng": -122.7700},
+    {"name": "South Surrey / White Rock",                 "lat": 49.0400, "lng": -122.8000},
+    {"name": "Coquitlam / New Westminster",               "lat": 49.2450, "lng": -122.8500},
+    {"name": "Langley",                                   "lat": 49.1044, "lng": -122.6604},
+    {"name": "Abbotsford",                                "lat": 49.0504, "lng": -122.3045},
+]
+
+CALGARY = [
+    {"name": "Downtown Calgary / Beltline",               "lat": 51.0447, "lng": -114.0719},
+    {"name": "NE Calgary / Sunridge / Whitehorn",         "lat": 51.0850, "lng": -113.9750},
+    {"name": "Far NE Calgary / Saddleridge / Taradale",   "lat": 51.1250, "lng": -113.9500},
+    {"name": "NW Calgary / University / Crowfoot",        "lat": 51.1050, "lng": -114.1550},
+    {"name": "North Calgary / Country Hills / Harvest",   "lat": 51.1500, "lng": -114.0650},
+    {"name": "SE Calgary / Forest Lawn / 17 Ave SE",      "lat": 51.0350, "lng": -113.9700},
+    {"name": "South Calgary / Macleod Trail / Chinook",   "lat": 50.9750, "lng": -114.0700},
+    {"name": "SW Calgary / Shawnessy / Seton",            "lat": 50.9000, "lng": -114.0400},
+    {"name": "Airdrie",                                   "lat": 51.2917, "lng": -114.0144},
+]
+
+EDMONTON = [
+    {"name": "Downtown Edmonton / Whyte Ave",             "lat": 53.5300, "lng": -113.4950},
+    {"name": "Mill Woods Edmonton",                       "lat": 53.4600, "lng": -113.4300},
+    {"name": "South Edmonton / Ellerslie / Summerside",   "lat": 53.4300, "lng": -113.4900},
+    {"name": "SW Edmonton / Windermere / Terwillegar",    "lat": 53.4550, "lng": -113.5850},
+    {"name": "West Edmonton / Westmount",                 "lat": 53.5350, "lng": -113.6150},
+    {"name": "North Edmonton / Clareview / Londonderry",  "lat": 53.6000, "lng": -113.4500},
+    {"name": "NW Edmonton / St. Albert",                  "lat": 53.6250, "lng": -113.6000},
+    {"name": "Sherwood Park",                             "lat": 53.5344, "lng": -113.3156},
+]
+
+OTTAWA = [
+    {"name": "Downtown Ottawa / Centretown / ByWard",     "lat": 45.4215, "lng": -75.6972},
+    {"name": "Westboro / Little Italy / Glebe",           "lat": 45.3950, "lng": -75.7350},
+    {"name": "Nepean / Merivale / Baseline",              "lat": 45.3450, "lng": -75.7400},
+    {"name": "Barrhaven",                                 "lat": 45.2750, "lng": -75.7450},
+    {"name": "Kanata / Stittsville",                      "lat": 45.3088, "lng": -75.9060},
+    {"name": "South Keys / Hunt Club / Alta Vista",       "lat": 45.3650, "lng": -75.6500},
+    {"name": "Orleans / Gloucester",                      "lat": 45.4650, "lng": -75.5250},
+]
+
+MONTREAL = [
+    {"name": "Parc-Extension / Little India Montreal",    "lat": 45.5280, "lng": -73.6250},
+    {"name": "Downtown Montreal / Old Montreal",          "lat": 45.5017, "lng": -73.5673},
+    {"name": "Plateau / Mile End / Rosemont",             "lat": 45.5350, "lng": -73.5850},
+    {"name": "Côte-des-Neiges / NDG",                     "lat": 45.4850, "lng": -73.6250},
+    {"name": "LaSalle / Verdun / Lachine",                "lat": 45.4400, "lng": -73.6150},
+    {"name": "West Island / Dollard-des-Ormeaux / Pierrefonds", "lat": 45.4850, "lng": -73.8150},
+    {"name": "Laval",                                     "lat": 45.5650, "lng": -73.7200},
+    {"name": "Brossard / Longueuil South Shore",          "lat": 45.4800, "lng": -73.4700},
+]
+
+WINNIPEG = [
+    {"name": "Downtown Winnipeg / West End",              "lat": 49.8951, "lng": -97.1500},
+    {"name": "South Winnipeg / Pembina Hwy / Fort Garry", "lat": 49.8250, "lng": -97.1550},
+    {"name": "SW Winnipeg / Bridgwater / Waverley West",  "lat": 49.8050, "lng": -97.2050},
+    {"name": "NW Winnipeg / Garden City / Maples",        "lat": 49.9500, "lng": -97.1750},
+    {"name": "East Winnipeg / St. Vital / Transcona",     "lat": 49.8750, "lng": -97.0650},
+]
+
 STATE_MAP = {
     "maryland":      {"locations": MARYLAND,      "abbr": "MD"},
     "virginia":      {"locations": VIRGINIA,      "abbr": "VA"},
@@ -1127,4 +1219,11 @@ STATE_MAP = {
     "tucson":        {"locations": TUCSON,        "abbr": "AZ"},
     "albuquerque":   {"locations": ALBUQUERQUE,   "abbr": "NM"},
     "birmingham":    {"locations": BIRMINGHAM,    "abbr": "AL"},
+    "toronto":       {"locations": TORONTO,       "abbr": "ON"},
+    "vancouver":     {"locations": VANCOUVER,     "abbr": "BC"},
+    "calgary":       {"locations": CALGARY,       "abbr": "AB"},
+    "edmonton":      {"locations": EDMONTON,      "abbr": "AB"},
+    "ottawa":        {"locations": OTTAWA,        "abbr": "ON"},
+    "montreal":      {"locations": MONTREAL,      "abbr": "QC"},
+    "winnipeg":      {"locations": WINNIPEG,      "abbr": "MB"},
 }

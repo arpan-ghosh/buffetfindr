@@ -56,10 +56,10 @@ export interface RestaurantPage {
 
 const CACHE_MS = 10 * 60 * 1000;
 const TIMEOUT_MS = 25_000;
-// Ask for enough rows to cover all buffets nationwide without truncating (and leave
+// Ask for enough rows to cover all buffets across US & Canada without truncating (and leave
 // headroom as new metros/pagination add more). Keep "All restaurants" capped at 1000
-// so toggling off buffets-only doesn't pull 4,000+ rows on "All regions".
-const BUFFETS_LIMIT = "2500";
+// so toggling off buffets-only doesn't pull 5,000+ rows on "All regions".
+const BUFFETS_LIMIT = "3500";
 const ALL_RESTAURANTS_LIMIT = "1000";
 
 const pageCache = new Map<string, { at: number; page: RestaurantPage }>();

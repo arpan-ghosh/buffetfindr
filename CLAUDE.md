@@ -2,7 +2,7 @@
 
 ## Project overview
 
-BuffetFindr finds Indian (and South Asian) buffet restaurants near users across 49 US metros: the DMV, Boston, NYC, Philadelphia, New Jersey, Chicago, Seattle, Los Angeles, Dallas, Houston, Miami, Atlanta, the Bay Area, Phoenix, Columbus, Cincinnati, Cleveland, Austin, San Antonio, San Diego, Sacramento, Las Vegas, Detroit, Minneapolis–St. Paul, Denver, Tampa, Orlando, Charlotte, Raleigh–Durham, Indianapolis, Pittsburgh, Portland, St. Louis, Kansas City, Nashville, Salt Lake City, Connecticut, Milwaukee, Jacksonville, California's Central Valley, Upstate NY, New Orleans, Oklahoma City, Louisville, Memphis, Omaha, Tucson, Albuquerque, and Birmingham.
+BuffetFindr finds Indian (and South Asian) buffet restaurants near users across 56 US & Canadian metros: the DMV, Boston, NYC, Philadelphia, New Jersey, Chicago, Seattle, Los Angeles, Dallas, Houston, Miami, Atlanta, the Bay Area, Phoenix, Columbus, Cincinnati, Cleveland, Austin, San Antonio, San Diego, Sacramento, Las Vegas, Detroit, Minneapolis–St. Paul, Denver, Tampa, Orlando, Charlotte, Raleigh–Durham, Indianapolis, Pittsburgh, Portland, St. Louis, Kansas City, Nashville, Salt Lake City, Connecticut, Milwaukee, Jacksonville, California's Central Valley, Upstate NY, New Orleans, Oklahoma City, Louisville, Memphis, Omaha, Tucson, Albuquerque, Birmingham, plus 7 Canadian metros (Toronto / GTA, Vancouver, Calgary, Edmonton, Ottawa, Montreal, Winnipeg).
 
 **Domains**: `buffetfindr.com` (primary), `indianbuffetfinder.com` (redirect/SEO)
 **GitHub**: `github.com/arpan-ghosh/buffetfindr` (public)
@@ -97,11 +97,18 @@ scraper/data/*.json  →  web/data/*.json  →  Neon DB (db:seed)  →  web + mo
 | Tucson (`AZ`) | 14 | 6 |
 | Albuquerque (`NM`) | 23 | 10 |
 | Birmingham (`AL`) | 24 | 8 |
-| **Total (committed snapshot, de-duplicated)** | | **1802** |
+| Toronto / GTA (`ON`, Canada) | 699 | 111 |
+| Vancouver (`BC`, Canada) | 336 | 52 |
+| Calgary (`AB`, Canada) | 178 | 26 |
+| Edmonton (`AB`, Canada) | 138 | 24 |
+| Ottawa (`ON`, Canada) | 103 | 20 |
+| Montreal (`QC`, Canada) | 173 | 21 |
+| Winnipeg (`MB`, Canada) | 82 | 16 |
+| **Total (committed snapshot, de-duplicated)** | | **2072** |
 
 > Houston/Miami/Atlanta/Phoenix/Columbus/Cincinnati/Cleveland were upgraded from top-20 samples to full grid scrapes in Nov 2026 (merged with the top-20 pass; results >20 km from any grid point and non-South-Asian places dropped). Full-grid mode makes one search call per query (no pagination, max 20 results per query), so dense metros are likely under-covered. Bay Area (34 points), LA (35) and Dallas–Fort Worth (24) are also full grid scrapes; LA/Dallas were merged with their earlier top-20 pass (higher buffet score wins) because a grid scan records a place under whichever query found it first and so can miss the "found via Indian buffet" +20 bonus. Dallas/Houston share `state=TX` (split at lat 31.5°) and LA/Bay Area share `state=CA` (split at lat 36°), Columbus/Cincinnati/Cleveland share `state=OH` (split at lat 39.6° and 40.8°; Cincinnati also includes N. Kentucky, `state=KY`, taken from each address); the API, region pages and restaurant pages split them by latitude.
 >
-> In Dec 2026, paginated full-grid scrapes (up to 3 pages/query via `nextPageToken` + `--merge --skip-existing` + `_is_south_asian` + 20 km anchor filter) were completed for all 29 existing metros plus 20 newly added metros (Indianapolis, Pittsburgh, Portland, St. Louis, Kansas City, Nashville, Salt Lake City, Connecticut, Milwaukee, Jacksonville, Central Valley, Upstate NY, New Orleans, Oklahoma City, Louisville, Memphis, Omaha, Tucson, Albuquerque, Birmingham), growing the dataset from 1,017 to **1,802** unique buffets across **49 US metros** (51 region files, 0 cross-file duplicates) and routing border places cleanly to their actual states. Metros sharing a state are split by **bounding boxes** (lat and/or lng) defined once in `web/lib/regions.ts` (`REGION_DEFS`): TX = Dallas / Houston / Austin / San Antonio, CA = San Diego / LA / Central Valley / Bay Area / Sacramento, FL = Miami / Tampa / Orlando / Jacksonville, NC = Charlotte (+SC) / Raleigh, PA = Philly / Pittsburgh, NY = NYC / Upstate NY, WA/OR = Seattle / Portland, IL/MO/KS = Chicago / St. Louis / Kansas City, OH/KY = Louisville / Cincinnati / Columbus / Cleveland, TN = Memphis / Nashville, AZ = Tucson / Phoenix. Boxes within a state must not overlap.
+> In Dec 2026, paginated full-grid scrapes (up to 3 pages/query via `nextPageToken` + `--merge --skip-existing` + `_is_south_asian` + 20 km anchor filter) were completed for all 29 existing metros plus 20 newly added US metros and 7 Canadian metros (Toronto/GTA, Vancouver, Calgary, Edmonton, Ottawa, Montreal, Winnipeg), growing the dataset from 1,017 to **2,072** unique buffets across **56 US & Canadian metros** (58 region files, 0 cross-file duplicates) and routing border places cleanly to their actual states/provinces. Metros sharing a state/province are split by **bounding boxes** (lat and/or lng) defined once in `web/lib/regions.ts` (`REGION_DEFS`): TX = Dallas / Houston / Austin / San Antonio, CA = San Diego / LA / Central Valley / Bay Area / Sacramento, FL = Miami / Tampa / Orlando / Jacksonville, NC = Charlotte (+SC) / Raleigh, PA = Philly / Pittsburgh, NY = NYC / Upstate NY, WA/OR = Seattle / Portland, IL/MO/KS = Chicago / St. Louis / Kansas City, OH/KY = Louisville / Cincinnati / Columbus / Cleveland, TN = Memphis / Nashville, AZ = Tucson / Phoenix, ON = Toronto (`lng < -77.5`) / Ottawa (`lng >= -77.5`), AB = Calgary (`lat < 52.3`) / Edmonton (`lat >= 52.3`). Boxes within a state/province must not overlap.
 
 ### Adding a new region
 1. Add location grid to `scraper/locations.py` → `STATE_MAP`

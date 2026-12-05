@@ -1,0 +1,3352 @@
+[
+  {
+    "place_id": "ChIJcYMf-LgFzkwRp_UQVkKIrS0",
+    "name": "Light of India Restaurant",
+    "address": "730 Bank St, Ottawa, ON K1S 3V4, Canada",
+    "lat": 45.404092899999995,
+    "lng": -75.6891398,
+    "phone": "(613) 563-4411",
+    "website": "http://lightofindia.ca/",
+    "rating": 4.2,
+    "review_count": 650,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:30 AM – 9:30 PM",
+      "Tuesday: 11:30 AM – 9:30 PM",
+      "Wednesday: 11:30 AM – 9:30 PM",
+      "Thursday: 11:30 AM – 9:30 PM",
+      "Friday: 11:30 AM – 9:30 PM",
+      "Saturday: 11:30 AM – 9:30 PM",
+      "Sunday: 11:30 AM – 9:30 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJcYMf-LgFzkwRp_UQVkKIrS0/photos/Af18TIro7UMax33sa-q81TcFbROx-a_6RZ-_V-o3HD-b9hXxjkQinFiAxNs2KAqGxnguSAHwFd0aKWINV0kVeLbdXJqTBUPdj7PLccbj4U7xdttarn7gRK9-3GnmCzYzLg9lmfQHo212TmMjx65zZgyb5Rzz2vGdeXTINwXuuvzluTm2gacSZl1Q1hk1PA0eqZrmIwLsh8TTcnn9PC6xIcl3YrORlq5OI29czzlcP_LMiWS4v-pi1H8O5cq9PFKbvZbibPSO8u4zC-UXuSvEpya0yUA1KE8-GxKiP1GeqksDtwdI4TB4QPV3ywsCt_dc_2bINccGk9Be64RkqUXeyngJ9JpTM85xhVTu9Ff9F4vkio9z0Rh2q9l8oU8Yi6KPNJ_JJmFpWWO-oIDViV8xf6pgW0Bi9hcn",
+      "places/ChIJcYMf-LgFzkwRp_UQVkKIrS0/photos/Af18TIqzBIBfw2xdFgoGDAGiSpVtUrNSUnOE6SFeeESxvo9XXY7sWTgvpeD2lIjFECUGU_rXHEV-YYQB2oFYDWJiIJaVv5XVbSQ7S46hQ9VYJL4FYhNZ0lG5iX-Ch05wFgFnSXOiKa-_gyVJyhk6X1NfDSwAym7RaDk_iFw6CnNd_v74BLEQeSf9kaJfBjKctlgdCO4SmA_BMSISCNw78Lr8dfuYMYTq7t8a-aet6AgIRd9vkYPIUsvXBdkQM9fDEbm1chB6DstnV9-WYjf4Wm_XffFLWI22JpZIUCCwJ1YjSNSnQskw03LGmHxKSOiFwJudOcZ3HwyRGgJHaPX_tki9_5VPxk9uNhm8UN8gH_dmtQxlTDxY8hPKLJipBtlY985XhPCXzV76frgqj2MOvRJvIvFHkcE",
+      "places/ChIJcYMf-LgFzkwRp_UQVkKIrS0/photos/Af18TIoWX4TFruacPGxjerhlUjNXGEOWcH6ibCMaA9SBzjbR73QAtaYsHW88YyeQxOMYKlzP0sGvChzccGReULKfdwnf1DrTlaSbtrrh6UP-w2qybIHXlDrwpxXuhG9FRQZpZkjgzIdiBxyKeD_C0CsEqFn_cebz_8_Fe8G4N17IJcjtUORukxFyjR7gktph9RMeQQbKiJznyhA2JNta4gtbeeoja_8wftJDI9FnG00ORo-6Xm7ZdHaQjhH5oR4PA63IIcouo7MRbBypb1YpyAO4CAAZXWciCywHXWHhXZoei6EKzTDFATBfDUNMVcn5esfUSCdBozeWMhhMeMGsSIw0q3uYa8Sw5cXCAPP3_mxXubPO_yGpG_HKdpS47tHZ00XqVdI9qtgKr2WvsmHNDBbh2k8NQSd67SordwVWie7TYJaG1Q",
+      "places/ChIJcYMf-LgFzkwRp_UQVkKIrS0/photos/Af18TIoymDiuMBQKOKNVb9OXJrjoKy7vxspOXd_3Tm7SH8HYTr_GRT55D5_C95GqPn2ijWTi-nHUXhxvsr9cF-MM9GVJrZCgOYP1BCCjIDQ06dwfEmJPR0QHX1Y6j-IbeLTSatFgGGPrLcuc7U3T9m1kVaaYWc3T4ar6qiiu9BqW0WgE8XAX_aTdX3EmQ3TgEDxIG94_x2N9CaBGMoL4dv-uWCOZcPHnwshFo7PXOpbjH5Fg8nOAgMYlPm2unqmhEAmk2ZoVhFLd8WQF-79LNBvU2wDWvrAYmP_Err2dUdChjjRI-5_IGtjxyNEj2c7k9Z_NdPRqy3V0tH-1-KrlgwJEuXHG08z6B1--vBzENZ6wHYCe6Kk8tgbrbGwypkasu4BXSo-YLtTxp9M1eu_PP5vYpvTFtdk7VKN95t2xvPI1F0V_Ow",
+      "places/ChIJcYMf-LgFzkwRp_UQVkKIrS0/photos/Af18TIqGzSUhGWQ650uvQr6HX8WES67I_7WdGpLzujE2LBItQlzCvf_zJ7rWSxN8Q_odjb9ESeKGo3d4KG2uDJg7MRXYdKM8im7cXb_CzBk4YKHG_LTbZ5ol3RnOtyoUS0cXccxqsthji3wG9_YTTkJqrXxS7DTuAAbN3vWATSKqoc_7e2Hw7cKkrQi2IxJiRdFY0eZclQZfR9dfT-DqrtOiSUBjbOs1vkBSgQzDI701q_m738T2FHl_DKkqDJ8fAbS2Z-479osXM5f6OhTfc_fwglVSJSitbdtgSCsifji4xiwhDgnWr9BZ2r0Kmkh9CzjzQzgbqlvKKfMkjc9h3M_zIvD0wpZAFaqZfogQhsm2itLC0Abb4D-y-M9j4ecEfiHlT8crOEthyLDDDlCD6ZbmAOWVVmhIWGA76B9PtQ4cHl02"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 100,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 3/5 reviews",
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "ON",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Ottawa / Centretown / ByWard",
+    "scraped_at": "2026-12-05T06:22:33.577764Z"
+  },
+  {
+    "place_id": "ChIJayoRUqkFzkwRRtPZt-LKG4g",
+    "name": "East India Company Pub & Eatery",
+    "address": "210 Somerset St W, Ottawa, ON K2P 0J4, Canada",
+    "lat": 45.4172772,
+    "lng": -75.6912452,
+    "phone": "(613) 567-4634",
+    "website": "https://www.eastindiaco.com/reservations-ottawa-centre/",
+    "rating": 4.2,
+    "review_count": 1972,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00 AM – 3:30 PM, 5:00 – 9:30 PM",
+      "Tuesday: 11:00 AM – 3:30 PM, 5:00 – 9:30 PM",
+      "Wednesday: 11:00 AM – 3:30 PM, 5:00 – 9:30 PM",
+      "Thursday: 11:00 AM – 3:30 PM, 5:00 – 9:30 PM",
+      "Friday: 11:00 AM – 3:30 PM, 5:00 – 9:30 PM",
+      "Saturday: 11:00 AM – 3:30 PM, 5:00 – 9:30 PM",
+      "Sunday: 11:00 AM – 3:30 PM, 5:00 – 9:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 15,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 15,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 15,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 15,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 15,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 15,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 15,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJayoRUqkFzkwRRtPZt-LKG4g/photos/Af18TIoibbeaL304tpviENCN5dz3XKN62TU-LLzCuWBk9HMLrWFKiJ002wLzndlFzy0tgSWKpLUdo-J5tltA41Z62Dry09MN72xdb3YlYZvQip_J5Ix1OeiWuPw7LysriMQWKmnxmY0er0IfV9SZAN3xsMMwydWD4CQ42STTwV1b3ZFdxxrpQcZSa5o6xcy6-TH1-GqMdThSIvVdfPgNCMj275le_385-C5xk-7s_-v3zkoErrF6e0c08vjYV-rnAiwkprQUvyyyQOjBV-IyBPuxm_szcY0VDmzR5ikjHE2oXRrv3POQM2Fvk4TS6gGz1B7qhR7anfPpIzvY7t7pS22wAQdNA_mvK7N9YBCMt3gmhO5WkTHB96Zj2sk-JQjHXyWb4N2XwsXBtxQFL2hDUNL4xbtwagE",
+      "places/ChIJayoRUqkFzkwRRtPZt-LKG4g/photos/Af18TIrDdM3CpymCQN3it4nDpZCHkpVBlS3LoY67Q9VSbiDU68f7VZDgO-C8cESsoopQr3hh33dqEbSjlRPrpu2SwmX2InZso2R1zxhmunQsttjLSK-pBsyTVRgB1cspjr3x8t1zDpetps1iQBcB2xDVj_EGTH6Mh1FxJOmT4_I5ByQpcp1c-vVVcZh91hShzg4jY5vM5IIOGqqk2ILdPgYQdwmievhmP9hwEtXDrHOOoQf7aNZRj0cyiHVyy8zHTNRo0lzrXKv5EDxkSp--2x7ZyDHwkzChmMLWZLsg4moRlAvWZgfYXSQD3psi_Phk6d7sI_Suty3W8DO2PXlgimW050qK9sJRRrAkp1tjNNBUFYbtIPaULnYkuUU-RxU4VL75q6A5jxKJ03oxJgXZvGQCR_enrw",
+      "places/ChIJayoRUqkFzkwRRtPZt-LKG4g/photos/Af18TIo0GMMqfAPeNJRPfDWLTXmD7hxIPZIpZ5ZQSMKiwVWzd4bncV1tXpPAv4IcmgybPGzapswcu9HrNRKWzu3ZTrc0gVXCdQfp6aQHzakkCFiKe_fMtCrLRCyaasUpdrcZDWffjDktmOlnnzfCpQMnABh9CZaLo4SL2oYhKEgFFBQ4ExicVyuBPTgVikQ2tT4g3LNfdTb63Hu9vGdvR0vSgWjV7s0CSBwrAyThBlkNL4bMllkl6l66C5sOdqlHeuucmXOsGInnjV621xLO16638UooX2Z8i2rCh-3tIDC8eSy2flmnl9zBxtvrBU9STOz2onNmrnBFFedYtP-XJMU4SvJbJm4yM3qBmZPUWhbDuIY1eDgwAjEm4Z_t5RhwjFdBFTEtai60S2FeOjx9LtFWr6YUU6JKalQ7itn6sugJM_KgIQ",
+      "places/ChIJayoRUqkFzkwRRtPZt-LKG4g/photos/Af18TIoqsAs5DAjEGtALxucH7pCN_LqhC87NgVOFpAvtWyVbHplCmSMhz5WvBgqTIQ95mTcabZeMssUuKdPMjd68Gl4QmmXSdpqhd_UPyFol7sVn6jf3LqpoCSychBKNlMKq0XO6E-K957XnkKdp1-FdnIE8fJjZvGMT7oOQVohFSI82B9A2XIPaioYeXj9qMTD9sMIhGhLNVa7aSoVddCsYxSZqTDKgUqjkL3n847-vtc-d91HTtyk1q8zWgW3Abyebv_o27gbZrByE1UNzdQxfMjYchs9iaCkRRoMeEIvh3zEw-cCfircAg0zz26XpmI9IGWinKTByIj-CaVJQWk_AaW-5TSN6eLmAKqw26cPe3YpqPU2So9-4t8vOrutISJsI7kSLUwUT44tb3NxFislK-p7PhokrybP0wzsy0UZR6HFZcA",
+      "places/ChIJayoRUqkFzkwRRtPZt-LKG4g/photos/Af18TIojnjBA5wPyuFXf9hn5GlFavzLJPphxBwNReL8xSQ9xkvfZjDsrfFkTNq7v5uEy2N7zi4N0saIgONahpw7JVBc5Uw_E1Z5nPmyF5WxGH_9o_wX84-ltoqiv3Eh0JPgrW20pv6g03ZBs-wZB3GDnx0jxQEmPja7XuiE4xrwOysTLF5l9jUE652pRvIU_3Dqgv16fbYU9DzVpTR6ttyvsgs9_9BjwXGfWALp1kfanQ9MuVSoSR8SwkH5dgxwwoQIe-L69keGpxS9CNYdc4UG9Ly3xAHlwZ8bHS3tMRtX85p7MOeQE-ZnjuiBfruUdt3QEDGQMmmHZjHwNQ8GlWh44iboFnU2YLR6tiGTz164t8iUsXQcGltnAvVVHV30i3K09ETPGR6I2LvnUcxXEMw6bkBi2WQJr1sACqEzfZp-_22e2Fg"
+    ],
+    "types": [
+      "indian_restaurant",
+      "buffet_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 90,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 5/5 reviews",
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "ON",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Ottawa / Centretown / ByWard",
+    "scraped_at": "2026-12-05T06:22:16.706293Z"
+  },
+  {
+    "place_id": "ChIJpyaqqSD-zUwRsZLrsiC18CY",
+    "name": "East India Company Pub & Eatery",
+    "address": "1993 Robertson Rd, Nepean, ON K2H 5B7, Canada",
+    "lat": 45.3250167,
+    "lng": -75.8265632,
+    "phone": "(613) 721-3777",
+    "website": "https://www.eastindiaco.com/reservations-ottawa-west/",
+    "rating": 4.1,
+    "review_count": 1680,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00 AM – 3:30 PM, 5:00 – 9:30 PM",
+      "Tuesday: 11:00 AM – 3:30 PM, 5:00 – 9:30 PM",
+      "Wednesday: 11:00 AM – 3:30 PM, 5:00 – 9:30 PM",
+      "Thursday: 11:00 AM – 3:30 PM, 5:00 – 9:30 PM",
+      "Friday: 11:00 AM – 3:30 PM, 5:00 – 9:30 PM",
+      "Saturday: 11:00 AM – 3:30 PM, 5:00 – 9:30 PM",
+      "Sunday: 11:00 AM – 3:30 PM, 5:00 – 9:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 15,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 15,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 15,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 15,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 15,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 15,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 15,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 17,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJpyaqqSD-zUwRsZLrsiC18CY/photos/Af18TIpMS5M7_vH5W3wt8zkAtKXnQjoJiD5NOXWxwFwa0BHBTR5cdxXED9RX6yqJKPABnEN-qiVvZNnrAGIJuBk4I8yoxjAK6R6VONtRhlLx0GkiCTEzaMuXuwvOKgE7OFgOP6wIJcvsvnt1X00HoZ79CPBbFdoGkZA-G7-yC1QoXPzSXnB3OSFs0kOO5nLm5JUFuy4AWKDyRqIThIHHlOQaSn0XoTSCNeqALYvDX0nW5Tra_RHs8m7TVdLlKTk_K-_bewnmIfaBpDxtFrV88hUzVkFRAXQXuJj7iAMtPr5cdClmRN_7vTVC3Wa1il5UCTJwbegNAuHrhwGrBtMRpUyUfPxPkOxxQ4OvY0ddajqHmhMmlPJOlZfWOiIAy8Y2xP6p7ecb_3RR2Fl4Lg7cRq_59igCV8FNISVVviG6BosQsyJw",
+      "places/ChIJpyaqqSD-zUwRsZLrsiC18CY/photos/Af18TIovOt4MSS1NLK_JQoZq5OdiINOuWIJ83XaQX24-zx5EsqA4mFNVWksVAtE6-yBaUQln2SPFFrhEPXnxGjH27s_8-UN0xo1vCW5Sq60oVIp8pr0Wtw4ZU2YaXgmkv8QLcxqrvziSSJfV1yYZCBFN_OQlcVzEXadqWriN8iHmzU4nUdby1Q9UiJ-SnRs2fcH3QPHOrbFBeo1ZRRvkYwkmHGah38EdrIJ7TpFg0h1Wy1koGBoY7aY20pONw4W6I0pBUnwoJGFJC3Sm6V4PfI0fkKMPEvvCr1MYCppCvEAK7QnFWno2y_RUlBl4rAAc5TlBV6ydcY5lWod6s2qWMwK5viK4hMQ2CUQ-StPuoWtfOl_DX0fEpxw-XPuXJteXAFvm21CCpHWeBg1a4x1_u6MhwetuR0EANwic4YlrFqoCQzLA7A",
+      "places/ChIJpyaqqSD-zUwRsZLrsiC18CY/photos/Af18TIp22mH1RZ4L4KAIwrWiwEbo7XBkzJ8a2tXbjnf61gFjx_KxnjSYbuyqCHzecAbvZO1hQQsCy2Ke0Mj-6ooHF3d4NC7RwHHUWkk9yrNsOxMC8sqG9Ri2hdhnsTkhUmoX7JTvytyIlYgi4U7rMjgd4igQdJO3EeSMF8vK0uIIvfvEeCdeW1KRcESbB4_PBYrspL4bhvsSJye-8qHIkoLTREQemWu7cZ5ifk323hauviwwN-BsveTMT9B7TubtAXuDowJ-3KEHrMFCn4yT1veCDg5H04JAZZcTtCTKCDs09NwsJ2EADhpFutaEJGr0B85FT2UwU-9bYruTZWJcjRH1q3isypA43l3WIJ2KWJsZaufaPGOG9It1cVutqzL5fU51V9wkzyp9IuAvuN_Gl_kjspM3kw",
+      "places/ChIJpyaqqSD-zUwRsZLrsiC18CY/photos/Af18TIqnCGDkYu9yTST4pdIZ-YSI_cvQ_LRJZyiVQAdLu9YT0KAo7Qbm4Th32kXk7UCcHKCZ-91Cbu8CsGatMO4uRy4Nc1I39lB_J4FO0KqEMOzQf1UBS_7GEun2JFXRUgtSgLqeUMLDwcIWi0Vce0r6dbfUcbMtpeKcS7jd6EAk8T2qQZfJqSWyiqc3ocvATRn4ihDHV3lK5iK3smZrRtKDNDo7zEnzAjU9ffQmGQFxaHRduHaC9py0BaqTt7OcHhGULvaH9jskDnkJOgLl049Epmoty9MgYrb28NCcZBTJSK0Aio6ajdaJIiXxnNHKwPu-tI7wzQ3tcqCrjlusUeSAAj8Yq4fj4WexdeQVS9KRrpBI3FlYQNnJt6eLBkz_bh1-_-wLb1ugF7WaEhw-2vOuxGeeOY4WAyyAADSsJL1OZIqQeA",
+      "places/ChIJpyaqqSD-zUwRsZLrsiC18CY/photos/Af18TIpJ_MzISJckZKJulefhhFkUb6faRTQ1DMmuGD71DddywnhkD0mMnKAqPcORWirMqfwUYkTPIW-9zRVDDpVypYfMo3AH3_gBMapIagGMlFUhKCfYK3eVqX3MzNtZ7bqG-T_DsSbcyiUoSY5svW5XwMhU_NteSEwjR8nE03QAK-0EGEnfzBYwrM40JruyxvThFhveGOduugwdip8e5D-8NKThHKmZDtR6tZCItb9SX0u-H8AC9AAuMqEEitMOq1TzFmMZ73pM5SDzR_NeeOuYE8E_cd99ZGnQt6w6FSAD9RmFznAqFLEi8DYkFm9py1JRzHGni2MTtRuIFmw6_D8_91THhSMHyzxtaBANQLGM4srdiGmEBzCLafRB7Xs2CORxYAhAU6CiXNhCraBW7-7xrkI-CiI"
+    ],
+    "types": [
+      "indian_restaurant",
+      "buffet_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 90,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 4/5 reviews",
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "ON",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Ottawa / Centretown / ByWard",
+    "scraped_at": "2026-12-05T06:22:50.404191Z"
+  },
+  {
+    "place_id": "ChIJCWl8vf0EzkwRSv2lxlSyoOc",
+    "name": "India Curry and Kebab House",
+    "address": "39 Clarence St., Ottawa, ON K1N 5P4, Canada",
+    "lat": 45.428632,
+    "lng": -75.69436499999999,
+    "phone": "(613) 680-0800",
+    "website": "http://www.curryandkebabhouse.ca/",
+    "rating": 4.2,
+    "review_count": 1368,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 12:00 – 10:00 PM",
+      "Tuesday: Closed",
+      "Wednesday: 12:00 – 10:00 PM",
+      "Thursday: 12:00 – 10:00 PM",
+      "Friday: 12:00 – 10:00 PM",
+      "Saturday: 12:00 – 10:00 PM",
+      "Sunday: 12:00 – 9:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJCWl8vf0EzkwRSv2lxlSyoOc/photos/Af18TIok05MbjT8HRQTnxIJGJAmkaUVPLCAv3WYT_U7ObGF4bFnxGJGcifWlPjU5M50eKt-ZZw88Rc8SEwLAstj00Dy5y1EHxDTm3pKx47fGsxK6uza-A2qdwX-HqN58SG40zSb8Bz1xHheIJqTplZT24ShPm806QvV5kkdz1C_X33ajdriTuFz5Qbb19GGJNyPflu_S5tWGt7V0hkJneVTzvW8KFn02ybu2gc7Qp5H9vtO74kFDLvuKn_2DALs28Gfyd7cgJ_0KKq6NZwG85tTZykQTmsukzrLhI4Xdipn9He5mwQdVq5Hh2H-ON6Ib0CbF2QHRfnhGC9SYoAzfncaNdsjkXB_YlSTKCey6424muZDcsFzN7QfeAvv3W_YKDwwb5LKenpbJXmD0QLXSBLbNniJdMKU",
+      "places/ChIJCWl8vf0EzkwRSv2lxlSyoOc/photos/Af18TIo4ELFNff8BX4q79R8YPcmBNx4fdeUWfW9ut0kb3dnmI6eJchTm6LVeRuFNsnV_wQaWc60NtnTrx5uJLmVHZrxu4KsKL4vHxVES9DJTavqErf5e_iWIe7QxxgqzrbT7_gi_H4fJV3pfT70gpwgHCHNBIip_Q235qCq_d7kxq3qzmJ7Adyrz91nHRF58ket_jhQ2_-B2GCWPKRj8pJ11b6E5a4CYvR1ePRkjYxvzOXJhWLRg6dycTIxLs2sqmHDw6eIEh9qKLTrrQHG-64rNAy3i5HMi32keBbNFTfC4zfjqK6khC86VqsYRSnrwntB3s775zBJ4qfSyb5-B6R6CoNBgbXNtcjd8HoK4pPmMmExK5yHplsYuAMWvJ2zpEoiaJvcCVIUAKI7nTy9nZjt-VhBf_1pwewI",
+      "places/ChIJCWl8vf0EzkwRSv2lxlSyoOc/photos/Af18TIrrNjk4pJ2rwups8mZy4MRP-z09JZ8gYR04Reo8aNcH-ethR4b9WnLOQGhBsLIS-4_-hcwBfOK8BKNaPlshVEaY8VIcSacbfcIm6mzRb8TyZsQtH502g7RhB8eyxQzpNkYOovFCLCwp_vcqLIJWmTSD_N0FjDsSyLo1VksoD4UUr3DPUCso7E49kXb-7YxItFIvYNpHZKW_UvQ-EIegBoKhLmSkoL_CAf0gb30UMNfuWhCsDls9KAFaIfMAPlfF9gOQX3SmOOKDn958HrW8NVUtG-A31ivleoPcnlh1Rrt73x9kcKNlTLerg2dF0byGLjwf1uiZKT8Q9yL-hFFBG58YPNq0OSJ74_DTWAvNZvHM6N54E5x6gABoewBmP45u30Iz0qVjmYH9ZE6YA7cCxY3EfldMnmsQA8UKj-fjj4Gsrg",
+      "places/ChIJCWl8vf0EzkwRSv2lxlSyoOc/photos/Af18TIox28ZkyVV3Y6c4d8EmcLEyJRv4DUiPTCO92ItnqfoJdIgEpWzhopLEef4xGuzZJS54qjdScj5JwvlbwsAszoaqktm1sU-Fdf6EDCx5jeOvFk0Zr_pC8GsC7qDdZM63h-5kH49Yz8tyUGV4AVkq_K2-L-3JfHx1eGMoCv-ZK6YzW55DIDd41-Ze-xh88H-GAKnwB_PZ-GbGPAPahmGkQg-8i2vFFlbFSB97EIvhbIVFYoIZRiZMdCe_XbwwkDwSTejN94R-H7HfxTGWhg6YaWm9bqDIdmbH4ZKJk4w2BMotXWGnoa-CVWd8wcmkatqYuCTKsiphz1AVFt73WLd-dN4WVu2h1fLc43AjJCG5y1H72bkCZ-VGDfdnIYc1YyGc7gZI-1EPR6ygK35UKWOnHM0e0rpMhB_ONP5LnQDMilqG4g",
+      "places/ChIJCWl8vf0EzkwRSv2lxlSyoOc/photos/Af18TIo2sTmSvkGnfyyw5dzDgbcHTGhqgnHd56rxlT-oVZ6N1zLj19-RBoHOX6F8rxlhCCzJ0xSvyZWBWVO7WE3bBGGN2_Enjd2COb0ntjM2xcwEE5MeC_R10Olc6DRhOLP33eydqjY0Rb8f2zbZDJi1PNqxUO9oFxeDPJoXePKYCFMXBT07Cbqe4I-nFiOw8hNlk4Shh4WT_tVCF5zUqsamBPBepbPdzCzQ1TldTf2B718p7wJcx0AYM0m8BN7blhpdrXZx3fvLCmkYjQIJr_PJp74L7hU9PEpsXZzbnmODFpOueFQTWAPNkYTV9k1qJYV0Uq7ZWH_wBPdYdNut8jd4WaMt8f1E89rR5nnEif_YH7ctlGzlpCGkU8MMYmV3n9qPjZIKaY2KiABd-W5PF0QRD_TOyDLkl3co8_wwux5uN1G7"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 80,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "ON",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Ottawa / Centretown / ByWard",
+    "scraped_at": "2026-12-05T06:22:15.598841Z"
+  },
+  {
+    "place_id": "ChIJJ4UTMMAHzkwRJo0_MuXH_Kg",
+    "name": "New Desi Zaiqa Restaurant",
+    "address": "2121 Carling Ave, Ottawa, ON K2A 1H2, Canada",
+    "lat": 45.3733353,
+    "lng": -75.7696495,
+    "phone": "(613) 981-1166",
+    "website": "https://newdesizaiqa.ca/",
+    "rating": 4.5,
+    "review_count": 790,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00 AM – 9:00 PM",
+      "Tuesday: 11:00 AM – 9:00 PM",
+      "Wednesday: 11:00 AM – 9:00 PM",
+      "Thursday: 11:00 AM – 9:00 PM",
+      "Friday: 11:00 AM – 9:00 PM",
+      "Saturday: 10:00 AM – 9:00 PM",
+      "Sunday: 10:00 AM – 9:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJJ4UTMMAHzkwRJo0_MuXH_Kg/photos/Af18TIo50XpR-Va8P38qmjzLTuGXvG3h6XSRYVe8-exbiCMQWuPjqRtITdAJ-n865A6kyV-cAw0b2ryuIdMwIym4ZWoyudXyNRh1SckbQPOxA1BWRD7U-_b5q5vsOey8djc4Qr3Nm1z9_Edf7vMNl9K0b8qjner4-PAk8eDgcwQ-cYEqbMp_VFs6Xt-3Bj2j2ixr5sv7Nly8ov32r6KZmyZJBVnfMKr02asN1uUi0cn3NnX2P9T2ozUerqJxOz_21y5sc9WP6Q_fu9zgjEjtV3O2AVZiSzMboQbgl_ncOsQNoo7ZcYw7V3nk4SLrt5AZ-hONSu8TxsPWAcoomVsENXwvNonFk33PESrcxI2z_Pt5oVl3bDAjais0LiL56HleCCug-i7D0p2SDCktI50-qj7zBCCjf_o",
+      "places/ChIJJ4UTMMAHzkwRJo0_MuXH_Kg/photos/Af18TIreH_Jk5Al4E18xCWNGJzPAOfwo4cGjnQuKL-x1vlDtleAfUL2eu3h8JZEwr5EBT2xkkGbBQA9XVXKgEg4YG3RfL1Brj2Wica47oW-HqhGIQ3IJ_Q8Hzr1sPp2V1AtfWXwxyFMtkimKw3N9_K4-Pvf7jSTGkLAOknrhNeUE8CD8hOWiAyUUJLBjQfCMJuHMZd8adAYw8zSRZeXo4U9hmN0i-hFKjKfj69Egl0sQIsrbyiDfRtqxXmAr1_RSl2QvehpMv6okN8UXU2KzzMZqC-E5kKyE1UTBCXX6v15tt4tDaAW4CEaoeXJ1nuya2lWTmyPHTpFH60pF1Y7vwAvfbgNfNIiT8iN1lO4IHqtlzjdKDVpIN2ebGy9vvR6G9MOGv69prYHtb0XpMlhGrhWL-mzObWs",
+      "places/ChIJJ4UTMMAHzkwRJo0_MuXH_Kg/photos/Af18TIoyIcuVAK1DhV7L9zNCiGg-HeLvp6LWNlG6PBvVxzTnfZ2DSuEKmh4hsHSzP3Y5_L55tNHGwt4p22QwGz_BEFIOuzH-kuQdy2qMAwZykqPuo_oVLyiUczed4kQs-Cq3em9MGis3DkV7JS5hTJM_VSx6KZrbDMJce2O77KT6o2x4gx_4so-5HhZDv7qbbah7OvFnbD0DNSgB9AIO23jvyznHnxuqiL0K3BxjBVl33jxJpgJuqbj8pstP5saeYtcosDLIes7h1t7Go3_ECcyvjM53F1QxlRsVFwufyprVgvhXcuUtYJzuuMnNqLqCvO7igVVWsSA3OniggkUr_WE7DKE-B1cNdHuQeIoqtVsTYTohLQZbXySP7U7gIV_Fyv3SdQAxHFQxFbs92eHb-L326v1TEMfc-kfwrw-YrYVsYKjj8Q",
+      "places/ChIJJ4UTMMAHzkwRJo0_MuXH_Kg/photos/Af18TIqHiSVEeJasgSlu5bPz98Mo5XqHwnQjOaZdj1mbhBiY5YA4w1VKZJTM16NM1yIrMumbcg3mYmpb8XHwRRKRvnbFt8nW_w8_L3sajyRrLVGkpoz9KhEhni0zXRYQCiqiI5SDcMzrjhL0KR1lbdrUnlAYzftCWjsexeV-MzR6mHiYTHGolitA0T4ur8RPJdM4lFb6YgsedaWhB-C_afaq_cb2V5BmxK_JzzupV2_JEiVk9zqx8J9T2csVCZbIry1YaEGZfT4pO1MW-c1Z15Y0hFWxkK6praZTA1ZYW1r2E448A0dS6G0QcjAanRLihrtUHhATSe84SN-EPAZ8fQcIUIezC5Fu52-UQw4OEWb6zXX7RHxd2ebU1iVT07K9AGpocA8F-noKRHB2S8oCcveWgyytFZu9SELZ_IG9Vo3a-mARvA",
+      "places/ChIJJ4UTMMAHzkwRJo0_MuXH_Kg/photos/Af18TIpAhVIufQYtQ3cUgI7Vh7YcfOvNYEG8OyPR_MoOzEY5P_MixnyppBj_XVKvfmZK_3MWxog3XD7jLV3OWCd8x-3nabk1ZL0cfJm23UmmTYU6roKBNqFdZwDwWFi63DXnx2g6BUQ102t1wTxOWeNr2hEHohXTQt4SEbrUrmhKhFJMYt18hdNHdbmc3EUdIxaabSaIFDCC-9zsJYTAFAdkwEXD-hqkTiyUZRK-iE-zHsxHlITvwc1PDWl9zDUG2qynPKNeDIk_p7--rpC51cN9o06xzbz6-v9dcEW8WOV1udqL5CVHNC4-rHGyY6OJefZBfqXLTgov-7c7k5PEUclOUzHJa1eWLX8h0LY-qlvU8pJyhgxJfO_WOhIn5b1KAceUpPbDcsbfDAguRd9wDFB8UQ48GsPwRn4A7aWU_FIcfCSNBQ"
+    ],
+    "types": [
+      "pakistani_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 75,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 2/5 reviews",
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "ON",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Ottawa / Centretown / ByWard",
+    "scraped_at": "2026-12-05T06:22:53.459196Z"
+  },
+  {
+    "place_id": "ChIJ43pYOFoFzkwR63TdNol00qs",
+    "name": "Host India-East",
+    "address": "622 Montréal Rd, Ottawa, ON K1K 0T6, Canada",
+    "lat": 45.4424297,
+    "lng": -75.6417189,
+    "phone": "(613) 746-4678",
+    "website": "http://www.hostindia.ca/",
+    "rating": 4.1,
+    "review_count": 1307,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:30 AM – 2:00 PM, 4:00 – 9:00 PM",
+      "Tuesday: 11:30 AM – 2:00 PM, 4:00 – 9:00 PM",
+      "Wednesday: 11:30 AM – 2:00 PM, 4:00 – 9:00 PM",
+      "Thursday: 11:30 AM – 2:00 PM, 4:00 – 9:00 PM",
+      "Friday: 11:30 AM – 2:00 PM, 4:00 – 9:30 PM",
+      "Saturday: 11:30 AM – 2:00 PM, 4:00 – 9:30 PM",
+      "Sunday: 11:30 AM – 9:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ43pYOFoFzkwR63TdNol00qs/photos/Af18TIrrJDkZQxzf43DeJaNH7DgX-ZRGRTYAymX_wAqbRL0ohW2gWwzCwnc_SaU4BRnd6lJZ5r50n49yTZULj_n62KQuGMHbK52xpNermESB2R4UFg3hPhPVLkJPwV5gb8v4KSA2-hAKAM93Gn73lyb4Y8aecDT2kXi5s1-9uLRpEd0PwI2VkiQs1UsmSkckVh_PdU3ielJpEViZZv3Tpx15cax952OaxnTv2wavHO6nq4PAvtHIimPZbwXmXQ2DBI9_3Q0FJoxQF3FnWjBRgvtkVtFBnt6IbztWjgK5YaqzTPZCLDBxDNcWMo9-6xN_eUsY0sThvxXdiiW2uaUcEIVZmxKR8fhMmxUWvZSPA-9-M-Xif8C2Sx98GCa5EMfPw4UBOzww6jgahBJ2-gCWKLopx4oFOQ",
+      "places/ChIJ43pYOFoFzkwR63TdNol00qs/photos/Af18TIpGh8860P5GaFlznCYuGYSNF48jdPmyLYVx6jmC1G-_ogaNF7R_dtzwL_zzkJ1XqZZMnk3j19G0lO4DHWf_JW1zA3LM_bYeZeNcua_ZnTTslqo-oEA2-Gll_aRvNgU4uomhDgnROUxdwpxMCROm8zWCmCIGXc5fHoy9v2mFaVfmk9iU776ZI8k1zc7bD0BvSp9b7x6vErXygAeomsfIQ-ZO8biLgEuafrc-pbT0ioqA_wipSqlUpNvG_jYgfpMlW2I82Uv_wr03hFqNVQI6Zn47L4X95t2oQb9PSI4OQewP96lobGbttB3S2ePEBm0nBrMR2KVX4_9JASjzAmFSyXi9PH1HK7o9m4Kvte9O9zR6uebEFX_DlFvAo489ZH8b6Mo5IEcQfsHnfSTtsR216h3C2FM",
+      "places/ChIJ43pYOFoFzkwR63TdNol00qs/photos/Af18TIoDoUDZsKvEek9YteHCDaVuAFKvw5Kz98a_tOVfsy5gp7wtU17EmOXEVH-6WrvBA3B7F2v3vyEIQ_eS81M9fINhDKS992alQk8DY6frUG33Ux9Y6JIuCZyX4eirk5U4bCFKIJsWETCs8XMWAZfq6-pXQL61LiMnok_0tnrteIEfVaCirgJuqxS9TsGOdpFETAVMPxY6z98X-sPQ61Sj6LnPH4__j7_8BJQKKmoIlU1IB_nVY10f2N8rS93PUrF6e6jl2vIv2rpefiv_aj1F_0oF7GyA52-vMYGrQjlxHl5aVLu23iRQoM3uTf5bo90oAAAOgTXYrMcXcwwz5hZSn8ISOhCBCd9_vQDvlnLIWU0XpcXIoKBPYYh4ybMw3neYVLQnO-5lLwICwfy4dB9Ze7J6Wzs",
+      "places/ChIJ43pYOFoFzkwR63TdNol00qs/photos/Af18TIoe3Bi-gla5X_tEzvqwGY85Pr-bRZOMdov1nbekixh4BFqHGf4JHI-S31G6oB-Rp5V5LQXqki0TfalDIWOhc192vMgctXCJdo1udCQNUhg4hmev3Mvgcc9OYozJoTyBujDm7y_JLyttCQc8d70iBz81EcKKRAMmN-UcA_H87qNGPMFkKF8jEkQY7YEIOylB-Qey0zRsPw5FqOV71jS_M4FVF45mhYSVK3Pr12TLF9Slxuxu430DaXF2vwMgy77mUN-Yw7KH2PSGIrXJwTspbwWmWqg4hEsS6tW4cnsR76HqIMb2hUwZ3Uxd4157NLcCQsOS8LFggrsj8IDHjrw_MYV_UNZltBUT3AweHJG3qDdBC-kVKkzh3quBPkTgUzm66n2_OGNBTxLeKyPd1hzXnrQKY38",
+      "places/ChIJ43pYOFoFzkwR63TdNol00qs/photos/Af18TIp6i0dHpMeeawRkdJJ6XVTbeZFvs_61Ok7HQsJ5Mgfcc3-vMOM6jV4YLlO3958dvxP3H23OPs-HHq9mU3eIyms2Lb9iAtugZHfUsupLENmuo1eDSnBiwwAZFweKuk2ho_y_DeJv_FzLg6mDf6LqXud1_RHBF3_gR40t5ZFzuqrFZjI-mxlDlGWq8YNh3lO_1SixWCSXAUpVaJeNFOZlUXKbGSjPLBdv6lXwVI7L_zTrgy_p0GpxX-14wqFgw9XfMVXXWNJeDcH7njVU4jiHzJAEjtiQgeBkbBvc08y5nWgQaNuZ1AmJethd2NYFk8ItqlJwd7kkegOLLBKVjmtVZvq_NF-ZJmULf1a8UHoIJwffMFf1IPEZ1cHCJ_X23XBxHy4EAvzkyw-AjEElcICVCsvUT5Zjc7A"
+    ],
+    "types": [
+      "indian_restaurant",
+      "asian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 75,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 2/5 reviews",
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "ON",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Ottawa / Centretown / ByWard",
+    "scraped_at": "2026-12-05T06:22:41.050488Z"
+  },
+  {
+    "place_id": "ChIJqY2N9WAFzkwRgXA8TDQcGe0",
+    "name": "Coconut Lagoon",
+    "address": "853 St. Laurent Blvd, Ottawa, ON K1K 2T4, Canada",
+    "lat": 45.4332895,
+    "lng": -75.6420749,
+    "phone": "(613) 742-4444",
+    "website": "https://www.coconutlagoon.ca/",
+    "rating": 4.4,
+    "review_count": 2272,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:30 AM – 2:00 PM, 4:30 – 9:30 PM",
+      "Tuesday: Closed",
+      "Wednesday: 11:30 AM – 2:00 PM, 4:30 – 9:30 PM",
+      "Thursday: 11:30 AM – 2:00 PM, 4:30 – 9:30 PM",
+      "Friday: 11:30 AM – 2:00 PM, 4:30 – 9:30 PM",
+      "Saturday: 11:30 AM – 2:00 PM, 4:30 – 9:30 PM",
+      "Sunday: 11:30 AM – 2:00 PM, 4:30 – 9:30 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJqY2N9WAFzkwRgXA8TDQcGe0/photos/Af18TIpVZCV-AEUSS_r5VLBPc6fMRtZt2V8Srj6vMIXoxr8DFAelNZdN4V45Kqaj4EjahBSI2ocgTN7GI1hxgPOmu7hfM09hcwrZ6itAKehfyo4zrUvnUlnXx28efjce2xIQDXWINVOayw1krgasqqNZXhqmDN0v23acBeEcmw2VlNXPnMSD5NRRcEUwi5Y6Apz91PM7r8yR9sPanEvDdMunsgAYQlk6jXZ4rRTMTb0lLjNPHIS-AMnQ5tmoNhqm590fFMIyfe51gd4sCoV3V7j05IvTIcLVNGlHkacWbEo6FLcDdUBfWrGHSHMOugZfhVYvwBCa7A_nSvOF00_cM2RMKv32L4gV7RnoQYntVoAZhr3Zp47SYcxwPVmsQlQClCUUBg8TFkcvD0XJIyVxsSs59a79is28EEE",
+      "places/ChIJqY2N9WAFzkwRgXA8TDQcGe0/photos/Af18TIoZpmxvvyeLQkIMMlj7ZqUuBCXmfcux4SUFXCodxPARzDQVUTKph3f7D9EXGjtUhyF0Q9f1_VMgK13bFcsVfz4qLMHOyLeLzAjn-EhGhyAQsX3yhG6RuWd90Sw6E_a6pMQBG4x4D8g8znZYzw-IeZCcMZfS088nzbL3P-K1nwTstRXDHrHbNkltLokfLhfSHvuzHSY5VXNWXaiTBY3jj3m02hrlkuM_NMHcz6x6iRGa0BFjNXv8n_8w11XIrKvqOhJL1ou81QDu2UXGbDhBvLd_d3XwUFjcsDFwamN7wNXRgNyei9kqr9q2CF4dkPPasmcaoaA5nSL3hAcZXMH9i5Aww5BVtgwzLc7LTJ_gPgnx1F-E1DTZWD_i_crC9sWEixXoN7p17ItP0QO7MmOCd89vnqtYoT61jg1fzzgUt_Dz",
+      "places/ChIJqY2N9WAFzkwRgXA8TDQcGe0/photos/Af18TIpKSlBtfJbg723y548-nUr0SwYGQBQh7WIyqbVIupQ5pjjHLc8kUQYqRvYHj6qCtCpLc5a8msn_U7o4GLnyAoYpuxpDucomjwaHcN2xSYlAdQBxDCMZy2cTAWI0J61e1lH_leC6dMtXI5GL157ivjWMl2z8LC3oFhwT8Gl6w9AoPUz7DlzM-_372gpXcF5XcTcIGzkST9aks5ZuPBMwKLs46FK5oAM9X7leHYhADNfDLnoIK97DsR8g1NbeyoBzLNMBCVD14b8lZ0lhlArMNnkLrAOLEbVIgd8SneOzhfdoG58M-ZqE-DbT6gjWVnRz7bHOEOfm0SzCEDNjrG5RfmDH4OlNnBAdAhH9ZKCPSlsEN9v-pZ-pmFDvC6m9Vr8JF3_jrkufx4PGYD2h4bt7DaWZPHJ2BbnfbUDQK_S8m37_9Q",
+      "places/ChIJqY2N9WAFzkwRgXA8TDQcGe0/photos/Af18TIriZi0BIY6J06as55oIqPZFCnmUdkfjnyjM3OVjVp6w4hrA22BkBhtTmgCTCGRwmaPf0zwsYv8RFNXoKHZxbaQ9Ka42kAl9QZzVhukq-_PjOCQRvCsgIhZpX-8CnRz2aqal2jDQvRAbs2q_T88StJRzhnFEOobW0uuWQpDnyTXDNu6slQg7louz6_kinQS3deGLV4_tmQCK-A2qXZh1NPHYmD-4q9gsb0juAhmbHPLuD4xlvqna8HE56hHXbYGZ46wj-9bN6MQIy3056Hais2VUbFRkpC7EcTTkOiuR5BzWhGLghYwJ5o-BkWKVUesmjQD-Mx8ajlfIzIIkZmdmWztm8GNQZ5MWjixog5xYjeMU2hF7MOLNXojTINF079cHcsQW8EI9CcC28iTjejE8PPeMmbie4J8",
+      "places/ChIJqY2N9WAFzkwRgXA8TDQcGe0/photos/Af18TIoMMB6e0fwobx_6V6lhf9ts6LD-rA9LK76KCZ-xQ2CvgAtjQHdKS2QHAidydPFELYxX1TSpzhpA7RfbOnmnKMwQozsngWtSJVuNyaCwER7_5aZ_hsYIxwt7-H4SL8tfb10OwKjrRM78HecGPHFIs1BsJUKlD20_RmsFyvLNRjnEdacHdHpRgm7Du4jD7wanQT9NyTRmMrFMSC2bM0e-RfbZCLZIdLmBrLfIyfLquF6RLRU8COS-JxiKnwf-cUqgy6iCIq04V0yX7T69EbqorehZ5wPHLmQNKs9R_yCDnbu3eD5b6OI2bGQBLOQQahmb3PymdYeLDun-2sPxoGKUWdtoFvIoVB8UYt-ImB7J2a_KG6MZisL7yeUEsgJd-_lalVYTrXNOXTjB8nK7klxwcJd1qOVyGDdaN_uSXb-bbu_1"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 65,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "buffet on website: buffet, lunch buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "ON",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Ottawa / Centretown / ByWard",
+    "scraped_at": "2026-12-05T06:22:36.821237Z"
+  },
+  {
+    "place_id": "ChIJ3zSY_N0AzkwR6AckkfEBbO0",
+    "name": "Little India Cafe",
+    "address": "66 Wylie Ave, Ottawa, ON K2B 6M4, Canada",
+    "lat": 45.354736599999995,
+    "lng": -75.8069447,
+    "phone": "(613) 828-2696",
+    "website": "http://www.littleindiacafe.com/",
+    "rating": 4.2,
+    "review_count": 1201,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:30 AM – 2:00 PM, 4:30 – 9:00 PM",
+      "Tuesday: 11:30 AM – 2:00 PM, 4:30 – 9:00 PM",
+      "Wednesday: 11:30 AM – 2:00 PM, 4:30 – 9:00 PM",
+      "Thursday: 11:30 AM – 2:00 PM, 4:30 – 9:00 PM",
+      "Friday: 11:30 AM – 2:00 PM, 4:00 – 9:00 PM",
+      "Saturday: 4:30 – 9:00 PM",
+      "Sunday: 4:30 – 9:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ3zSY_N0AzkwR6AckkfEBbO0/photos/Af18TIoYPqLiDmGKESyvyPaVhGOtTGZK8-wIng808bFxyD0MfvwgMKK_YYHE0dnF1dsxIVWmKQQcWKWfP0vJuHZN3k2MQa303uJ00dR3_IqVDvgde2a3TKLXdm9mcv_qg2Ua-XrjrJxFMl3GuRgwNj_24jgDMPKtQP0syX2rhmmnk8XFniWjTDNHwl2qEyhdkjHiRd4CUzzFvo9tTWbI2latAH6ZYowof6dpwjsj32RvO5z_G3h7BvNIxJvXJpbxXSvJXl1SvOY1kUi3RHdg5iB0dpG2Qgj9vkWicBobDwMaglDaMfDRYCHNYyTA9JbodnjvVoV7ezsMfxFkbvNDo7pMauHFsRoz3aZvADmHJpGtZFPUdYlkjO0pl0g7gkNNTZSEBUWJTyYHKiiuIdYpUh5zLKMoHw",
+      "places/ChIJ3zSY_N0AzkwR6AckkfEBbO0/photos/Af18TIozqOGoyZ-_qz7pugiAvwShct_EXtmZqpeVLCHMYv7geOu5CaS1GmtQJYG6n72uiAGKKW6vg0qUiti7yFivPCC6o7pM6AtWEaG9hW83jPuSaa17-TmYQDHOmI-62dhPj1Hc7wF-QbQlOc8iGJvUkPshe88Hu3pODgdo_L9L7FGaDRE6PbtDsA7-tFTNjsYxfCXoVLQdNAPu2R7vvRDQGemZ6zGNvwSLeVHYKQLuR60d5k0qPvveNAzbSVujzXfjKrRHebnykpMJ8WHuZRYYbN1p5zVaXdvtbJWcm0YNcCmJ9PQAC1ZX1m539H33iAuY39-KkMf188Ht41TnT37yQNVuUDjpGnKYdT2uy7flVuS3UDKlCstI8qwMouYzv1IKtLzeHoIvjm6xwuIZz0Zdk16FU8BvhGOBa36pVlmcTylVOw",
+      "places/ChIJ3zSY_N0AzkwR6AckkfEBbO0/photos/Af18TIoBmhDaCF4_-8VIP-wEoqVCx4McYMPw1YjtXbRG1ilNegbj32R7DlFewSsDj8XFMt1rnb0_IAQFKHzH5XXeaEji8RZbEq3R8-a_tWH-f7zTwuZY-oW7NZ_SikziznNJaH3bBF5_5A6OKMkmt8LoSZJUWJepOsEYwY-BBYjE3-3SI4Vo-xUM6xf5Yu_96-8oOTMDhiL7pmKhT0Jc9sdZgoDvKYpK4TuoxsXc8IUvbVytCSVEdT7QgSHumlDmZFpGE_ePN1rrDgREHMff4J1zcydQDKuoFDPgsgTGK1QN8MYxftlFLtjbVXzSSztji6WR6aTbcHthD2BjAMx4xrz_URB6SpxSan7jqzYvdmRXiTvTUPS65GmmkEf0m8ua5quYQOu3ObRsJ3DdkKd5FP6xJZV4ReeKPefpFKx0mTG9edcRsg",
+      "places/ChIJ3zSY_N0AzkwR6AckkfEBbO0/photos/Af18TIqodOz3X2BxwcHcKoz0Y-cpqiVvvqYXN9AivWtijhSr9ygRQEpBVTV-XGSbdKsQjiYKlFIStdtTnw0z6sEb22iF9J1kpv7QZ8nLa8UyBuf8a-k9pw9ZWVFxnViONgUIXht4UC_ggfsAxtUu6QHQFRvzLbdpUJbbboiVsZuEj5NxPdsvBTpFYPopge1QNprbF7Q3-e0OrTgB4Pug0v-qSmogCU9FsVbwhZowE8RVb7UubqUrXlW8ni0oq4c57JPkJELf_VQVAnWEeCd4kckvw52tNPSq_6o1CvRg45GEPDdcah59-olc6nbLRNZVk0dJjN-1tBAU_qjlkNTG1L110Jv6DQ_6cJn8tSJ-iyZ0fcgaJC0z64cn2tK4OJEVvh4SmhYD6nZmf3tse3mQK0UgQnki3DndP64",
+      "places/ChIJ3zSY_N0AzkwR6AckkfEBbO0/photos/Af18TIqBlj3GSRuG2lkpemC0VPmOG4z7k2RzdCZmwd_QWbFqUfU1LP500mgrFMioo9gNW8H8ST7C4m2DMPRR_bx5c-brlYn2VoYktpZwguRSrBmWfH3v7xaMTnZ3hnkkU7Q-5o-bsT17zeJ-pwImsP1tm1W8CTpAbmtvEKYBfhNmjp5N37gRYPUTH24n06DXM9QdBgS2_VoehgDUTTwLfjJ3ja-9E8ZoEadogNCT6Hs5Eg6B7ffeH9tklWZcB2LX3d-gRhedIhf6TOwg-rcB-L5gkNiYxxAJeNWnTkjhSNZvLLQq8YNwghK874TXZv_2ZtHoi19mn0gYjlGaenf9JERJmADFSPuJ-J9URZoQIt0HuCKdgsLSH3Zwbl6S1uWRmkAuZRrRLPPiMbsikrLLFnla5b5VK5XwqVJuqIMX-drMA_gYmg"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 65,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "buffet on website: buffet, lunch buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "ON",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Ottawa / Centretown / ByWard",
+    "scraped_at": "2026-12-05T06:22:49.492871Z"
+  },
+  {
+    "place_id": "ChIJW9a0-j0SzkwRqb68_KtRXaM",
+    "name": "Pak India Restaurant",
+    "address": "4025 Innes Rd Unit 1, Orléans, ON K1C 1T1, Canada",
+    "lat": 45.456182299999995,
+    "lng": -75.5055557,
+    "phone": "(613) 424-7006",
+    "website": "https://www.pakindiarestaurant.com/",
+    "rating": 4.4,
+    "review_count": 1353,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 4:00 – 9:00 PM",
+      "Tuesday: 4:00 – 9:00 PM",
+      "Wednesday: 12:00 – 9:00 PM",
+      "Thursday: 12:00 – 9:00 PM",
+      "Friday: 12:00 – 9:00 PM",
+      "Saturday: 12:00 – 9:00 PM",
+      "Sunday: 12:00 – 9:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJW9a0-j0SzkwRqb68_KtRXaM/photos/Af18TIq4WWXvWKh_ZAkue9OYIItXjMfnMiMNQinJPlUdTxcr_fRUdThL_yFp_dkMKC9_CAZl8SLlgi8v3F-H87PfnMwK33wVrgO40k_E-tPrs6YUuj98D3W6lbG_V-DD30gyqp9o5mjOZq3WsLUV-oN3gRRNWrbETGPBMUq7tjyXJQC1siX80Tc5B-kr0tEpmtdLtNgC3eUy1iQIqcXwIKOIOpHCIiJEO2Gob_sLatU5n6bD4VzeDCCOgRF1k0DtoaljZimcnGxGL_-e79ZOFVFqTR05ylXd8Fx67Ifmngeo0AWxDgVvYjNpoZ5s7KI1hWyenbOJCHaLVQnjhxPSdmiJcNgVgRrAm4NfI0Yxfb3I_qD81Wj7uUrVkXmYS4q3TsuWUyabjD5M2o6Y-gTyu8MwQ77gmL0",
+      "places/ChIJW9a0-j0SzkwRqb68_KtRXaM/photos/Af18TIqcv4tysFXZwMcMGKQUnXp8NpbsbbNXaZJvkdzSMe_URIDGb6HM8LG7gUUvqxUrZ0xMlRghpj1fFjvTMUGgQYeiRuBp4pdemr3cFW5ePB1CTJXwc0U3NUIYKlQHUVQhxfJzcghqlwTsz8OysBKP-pJdO9dj3WNxyH3h2QJ5i4VddrW35EwQv78kpGIozZY0rK_vqq8QqrNUg-rmLvSiY96g_B5dqt2_DYzN-XCR_kFeMz8O9e3Jz6L1uNuedsyZaW1qxyHnjEkOfry4kCJzyPZNSg0vc9ljqY4ha4xFeU3Iru6spqiXfr_p7zmKi2aQHH1dZ9k9cLgs5v1szZVyjDIsEtJHAw5cw0yzuVPiVALInrvCrn17q-hKSIkZPnMdtTDDGu5CW2t7t2O1gBTohfU16liX5jtLkXj9BRL0vyoXTQ",
+      "places/ChIJW9a0-j0SzkwRqb68_KtRXaM/photos/Af18TIpptuHb2pX5Ex4npMUt0I_12QZ6-WI-sjZgBCLiSUgbGWgI7gxSxSTXY1vhY1gbASA0jav-X5FmC7N4RqWex_C8fgX4pbjGrWf_26cXzuHi6jmvf-5tnY9LtehIReei2DcrkzZZgZs4-3KBtfzaE76xZg_ZhcdSd_na2XMcqmWH8bvlKTBtNZ-Buv6kOB7dN6I7oteNfq8NVSpO5IRWC_BqAxtPh9upyrUoivvOPgLpriuyhg4KdQVSa-Kc_1c1HjJaEINggEBSmqZo88TMWgKWOX3jP6cQO7jEH0ZdR1E6aeo6SrUsidtK5iN4QtAASfaU6mn6FKY4_Tja8t75e25QE5fF9fyJnPYLXLjrLsJmG7k7tXSINQ7s7Ml9nDA_3xosp5qq6_PkbxY6r25OYh33K_n6dwNvqNyA7Nkz0_Jhuw",
+      "places/ChIJW9a0-j0SzkwRqb68_KtRXaM/photos/Af18TIoJEbTcfFmdQ65j-yZ2O0VGm2Hzv9c8WXpTP8W6Qn-yw2FGxIWP2TLT8XYCBn80Qe4OwuJvPiEMtS2_fW0JnTAYJ52K39D9BBT4NOHRW193Nszsi_mVOxkYBsr5tfPNVseS1aisERtJOgycLIBUCrCPMCsx5ToVOiOIg1YWIZpI1B9ah5MAoM9sIr1usEJnKAkwJaE4DHzcB4E_0AQcJv9AMUZ8QH-w5PT2OV4Q1xICLL4u-9T7ExZ0wTugpkIgQOmdSNZSurqF_emROR_dYi6QNprhr7JsXTeN8euXF4jTQ3GUs6Mu2dM02KJOZQ8VgRixZDOnVp17XMXA1PxMgaz1JWpM8PcswrvVdkmKc7iIaCqtNbriHFwDQsmPoIIxe-FkNng76wzCwkcPue3p5GoZ6G1r4KAXe1W_1bUj-V2vnA",
+      "places/ChIJW9a0-j0SzkwRqb68_KtRXaM/photos/Af18TIqQujq55UO6pafBX5ZJLQpV0sRhlzhUA1lwVdkAc6r0GFhkPSabiruX0pelXzMg_6o4bLwjD4-cOS5RN3MeHUbUp9MibGN9cd8_nQufzk02ivo_YLD73j9A1yp15NyVMDTqWX7N9NNkD9hERuEM23W7LtHAjHeMqkugh2Zp_x4QAoZeX17GF2pZYD3_kXRnrMsJqAXdTNbVolJTduEx2zzQXqJUgZaw80uau0UwXBS5KqT-kujQa7Ow6WzuL_cgQ0h3zyTd-NtMgFAvKKaTpPN80FuBu4PsO8lqw2181sCWBIzpexbSaqbNuqASm0T0pMX0y-CpONz30rnJd9M5neB34qr9wERCMhSvWjyvokER3-TwAwnjrplADRtu2AF6Ep6rJirRaW4gWsHKdvRDtgqkxTGLPyk"
+    ],
+    "types": [
+      "indian_restaurant",
+      "halal_restaurant",
+      "pakistani_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 60,
+    "buffet_confidence": "HIGH",
+    "buffet_evidence": [
+      "buffet mentioned in 3/5 reviews",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "ON",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Ottawa / Centretown / ByWard",
+    "scraped_at": "2026-12-05T06:22:50.058781Z"
+  },
+  {
+    "place_id": "ChIJ8c5jGa0FzkwR0i9CXQYkRCg",
+    "name": "Ceylonta",
+    "address": "403 Somerset St W, Ottawa, ON K2P 2G6, Canada",
+    "lat": 45.4149708,
+    "lng": -75.69773390000002,
+    "phone": "(613) 237-7812",
+    "website": "http://ceylonta.ca/",
+    "rating": 4.6,
+    "review_count": 1079,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00 AM – 2:00 PM, 4:00 – 9:00 PM",
+      "Tuesday: 11:00 AM – 2:00 PM, 4:00 – 9:00 PM",
+      "Wednesday: 11:00 AM – 2:00 PM, 4:00 – 9:00 PM",
+      "Thursday: 11:00 AM – 2:00 PM, 4:00 – 9:00 PM",
+      "Friday: 11:00 AM – 2:00 PM, 4:00 – 9:00 PM",
+      "Saturday: 4:00 – 9:00 PM",
+      "Sunday: 4:00 – 9:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ8c5jGa0FzkwR0i9CXQYkRCg/photos/Af18TIroexY5H_rN13PnyZmumZ5ZRS1OMMe3T3zPVdGW951MJAZy35jPNt3oBhUwhSZZUWtB6A8Lm3HkpXy3mFGtQ9Y4wVAo7rPGpAF56xiPbKAl8T4ks2X-SsPVWf8bnBnWfTcPtYYOyRrY9p5vb3tc9Lu6jtVU_GZxQffKYEDZQeC0-YstDgP2ferJq8UIxnTHCb57RbjnATiTkty0TjkyoClXLdYV93DwZPTZyQKRXKBGr27TYQzz5roucGX6Js-zOePfAXHet-5pgSLFwraJr9U4NgA1859-QawEPsSYTbu4sDkpI6qWuR4FUr2KuhbCCgegtaPHh47n3crGep3EPQJIS02X0kjpHRas8v9U548MYBQZ9A3jvwWkjtCNC6M7eIM97Lr8FSdaaTBxkx4LFzeXlQ",
+      "places/ChIJ8c5jGa0FzkwR0i9CXQYkRCg/photos/Af18TIq2cCyMty19dZsNjf-S88n8uNjxMya3engoQv0pQfVKqrLG_4qA8OyH-QeUMLajS1xbViyIVw7w-xPxKAoARTJd1jNEDai3ztZZ31Oq4Mascx_2hx0VoUH0MaAjJEpm28LLPlpM2btNrEmgZVKgQfiZnAJ9BlXyw1P0n00iyLuQYK4KB89zW-XmDEXoz-h1_lPUtsDOabSt8uUyacFH_FKzK-1_3-QcIdO3yhL8TYHLv2mbJxxTftTp61U6pmRJPxCKW-cH6rzDuPtwy0Qz6Ms-yXJuro9llhuQPhHd5RpjwuJ1ixnlWmpSaFmQj4m79NTRZvVovN8basQhQLYli2BNz4VK14T0GXsRnYj4EG68FJ4vZC7MSzntAiE41phEPPntykBXhbj4d-OMDXwnkdEKpJmxyOw",
+      "places/ChIJ8c5jGa0FzkwR0i9CXQYkRCg/photos/Af18TIrMU7aoFTd6cjEQJZpiCxjW49QiYbNrBp-2pTc9sGzC04lwFXrWwd37IltM7q32A-ifrZxwzuKbwLlIfqIB662gsr5I9oz_eBvd1bVHDyJEXcvWnalQzxow-cpZVh-f2Ooi1eFnO-9XFcBSTN3KMytZXV0Zv7LQl1GPeMmNf707t4fv43WYWOZjLeoou7cHYXnsTJhkTkv3z9xOeoqVTTtmdju2nY2EjighpuIUti7tvjMYuEgG80ChvB_EkVRnqo7H9hCm23oLgLobHyf8Tidgkl85uEhP0VVeoh1POZy9QwpQVgYMRoDJLIvJwhHXD2AtlY7_nDp8MB0Me6HmV6tCzzXzdBomYUfduBLV_bwV0WukWzXzq7tmXfgVUZfd-8YOI0siMkW5hMwcJHsrjdzRJSQx0c0VvG3nluQSCUcc4w",
+      "places/ChIJ8c5jGa0FzkwR0i9CXQYkRCg/photos/Af18TIr9SzLEjceLLS39zPqjoI--h1SfhO4LiUwqUPBL6mWGnJNKo2LnLbaV1Rcd0D0kpOb2j6nVKNWwxPGj9pVGjN-E5wILFojqVnOENK2KcMb18OY3nR0ZMysIPQevemYPolRkg42_ol0dycb2kvacq7xBBnU83nP2b47c6GRAcJasa0EJF9E8gZXRFreQQvoAbag3kDlXYVQS1dYo5aPbN4IAr4mZQfTIHbvmYLYa32NFJQ8rtVtdLSjf-oUd6_aY2rhdIYBrm8xqWKisLHjT-ycESTJ5b0i1klxo4hUGFKeuid553Ewg5UjKEfIGMBm1Num8TGTxZNza1xJNsB1XjeXitQ5qwDgc1mOdj-sbUwDYC8KfaI-um9GYfKH0SEjunIVmRGqe6m7ACOPZu2ZvMKLl7cJzCoOPjy7TmqPpg5k5aQ",
+      "places/ChIJ8c5jGa0FzkwR0i9CXQYkRCg/photos/Af18TIpyI2JkcXM4V8Htk1MXl0H3z5SpGSuRkGnljUJDKpShSxogIZ2AkaXb3Abb6ldph-B4RldYr9TTap5dQzHSzSUuZ1mg5rvxdKvxQCA3Bk3KNsh8LF5CPdeHIyRwCJpdHCgPle72adOl9JffDZJvB15Y0w4UZYg7jvwK0otVtD3gBo9PWNDT2PK7tM7cPWye7mtLdMlexVU0mJ4fsoQ3S23R5ZBBxjB4ceRSMW4x-Drjdi4nlLIfqvT46wOqtkDm2UdXXohEzPhuo5lhV4fD_qYReseV2DKN2A9u6JOMeUVnz3fbgwpdiHkR1aMF3Xs5RdVPGKVg-dLBmeMZnBcKy65YcnHyBsUjBYfwjPpiV0esYvAc66gfDbkdwByZyFBJS3KxGCkvRG4cKjfV1lag8-6bhz-DRikIts38YA_GGu_d"
+    ],
+    "types": [
+      "sri_lankan_restaurant",
+      "cocktail_bar",
+      "vegan_restaurant",
+      "vegetarian_restaurant",
+      "meal_takeaway",
+      "south_indian_restaurant",
+      "indian_restaurant",
+      "bar",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 50,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet on website: buffet, lunch buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "ON",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Ottawa / Centretown / ByWard",
+    "scraped_at": "2026-12-05T06:22:27.504868Z"
+  },
+  {
+    "place_id": "ChIJVagw7UYFzkwR4Nvtf-JvpGc",
+    "name": "Turmeric South Indian Restaurant | Bar",
+    "address": "354 Elgin St, Ottawa, ON K2P 1M8, Canada",
+    "lat": 45.4154126,
+    "lng": -75.6884685,
+    "phone": "(613) 514-0151",
+    "website": "https://www.turmericrindianrestaurant.com/",
+    "rating": 4.4,
+    "review_count": 373,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 10:00 AM – 5:00 AM",
+      "Tuesday: 3:00 PM – 2:00 AM",
+      "Wednesday: 10:00 AM – 6:00 AM",
+      "Thursday: 10:00 AM – 6:00 AM",
+      "Friday: 11:00 AM – 6:00 AM",
+      "Saturday: 10:00 AM – 6:00 AM",
+      "Sunday: 10:00 AM – 6:00 AM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 6,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 5,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 15,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 2,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 6,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 6,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 6,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 6,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJVagw7UYFzkwR4Nvtf-JvpGc/photos/Af18TIppdNZnmDK73CybS4jQuYVrybQYUi-l_4c76dSd5I75__RF5OmiEAtBkKZJ8ExM6aSlttIprjf1SfJ8mhRDUQBhLbCCGcmOLM_dEzvHfK_jBYRuAqisrYi6nw5FVqT8xrn8cqCZG48OfxvGtwU4H0_WRBrDJRsoAZTqswt734mphA3n4zSeE40FP6Nj0gOS9DtbaIS2HMV-Sg0X1dIw335FcWutR49Fya7H-ORAN1xc0iJUK2ZDvgXZY0OCbbImzYD80P7zuf8LjMtItz9-6i_L7kf8SDMM0XXxtkGhNly6h8ji62JfPDfhBwxnYrNNqru_PODemtB5B_QjRryR18AkekJ7qqkJFVz3lxkO6I0i1u-J0IARnTYizY9_1oDvhCKbyPUE28EY1Stz_oXcUXS33snWS-JMhtKKYshWnbwx",
+      "places/ChIJVagw7UYFzkwR4Nvtf-JvpGc/photos/Af18TIpP4s7XoU9v-X7VVdXE7b8iwYKd9c6mFc3_SYyhQM6GQAHJPK9ZEwMtCYE90c4vd0eJ2gNkGyUesIZ85FSpuqb6F-oziiBJQYcwjPxhdXF3q09nrtKvVmHlMB3pcGiZyL1GDw88mub_3juG0uIqK8R2kl-g7hQT_v_6l9w9ol-jkefYLdh8153BSpg6x30HhntgG8fcGuEeBkPgz-eyeWVknEKY4eM7IBw7otepncwqXcKl5c0nNOBU17zUnxMt6JSIp_-UvmQioaQ478zDBitFtBJmr1CKLwORcLUVG6H8Wl76vVdOWd7XO7U17kObMDAQmiyG8WR6eRJXEKNOnydzTxLJP9DZEJ9lFkQcmqRzyUbzdWpYtFX0ZNt8_8G79chO4pZkAy3l95a06Id4WdC6Zn8H-bK2IuWd92Im2K21qg",
+      "places/ChIJVagw7UYFzkwR4Nvtf-JvpGc/photos/Af18TIqCoBoCND0rUmzKai0GFfskPthAyytXyuvg524H9p4bX9EbXakBJUGNcyW9RZJomni88sUbXwzA-Rrga9zDFisxZ3EZH1njDzTu24k6zSzoeBX-UdeeklLNMOQQRFRyn9sPMUNk_n3je36A-PlvIAyXMmh9EEvwRLJxaZ3TK7mnBKLGsZxvfPIlbgErA5krZlUUkOHkfAYn-yVNAWHsSi2MUoZNQVhLAzBfCWG5jjrwlpNAVErr0lP6UxQi8T6CsSarIdMVhuYQ7biyLghmDL5FaZtegrdJHeF1X5qWl8BeqkRLW7Fjejz8Raq6zrANeB88fqQD2fd7sY8PRWotMOhK1r7duObk1saf8mjU1q-6DrjKZZFqhAfoaM9S8fwk63jgUuo5D_L-jDtmbHPnJUUACvV1Ixu47cc2r70s-DjTFw",
+      "places/ChIJVagw7UYFzkwR4Nvtf-JvpGc/photos/Af18TIomHo8msucgmepeTJrwXUL3Ot5S1KTVbAeqbJ5kUTxShh6bGO-iiqW2dJZvaR0LqfgBYLjHzfFYX-iLEtdEPMslm3zYSnYUPR_iXp8SfSIpMqswn03b40W0MQzPlwwK9oJeNn1S-J2ISOer41QwpejcgpzlbeSfiRd0f2yUEwTDZQrqhP68d2UhZP-m2sYk8Xq9XViC3hdoK7XR0igfcJuCVlaqJSAw3P7SoRX4nyOjI9Ss6JWiiao8N51LbZpcH8yT-PsfTHeF0vwTy81Z1ilUotpyUxBuOZxjuYacMIvnOfAtrKwH5_uymZOqO3rW1bC_T-DPnUqM_BAjf_ZQ22AoeoLbNbScncX1FO8P80-_Rjt4wGfC1NwIZfsF8IIEKEd0kwHTrfgDWrlOVUieJG85WtmZyIDctrtXMLiNGjMv",
+      "places/ChIJVagw7UYFzkwR4Nvtf-JvpGc/photos/Af18TIpgu8Lw1SNat95e9NB9q5RfkHcttaNiDv9J0PDUk6M-jFJ5VH31DdrFM9HDPzNBYAEcDC0RHfid6HjqGPINo1C0AB4iOGfdU5KC1kFRcGQrxnJ9InSyF5uSKPFPG03cp0q6Bi25Ld7v-W9iH14gEB9Ci9dUeVYMdvNXqlOkwQMSDMRH19w3A2FM3HvoXDqh2pLbHSlu_xkp8PWp2q3bNAvKrmXPPXRovgZX-l7gNxLtHfwCdnSVOG2fmMG5ly2iIxMCeEObhRAmJjgpnYRXvFRS6nWzXECZynwf2p8LRiWua9xudlGsj1A_S9DfWqBwWE2InUaPN481qqKRcZZ56kpCecaE9J60CGm-eTwet_dBBxZxh0Cnobc3X96a6RlKVK4xzK2Ku7U1lDkik1fJk9S6-LUlLjxPwzvLypL6MB1GPg"
+    ],
+    "types": [
+      "south_indian_restaurant",
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 50,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "ON",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Ottawa / Centretown / ByWard",
+    "scraped_at": "2026-12-05T06:22:05.131493Z"
+  },
+  {
+    "place_id": "ChIJRTxr3lgHzkwRtHDBHnzFba4",
+    "name": "Taara - Pan Indian Resto Bar",
+    "address": "727 Churchill Ave N, Ottawa, ON K1Z 5G7, Canada",
+    "lat": 45.381218399999995,
+    "lng": -75.7468722,
+    "phone": "(613) 688-4444",
+    "website": "http://www.taaraottawa.ca/",
+    "rating": 4.4,
+    "review_count": 518,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 4:00 PM – 12:00 AM",
+      "Tuesday: 4:00 PM – 12:00 AM",
+      "Wednesday: 4:00 PM – 12:00 AM",
+      "Thursday: 4:00 PM – 12:00 AM",
+      "Friday: 4:00 PM – 12:00 AM",
+      "Saturday: 10:00 AM – 12:00 AM",
+      "Sunday: 10:00 AM – 12:00 AM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 0,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 0,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJRTxr3lgHzkwRtHDBHnzFba4/photos/Af18TIp085eaTGElJYD14GC41DGyDKBMoLkLZRNKGCpaYKLQrNeAYKRYopj40PkptXnhVqvZUGliwwKwG9vAOkRs9LuGSOwR1xPGIzLMypVENJWeGGwm4VHdgxMeY-b6F0qR6zi5aYVGuLW49iFOTwlewN5Su6exL6rfv9yQPbTSRIW4T96FnAIAASVb7n7pRt4KHDMFXeEFUFOFdeMfYq1V-ZiYK7rxNidJKuUFudUB0ZX3p5CpzVX5S2VHlxSkfWBhvsbuOxEbfKp-ihcybT2mX08GX1Sl8xE7PwChqUxFvxAPuhmLp2J1NY_5M_LHl1bpv9Xw2cWsDcP5BNQ8189G8l0NuSSziGvT3YWXTunn-nyrrV_01UrtwnPxSfychUsA2aX0ca0XCOviyjCUlaDcLIKRuhuzSEqFY6JsgGdc9ibv9A",
+      "places/ChIJRTxr3lgHzkwRtHDBHnzFba4/photos/Af18TIp5jafVMCkECTzTgx3jNiZ9SlnIWq8XapAb1l6kVaL-3JL9Hmq7xOd54vMWYrEcdo_Qo9VSbTa20F9nYLkUkV_s77tfucx5rt13xDEN5Q_yzfSIw5r4H4eR2eaHbIQFXCLNPb4IGuxb2A5fWlL25dWR2KjfyV8voerEOuPbILdBGVwid1Py7Snr7k2Cg_KWrwE_TLzGShzPgwtaE6JABXRq8PzvybBCpVFrx6LcKtfl-HnnGy4D8oW0Xp9b_7TsP9djTxOOW9VRLkHvmmvSj2DVqDSW35MdDuaXvooVjvI3uY4SoJI-2_gcCp5f7-udgJPBJlknI3KLh54RcLm_AdflTwn1yWn4ujZbBPenZSB6i1opH0iKqxt0NLuTwwgeJiz3RW5n4jBYYycpcBMlTwZnnDMWgxr-GLIiaQ0LBAFYyg",
+      "places/ChIJRTxr3lgHzkwRtHDBHnzFba4/photos/Af18TIqk7cwBvqe-QSZw_urTJGPmRM5VqUqRZpavhl-EgmvVITp9lGvCemCecjSVOUVCIZydDhqJ00Rr2ixlXvMp87Cdj3v__xzTLhCFD8vueae4mDJDCsEIXRrodmH9tsLD4Px08VrsWMbJal8LmgcPnQrmTQrr9CemFmr2bUd0zHILrQyJWs6NZ3FGl7pzJPiv12VIHxYR9JPmIW5WYsWR-pvcKx45fm54bBN2WGU7owDTjA6vJ8hdnk1kkeyIqATS1gBFgH7kMTNuaJSPfkrS6Mc4CYD5L73_qnaAF48hZr0j0xa8ykSRGPn74pvIopDGcfpdeF-oMysnv3jGOV6vtDn4ln8zASRpPkv9z1JJNZwshIgdzAIpLIEPNFVJrVfaiQYzft4GzMxtLVk1NdiP4dc8OGE",
+      "places/ChIJRTxr3lgHzkwRtHDBHnzFba4/photos/Af18TIq-iWS4qaWjIOVbnncz1i2zw49OpJn88RrLx68Ud2z-zLE4iVzWq4L1ZHt45Peibge4AAYpRw-7UciyQtI6HVHlSnIoAfJxVysDukCyBZOvZAHQJsyBL2jksrXjgEjtWrNNF6Xqa56eqDVlDJZlUCA4Berxos0OFRghIM1wrR3SVpV6xpFLwUSP6-Ioqe2OkkM-LLtr1wPeEr0vua_NnC6CICNMcYoy948dKi0lk7wIhJCxVki7PMHeP8l3byc7II9mXho-dA4Uw_6LcAMuZ4raVDT4CoXgBnZPNxUkvTkyPEHDtNBKjR0BgMR19g0izwl89sboHk7kao_edCG0SWgcha02Ik1yR52eHMG8_ykMfb3WP0bje8In1h7faRc2EYKVEKv3zbS9WFft5oZbzENFH-p4MNu2Ns0pGU9rMcYlwg",
+      "places/ChIJRTxr3lgHzkwRtHDBHnzFba4/photos/Af18TIronQjfv0EvVO76FH3hFYvvb_Ur1TmLVJAXHNV7kBrvtZ9ONqSkSuu2i1MVhYD5RoQVMytXJlTzfd08BJdcfqT05LqxeDvu4Whbe3Llzo_D5F3XXxnnadJ1cczixf6C6gMZIUyITphiK10DVWoVf0O9jMz7PYTlSZtL7ci7PfR0ecW1ksb2CjciwnbWY7aU7lHzslY-6kza-IYYBMrUe5GVdWe5RYztaF37oxxKl7AuZeGDjqo26BIbVEh2EZI1BCFQzHVSnKWjGPVF2W17p3f2hYMo2aguSMWPkMdxmR8y25wKVxymMvq6hEks2JrX1KpfLBq50Zj3Mc3BZA2FPjrLMZA3Sxw3FIL81ZiQLtceRYyPhb847OSRUEJFBavZ70ezM17RdGvjipxLMJBKBmSYh1J9rd7STyhKMhUaceixzw"
+    ],
+    "types": [
+      "indian_restaurant",
+      "north_indian_restaurant",
+      "meal_takeaway",
+      "south_indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 50,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "ON",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Ottawa / Centretown / ByWard",
+    "scraped_at": "2026-12-05T06:22:30.541035Z"
+  },
+  {
+    "place_id": "ChIJ53LcfIP_zUwRwCpNutjjGWE",
+    "name": "Desi Tadka",
+    "address": "2006 Robertson Rd Unit 10, Ottawa, ON K2H 1A5, Canada",
+    "lat": 45.3239672,
+    "lng": -75.82711069999999,
+    "phone": "(613) 421-0331",
+    "website": "http://www.desitadkafood.ca/",
+    "rating": 4.4,
+    "review_count": 803,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 9:00 AM – 9:00 PM",
+      "Wednesday: 9:00 AM – 9:00 PM",
+      "Thursday: 9:00 AM – 9:00 PM",
+      "Friday: 9:00 AM – 9:00 PM",
+      "Saturday: 9:00 AM – 9:00 PM",
+      "Sunday: 10:00 AM – 7:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 19,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ53LcfIP_zUwRwCpNutjjGWE/photos/Af18TIpi2wQ-ZocxdeBOfQV0LWC5oUMwc6MqNJ783fVjU7gZ2m0TudfiUOBS-1GnMSDmU-hNLdCYInTMRLaIPUzpa3K2Rh0WEW0b5cysjK7_cuZbN87bBP74LxuOPj0eleQ0XHcZkXftCapJ1JADTXUtkhi6zU52e4YfI0KfTafsa7aMLL24-1QrTd03Yw3Y1o-QMeYhe7Qic58mgYEGKwJJOt6Zzq93h_ISx5j2FdjqLoLSesOO8u_JMErPiFlD7rfSeEesDfE_EzBBvpvYvZbqG0AHELsh4NRtHKwX6XCAkmVnTbo_fdyxOo3MpPZVspxDFfmDyVyTk7BlIEAcwNkhsLjkQtkg8XemeTYdQoK3YwNza3EyE2PFagqvVWrTxOhXmFb78IoJO5z3TdRIzZGeM5KEdkDNPBbbYz3cWcrWUSY8dA",
+      "places/ChIJ53LcfIP_zUwRwCpNutjjGWE/photos/Af18TIoVZFVOT1zU33iFQX0WtEM5LDbT44kHr_hI4vDo-ScRRENAR7ssR66K4x-gx8ZHLUAcVIO5MgyxM-AW0FiABOIKwJPnBdVVoL1A9UaPnlgyy6qAwgZyKOp4p4c0a7iF41xJE7uu66jX0oheV1SBkzvLBdhpvit3-GLiAvChSUabeIBbGL4YaDBDOOkAbO9n-z7IypOWrTrM3C7Vw21BaVMH8UVouXCvQQvSNzr4yAM4Ak6eJLhbPTExO1Su0hg7u0orpBBalzLm3TqLdrzyVwgbGPob54I7UbkPxKJTlixK54TI7JIWXW6YI3DekaUQnWGXax5GqgDIRegMF1FwBqS5cD2gJkAzKyDj9Flmb2eJfuWkpuMBKZCc-pPi7ILyfoRiF8ZNDin265GRgCSl5XMFLESYlmB3Sw6GoLydAujJcQ",
+      "places/ChIJ53LcfIP_zUwRwCpNutjjGWE/photos/Af18TIp8t3VhcvIqDJ1Ts40vXoRfcd9Sg7DBb7pjTdiA2BPk2DSVhZ-n-rJDS9Sue4skqS_wCfMhPMeA2LCudUa5TiyBXUq1TQDi0ojyrgDM_ha2165KBSRyxCosx9vj5YqECLNyo07f-Q16rjvDbthyOCkDJWSTjhY-5aANik59TNZwrrGTDbpVo2dnOKPg6LVNY0z7lTostZzUnBrdMeoxD1VBkWhoa9ZqbXtAUm84-wScqO3lBrKeeuSFvh0AR9ROPTgMuVlYl4O3YO8F4NPyP9hFL-C3rGfzUSqA8n8r7DqiBIUBVymgUYDHvTo7oDnUWp4FKuiuNLqRLT1B-vlFbAsocqq3z-amNr2mPT8pM7JNjw30jDcGmJsYkFB2c0QQgFfiMCvhuWoRu2TBok6IY4bJjAWsXZavdmZTWgG1A465OQ",
+      "places/ChIJ53LcfIP_zUwRwCpNutjjGWE/photos/Af18TIpIxcQ9F9zCMN_gM7RQQ3XTIglqTDmlQF_vOfprpT1F5Et9l7nCgZ5ZCDj0vK4RLdYiIOg2M0X1bkbUQA36WpHwJuWfAmho8gylPDz9gtbThiTwHdr36G_4f6a1oHOgL6EMsexUji_HWdu3c3YIE_5lkznpENG2s_0CO8eG7QQ7iJ4O2hcYba_2g88qWsbyA8y_ZXy0INCFIxCs4ISwFF1moBSAVNBlaN1mtWF_0uWIl3gqZjMCRpGXLVPAZ65UGsIxrKcHvUHyaLA1BJrXnIiTfaMv9Nh7zX4cWwhAapG0GUGpihntWbC0OjmLV_ve7NxEIbpwo7A18ypP7ZiGqxfRJQ-CKdWLsEgLiF1c5KodxQSz2HT9A_PS8kJs2ATPt5wX0E4y1z9Ba69QZmsnUv1GdWWeIATNzMPM16T4IeXk",
+      "places/ChIJ53LcfIP_zUwRwCpNutjjGWE/photos/Af18TIoYwBiqhp6Xvdp9ZUCGDal-g6N-HloRo2rsE0_BGyezcYx8P1yh2rspxNKbJuphm-qaqQWAUP5EFzHgyc2eLh91gqoK7xdyB7jPcpVtg2usUTCLP4VBlx4IASZ-zZ9l-wkVkatN3Xm8kAaCVWuKWKaUvj-HEVVAMgqjc6RMAsM2h_O_LBc_wzzjhQFEsyhqb9kHD2Ue-TpEWhi23mJNbZ1ksMDW3gbD7zkQ4f-Ctv9S-6OCS7FwGf8tcimMEgPH9Q7OrBkb9u28Z6VlfqgHhZ6RfSegLOtgMd1FjcOsEwoLgtU-B0IE5ub2rdVbczlHxLwCdLig1Odm40nzYJIqmAXsgZHh05R19hH5VkuvXFdDgu3EwSM97ltsdmZZpfSKRIwh8WrKEh5fSoiqNRp0DD6ZWtlfTIkRIr9mXRc4XOvGew"
+    ],
+    "types": [
+      "indian_restaurant",
+      "north_indian_restaurant",
+      "pakistani_restaurant",
+      "chinese_restaurant",
+      "meal_takeaway",
+      "meal_delivery",
+      "food_delivery",
+      "confectionery",
+      "shipping_service",
+      "food_store",
+      "restaurant",
+      "food",
+      "store",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "buffet_score": 50,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "ON",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Ottawa / Centretown / ByWard",
+    "scraped_at": "2026-12-05T06:22:45.758956Z"
+  },
+  {
+    "place_id": "ChIJpcWnCLTjzUwRiJSWNjsK57o",
+    "name": "Host India-South",
+    "address": "4456 Limebank Rd Unit 12, Gloucester, ON K1V 2N8, Canada",
+    "lat": 45.2872675,
+    "lng": -75.6726604,
+    "phone": "(613) 425-4678",
+    "website": "https://www.hostindia.ca/",
+    "rating": 4.4,
+    "review_count": 304,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:30 AM – 2:00 PM, 4:00 – 9:00 PM",
+      "Tuesday: 11:30 AM – 2:00 PM, 4:00 – 9:00 PM",
+      "Wednesday: 11:30 AM – 2:00 PM, 4:00 – 9:00 PM",
+      "Thursday: 11:30 AM – 2:00 PM, 4:00 – 9:00 PM",
+      "Friday: 11:30 AM – 2:00 PM, 4:00 – 9:30 PM",
+      "Saturday: 11:30 AM – 2:00 PM, 4:00 – 9:30 PM",
+      "Sunday: 11:30 AM – 2:00 PM, 4:00 – 8:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 20,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJpcWnCLTjzUwRiJSWNjsK57o/photos/Af18TIrsjAtgnLd8MGZLM4Ry2n3DIfLlvg9_JNMu9euYgSmkcWauaGbDQVAOdosSFWS6lIJ85y9Uilq8YduZzj29DTIP2vftkU-KhNPO-TQd8kw29oXJz7dcnAe2Ir5TvPydGK4C4AeD4GyyhwMBcn-QDbnjtImKpwdy-QG8qoS914HB1j9bJCOfw1JFIJmsw3UgduFunKdLsSrdvItnicFKneXVzkNSWA2Ld0wr1raoYr_1x3khBXH7-R2Ez3qnjfDWstrxDRCW6cDPAyWiuRS5Dnpycr6lC4Zk7SRvB_qbql5mORUcSbMsbHvYnH7tUbzBkKN9_hz3TOxNrRow6WPnTffWiwd6r9ow2AxVtOTlMrUdnYxXUX4VQUI526zZz7Icy26vzrvywxMD8e_nHpnGIzpgfasZRHE",
+      "places/ChIJpcWnCLTjzUwRiJSWNjsK57o/photos/Af18TIq-opTBu5KMmVtOcKW-qKmGWJ0Qad9a2cNkMiZ9ztmCfRfULhLixZvOzZBdMnUo9kOxHaJP8TkMt8Ej7pxGr0RiLVDffWai_WVFQltl8g02O7al-_CHiPbmfQ1dD7FesAZzpJeb6zNxhRFd1cp0arCNWKttMHTL9IrZCkA6ZYLA8r18JiXYIEMP5KxYYG015nrepRA6ocfV8JVPL_dki6NGyrl6gl8hKN7VqwmRJdFMdomSY3fAl--8coFWD_U_grbzenVcn2_wvIe8yXQPiBcK4FqpoeS68pfZdodSr1zKmXKticOAkXFSvhEztz18ErHFzQs6Tl8GzXri3X7diLX1FOmyrTqMZvjlOqs3C6XjU6WgeEKhFijiKxM_RNk4cMONC3y1gluwU_qJVqMz0jY9dEghGrs",
+      "places/ChIJpcWnCLTjzUwRiJSWNjsK57o/photos/Af18TIpVQJPR3wreKkkrF_5ihGFTDmRxPuMi1f54zWKwc9FmPkxH2xhIUBzyEbmnjLJIuZe3Gddg-pnwbtzJqtwVozaJDY6ISx6TyZbuy5r0MHzLjRmger105JKykL46N00rT8fLnPdKBpu6s4V2YKQyg91EWUH1Mv0LhEs71CKXeLdHbMigQGYpNcw9HYTN3o1_BPMzu1pMj1BVRdqx5RW-JeROJFRJhKJMQzSyUkZRSgTBZS4H88eMOMGKq-swQLruDR0AsvxLQEqv7hXyZNZWstftXsXrDK2AXOFbPSE3YuoEtQpucyAP1v1sPjWxBB0xQQEca7ZAZofRFqLrH1buYtK1hT5LvZePI7NCPb-tHWwMf243rOaQpba42KOY12yc1-yWDSF8bD5n9VRcHYrtSPQ-nZA",
+      "places/ChIJpcWnCLTjzUwRiJSWNjsK57o/photos/Af18TIrLzEazuVhTyzZRHpwyZs7hYrZzsMpDKifVH-NWSxvTaKcfrJ3hmLE02w-Gwr6DWbYXnGTCtP7GR7oHdulOwNqgw9zayaNv-yBX5glOP1OSxc6ZVYmAa44TVyz278tDWWar_L593SLqvLuUgMrTYyhO8qHRoRNU4EDueUS0gQXt1P8Bfclp0IgptHeJrEFDpZfM8_sgL9EdCBut3nt6VMQ69z7iYpHO-8qUiFusOdPyYExOr9SNrKElsllIrcBFaRrG_NMNFFn1hoxogexHJbgLvNU2iDa1UZ67UUjOVxJ-g2xs1e4l9rlNOV4nYHX8na9nQTmwrQr8dp3D9pMzNnIqe_nh65PtmId7FCL0r-IDkYWgq_A8ZsEaYpmXFiARrEGQK0zqZstIGnarYDb1XXFOsok",
+      "places/ChIJpcWnCLTjzUwRiJSWNjsK57o/photos/Af18TIoeA7JJy7POfOMPyQzK5_eyTfr4JLXNhsJLFM_4SoVykDLOf5pZ9KpJEfUWhlMahkRfTajUulHCeNfnRcb1oBzf59bMHhlVm21VEx4yiz5_tTCA1yBdBNwAl-DD3cXvG1xv9edmIe5ZGg9MlirdIHScC4QooKdp3q2M72CANh3-i3aepli5Ae2j2HACJIdd8_6umMV4M79qzK-taF1GMPDwvabht2niBxZOOwPWWQPtHcsJHQZgyWtEYBYxI-xG7Je6RNhLc7eGlay-Ke_OngzEw5wupX0O4ZPAd_5b_dV68og_AAyjkPTCDeziVRaoLN3a4R4nc1MJAsfnkp2mIxmqw-y9mqDZA66KnublwOinc9ApY-_R2NhKL138oyBU_1MQ1gxvc3XPpYJFJWVMUOBGNQ2XADI"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 50,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "ON",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Ottawa / Centretown / ByWard",
+    "scraped_at": "2026-12-05T06:22:53.732093Z"
+  },
+  {
+    "place_id": "ChIJB3za9TwFzkwRj3apxLZfm8Y",
+    "name": "Thali",
+    "address": "136 O'Connor St, Ottawa, ON K2P 2L8, Canada",
+    "lat": 45.4191576,
+    "lng": -75.69719740000001,
+    "phone": "(613) 594-4545",
+    "website": "https://thaliottawa.ca/",
+    "rating": 4.3,
+    "review_count": 1984,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00 AM – 3:00 PM, 4:30 – 9:30 PM",
+      "Tuesday: 11:00 AM – 3:00 PM, 4:30 – 9:30 PM",
+      "Wednesday: 11:00 AM – 3:00 PM, 4:30 – 9:30 PM",
+      "Thursday: 11:00 AM – 3:00 PM, 4:30 – 9:30 PM",
+      "Friday: 11:00 AM – 3:00 PM, 4:30 – 9:30 PM",
+      "Saturday: 11:00 AM – 3:00 PM, 4:30 – 9:30 PM",
+      "Sunday: 11:00 AM – 3:00 PM, 4:30 – 9:30 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 15,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 30
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJB3za9TwFzkwRj3apxLZfm8Y/photos/Af18TIoeifHmKfTnSYHcSnhFkg9-IbBbaMT2oyZ1YqdIbnddV8Lo5uocRhFLNMdM803Aui60bJ8FSdN_aT-5AttX-kyZGf4nZBJdGJkEecfU-oMY5u3roNddMX4uB6oQGCN930v4OlMMkAn2DEcO5cal166kmWLku8UDuzZVSKvNWnZ3H7SXE1fmndVzDrBgMkIC4Ck4oDf-tJ49IRAYeBkn-ee-rme3xCFINyHAfxFi7OHm55U4rQOwqfkZLJz9sVK56QWDJXjxsZOncwDx1R0LG2zQqyZQDIFfYxVJRopk58t0HJbZO0ASvVEVtX6PuscjvhXN_rMbLwfoyeBjH5qFJ6o1xqPC9oZYJlzoUVaK7EoZoWTspLpfEBdyiKovGmYWK7v0_azyUui_FTz55M3zNq6YWmw",
+      "places/ChIJB3za9TwFzkwRj3apxLZfm8Y/photos/Af18TIoOp-FRww9t5B5YSDp9HqOR6djpZXiGDeYWhSavoDwVV1NoMv0eiysb_ZIqp6hTb4brEoSE7dzFqcyZvb1KMXTxW9V8nH3WCDeOnA3usozmjAc3phW0iynd-HFHrNlBeJ2UTLSTn74mXOf_C7djqxLYBEThpjvI2wZGHCA9GhmGQIYm1wlozO6Ogy-4p3TWREJd7rn_dKHprJYEh-ybUgSyMkUCPbrbsYmQs6I6iWyYmDRRS9IU04RyyxJZpKE6JDuG7ltchQpr4SUv_f581yYMx4nX5cJdXbkwk5ZIsaxtWReSQ22Jvt3AJDtEWcc14IJPXai-5up1s6t3kEPd6xUnyQ3QtjhlFarefKTJGqV5mJApQuTeuw64vq9ykK8yF9CkM5L5LUSG-Nk2fUMP-kEL_juiBBU",
+      "places/ChIJB3za9TwFzkwRj3apxLZfm8Y/photos/Af18TIof3edovgWogOEOWGwbnmauQB0tMqAMh10TttdUFb486R6JN_WzrVC7B7yO1SCRvsxhwPlqYweH1yqoMtwIwTHQoBmbge4bTOZs0IdzClmfK5ClA4BIDyJP8HQdxXZ0poHpC6SRhbuN4-CBCo856X5is_6ZXexcQ_oc7dtczUuXyKW57tIZvPCjW4_SWwxoBlT7nqKLuUWhwg9tbH1HmCHomx4PbHSRag67zZSRT3xQODt7hLty65XQ4FVcovgJ8plJj5XezCWFCT_yQ6DdoCX2GplLnqWOfogqmgwJdh7fBjIEBDK81A1F6BdZqVwpasIi1jaCVPW9R0Hf_ArA-XhC-azKBcElzAVJ0LkbMZtrExEdizCKLH8YSiReuqqu_D8BoE-Bd6XwwjQTdkxxS1rgP3ff-eN7fYvnJYQqKUIMJQ",
+      "places/ChIJB3za9TwFzkwRj3apxLZfm8Y/photos/Af18TIrbyo8DoWXvHy8wjYnlEkWP5c6lCoPXCmt-t25V0oS-QPPVNLN-2JAgz1pdZ8kOYp0pPUhHgrhoR6QNlVnkHm3ytEmEUDe5jKQE_Qc5hvCR7QFuxqZsn6zQE9DNHn_PevWsiOHY1DJs8uKivf8CkXgTYsFF-BZU7PhzpyJcHrAChObWbZEZSHORGubqxuv3vxG-0sHyyiGP7JXyPdOKtKiW4nvAtckur6HbRb-_TUPfBfQUqUutmxrnvhX6AHjAZh1h-gFWeoNROQY_1QxdgjCRtlo-fHvBgZXQKWfjrUvmktilH_wHBa6a6Bqla0vknT7qc9A4-Sw60mB6jVLi4WdO6_4LDzfq5c-pjrQ_wUJ2mB0kL4vYpkbNxsr2lvCaEKAVC6GVb-JCfDODU8nGTRK2n9PrKxu4kzAfUOAYAOYynQ",
+      "places/ChIJB3za9TwFzkwRj3apxLZfm8Y/photos/Af18TIpq5gGltYUa8pRpPIOo0MWMpuE1Ee0vFCN6QBQNm1tPtgdIUIaqIrt4iGBJ6hLcbhvib1E3VyReFzH7hyhv00iDBNKOO-jlleuIPYD3L7uQqjIxY2_lZa0UqQRsL0qe2a0A8RU0hTUtzD_nEsyhngfaAG1GHnDGyaaP9UyziRvDoEEEe34H6vX2ob5E2eCZ0IXKTsqrsRX0IIwbAiHba6TEKyYZwkAH7cf2W3rzLsHCfdv5LbkZT7jLkzLUtAVCq_Lj7kIdVt3ATZqFmbpoj29TCNDe2pKbQFVjNXfhUzTsPaALo-9DCw3-6JwqtgBXqYlsGpi36-8Fm6QCfp1z47jczNr7lQqw54EPk1_rHN0PAr-na5IzFUTJw4-fVxgDyPqiwfNMPliBUp6xrGT_cA_FDaTIyDHso-O4RG5IZ57KRQ"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 50,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet on website: buffet, dinner buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "ON",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Ottawa / Centretown / ByWard",
+    "scraped_at": "2026-12-05T06:22:11.628550Z"
+  },
+  {
+    "place_id": "ChIJPat1_775zUwRBVKQFGlEnvQ",
+    "name": "Desi Tadka Express",
+    "address": "1610 Stittsville Main St, Ottawa, ON K2S 1P3, Canada",
+    "lat": 45.2547846,
+    "lng": -75.917003,
+    "phone": "(613) 963-0331",
+    "website": "https://www.desitadkafood.ca/",
+    "rating": 4.3,
+    "review_count": 138,
+    "price_level": "PRICE_LEVEL_INEXPENSIVE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00 AM – 9:00 PM",
+      "Tuesday: 11:00 AM – 9:00 PM",
+      "Wednesday: 11:00 AM – 9:00 PM",
+      "Thursday: 11:00 AM – 9:00 PM",
+      "Friday: 11:00 AM – 9:00 PM",
+      "Saturday: 11:00 AM – 9:00 PM",
+      "Sunday: Closed"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJPat1_775zUwRBVKQFGlEnvQ/photos/Af18TIpw3IM1QLT6dwaVr3B-7cRmUpmzap0neG1YGW8TimETSu2DMlxyV6U5FbFKMOWSh4eKhAfjVYBkYehG7jRS6sxND01FM2-azFPEzIaUYypMgPC8osaXU5KYygrFADGaMrBesQMMLuRMDoUzX0U63sWUoxoDCmpZtqjAFpVjiXF9ChpKM5a0_HcNDdn8o3dvOGty2QHNL0hVGSGWL6gjbPQOjkf42ngXHKcxyaTBqo_p1ofoCd6SAwwIa2o1Lmmyiq2fpVkRlsGLDLZsBRw6pEK4qoi3JFb3PPrh2CXbFGFjv52zRNnNnoc7E79KXRvjRj_I8DljPwp3DqaravsJJt8R0SfCFO9TZndQhmLGJeqvJ1nKkvWItcsrKJo954c28q3x-LIb9w_RelCJrRBIyZ-m_YDsJVPLz8FY2Qfi-68IFw",
+      "places/ChIJPat1_775zUwRBVKQFGlEnvQ/photos/Af18TIpBK1tn_gKM34fLVg4MtVd5ooCMmFktCb6DGWy3OT5upp-NHrX6CqHST5hbpsCI8NbjqBEGtTQMDS_MSd6Myv1EPdhs7Jd3Vx9KWr-JlSBIf9v8eqjqrOusTvebTSTmL0IMGQUxLHoNGSJ7wq7oPK2wF7WFaJq0csXAUKN2pPmphblooDh9hdO8vQdCh323JMLVf3GqUsxi3OzmIOcfQykheAXg1pyOPJAtY7BWzvAfQni8j42ECVtIz73m0bxiHjabcjmrwZFzimWsnlWjAjck-fDwsqqJmzFWwitL5x9GYTitruV-HOBKqhOubcAe5IEro77YVa6_CNQuwWZxMPhrcnhLUEp-sFZ_I9iZneoTnIhNHbJlrJpqA5zC_6TJDJd96Mo0ISaqwlyjZjB383bN7D9yAKHIl-8gYQGRJYU4Eg",
+      "places/ChIJPat1_775zUwRBVKQFGlEnvQ/photos/Af18TIpSvDsKUk49Cx1V1dzMVhSAz7VrauqH-jP4_4HBkRmX9zU1JkCW3q_1f04jekL0xkKgktFZalyGFNTIiqoMS1vO9HLkG3uYI9FLLNQ7xuwIlFTbpo-EBPwuAA54si3_pwv5X7cHQKdnfAr6wzbA6TnU_tf-ZSfzDddBzwnwys6JqjJtP3fA2HRdbRL1LH1YIIYveoc4Kw9flLCYeVQQL2cTU-0aw9d5ELL7SDwmaDcRE_6UPSyioUwGSsUzFCPziiwDwqPqPe9EjsTLTCKC084c5X_xT2zW2cc4WoH7yx9kVdQKVJk8X2HEwMNDnWdh3lzkxyIw2ovUymRVHZyGG9-E11m6zNUSx0SjPpnIEncWVQnQX4Qsl-beA7eGWHfyXh_kXkxItF9be3z_k7cYYdi2qpklqoaTtVzO_JGzVQ_GCA",
+      "places/ChIJPat1_775zUwRBVKQFGlEnvQ/photos/Af18TIpG-RQz2-2e_TPn9wCU6-9aTiv0yA5m5wC9uPp5OaQNIjkAShxBaTz1stkZwHa-DW7uL4mfxCuRweka-FFBXZ4rp1EKG3xFE6gOE42xTEIKrKtnZxAmQYRnsiXEndcgjcR5Cm_2QTGWnYW5XFPkynlxmytgy2xAnC1K6QGkP_Hwulcdm3p6uQD2GAIbq-jqSxRrscb-EfS4wiCCu5Pake3DkWhG8UMVXN5crZ9_SimlY1U3lkWVW_b-kH7k26qZU1kPJ4pflIASy-zfs9YKZt6NL83Z1dd8g8zsZMTk8NhJ8GqHlwDhUBARYUln04dZg8uSVwFzUusQ4gId0hxC2P4PQ_1ufWn_lJUOWu516hBQsIn6bVnxbv7_AY407-kYXftwiT9oBX4AHymgnXDuOguTcEqI2UD6bOmDXRKoC-wwSg",
+      "places/ChIJPat1_775zUwRBVKQFGlEnvQ/photos/Af18TIqQ4F39GMnb9Mt78WpeaENNqLEt2uO_ySHTuGu2ZbfIcvC8aqFE6uQd007qJq091Uz9lAflGd7mdvqTo9yeNqkaStrXGmZb1lAdIw3hnY7ZcSRia0DzGnWbKZBtTlTz05veAPL4DEuaTV7QfsWo6REUOvj01AaMn1Bar_9fTn7s0HzMYF4r8ravuDL5FyPxopz9CHSHKT9Qgk6guGziRZ8hf3gOaxMYyQYaOpgptqbsCys20JiDOIoorNHORHyf4TRDsHAPMFMPa1ZfNXETxK9G6_HTwXwf-_yFXoG2O8nMY1R0qpNixNXOxPdAvY9ERkkXvnZqIqzIGe_B-hiXrw4By6M9AZPoJG8p8CjAux4dYaXrHVHCuuohaQetOZl1cSmVL1cV062y9uRdY0GkG2Qhd5BvSzVN0kqNAmplfGq3"
+    ],
+    "types": [
+      "indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 50,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "ON",
+    "found_via": "Indian Sunday buffet",
+    "search_location": "Westboro / Little Italy / Glebe",
+    "scraped_at": "2026-12-05T06:23:37.797963Z"
+  },
+  {
+    "place_id": "ChIJPe58iUsHzkwRv-8DFak8HhE",
+    "name": "Daal Roti",
+    "address": "1556 Merivale Rd Unit 106, Nepean, ON K2G 3J8, Canada",
+    "lat": 45.353519999999996,
+    "lng": -75.7359441,
+    "phone": "(613) 225-7684",
+    "website": "https://daalroti.ca/",
+    "rating": 4.2,
+    "review_count": 1534,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 4:00 PM – 1:00 AM",
+      "Tuesday: 4:00 PM – 1:00 AM",
+      "Wednesday: 4:00 PM – 1:00 AM",
+      "Thursday: 4:00 PM – 1:00 AM",
+      "Friday: 11:00 AM – 2:00 AM",
+      "Saturday: 11:00 AM – 2:00 AM",
+      "Sunday: 12:00 PM – 1:00 AM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 1,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 1,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 1,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 1,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 16,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 1,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 2,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 2,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJPe58iUsHzkwRv-8DFak8HhE/photos/Af18TIo_sQ3ROWA7tsMa-Yug5lXf9cBLuwKy9QCl797wpwZUDlPyewolh2IVR2JwmKfuASce4cz0AOAYKgSmSk6xCpENRpkUV3UrtNDiX8qZpBf4njMLmJAUWiBe8GCCfyYDXkJnp5ex9tUNXLVrXRRas6i9H3l9mpWYgreo-1BF7i4Jzk_T7cYyvlwBIWvOmfOhtgZkchH9RL-o_PvGTzPaqKl_vJzWOKpQeJFaoEL1uiWDQ_laFPzHdlYDkh5LrIOb97Gbv4pjBKMhQigdfcv0MvzoyyaGEYvRjGjciHA6cqF_B6chMh3oAmfatADfkWmCs_g87r4WKBE4hEENh98AVQF6278sgjaB2cZiAdNDVukeyiizAY-M9d8iZ07kyh2zuG867FLPhzxqHcvZAu7hCjw7TXpe00w",
+      "places/ChIJPe58iUsHzkwRv-8DFak8HhE/photos/Af18TIrDLdQMjo7oB-XFsXfb_zhlJ2LOSRN87dR2GvniW28fjMYANWvY9RwWEl5Ij51kYqggGke1VDhUkXB16FHzEYpoSvletka7Mspme4ZyFDr4r9wSfaJrt6X-flUtMumu6TWp9KS7naT88FfwG6OF-mlE7RPZX8_02cxZQarkqsJEjjHMrEev-r5sRECjs1iyAmpyau_9-1CekAlcNBnDlu40P7jrxMY9yGGaAfUmz0q2kOjSoPrqcoqfVRajLGBOS_pGXjt6rOm8HaPwmuVO8dyYCmA7Z84UMFmbk12w40IgFrqyb1TB9iybX6bXO1T6ZaSLoZyFjMBXkcEaAQTSZNCxE0wDvU3TW_w-HUKZXmXh_sycRLFLMGOrMsVDV_B-R7RzCxauRssTUUQdFSSlak4WwdVN2UHhdv9XUS9p73EDPg",
+      "places/ChIJPe58iUsHzkwRv-8DFak8HhE/photos/Af18TIrVP2TMXX8lTj3WRZEyy1YryThlyf5BoIZ2Sk3Pz0G4G8lf_aSyVhlfQ7c9YoXVJ5_UJY9RhwMINN4cUGnfLTGVHcYtokuw30LgQ8hbKV8-Xf1eApksEayTlEVjCuEkjpHrtPb_dsj3ODdQuI8RW_JzlSMGBGO_y4WOpKauRIr204M0vlnHmXzagZaY17hRt63eMSwTt0QtSdxi2ssN1xmhGfFfeYLH2Tr_dLIcJM0d3Hw8730-Af6ecsyU1fDQzE2pAxqZm2YOB3DwJHi3LLCa0L0IKBezyLZCVpMuSm7L9e7LRn9KoKgLeqvl0yojAu-JXwY6b10SM6gWmEBErEjjtY7hMn0BIzNrV9T-6sIz07Vd9LClJjRP0DpM9SbHcvu20jaAMWWZhdSpbO_YR_Yf4seY6BaVVRbqM0ELOX7fVA",
+      "places/ChIJPe58iUsHzkwRv-8DFak8HhE/photos/Af18TIoQ7m3NnNtEw5Qi15e5B38Orkzks_ADIUBix0tR1wrMMkwy7MYGunxoA4iUCvCQ6uAL-EEus6ty6bAPwL4ImChKzqVXFiLcU5b-y3QeVTTBFf5kKAUfQysE0AnP0bZCgdXAmzvReZDPVRgBW59XCWksudB0FTjUXO4fi8Z6rLrIstmjluqwWYylNlAiJdxyjHFihUlr-HKvo19bs4Qm7s4rLSW5p7K7v68H5GM-ctOhuMz2AEh9z8SYx7CPH4ooLuHjBI4B9E5CK0CXhIAE7-kBz_w0VVhrNgHCpdjC5osX7zrRrscpR2yZm1ZJe2Us7Up3pUSVk76LxWyxAp7nVLxh4zhNhJTc58UgaPoIRjVKg-q3fh9XaIkw4oWcziNSTXenGO0fnSlPLhozXfyqG8taxtEZwKLRAeKkp8gCYHIn1Q",
+      "places/ChIJPe58iUsHzkwRv-8DFak8HhE/photos/Af18TIrRRu94KgpFMgM6-08iE0rHG4Ufn8lumpsSFhNLf1VUeZICtgYrGBeq4mxveQdvxydRVcjqLn-JiLRVQTqM1npwkAbpV_F4g3Bb0dzBTrzT1EZy1SOJNgBDyQOZvc0ZnjYI8rUwmgGmX6EdQGyVagBP2CGCTOt1Hrfw61sY3N0r6k0uLVsFkc4n45TURcaJDXLShQG2sEducg8-TYUECj5GL2SOnNQu8eyPBByrF8Hj32fkKhL5Uv-l5C47nj9fKfGWdlHyTMQiftwA6um-7QBd0kRwQR4K-H5ifGpIYojl5t6PqSffza-hyyezviCParo2oCxM8dmDKG718aNMK9HU1f2In6EA04rMZaELYkUHEORdYYK2gpRiMuxhFHe0AKHlxHlyd2Tieub8zPLYYIq6DJ0WsJEQ2mDZNX_xfAZx"
+    ],
+    "types": [
+      "indian_restaurant",
+      "breakfast_restaurant",
+      "meal_takeaway",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 50,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet on website: buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "ON",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Ottawa / Centretown / ByWard",
+    "scraped_at": "2026-12-05T06:22:18.036453Z"
+  },
+  {
+    "place_id": "ChIJBz6m_YUFzkwRwosiCj4FDXE",
+    "name": "Aahar The Taste of India (Alta Vista)",
+    "address": "1573 Alta Vista Dr, Ottawa, ON K1G 0E9, Canada",
+    "lat": 45.408411199999996,
+    "lng": -75.6574298,
+    "phone": "(613) 422-6644",
+    "website": "http://aahar.ca/",
+    "rating": 4.1,
+    "review_count": 827,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 11:30 AM – 2:30 PM, 4:30 – 9:00 PM",
+      "Wednesday: 11:30 AM – 2:30 PM, 4:30 – 9:00 PM",
+      "Thursday: 11:30 AM – 2:30 PM, 4:30 – 9:00 PM",
+      "Friday: 11:30 AM – 2:30 PM, 4:30 – 9:00 PM",
+      "Saturday: 11:30 AM – 2:30 PM, 4:30 – 9:00 PM",
+      "Sunday: 11:30 AM – 2:30 PM, 4:30 – 9:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 0,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJBz6m_YUFzkwRwosiCj4FDXE/photos/Af18TIq8RyhCCgf_UXuU2jY4KxUQC934OmzZNtm9et4yDdJn2I6nQIzxU78XNu0aqdFoOy3NTmYfH9E1pqV-X53mqEAQ51t_Q8M_xzVYw_qRcWBFB3kAcjiFrC6YWx0vANEhDop-0YEwSuV8ttrFkvn8mpghG1uApBu_4E1NwORe9v3BjDXtb_LgnHRKmCXkuY-TInDaqcMJOeqw4ofaTKhDJr3tbJ_LPImoJ1rLghGan_osBM8qYtBM1P8Jk84OWTqr7h0zzI4sjE48LIivdUK4TXgyjfG6v_JZzxgm-0oBo4m6sD8dVpoRa2fuq_Dz9nCbj9vxtMPhjVNVJCua8SuIiReJZL0RUCha7buF6cV1jrMEGp0N5zAQehGNMGSaZGLWvOYBIJApz0hTQ-2XIvdNS6hg5LOUriY",
+      "places/ChIJBz6m_YUFzkwRwosiCj4FDXE/photos/Af18TIofnmiV-obBdfTebjV0voy0YqHGfVnu29mInzC9j9kG6d3S6iVyuWYATQji02TBHCi9TNm2BMfLKGSl8SzyzPvKUTLE4GnJxwy-WxYaNe3puoS0OQ1KKeI-8VRQIVxF3Tw2OY7Nfi2G1aWzHuwN-EjPR78-JcTxxYEZyQJoWFAfUwqENhxfhHwPQtZ8mLssm0eQ0yA2dp14ef14sNDBFH96eTQxF5jQoIikEMg5hFQi9EAJ-Zjwnv9rVf0IRoNQyaSbXX3fFr7GOHzrpmWrN_j5QSoxDEqXr5kdb0ie7gGG00ZOOYrN-iQ8stkV9PcHtPytp1R2WBOdNDubYmShc5ToeObT1fKj41K_3MFQ7WC4vlpE-eWXolO7S7aq_hl6wm8mzreIfxfRSxZomfCCEJQHTg",
+      "places/ChIJBz6m_YUFzkwRwosiCj4FDXE/photos/Af18TIr6mqDbAWo6doZA13r_3S1qgAPEvmbG0iXVZNeYCtJdBDFEl3M5cOhm1BUGGoUfqiPA4_Qvfg1c2D9_8uL8RL6P2LdpzjllIZe0qxNrtksCMtPfw4fFAVMLQFCXgFc6S_nhVWPMNZuePSDLBsCqC7zW9UPj6vVupZhdIqMnO7bHXmg1hPxlTYnXDyr9uJgZ7Pp0ZB1Ce20JQ_PfPB_CVvPYqKztRN_IRsl2xlFBlnn4Vd6uSN27FfbEXnJCDZCKME_gnkAmQtK1f7mJpT_JwHm5Xns-oJwmz4bCqnAMtKUQNS4Bc8wRbONg2Hqj-Tnbr4c0QC-Jl54FBVzmUki57B1h-Y3cbuAzaTPlY1NtCrLdNxerBS9BquT4rnQ_Wx1aWiMDnEb0pdQSxXCiIc8TE-pcsAKSKYM",
+      "places/ChIJBz6m_YUFzkwRwosiCj4FDXE/photos/Af18TIpEAqSRCio1Q5VC3N9CXViFY7aTvZUhpc5Fm3ewDp5UNDP6kG18OOZM7g-jc4jDyJGr4CQr_h5iHRR-eu0MaCWaeLTUY_qhRDbJ1vefuN0vYLs3KAvF6NfBb7Iv-AN03U33lkm02y5QVAliHbluWX0w5F9Nsb24UCxc-OEFyTcE3Xrz7dlZ1BbzC5c5cg4h2Pv0MyNey_tR0KPtL3sczaUO4bL73o2MTa3Pn9Rgs8fmTqS9JAUba21N--GQ4p-uZOP1Ed8tGORyoaJfwyoJm4wTOgXWLtuuVDVX4a1Drt42NYxr4d4Nyd3KgBGiL3oMymFzv17bZ9VguUKuiIjL3yiY53K8Auw54IGI1C-vgQCD4_bpvoA-lfwnZ11_nXiz5DvIyl6T-vUYHi_4IL8soVxaCf0k6qY",
+      "places/ChIJBz6m_YUFzkwRwosiCj4FDXE/photos/Af18TIoyS1DGfHdWKY7ubZrUPK55Q0Ow7tDGrUbRyaVFj2VktjIGW0RylcGbGbWmHx4atuOqmCJ4JL7H-91Jo6uUtrN0bbFyba1P3aL_t2bPXcWTgR5F5t645q04Tyo6XqrZaBd2xj1xTwRBpdDRcv_hqFZ3B7zEpVajmLKe2ZSbenLZBHfTBH5qcFxN0zmxHe5r5Cv92c7PFSqH13_2Ldo8GmOp2-qUGyrcuPla0h_JO6q_A9hYbzTWNUdqi5WKpHbAXEQTngCAmm4x-Ylta5KV7GYKdXOTWTPfGfyg8NqTbhZjk1mihziISB3AoD2XfRV5Nzrq8EqvaMnFLZ_Ht8h0LUSq7SQe7s4hgAHp3mvvhgp8mWRsoTbfLL9id7gEGP6d3WA2JGtZ2eB2fnFoSqxRw2W4HDX0vDRX7WOUMrBvHZEYUQ"
+    ],
+    "types": [
+      "indian_restaurant",
+      "buffet_restaurant",
+      "bar",
+      "family_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 50,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet on website: buffet, dinner buffet",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "ON",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Ottawa / Centretown / ByWard",
+    "scraped_at": "2026-12-05T06:22:33.860974Z"
+  },
+  {
+    "place_id": "ChIJ90BV_68FzkwRYSm2dLolhrI",
+    "name": "Mehfil Indian Cuisine",
+    "address": "792 Somerset St W #790, Ottawa, ON K1R 6R2, Canada",
+    "lat": 45.409683,
+    "lng": -75.71001799999999,
+    "phone": "(613) 695-4345",
+    "website": "https://www.mehfilottawa.ca/",
+    "rating": 4.3,
+    "review_count": 399,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: Closed",
+      "Tuesday: 11:30 AM – 2:30 PM, 4:30 – 9:00 PM",
+      "Wednesday: 11:30 AM – 2:30 PM, 4:30 – 9:00 PM",
+      "Thursday: 11:30 AM – 2:30 PM, 4:30 – 9:00 PM",
+      "Friday: 2:30 – 10:00 PM",
+      "Saturday: 12:00 – 10:00 PM",
+      "Sunday: 12:00 – 9:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 14,
+          "minute": 30
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 16,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 14,
+          "minute": 30
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ90BV_68FzkwRYSm2dLolhrI/photos/Af18TIpmtOwaFA1LsgD-p7FMLCO8J118LG-CFojSFmhA2sO3yoqGLyVuiLnM5PVgFiqwoIfEmGdZ605S52rewunncAtsc55-T5PYNwqnkYJmW-fRpbIgRsxXY2AudHpB7dIGVjkHX2L1pehNOK9c2A3smpNSPaKyujEklwf6oygCuup13OFe5g_KJytv4eoxIjdcddNZQ1kFSWSaaK_OydNb1yKgOVyq-uh5yahNDzoJC9tP2DfE6-XAlttXqZnY_1i5_qpF6d9S7Qs9OtVTbKZweBwhnr2Yr8zyxJHw0TwLrnb2t0q0kOdpBlXN_CWZ2mgAOiY_E3jS94RKLqV2e4TyCo1E01kOKdF7PiAz2TebZGpxsFgtBDEdBmqmagpvDSawb_5iOs39fxMttJV1GNVRRPFPtOqEXzlPIQl9yLfZU-es",
+      "places/ChIJ90BV_68FzkwRYSm2dLolhrI/photos/Af18TIqQg2U90O1VRn_6Jw4PfazzZM-N-8Jel3ZEatrAitrXxgf7iD-hmKIVip0WvXR730FzUd2sUvatSWrTWotlwKN_-pgavLPwN0YF7wZbwI5JNvGC4ZISpYN1pqW7jdCmUfJNaytrgx8w1K01KuBqPX77jSZ22UHcrfc5jX5lUQxoLhHyS3YsdfHcKnEBn7-7YYODgYo5FZK-d91urwDD1OYCU2iy_6hP3ZJzEK0VFNkAUFJMyZOWWEw0ASlqtAgaVHmGxXALH3IH2v1aGAKRkW1-CoxJebdOzOvsquG4wosAMyNFcraRxZCInuPHwKaHNBjdCX88ezZ5o0NtzmXQe2rwJVeGhtMXR-ndQABlwZL5X_KPgauij0vE7mj4Wn_rFAWkXL18wbuRgnSic6v__BSi6jk",
+      "places/ChIJ90BV_68FzkwRYSm2dLolhrI/photos/Af18TIoK2OWh3vmM7Vk0l5-LZiQivofQfW4GZ-oeBr7abIumaopARYvdjJmqsFMpSBnK5LVtJvvmUrCABOumeCAFdbt2osqjUh6h3WOH_8zh_sf3_J3Ec4FTzRsWdSgLHbUOzkwqFF74MAScjSxGn5MNNUneZV-DvV1rqRQl9vF0PDg0952e2HfIXxKtYnN67ZDJpS1bcYcUDlhX1SJNe036eJMf_cPsJi6Ai8oowtCWgWRjxGsgQJSigq1Yx9s4cv3I5CpY_xWAz7tL57h2HTMxo7OFxqzAV4fA04CVTRN478eT3SnM9h-6NTgzep8h8KqRAqJixq228NesLTJZcKVP_4F6N3LdSMfWVncWMU_kZdUp4h9gf8z2FZ6A23eAq5zLHA2ygye2L7KKtOjGfe_WmjLgoJc",
+      "places/ChIJ90BV_68FzkwRYSm2dLolhrI/photos/Af18TIolTOtxH9I0VPI5wI7n9-QJuHQBQXDS3v1SdjpHk7kN-wx-BkU05zst4t916yMOCslmQqLpJgjpgkvTUDDV_kOwxh82GFw8cW4ufKBmRXNc641VdaDvjO1fIdF78J51QGJqCaM3_uUJcIlYZHAESLUTV8O-FEaQmCD_ON1_gRfa41PCi-opD9TmhE721Y5GUZveL-1CPh2w6PDBkWRdMoqaa7i24QgRMB5k3YJ5Wx9NV9zkFf5Zpxh87fV8CpA4bjdKBao9-18Qx2fvBZUK9m3SstPphG7upGyyP8cTZAi0O8hzxn_i-rKXzxclAk_heu71g54TaEZPZD67XYw_fFtX50y7s-RwQIVPejNpFN6RzzSOEkdT-6p2Nh9xBBSZBgB2GWJHGiVI3t2edy5uqkDo74eapt9eIz2BEKniFN4dSw",
+      "places/ChIJ90BV_68FzkwRYSm2dLolhrI/photos/Af18TIoBgL-23EJgzFcW4Kik1XzMk2QTvKt2ZrloBUfxBhJt2eNuVahNTAcxIqQOaJNYWvGmbLlwD9So9S2DvA-e-tRpk4wO90yQ8ADlIUa00jo57YuiDNPWl0iYcZ965yVj39X7hx4k2Xf74BgWz4qZFAvOiz_2WCFiF1HLF-YN9xuEOnJkkqDEz8zyoeqyc4a_uFwZcNcyBVJ5Kie9by9G53OST2258Zdnd8M5-WwnbrTgin6w8O9FH7bmClkP5MVACZc4ixs57qWkd3mLCU0XGjwKB5kA9LbBBheh1lLfnKQNwBIKJX5UxfaupPiYqyMfXKq9C_KjsT7gKTKW7SHW4cEFGsU4OkcFjRAeseQa-bTiJIgEtk58LRClzMk5p6LCPt9ob068Ehhly7bQntqeepRcYvt0vCJfFdWEaBggDB1VNA"
+    ],
+    "types": [
+      "indian_restaurant",
+      "halal_restaurant",
+      "vegan_restaurant",
+      "vegetarian_restaurant",
+      "north_indian_restaurant",
+      "pakistani_restaurant",
+      "meal_takeaway",
+      "south_indian_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "buffet mentioned in 1 review",
+      "matched 'Indian buffet' search query"
+    ],
+    "is_buffet": true,
+    "state": "ON",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Ottawa / Centretown / ByWard",
+    "scraped_at": "2026-12-05T06:22:31.484933Z"
+  },
+  {
+    "place_id": "ChIJ-b8jc94AzkwR-aLC7O_8tyM",
+    "name": "Taj Indian Cuisine",
+    "address": "3009 Carling Ave, Ottawa, ON K2B 7Y6, Canada",
+    "lat": 45.355295,
+    "lng": -75.80536099999999,
+    "phone": "(613) 726-6955",
+    "website": "https://order.tajindiancuisine.com/",
+    "rating": 4.3,
+    "review_count": 1124,
+    "price_level": "PRICE_LEVEL_MODERATE",
+    "business_status": "OPERATIONAL",
+    "hours": [
+      "Monday: 11:00 AM – 9:00 PM",
+      "Tuesday: 11:00 AM – 9:00 PM",
+      "Wednesday: 11:00 AM – 9:00 PM",
+      "Thursday: 11:00 AM – 9:00 PM",
+      "Friday: 11:00 AM – 9:00 PM",
+      "Saturday: 12:00 – 9:00 PM",
+      "Sunday: 2:00 – 9:00 PM"
+    ],
+    "hours_periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 14,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 11,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 21,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 12,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 21,
+          "minute": 0
+        }
+      }
+    ],
+    "photo_refs": [
+      "places/ChIJ-b8jc94AzkwR-aLC7O_8tyM/photos/Af18TIogO237rL3vjPYPMJEl5p5Bz0O_rxmfg5tyGOnc-Vz5X_8OMhJAp3iKzCLv5Bkz523qCgqGUGH6tXpT7U53nkc2RJvn4bDUVLEx_rABKtvLGZ12T4fnqucgjMopI5Rjc4k-H3zgBCt2r7shGxlbYkHWLFlm8_CC3sdaaA2iURkj7YqfsNiG3-2pklCKWXWve0WBpLCKv7ixaI1w-SYkPPDypKaot_BGgQNFEiMhXn_D_GgcqQUQ2iSa6ASVKOwDShS1gP9R--fpeGrvB55HFU0OikrlWck80m9xEsGLIvGeep2cFkdPOP88v27SnFTnru72-QBNBNFaPGPBp0gV1BFlBD623hgVnsRuZA9V3i-zlOjL0g6OQXQotiPGseYeoA_fUDT8rJF2vPivG_DE2EmhlxSl",
+      "places/ChIJ-b8jc94AzkwR-aLC7O_8tyM/photos/Af18TIpO0KVMuqC6XzQWEQvrH_AuCXZNzMsLTgsdjkxtuV1mN3Y3NSeNdJpj_KcL8Ia_UZTvq9UIWSOpTeNbZvOcaseyMCRUPBPrjyXPxFniiHA1R1DrITF2ORLLZPHMyrMon9CbsCDGp0zPzFEcehmTG91Ct-70vY1FFIt0O1mLUR_jVsoZCC8rbYta9AkBsKl_Vy24csUXGmMO5AmbLr9UAfY8CtX0I899hrYcwcqM6x98pglI4Fny68QnnFSlytIqDWEkP1WrIVG_o3GlKogB-4XhlJcLcjDXz5X2BoeM76WywKgvXZ4zTxAU48m99Fb-sjN_yyy72h2VfRlg8eUMfuKuJiO0WJWS1yJ-pKSGmD3cVbMjD2qK8F7A6-BORQVkU77kg5FusLvFQhTo1TN4aFxJgeo",
+      "places/ChIJ-b8jc94AzkwR-aLC7O_8tyM/photos/Af18TIplLMw-whzzFn8G0UkRt7D1SNwYTAjVSjKuMnZ0d3sWRzGuQKnorKzmfj-VpjalKDAlGp9N782BXpziqjWTHp_p238Gnb7diryTyWJdXL3MHwwYdYAra49nDtWSDbnCd2PKiTKkNGIMzHuwnU9Tt6Dyj4NulNacvEa84vcrBo1ibaSugGnfyA4pp_Q_T2KA2tmSuYhUGRNZo1AqQJhHpKqmgiZYYnC639yFwIZw2ggdVf0fdGqIDY35j8JjadbgWtyKIzKXvs3WDYzC9CNkmSwdNvuWZTnfcKn9O1Ze9d9fRnUkOWxhe2v_XjnmaBLadBoy0rBwVTXSqPPn2WMiraQQG0uCUWzko7Jf46KSopLgbKMxPkn9x1c2ojmpa3fIAZhTkrLkBFVl9_heCBBqj5m3lCLRigMkd5W8BRXPWwGn8Q",
+      "places/ChIJ-b8jc94AzkwR-aLC7O_8tyM/photos/Af18TIoKu3FCd4j2vfRmET1CCtW33FMKDrCs79Qm6nNrLv-HZkSXOz2YeBmJllbrKBKxlxn7AVhvHi01a4n9P9mzKhsKSqIfYuv8bNE5XDQb0ILQNbat21kpv3K4FPGoDjOPkw_u1mf-t0YIPHggv2fpYsUhAtjWFgTaE-_Xw3HO2FBCSBjhP9vGOAm7GHmVV8LEYkrbTd3QbTeJvEUT4hvemBB-yXWY6R3RG5SATb4OBx_gW-nFAyQK28wA_21qFXezD31HR9OxkafEH-ZJrknfmR0EIKypPahXfX6257kbrKxMPJky9DhiVYSchaIzL3fsFBsypj1z8omdjqpxjkMH-j4ikbvaCpLoZfJWIxKaBKEkC7utShWEmF1HtIIKrtCRqYYkLyy0F0_p0C0aYcozVhnJIHGBwsnGk_fvIMW-9GKCLA",
+      "places/ChIJ-b8jc94AzkwR-aLC7O_8tyM/photos/Af18TIrEYuI4xxreuzsxJiCJTgKsupt3tVRdPpgblBLBwU_-uG0qOOlZmuL0g1Ha_P7w6sHUco5torxDeAMNKzR4kMVVzm3TsActQ5rg2ZTCyFNFHhOL55Z3IohjhC7wyZcVAnJgDx8AlXSygYHHoXGKHUA3Nd3uPOfa8oX4YmAN4R2VsU4_zE6Ez1yJtINHelrjQ3ga153dsS1I41k9Ne2YO9QdY3y4SZQ9ejUBnBpTdobao8OL88SSZ-SbsfXtfH7xIaIuAUPIKriTumLZY9tQHTSkyiFoh1schCCRw-TNMJvNgcAKX0HgqMYDiLGnsSb72LKM3MKW-l_eF6L5gsQueSuj-yOye7pt5ZbLYSmDluVNWOEStHBnL7BwaT6V7lEUMY5rfrwZCJ4NctCtyyD0e9oHA4FQNmy5reljeQBPlrLZMw"
+    ],
+    "types": [
+      "indian_restaurant",
+      "fine_dining_restaurant",
+      "vegan_restaurant",
+      "vegetarian_restaurant",
+      "north_indian_restaurant",
+      "pakistani_restaurant",
+      "restaurant",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "buffet_score": 35,
+    "buffet_confidence": "MEDIUM",
+    "buffet_evidence": [
+      "matched 'Indian buffet' search query",
+      "buffet in Google summary"
+    ],
+    "is_buffet": true,
+    "state": "ON",
+    "found_via": "Indian buffet",
+    "search_location": "Downtown Ottawa / Centretown / ByWard",
+    "scraped_at": "2026-12-05T06:22:46.641227Z"
+  }
+]

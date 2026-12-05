@@ -9,7 +9,7 @@
 //   lat/lng/delta — map centre and span (degrees) to fly to when selected
 //   aliases — optional extra search terms ("sf", "maryland", …)
 
-export const REGION_GROUPS = ["Northeast", "Midwest", "South", "West"] as const;
+export const REGION_GROUPS = ["Northeast", "Midwest", "South", "West", "Canada"] as const;
 export type RegionGroup = (typeof REGION_GROUPS)[number];
 
 export interface RegionDef {
@@ -25,9 +25,9 @@ export interface RegionDef {
 
 export const ALL_REGION_KEY = "all";
 
-/** Map view for the "All regions" selection (continental US). */
-// Wide enough to keep both Seattle (-122°) and Boston (-71°) on a portrait screen.
-export const ALL_VIEW = { lat: 38.5, lng: -97.0, delta: 58 };
+/** Map view for the "All regions" selection (US & Canada). */
+// Wide enough to keep both Vancouver/Seattle (-123°) and Montreal/Boston (-71°) on a portrait screen.
+export const ALL_VIEW = { lat: 42.0, lng: -96.5, delta: 62 };
 
 export const REGIONS: RegionDef[] = [
   // ── Northeast ──
@@ -86,6 +86,14 @@ export const REGIONS: RegionDef[] = [
   { key: "lasvegas",     label: "Las Vegas",      hint: "Nevada",                   group: "West", lat: 36.13, lng: -115.17, delta: 0.6, aliases: ["nv", "vegas", "henderson"] },
   { key: "saltlakecity", label: "Salt Lake City", hint: "Utah",                     group: "West", lat: 40.66, lng: -111.89, delta: 0.9, aliases: ["ut", "utah", "slc", "sandy", "lehi", "provo"] },
   { key: "denver",       label: "Denver",         hint: "Colorado",                 group: "West", lat: 39.71, lng: -104.96, delta: 0.8, aliases: ["co", "aurora", "boulder"] },
+  // ── Canada ──
+  { key: "toronto",      label: "Toronto",        hint: "GTA, Brampton & Mississauga", group: "Canada", lat: 43.68, lng: -79.55,  delta: 1.0, aliases: ["on", "ontario", "gta", "brampton", "mississauga", "scarborough", "markham", "oakville", "hamilton", "canada"] },
+  { key: "vancouver",    label: "Vancouver",      hint: "Surrey, Burnaby & Lower Mainland", group: "Canada", lat: 49.18, lng: -122.90, delta: 0.9, aliases: ["bc", "british columbia", "surrey", "burnaby", "richmond", "abbotsford", "langley", "canada"] },
+  { key: "calgary",      label: "Calgary",        hint: "Southern Alberta",         group: "Canada", lat: 51.05, lng: -114.07, delta: 0.7, aliases: ["ab", "alberta", "yyc", "airdrie", "canada"] },
+  { key: "edmonton",     label: "Edmonton",       hint: "Northern Alberta",         group: "Canada", lat: 53.54, lng: -113.49, delta: 0.7, aliases: ["ab", "alberta", "yeg", "sherwood park", "canada"] },
+  { key: "ottawa",       label: "Ottawa",         hint: "Eastern Ontario",          group: "Canada", lat: 45.38, lng: -75.70,  delta: 0.8, aliases: ["on", "ontario", "kanata", "barrhaven", "nepean", "orleans", "canada"] },
+  { key: "montreal",     label: "Montreal",       hint: "Greater Montreal, Quebec", group: "Canada", lat: 45.52, lng: -73.62,  delta: 0.8, aliases: ["qc", "quebec", "laval", "brossard", "parc-extension", "canada"] },
+  { key: "winnipeg",     label: "Winnipeg",       hint: "Manitoba",                 group: "Canada", lat: 49.89, lng: -97.14,  delta: 0.7, aliases: ["mb", "manitoba", "canada"] },
 ];
 
 const BY_KEY = new Map(REGIONS.map(r => [r.key, r]));

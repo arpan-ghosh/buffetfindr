@@ -50,7 +50,7 @@ export function CitiesDirectory({ cities }: { cities: CityEntry[] }) {
           <Search size={15} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-[var(--muted)]" />
           <input
             type="text"
-            placeholder="Search 49 metro areas, cities, or states..."
+            placeholder={`Search ${cities.length} metro areas, cities, states, or provinces...`}
             value={query}
             onChange={e => setQuery(e.target.value)}
             className="w-full rounded-xl bg-white border border-[var(--border)] pl-10 pr-3 py-2.5 text-sm outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-400 transition-all placeholder:text-[var(--muted)]"

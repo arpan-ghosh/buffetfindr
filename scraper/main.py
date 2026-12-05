@@ -404,8 +404,8 @@ def _is_south_asian(place: Dict) -> bool:
 
 
 def _state_from_address(address: str, default: str) -> str:
-    """Metros can straddle a state line (e.g. Cincinnati/N. Kentucky) — trust the address."""
-    m = re.search(r", ([A-Z]{2}) \d{5}", address)
+    """Metros can straddle a state/province line — trust the US ZIP or Canadian postal code."""
+    m = re.search(r", ([A-Z]{2}) (?:\d{5}|[A-Z]\d[A-Z]\s?\d[A-Z]\d)", address)
     return m.group(1) if m else default
 
 

@@ -39,6 +39,8 @@ export interface RegionDef {
 //   Kansas City west of −92.5° (MO + KS).
 // TN split: Memphis west of −88.5°, Nashville east.
 // AZ split: Tucson south of 32.8°, Phoenix north.
+// Canada ON split: Toronto/GTA west of −77.5°, Ottawa east.
+// Canada AB split: Calgary south of 52.3°, Edmonton north.
 export const REGION_DEFS: Record<string, RegionDef> = {
   dmv:         { states: ["MD", "VA", "DC"], files: ["maryland", "virginia", "dc"] },
   boston:      { states: ["MA"], files: ["massachusetts"] },
@@ -89,6 +91,13 @@ export const REGION_DEFS: Record<string, RegionDef> = {
   tucson:      { states: ["AZ"], files: ["tucson"],       boxes: [{ maxLat: 32.8 }] },
   albuquerque: { states: ["NM"], files: ["albuquerque"] },
   birmingham:  { states: ["AL"], files: ["birmingham"] },
+  toronto:     { states: ["ON"], files: ["toronto"],      boxes: [{ maxLng: -77.5 }] },
+  vancouver:   { states: ["BC"], files: ["vancouver"] },
+  calgary:     { states: ["AB"], files: ["calgary"],      boxes: [{ maxLat: 52.3 }] },
+  edmonton:    { states: ["AB"], files: ["edmonton"],     boxes: [{ minLat: 52.3 }] },
+  ottawa:      { states: ["ON"], files: ["ottawa"],       boxes: [{ minLng: -77.5 }] },
+  montreal:    { states: ["QC"], files: ["montreal"] },
+  winnipeg:    { states: ["MB"], files: ["winnipeg"] },
 };
 
 export const REGION_KEYS = Object.keys(REGION_DEFS);

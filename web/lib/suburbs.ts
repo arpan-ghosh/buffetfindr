@@ -74,7 +74,7 @@ export function groupSuburbs<T extends { address?: string | null; state?: string
   return out.sort((a, b) => b.count - a.count || a.city.localeCompare(b.city));
 }
 
-/** All suburb pages across all 49 metros from the committed JSON snapshot (for sitemap.xml). */
+/** All suburb pages across all metros from the committed JSON snapshot (for sitemap.xml). */
 export function allSnapshotSuburbs(minCount = 3): { region: string; slug: string; city: string; state: string; count: number }[] {
   const result: { region: string; slug: string; city: string; state: string; count: number }[] = [];
   for (const region of REGION_KEYS) {
