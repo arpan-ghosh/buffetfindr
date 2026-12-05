@@ -1,8 +1,9 @@
 "use client";
 
-import { useCallback, useEffect, useRef } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { GoogleMap, useJsApiLoader, Marker } from "@react-google-maps/api";
 import type { MapBounds, RestaurantSummary } from "@/lib/types";
+import { clusterWebRestaurants, type MapClusterGroup } from "@/lib/cluster";
 
 const REGION_VIEW: Record<string, { center: { lat: number; lng: number }; zoom: number }> = {
   all:     { center: { lat: 39.8,  lng: -90.0  }, zoom: 4  },
@@ -68,6 +69,28 @@ const MAP_STYLE = [
   { featureType: "landscape", elementType: "geometry", stylers: [{ color: "#f5f5f0" }] },
 ];
 
+const MAP_CONTAINER_STYLE = { width: "100%", height: "100%" };
+
+const MAP_OPTIONS: google.maps.MapOptions = {
+  styles: MAP_STYLE,
+  disableDefaultUI: true,
+  zoomControl: true,
+  gestureHandling: "greedy",
+  clickableIcons: false,
+};
+
+export interface UserLocation {
+  lat: number;
+  lng: number;
+}
+
+export interface MapFocusTarget {
+  lat: number;
+  lng: number;
+  zoom?: number;
+  seq: number;
+}
+
 interface Props {
   restaurants: RestaurantSummary[];
   selected?: string | null;
@@ -77,6 +100,10 @@ interface Props {
   onBoundsChange?: (bounds: MapBounds) => void;
   /** The map could not load, so no bounds will ever be reported. */
   onUnavailable?: () => void;
+  /** User's current location ("Near Me"), rendered as a blue dot with halo ring. */
+  userLocation?: UserLocation | null;
+  /** Imperatively pan & zoom the map whenever `seq` changes. */
+  focusTarget?: MapFocusTarget | null;
 }
 
 function markerIcon(selected: boolean, score: number) {
@@ -97,26 +124,111 @@ function markerIcon(selected: boolean, score: number) {
   };
 }
 
-export function RestaurantMap({ restaurants, selected, region, onSelect, onBoundsChange, onUnavailable }: Props) {
+function clusterIcon(count: number, hasHigh: boolean) {
+  const color = hasHigh ? "#C94A1F" : "#D4891A";
+  const label = String(count);
+  const isPill = count >= 100;
+  const w = count >= 1000 ? 60 : isPill ? 54 : count >= 10 ? 42 : 38;
+  const h = isPill ? 40 : w;
+  const fontSize = count >= 1000 ? 12 : 13;
+
+  const shape = isPill
+    ? `<rect x="2" y="2" width="${w - 4}" height="${h - 4}" rx="${(h - 4) / 2}" ry="${(h - 4) / 2}" fill="${color}" stroke="white" stroke-width="3"/>`
+    : `<circle cx="${w / 2}" cy="${h / 2}" r="${h / 2 - 2}" fill="${color}" stroke="white" stroke-width="3"/>`;
+
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
+    ${shape}
+    <text x="${w / 2}" y="${h / 2}" dy="0.35em" text-anchor="middle" fill="white" font-size="${fontSize}" font-weight="700" font-family="system-ui,-apple-system,sans-serif">${label}</text>
+  </svg>`;
+
+  return {
+    url: `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`,
+    scaledSize: new window.google.maps.Size(w, h),
+    anchor:     new window.google.maps.Point(w / 2, h / 2),
+  };
+}
+
+function userLocationIcon() {
+  const size = 40;
+  const c = size / 2;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">
+    <circle cx="${c}" cy="${c}" r="18" fill="#4285F4" fill-opacity="0.18" stroke="#4285F4" stroke-opacity="0.32" stroke-width="1"/>
+    <circle cx="${c}" cy="${c}" r="7.5" fill="#4285F4" stroke="white" stroke-width="2.5"/>
+  </svg>`;
+
+  return {
+    url: `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`,
+    scaledSize: new window.google.maps.Size(size, size),
+    anchor:     new window.google.maps.Point(c, c),
+  };
+}
+
+export function RestaurantMap({
+  restaurants,
+  selected,
+  region,
+  onSelect,
+  onBoundsChange,
+  onUnavailable,
+  userLocation,
+  focusTarget,
+}: Props) {
   const { isLoaded, loadError } = useJsApiLoader({
     googleMapsApiKey: process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY ?? "",
   });
 
   const mapRef = useRef<google.maps.Map | null>(null);
-  const initialView = REGION_VIEW[region] ?? REGION_VIEW.dmv;
-  const onLoad = useCallback((map: google.maps.Map) => { mapRef.current = map; }, []);
+  const regionRef = useRef(region);
+  regionRef.current = region;
+  const loadedRegionRef = useRef<string | null>(null);
+  const focusTargetRef = useRef(focusTarget);
+  focusTargetRef.current = focusTarget;
+  const lastFocusSeqRef = useRef<number | null>(null);
+
+  // Keep initialView aligned with `region` until the map actually mounts, then hold steady
+  // so internal re-renders from onIdle don't snap the camera back.
+  const initialViewRef = useRef<{ center: { lat: number; lng: number }; zoom: number } | null>(null);
+  if (!mapRef.current) {
+    initialViewRef.current = REGION_VIEW[region] ?? REGION_VIEW.dmv;
+  }
+  const initialView = initialViewRef.current ?? REGION_VIEW[region] ?? REGION_VIEW.dmv;
+
+  const [currentBounds, setCurrentBounds] = useState<MapBounds | null>(null);
+  const [currentZoom, setCurrentZoom] = useState<number>(initialView.zoom);
+
+  const onLoad = useCallback((map: google.maps.Map) => {
+    mapRef.current = map;
+    loadedRegionRef.current = regionRef.current;
+
+    const ft = focusTargetRef.current;
+    if (ft && lastFocusSeqRef.current !== ft.seq) {
+      lastFocusSeqRef.current = ft.seq;
+      map.panTo({ lat: ft.lat, lng: ft.lng });
+      map.setZoom(ft.zoom ?? 11);
+    }
+  }, []);
 
   const onIdle = useCallback(() => {
-    const b = mapRef.current?.getBounds()?.toJSON();
+    const map = mapRef.current;
+    if (!map) return;
+
+    const z = map.getZoom();
+    if (typeof z === "number") {
+      setCurrentZoom(z);
+    }
+
+    const b = map.getBounds()?.toJSON();
     if (!b) return;
     // Zoomed out far enough to wrap around the globe: treat it as every longitude.
     const wraps = b.east <= b.west;
-    onBoundsChange?.({
+    const nextBounds: MapBounds = {
       south: Math.max(b.south, -90),
       north: Math.min(b.north, 90),
       west:  wraps ? -180 : Math.max(b.west, -180),
       east:  wraps ?  180 : Math.min(b.east, 180),
-    });
+    };
+    setCurrentBounds(nextBounds);
+    onBoundsChange?.(nextBounds);
   }, [onBoundsChange]);
 
   useEffect(() => {
@@ -126,10 +238,63 @@ export function RestaurantMap({ restaurants, selected, region, onSelect, onBound
   // Pan + zoom when region filter changes
   useEffect(() => {
     if (!mapRef.current) return;
+    if (loadedRegionRef.current === region) return;
+    loadedRegionRef.current = region;
     const view = REGION_VIEW[region] ?? REGION_VIEW.dmv;
     mapRef.current.panTo(view.center);
     mapRef.current.setZoom(view.zoom);
   }, [region]);
+
+  // Smoothly pan + zoom when focusTarget.seq changes (e.g. "Near Me" or search focus)
+  useEffect(() => {
+    if (!focusTarget || !mapRef.current) return;
+    if (lastFocusSeqRef.current === focusTarget.seq) return;
+    lastFocusSeqRef.current = focusTarget.seq;
+    mapRef.current.panTo({ lat: focusTarget.lat, lng: focusTarget.lng });
+    mapRef.current.setZoom(focusTarget.zoom ?? 11);
+  }, [focusTarget]);
+
+  const mapItems = useMemo(
+    () => clusterWebRestaurants(restaurants, currentBounds, currentZoom, selected),
+    [restaurants, currentBounds, currentZoom, selected],
+  );
+
+  const userDotIcon = useMemo(
+    () => (isLoaded ? userLocationIcon() : undefined),
+    [isLoaded],
+  );
+
+  const handleClusterClick = useCallback((c: MapClusterGroup) => {
+    const map = mapRef.current;
+    if (!map) return;
+
+    const curZoom = map.getZoom() ?? currentZoom;
+    const latSpan = c.maxLat - c.minLat;
+    const lngSpan = c.maxLng - c.minLng;
+
+    // Co-located pins: zoom straight in past the clustering threshold
+    if (latSpan < 0.002 && lngSpan < 0.002) {
+      map.panTo({ lat: c.lat, lng: c.lng });
+      map.setZoom(Math.min(Math.max(curZoom + 2, 13), 16));
+      return;
+    }
+
+    const padLat = Math.max(latSpan * 0.2, 0.004);
+    const padLng = Math.max(lngSpan * 0.2, 0.004);
+    const targetBounds = new window.google.maps.LatLngBounds(
+      { lat: c.minLat - padLat, lng: c.minLng - padLng },
+      { lat: c.maxLat + padLat, lng: c.maxLng + padLng },
+    );
+    map.fitBounds(targetBounds, 64);
+
+    // Ensure every cluster tap makes visible zoom-in progress so it cleanly splits apart
+    window.google.maps.event.addListenerOnce(map, "idle", () => {
+      const afterZoom = map.getZoom();
+      if (typeof afterZoom === "number" && afterZoom <= curZoom) {
+        map.setZoom(Math.min(curZoom + 2, 14));
+      }
+    });
+  }, [currentZoom]);
 
   if (loadError) {
     return (
@@ -156,33 +321,53 @@ export function RestaurantMap({ restaurants, selected, region, onSelect, onBound
   return (
     <div className="map-container">
       <GoogleMap
-        mapContainerStyle={{ width: "100%", height: "100%" }}
+        mapContainerStyle={MAP_CONTAINER_STYLE}
         center={initialView.center}
         zoom={initialView.zoom}
         onLoad={onLoad}
         onIdle={onIdle}
-        options={{
-          styles: MAP_STYLE,
-          disableDefaultUI: true,
-          zoomControl: true,
-          gestureHandling: "greedy",
-          clickableIcons: false,
-        }}
+        options={MAP_OPTIONS}
       >
-        {restaurants.map(r =>
-          r.lat && r.lng ? (
+        {userLocation && userDotIcon && (
+          <Marker
+            key="user-location"
+            position={{ lat: userLocation.lat, lng: userLocation.lng }}
+            icon={userDotIcon}
+            clickable={false}
+            title="Your location"
+            zIndex={5}
+          />
+        )}
+
+        {mapItems.map(item => {
+          if (item.type === "cluster") {
+            return (
+              <Marker
+                key={item.key}
+                position={{ lat: item.lat, lng: item.lng }}
+                icon={clusterIcon(item.count, item.hasHigh)}
+                title={`${item.count} buffets — click to zoom in`}
+                onClick={() => handleClusterClick(item)}
+                zIndex={2}
+              />
+            );
+          }
+
+          const r = item.restaurant;
+          const isSelected = selected === r.place_id;
+          return (
             <Marker
-              key={r.place_id}
+              key={item.key}
               position={{ lat: r.lat, lng: r.lng }}
-              icon={markerIcon(selected === r.place_id, r.buffet_score)}
+              icon={markerIcon(isSelected, r.buffet_score)}
               onClick={() => {
                 onSelect(r.place_id);
                 mapRef.current?.panTo({ lat: r.lat, lng: r.lng });
               }}
-              zIndex={selected === r.place_id ? 10 : 1}
+              zIndex={isSelected ? 20 : 1}
             />
-          ) : null
-        )}
+          );
+        })}
       </GoogleMap>
     </div>
   );
