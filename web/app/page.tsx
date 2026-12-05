@@ -6,9 +6,12 @@ import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
 import { Map, List, Loader2, Info, X, ChevronLeft, ChevronRight, Globe2 } from "lucide-react";
 import { RestaurantCard } from "@/components/RestaurantCard";
-import { FilterBar } from "@/components/FilterBar";
+import { FilterBar, type SortOption } from "@/components/FilterBar";
 import { RestaurantDetail } from "@/components/RestaurantDetail";
 import { SubmitRestaurantModal } from "@/components/SubmitRestaurantModal";
+import type { MapFocusTarget, UserLocation } from "@/components/RestaurantMap";
+import { distanceMiles } from "@/lib/cluster";
+import { isOpenNow } from "@/lib/utils";
 import { REGION_DEFS, REGION_KEYS } from "@/lib/regions";
 import { REGION_META } from "@/lib/region-meta";
 import type { MapBounds, RestaurantSummary, RestaurantWithDetails } from "@/lib/types";
@@ -75,24 +78,106 @@ export default function Home() {
   const [search, setSearch] = useState("");
   const [buffetsOnly, setBuffetsOnly] = useState(true);
   const [schedule, setSchedule] = useState("");
+  const [openNow, setOpenNow] = useState(false);
+  const [visitedOnly, setVisitedOnly] = useState(false);
+  const [visitedIds, setVisitedIds] = useState<Set<string>>(() => new Set());
+  const [showDiscontinued, setShowDiscontinued] = useState(false);
+  const [sortBy, setSortBy] = useState<SortOption>("score");
+  const [nearMe, setNearMe] = useState(false);
+  const [locating, setLocating] = useState(false);
+  const [userLocation, setUserLocation] = useState<UserLocation | null>(null);
+  const [focusTarget, setFocusTarget] = useState<MapFocusTarget | null>(null);
+  const [geoNotice, setGeoNotice] = useState<string | null>(null);
   const [bounds, setBounds] = useState<MapBounds | null>(null);
   const [mapUnavailable, setMapUnavailable] = useState(false);
   const [detail, setDetail] = useState<RestaurantWithDetails | null>(null);
   const loaded = useRef<Loaded | null>(null);
   const requestSeq = useRef(0);
+  const focusSeq = useRef(0);
 
-  // Sync `?region=` from URL on mount (e.g. "View on interactive map" from /buffets/[region]).
+  const updateUrlParam = useCallback((key: string, value: string | null) => {
+    if (typeof window === "undefined") return;
+    const url = new URL(window.location.href);
+    if (!value) url.searchParams.delete(key);
+    else url.searchParams.set(key, value);
+    window.history.replaceState(null, "", url.pathname + url.search);
+  }, []);
+
+  // Hydrate URL params (?region=, ?place=, ?view=list) and visited localStorage on mount.
   useEffect(() => {
-    const param = new URLSearchParams(window.location.search).get("region")?.toLowerCase();
-    if (param && REGION_DEFS[param]) setState(param);
+    const params = new URLSearchParams(window.location.search);
+    const reg = params.get("region")?.toLowerCase();
+    if (reg && REGION_DEFS[reg]) setState(reg);
+    const v = params.get("view");
+    if (v === "list") setView("list");
+    const place = params.get("place");
+    if (place && /^[A-Za-z0-9_-]{10,255}$/.test(place)) setSelected(place);
+
+    const saved = new Set<string>();
+    try {
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (k?.startsWith("visited_") && localStorage.getItem(k) === "true") {
+          saved.add(k.slice("visited_".length));
+        }
+      }
+    } catch {
+      // ignore storage errors
+    }
+    if (saved.size > 0) setVisitedIds(saved);
   }, []);
 
   const handleStateChange = useCallback((next: string) => {
+    setNearMe(false);
     setState(next);
-    const url = new URL(window.location.href);
-    if (next === "all") url.searchParams.delete("region");
-    else url.searchParams.set("region", next);
-    window.history.replaceState(null, "", url.pathname + url.search);
+    updateUrlParam("region", next === "all" ? null : next);
+  }, [updateUrlParam]);
+
+  const handleViewChange = useCallback((next: "map" | "list") => {
+    setView(next);
+    updateUrlParam("view", next === "list" ? "list" : null);
+  }, [updateUrlParam]);
+
+  const handleNearMe = useCallback(() => {
+    if (locating) return;
+    if (typeof navigator === "undefined" || !navigator.geolocation) {
+      setGeoNotice("Location is not supported by your browser.");
+      return;
+    }
+    setLocating(true);
+    setGeoNotice(null);
+    navigator.geolocation.getCurrentPosition(
+      pos => {
+        const loc = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+        setUserLocation(loc);
+        setNearMe(true);
+        setState("all");
+        updateUrlParam("region", null);
+        setSortBy("distance");
+        setFocusTarget({ lat: loc.lat, lng: loc.lng, zoom: 11, seq: ++focusSeq.current });
+        setLocating(false);
+      },
+      () => {
+        setLocating(false);
+        setGeoNotice("Couldn't access your location. Allow location access or pick a region.");
+      },
+      { enableHighAccuracy: false, timeout: 10_000, maximumAge: 5 * 60 * 1000 },
+    );
+  }, [locating, updateUrlParam]);
+
+  useEffect(() => {
+    if (!geoNotice) return;
+    const t = setTimeout(() => setGeoNotice(null), 4500);
+    return () => clearTimeout(t);
+  }, [geoNotice]);
+
+  const handleVisitedChange = useCallback((placeId: string, isVisited: boolean) => {
+    setVisitedIds(prev => {
+      const next = new Set(prev);
+      if (isVisited) next.add(placeId);
+      else next.delete(placeId);
+      return next;
+    });
   }, []);
 
   // "All" loads by map area. A text search is the exception: it should find a restaurant
@@ -164,12 +249,17 @@ export default function Home() {
   // full row (phone, website, every photo, buffet evidence).
   const handleSelect = useCallback((placeId: string) => {
     setSelected(placeId);
+    updateUrlParam("place", placeId);
     setDetail(prev => prev?.place_id === placeId
       ? prev
       : restaurants.find(r => r.place_id === placeId) ?? null);
-  }, [restaurants]);
+  }, [restaurants, updateUrlParam]);
 
-  const closeDetail = useCallback(() => { setSelected(null); setDetail(null); }, []);
+  const closeDetail = useCallback(() => {
+    setSelected(null);
+    setDetail(null);
+    updateUrlParam("place", null);
+  }, [updateUrlParam]);
 
   useEffect(() => {
     if (!selected) return;
@@ -189,17 +279,74 @@ export default function Home() {
     if (!v) setSchedule("");
   };
 
-  // Pins: everything loaded (including the margin around the viewport).
-  const mapRestaurants = useMemo(
-    () => (schedule ? restaurants.filter(r => r.buffet_schedule === schedule) : restaurants),
-    [restaurants, schedule],
-  );
+  const distances = useMemo(() => {
+    if (!userLocation) return null;
+    const m: Record<string, number> = {};
+    for (const r of restaurants) {
+      if (r.lat != null && r.lng != null) {
+        m[r.place_id] = distanceMiles(userLocation.lat, userLocation.lng, r.lat, r.lng);
+      }
+    }
+    return m;
+  }, [restaurants, userLocation]);
 
-  // Cards, list and the count: in the "All" view, only what the map is showing.
-  const displayRestaurants = useMemo(
-    () => (area ? mapRestaurants.filter(r => inBounds(r, area)) : mapRestaurants),
-    [mapRestaurants, area],
-  );
+  const discontinuedCount = useMemo(() => {
+    const scope = area ? restaurants.filter(r => inBounds(r, area)) : restaurants;
+    return scope.filter(r => r.buffet_schedule === "DISCONTINUED").length;
+  }, [restaurants, area]);
+
+  // Pins: everything loaded (including the margin around the viewport), after client filters.
+  const mapRestaurants = useMemo(() => {
+    return restaurants.filter(r => {
+      if (buffetsOnly && !showDiscontinued && r.buffet_schedule === "DISCONTINUED") return false;
+      if (schedule && r.buffet_schedule !== schedule) return false;
+      if (openNow && isOpenNow(r) !== true) return false;
+      if (visitedOnly && !visitedIds.has(r.place_id)) return false;
+      return true;
+    });
+  }, [restaurants, buffetsOnly, showDiscontinued, schedule, openNow, visitedOnly, visitedIds]);
+
+  // Cards, list and the count: in the "All" view, only what the map is showing, sorted.
+  const displayRestaurants = useMemo(() => {
+    const base = area ? mapRestaurants.filter(r => inBounds(r, area)) : mapRestaurants;
+    if (sortBy === "score") return base;
+    const sorted = [...base];
+    if (sortBy === "distance" && distances) {
+      sorted.sort((a, b) => (distances[a.place_id] ?? Infinity) - (distances[b.place_id] ?? Infinity));
+    } else if (sortBy === "rating") {
+      sorted.sort((a, b) => (b.rating ?? 0) - (a.rating ?? 0) || (b.review_count ?? 0) - (a.review_count ?? 0));
+    } else if (sortBy === "reviews") {
+      sorted.sort((a, b) => (b.review_count ?? 0) - (a.review_count ?? 0) || (b.rating ?? 0) - (a.rating ?? 0));
+    }
+    return sorted;
+  }, [mapRestaurants, area, sortBy, distances]);
+
+  const sharedFilterProps = {
+    state,
+    confidence,
+    search,
+    buffetsOnly,
+    schedule,
+    onStateChange: handleStateChange,
+    onConfidenceChange: setConfidence,
+    onSearchChange: setSearch,
+    onBuffetsOnlyChange: handleBuffetsOnlyChange,
+    onScheduleChange: setSchedule,
+    nearMe,
+    locating,
+    onNearMe: handleNearMe,
+    openNow,
+    onOpenNowChange: setOpenNow,
+    visitedOnly,
+    visitedCount: visitedIds.size,
+    onVisitedOnlyChange: setVisitedOnly,
+    sortBy,
+    onSortByChange: setSortBy,
+    hasUserLocation: !!userLocation,
+    showDiscontinued,
+    discontinuedCount: buffetsOnly ? discontinuedCount : 0,
+    onShowDiscontinuedChange: setShowDiscontinued,
+  };
 
   // Only the very first load shows a spinner; after that the previous results stay up
   // until the new ones replace them.
@@ -216,13 +363,30 @@ export default function Home() {
         onSelect={handleSelect}
         onBoundsChange={handleBoundsChange}
         onUnavailable={handleMapUnavailable}
+        userLocation={userLocation}
+        focusTarget={focusTarget}
       />
 
       {/* ── Restaurant detail sidebar ────────────────────────────────── */}
       <RestaurantDetail
         restaurant={detail}
         onClose={closeDetail}
+        onVisitedChange={handleVisitedChange}
       />
+
+      {/* ── Geolocation notice toast ─────────────────────────────────── */}
+      <AnimatePresence>
+        {geoNotice && (
+          <motion.div
+            initial={{ opacity: 0, y: -12 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -12 }}
+            className="fixed top-16 left-1/2 -translate-x-1/2 z-40 rounded-full bg-[var(--text)] px-4 py-2 text-xs font-medium text-white shadow-lg"
+          >
+            {geoNotice}
+          </motion.div>
+        )}
+      </AnimatePresence>
 
       {/* ── Submit modal ─────────────────────────────────────────────── */}
       <SubmitRestaurantModal open={submitOpen} onClose={() => setSubmitOpen(false)} />
@@ -264,7 +428,7 @@ export default function Home() {
         {/* View toggle */}
         <div className="flex rounded-xl overflow-hidden border border-[var(--border)] bg-white shadow-sm">
           <button
-            onClick={() => setView("map")}
+            onClick={() => handleViewChange("map")}
             className={`flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold transition-colors ${
               view === "map" ? "bg-brand-500 text-white" : "text-[var(--muted)]"
             }`}
@@ -272,7 +436,7 @@ export default function Home() {
             <Map size={13} /> Map
           </button>
           <button
-            onClick={() => setView("list")}
+            onClick={() => handleViewChange("list")}
             className={`flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold transition-colors ${
               view === "list" ? "bg-brand-500 text-white" : "text-[var(--muted)]"
             }`}
@@ -298,18 +462,7 @@ export default function Home() {
 
             {/* Filters */}
             <div className="px-4 pt-3 pb-2 bg-[var(--bg)] sticky top-16 z-10">
-              <FilterBar
-                state={state}
-                confidence={confidence}
-                search={search}
-                buffetsOnly={buffetsOnly}
-                onStateChange={handleStateChange}
-                onConfidenceChange={setConfidence}
-                onSearchChange={setSearch}
-                onBuffetsOnlyChange={handleBuffetsOnlyChange}
-                schedule={schedule}
-                onScheduleChange={setSchedule}
-              />
+              <FilterBar {...sharedFilterProps} />
             </div>
 
             {/* List */}
@@ -325,6 +478,8 @@ export default function Home() {
                       key={r.place_id}
                       restaurant={r}
                       selected={selected === r.place_id}
+                      distanceMi={distances?.[r.place_id] ?? null}
+                      visited={visitedIds.has(r.place_id)}
                       onClick={() => handleSelect(r.place_id)}
                     />
                   ))}
@@ -350,18 +505,7 @@ export default function Home() {
           >
             {/* Filter bar always visible on map */}
             <div className="px-4 pb-2 pt-2">
-              <FilterBar
-                state={state}
-                confidence={confidence}
-                search={search}
-                buffetsOnly={buffetsOnly}
-                onStateChange={handleStateChange}
-                onConfidenceChange={setConfidence}
-                onSearchChange={setSearch}
-                onBuffetsOnlyChange={handleBuffetsOnlyChange}
-                schedule={schedule}
-                onScheduleChange={setSchedule}
-              />
+              <FilterBar {...sharedFilterProps} />
             </div>
 
             {/* Horizontal card scroll with arrow nav */}
@@ -381,7 +525,7 @@ export default function Home() {
                 style={{ scrollSnapType: "x mandatory" }}
               >
                 {initialLoading ? (
-                  <div className="min-w-[260px] h-[200px] rounded-2xl bg-white shadow-card flex items-center justify-center">
+                  <div className="min-w-[260px] h-[208px] rounded-2xl bg-white shadow-card flex items-center justify-center">
                     <Loader2 size={20} className="animate-spin text-brand-500" />
                   </div>
                 ) : (
@@ -390,6 +534,8 @@ export default function Home() {
                       <RestaurantCard
                         restaurant={r}
                         selected={selected === r.place_id}
+                        distanceMi={distances?.[r.place_id] ?? null}
+                        visited={visitedIds.has(r.place_id)}
                         compact
                         onClick={() => handleSelect(r.place_id)}
                       />
