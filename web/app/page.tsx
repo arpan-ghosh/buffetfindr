@@ -529,7 +529,7 @@ export default function Home() {
                     <Loader2 size={20} className="animate-spin text-brand-500" />
                   </div>
                 ) : (
-                  displayRestaurants.slice(0, 40).map(r => (
+                  displayRestaurants.slice(0, 20).map(r => (
                     <div key={r.place_id} style={{ scrollSnapAlign: "start" }}>
                       <RestaurantCard
                         restaurant={r}

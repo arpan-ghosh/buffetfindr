@@ -86,9 +86,9 @@ export async function generateMetadata({ params }: { params: Promise<{ place_id:
   const region = REGION_LABELS[r.state] ?? r.state;
   const title = `${r.name} — Indian Buffet in ${city}, ${r.state} | BuffetFindr`;
   const description = `${r.name} is an Indian buffet restaurant in ${city}, ${region}. ${r.rating ? `Rated ${r.rating}/5 from ${r.review_count?.toLocaleString()} reviews. ` : ""}Find hours, photos, and directions.`;
-  const ogImage = r.photo_refs?.[0]
-    ? `https://www.buffetfindr.com/api/photo?ref=${encodeURIComponent(r.photo_refs[0])}&w=800`
-    : "https://www.buffetfindr.com/icon.png";
+  // Use our free generated OG card instead of /api/photo so social bots & crawlers
+  // never trigger paid Google Places GetPhotoMedia calls.
+  const ogImage = "https://www.buffetfindr.com/opengraph-image";
 
   return {
     title,
@@ -137,7 +137,7 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
     ...(r.rating  ? { aggregateRating: { "@type": "AggregateRating", ratingValue: String(r.rating), reviewCount: String(r.review_count ?? 0) } } : {}),
     servesCuisine: "Indian",
     priceRange: r.price_level?.includes("MODERATE") ? "$$" : r.price_level?.includes("EXPENSIVE") ? "$$$" : "$",
-    ...(photos[0] ? { image: `https://www.buffetfindr.com/api/photo?ref=${encodeURIComponent(photos[0])}&w=800` } : {}),
+    image: "https://www.buffetfindr.com/opengraph-image",
   };
 
   return (

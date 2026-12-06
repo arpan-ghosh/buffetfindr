@@ -8,6 +8,15 @@ const KEY = process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY;
 const FRESH_TTL_MS = 30 * 60 * 1000;
 const freshNames = new Map<string, { names: string[]; at: number }>();
 
+// Block automated crawlers/scrapers/preview bots from triggering paid Google GetPhotoMedia calls.
+// Real browsers and our iOS/Android mobile app (CFNetwork/Darwin/okhttp/Expo) pass through cleanly.
+const BOT_UA_RE =
+  /bot|crawl|spider|slurp|mediapartners|facebookexternalhit|facebot|twitterbot|linkedinbot|whatsapp|slackbot|discordbot|telegrambot|applebot|bingpreview|duckduck|yandex|baidu|semrush|ahrefs|mj12|dotbot|petalbot|bytespider|gptbot|claudebot|anthropic|ccbot|headlesschrome|phantomjs|lighthouse|pingdom|uptime|python-requests|python-urllib|go-http-client|scrapy|wget|curl/i;
+
+// Allow our own domains (and empty Referer, e.g. native mobile app); block third-party hotlinking.
+const ALLOWED_REFERER_RE =
+  /^https?:\/\/([a-z0-9-]+\.)?(buffetfindr\.com|indianbuffetfinder\.com|vercel\.app|localhost)(:\d+)?(\/|$)/i;
+
 // Every request here is a paid Google call, so only well-formed photo resource names
 // and the widths the apps actually request are passed upstream.
 const REF_RE = /^places\/[A-Za-z0-9_-]{10,255}\/photos\/[A-Za-z0-9_-]{10,1024}$/;
@@ -33,7 +42,11 @@ async function freshPhotoNames(placeId: string): Promise<string[]> {
   const res = await fetch(`https://places.googleapis.com/v1/places/${placeId}`, {
     headers: { "X-Goog-Api-Key": KEY ?? "", "X-Goog-FieldMask": "photos.name" },
   });
-  if (!res.ok) return [];
+  if (!res.ok) {
+    // Cache negative result briefly so broken refs don't hammer paid GetPlace repeatedly.
+    freshNames.set(placeId, { names: [], at: Date.now() });
+    return [];
+  }
   const data = await res.json();
   const names: string[] = (data.photos ?? []).map((p: { name: string }) => p.name);
   freshNames.set(placeId, { names, at: Date.now() });
@@ -44,6 +57,15 @@ async function freshPhotoNames(placeId: string): Promise<string[]> {
 // Usage: /api/photo?ref=places/ChIJ.../photos/AXCi2Q...&w=600&i=2
 // `i` is the photo's index in the restaurant's photo list (used if the ref has expired).
 export async function GET(req: NextRequest) {
+  const ua = req.headers.get("user-agent") ?? "";
+  if (!ua || BOT_UA_RE.test(ua)) {
+    return new NextResponse(null, { status: 403, headers: { "Cache-Control": "no-store" } });
+  }
+  const referer = req.headers.get("referer");
+  if (referer && !ALLOWED_REFERER_RE.test(referer)) {
+    return new NextResponse(null, { status: 403, headers: { "Cache-Control": "no-store" } });
+  }
+
   const ref = req.nextUrl.searchParams.get("ref");
   const w   = clampWidth(req.nextUrl.searchParams.get("w"));
   const rawI = Math.trunc(Number(req.nextUrl.searchParams.get("i") ?? "0")) || 0;

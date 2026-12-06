@@ -1,9 +1,24 @@
 import { NextRequest, NextResponse } from "next/server";
 
+const PLACE_ID_RE = /^[A-Za-z0-9_-]{10,255}$/;
+const BOT_UA_RE =
+  /bot|crawl|spider|slurp|mediapartners|facebookexternalhit|facebot|twitterbot|linkedinbot|whatsapp|slackbot|discordbot|telegrambot|applebot|bingpreview|duckduck|yandex|baidu|semrush|ahrefs|mj12|dotbot|petalbot|bytespider|gptbot|claudebot|anthropic|ccbot|headlesschrome|phantomjs|lighthouse|pingdom|uptime|python-requests|python-urllib|go-http-client|scrapy|wget|curl/i;
+const ALLOWED_REFERER_RE =
+  /^https?:\/\/([a-z0-9-]+\.)?(buffetfindr\.com|indianbuffetfinder\.com|vercel\.app|localhost)(:\d+)?(\/|$)/i;
+
 export async function GET(req: NextRequest) {
+  const ua = req.headers.get("user-agent") ?? "";
+  if (!ua || BOT_UA_RE.test(ua)) {
+    return NextResponse.json({ reviews: [] }, { status: 403 });
+  }
+  const referer = req.headers.get("referer");
+  if (referer && !ALLOWED_REFERER_RE.test(referer)) {
+    return NextResponse.json({ reviews: [] }, { status: 403 });
+  }
+
   const placeId = req.nextUrl.searchParams.get("place_id");
-  if (!placeId)
-    return NextResponse.json({ error: "place_id required" }, { status: 400 });
+  if (!placeId || !PLACE_ID_RE.test(placeId))
+    return NextResponse.json({ error: "Valid place_id required" }, { status: 400 });
 
   const apiKey = process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY;
   if (!apiKey)
