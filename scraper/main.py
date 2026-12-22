@@ -180,7 +180,7 @@ def scrape_state(
     # before spending Place Details API calls.
     for location in locations:
         for query, is_buffet_query in SEARCH_QUERIES:
-            if places_api.limit_reached:
+            if places_api.stopped:
                 break
             logger.info(f"  [{location['name']}] '{query}'")
             page_token = None
@@ -195,7 +195,7 @@ def scrape_state(
                         api_key=API_KEY,
                         page_token=page_token,
                     )
-                except places_api.RequestLimitReached as e:
+                except places_api.RunStopped as e:
                     logger.warning(f"    Stopping searches: {e}")
                     break
                 except Exception as e:
@@ -271,7 +271,7 @@ def scrape_state(
 
         try:
             details = places_api.place_details(pid, API_KEY)
-        except places_api.RequestLimitReached:
+        except places_api.RunStopped:
             continue   # carry on: already-known places further down cost nothing
         except Exception as e:
             logger.error(f"    Details error for {pid}: {e}")
@@ -353,7 +353,7 @@ def scrape_state(
         time.sleep(0.08)
         try:
             details = places_api.place_details(pid, API_KEY)
-        except places_api.RequestLimitReached:
+        except places_api.RunStopped:
             break
         except Exception as e:
             logger.error(f"    Override details error for {pid}: {e}")
@@ -481,7 +481,7 @@ def scrape_top(state_key: str, top_n: int, overrides: Dict[str, Dict], max_pages
 
     for location in state_cfg["locations"]:
         for query, is_buffet_query in SEARCH_QUERIES:
-            if places_api.limit_reached:
+            if places_api.stopped:
                 break
             logger.info(f"  [{location['name']}] '{query}'")
             page_token = None
@@ -493,7 +493,7 @@ def scrape_top(state_key: str, top_n: int, overrides: Dict[str, Dict], max_pages
                         api_key=API_KEY, page_token=page_token,
                         field_mask=places_api.SEARCH_FIELDS_RANKED,
                     )
-                except places_api.RequestLimitReached as e:
+                except places_api.RunStopped as e:
                     logger.warning(f"    Stopping searches: {e}")
                     break
                 except Exception as e:
@@ -535,7 +535,7 @@ def scrape_top(state_key: str, top_n: int, overrides: Dict[str, Dict], max_pages
         time.sleep(0.08)
         try:
             details = places_api.place_details(pid, API_KEY)
-        except places_api.RequestLimitReached as e:
+        except places_api.RunStopped as e:
             logger.warning(f"    Stopping details: {e}")
             break
         if not details:
@@ -736,27 +736,27 @@ def main():
             else scrape_state(state, overrides, max_pages=max_pages, existing_by_id=existing)
         )
         # A run cut short must not replace earlier data with less of it
-        if args.merge or places_api.limit_reached:
+        if args.merge or places_api.stopped:
             results = merge_with_existing(results, state, overrides)
-        if places_api.limit_reached and not results:
-            logger.warning(f"  {state.upper()}: nothing fetched before the ceiling; no files written")
+        if places_api.stopped and not results:
+            logger.warning(f"  {state.upper()}: nothing fetched before the run stopped; no files written")
             break
         buffet_count = save_results(results, state)
         logger.info(
             f"\n  {state.upper()} DONE: {len(results)} Indian restaurants found, "
             f"{buffet_count} likely buffets\n"
         )
-        if places_api.limit_reached:
+        if places_api.stopped:
             break
 
     logger.info(
         f"Google requests sent: {places_api.request_counts['search']} text searches, "
         f"{places_api.request_counts['details']} place details"
     )
-    if places_api.limit_reached:
+    if places_api.stopped:
         logger.warning(
-            f"STOPPED at --max-requests {args.max_requests}: results are INCOMPLETE. "
-            "To finish, run again with --skip-existing --merge and a new ceiling."
+            f"STOPPED, results are INCOMPLETE: {places_api.stopped}. "
+            "To finish, run again with --skip-existing --merge and a new --max-requests."
         )
         sys.exit(2)
 

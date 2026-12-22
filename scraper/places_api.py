@@ -1,5 +1,6 @@
 """Google Places API (New) wrapper."""
 
+import re
 import time
 import logging
 import requests
@@ -10,35 +11,59 @@ logger = logging.getLogger(__name__)
 BASE = "https://places.googleapis.com/v1/places"
 
 
-class RequestLimitReached(BaseException):
+class RunStopped(BaseException):
     """
-    Raised instead of sending a request that would pass the run's ceiling. It is a
-    BaseException so the `except Exception` handlers around API calls cannot swallow it.
+    No more requests may be sent: the run's ceiling is reached, or Google is refusing them.
+    A BaseException so the `except Exception` handlers around API calls cannot swallow it.
     """
 
 
 # Every text search and place details request of this run, counted before it is sent,
 # so failed ones count too.
 request_counts = {"search": 0, "details": 0}
-limit_reached = False
+stopped: Optional[str] = None  # why the run was cut short
 _max_requests: Optional[int] = None
+
+PER_MINUTE_WAIT_SECONDS = 61
+MAX_WAITS_IN_A_ROW = 5
 
 
 def set_request_limit(max_requests: Optional[int]) -> None:
     """Start a new count with a hard ceiling on Google requests (None = no ceiling)."""
-    global _max_requests, limit_reached
+    global _max_requests, stopped
     _max_requests = max_requests
-    limit_reached = False
+    stopped = None
     for kind in request_counts:
         request_counts[kind] = 0
 
 
-def _count(kind: str) -> None:
-    global limit_reached
-    if _max_requests is not None and sum(request_counts.values()) >= _max_requests:
-        limit_reached = True
-        raise RequestLimitReached(f"request limit of {_max_requests} reached")
-    request_counts[kind] += 1
+def _stop(reason: str) -> None:
+    global stopped
+    stopped = reason
+    raise RunStopped(reason)
+
+
+def _send(kind: str, request):
+    """
+    Send one request, waiting out a per-minute limit. Every attempt counts against the
+    ceiling. Any other 403 or 429 (daily quota, bad key) stops the run.
+    """
+    waits = 0
+    while True:
+        if stopped:
+            raise RunStopped(stopped)
+        if _max_requests is not None and sum(request_counts.values()) >= _max_requests:
+            _stop(f"request ceiling of {_max_requests} reached")
+        request_counts[kind] += 1
+        resp = request()
+        if resp.status_code not in (403, 429):
+            return resp
+        if resp.status_code == 429 and re.search(r"per ?minute", resp.text, re.I) and waits < MAX_WAITS_IN_A_ROW:
+            waits += 1
+            logger.warning("Google's per-minute limit reached; waiting a minute")
+            time.sleep(PER_MINUTE_WAIT_SECONDS)
+            continue
+        _stop(f"Google refused a {kind} request with HTTP {resp.status_code}: {resp.text[:300]}")
 
 SEARCH_FIELDS = "places.id,places.displayName,places.formattedAddress,places.types,places.businessStatus,places.location,nextPageToken"
 SEARCH_FIELDS_RANKED = SEARCH_FIELDS + ",places.rating,places.userRatingCount"
@@ -87,8 +112,7 @@ def text_search(query: str, location: dict, radius: int, api_key: str, page_toke
     # Don't send regionCode: Google then leaves that country's name out of formattedAddress,
     # which main.py relies on to keep out places across a border.
 
-    _count("search")
-    resp = requests.post(f"{BASE}:searchText", json=body, headers=headers, timeout=15)
+    resp = _send("search", lambda: requests.post(f"{BASE}:searchText", json=body, headers=headers, timeout=15))
     resp.raise_for_status()
     return resp.json()
 
@@ -98,8 +122,7 @@ def place_details(place_id: str, api_key: str) -> dict:
         "X-Goog-Api-Key": api_key,
         "X-Goog-FieldMask": DETAIL_FIELDS,
     }
-    _count("details")
-    resp = requests.get(f"{BASE}/{place_id}?languageCode=en", headers=headers, timeout=15)
+    resp = _send("details", lambda: requests.get(f"{BASE}/{place_id}?languageCode=en", headers=headers, timeout=15))
     if resp.status_code != 200:
         logger.warning(f"Place details {place_id}: HTTP {resp.status_code}")
         return {}
