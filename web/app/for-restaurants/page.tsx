@@ -3,12 +3,11 @@ import Link from "next/link";
 import { Check, Mail, Search } from "lucide-react";
 import { SALES_EMAIL, SUPPORT_EMAIL, mailtoLink } from "@/lib/contact";
 import { REGION_DEFS, REGION_KEYS } from "@/lib/regions";
-import { REGION_META, type RegionGroup } from "@/lib/region-meta";
 import { snapshotBuffets } from "@/lib/snapshot";
 
 const TITLE = "For Restaurant Owners — Free Indian Buffet Listings | BuffetFindr";
 const DESCRIPTION =
-  "Your Indian buffet may already be listed on BuffetFindr for free. Find your restaurant, correct your buffet days and hours, or ask about our free 60-day pilot.";
+  "Your Indian buffet may already be listed on BuffetFindr for free, in the US, Canada, UK or Singapore. Find your restaurant, correct your buffet days and hours, or ask about our free 60-day pilot.";
 const URL = "https://www.buffetfindr.com/for-restaurants";
 
 export const metadata: Metadata = {
@@ -25,11 +24,9 @@ export const metadata: Metadata = {
   alternates: { canonical: URL },
 };
 
-const US_GROUPS: RegionGroup[] = ["Northeast", "Midwest", "South", "West"];
-
 const DETAILS = [
   "Restaurant name: ",
-  "City and state: ",
+  "City, state or province, and country: ",
   "Your name and role (owner, manager...): ",
   "Buffet days: ",
   "Buffet hours: ",
@@ -57,7 +54,7 @@ const OPT_OUT_LINK = mailtoLink(SUPPORT_EMAIL, "Please don't contact my restaura
   "Please take my restaurant off your contact list.",
   "",
   "Restaurant name: ",
-  "City and state: ",
+  "City, state or province, and country: ",
   "Phone or email you contacted: ",
 ]);
 
@@ -74,10 +71,9 @@ const STEPS = [
 ];
 
 export default function ForRestaurantsPage() {
-  const usRegions = REGION_KEYS.filter(k => US_GROUPS.includes(REGION_META[k]?.group));
-  const usBuffets = snapshotBuffets(usRegions.flatMap(k => REGION_DEFS[k].files)).length;
+  const buffets = snapshotBuffets(REGION_KEYS.flatMap(k => REGION_DEFS[k].files)).length;
   // Rounded down, because the live database can differ slightly from the committed files.
-  const buffetCount = (Math.floor(usBuffets / 100) * 100).toLocaleString("en-US");
+  const buffetCount = (Math.floor(buffets / 100) * 100).toLocaleString("en-US");
 
   return (
     <div className="min-h-dvh bg-[var(--bg)] font-[family-name:var(--font-geist-sans)] text-[var(--text)]">
@@ -102,7 +98,7 @@ export default function ForRestaurantsPage() {
           </h1>
           <p className="mt-4 text-lg leading-relaxed text-[#3D1F0A]">
             BuffetFindr helps people find an Indian or South Asian buffet nearby. We list more than {buffetCount} buffets
-            across {usRegions.length} US metro areas. Check that yours is there, and that it&rsquo;s right.
+            across {REGION_KEYS.length} metro areas in the US, Canada, the UK and Singapore. Check that yours is there, and that it&rsquo;s right.
           </p>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
             <Link href="/?view=list" className={PRIMARY}>
