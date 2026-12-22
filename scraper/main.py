@@ -178,9 +178,10 @@ def scrape_state(
     # Collecting before fetching details ensures places found under both "Indian restaurant"
     # and "Indian buffet" keep their +20 buffet-query bonus, and lets us drop >20 km drift
     # before spending Place Details API calls.
+    searching = True
     for location in locations:
         for query, is_buffet_query in SEARCH_QUERIES:
-            if places_api.stopped:
+            if not searching:
                 break
             logger.info(f"  [{location['name']}] '{query}'")
             page_token = None
@@ -197,6 +198,7 @@ def scrape_state(
                     )
                 except places_api.RunStopped as e:
                     logger.warning(f"    Stopping searches: {e}")
+                    searching = False
                     break
                 except Exception as e:
                     logger.error(f"    Search error: {e}")
@@ -730,6 +732,9 @@ def main():
             logger.warning("  The ceiling may be used up by searches, leaving none for place details")
     for state in states:
         existing = load_existing_records(state) if args.skip_existing else {}
+        # Kept only while a run is unfinished, so a later refresh asks Google again
+        resume_file = DATA_DIR / f"{state}_resume.jsonl"
+        places_api.set_resume_cache(resume_file)
         results = (
             scrape_top(state, args.top, overrides, max_pages=max_pages)
             if args.top
@@ -742,6 +747,8 @@ def main():
             logger.warning(f"  {state.upper()}: nothing fetched before the run stopped; no files written")
             break
         buffet_count = save_results(results, state)
+        if not places_api.stopped and resume_file.exists():
+            resume_file.unlink()
         logger.info(
             f"\n  {state.upper()} DONE: {len(results)} Indian restaurants found, "
             f"{buffet_count} likely buffets\n"
@@ -756,7 +763,7 @@ def main():
     if places_api.stopped:
         logger.warning(
             f"STOPPED, results are INCOMPLETE: {places_api.stopped}. "
-            "To finish, run again with --skip-existing --merge and a new --max-requests."
+            "To finish, run the same command again; answers already received are reused at no cost."
         )
         sys.exit(2)
 
