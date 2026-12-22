@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description: "Privacy policy for the BuffetFindr app and website.",
 };
 
-const LAST_UPDATED = "May 17, 2026";
+const LAST_UPDATED = "December 22, 2026";
 const CONTACT_EMAIL = "arpanghosh95@gmail.com";
 
 export default function PrivacyPage() {
@@ -82,8 +82,21 @@ export default function PrivacyPage() {
 
           <SubSection title="Usage Data">
             <p>
-              We do not currently use analytics or crash reporting tools. We do not track
-              which restaurants you view or how you interact with the app.
+              Our website uses Vercel Web Analytics, which does not use cookies. It records the
+              pages viewed (including city and restaurant pages), the referring site, approximate
+              location derived from the connection, device type, browser and operating system.
+              Visitors are told apart by a hash of the request that is discarded after 24 hours.
+            </p>
+            <p className="mt-2">
+              We also record a few actions on the website: tapping Directions, Call or Website
+              (with the restaurant&rsquo;s ID and city), changing filters, and searching. For a
+              search we record which search box was used and how many results it found. Only when
+              a search finds nothing do we also record the words searched for, so we can tell
+              which places we are missing. Words containing numbers or an @ sign, and longer
+              phrases, are left out. Please don&rsquo;t type personal information into a search box.
+            </p>
+            <p className="mt-2">
+              The mobile app does not currently use analytics or crash reporting tools.
             </p>
           </SubSection>
         </Section>

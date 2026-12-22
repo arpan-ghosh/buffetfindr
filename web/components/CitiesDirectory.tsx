@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { Search, ChevronRight, MapPin } from "lucide-react";
 import { REGION_GROUPS, type RegionGroup } from "@/lib/region-meta";
+import { trackFilter, useTrackSearch } from "@/lib/analytics";
 
 export interface CityEntry {
   key: string;
@@ -30,6 +31,8 @@ export function CitiesDirectory({ cities }: { cities: CityEntry[] }) {
       );
     });
   }, [cities, query, groupFilter]);
+
+  useTrackSearch(query, filtered.length, "city_directory", groupFilter === "All");
 
   const sections = useMemo(() => {
     return REGION_GROUPS
@@ -61,7 +64,7 @@ export function CitiesDirectory({ cities }: { cities: CityEntry[] }) {
           {(["All", ...REGION_GROUPS] as const).map(g => (
             <button
               key={g}
-              onClick={() => setGroupFilter(g)}
+              onClick={() => { setGroupFilter(g); trackFilter("city_group", g === "All" ? "" : g); }}
               className={`rounded-full px-3.5 py-1.5 text-xs font-semibold transition-all ${
                 groupFilter === g
                   ? "bg-brand-500 text-white shadow-sm"

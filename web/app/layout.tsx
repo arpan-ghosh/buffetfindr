@@ -42,7 +42,9 @@ export const metadata: Metadata = {
     description:
       "2,500+ Indian & South Asian buffet restaurants across 66 US, Canada & UK metros — with verified scores, Daily vs. Weekend schedules, hours, and maps.",
   },
-  alternates: { canonical: "https://www.buffetfindr.com" },
+  // "./" is each page's own path. A fixed URL here is inherited by every page that doesn't
+  // set one, which told search engines the blog and privacy pages were copies of the home page.
+  alternates: { canonical: "./" },
 };
 
 export const viewport: Viewport = {

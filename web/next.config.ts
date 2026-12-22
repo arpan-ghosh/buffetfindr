@@ -4,6 +4,10 @@ import type { NextConfig } from "next";
 const THUMBS_ORIGIN = "https://br-round-scene-aptuiqoe.storage.c-7.us-east-1.aws.neon.tech/thumbnails";
 
 const nextConfig: NextConfig = {
+  // Always put <title>, description and canonical in <head>. By default Next.js may stream
+  // them into <body> on pages rendered per request (restaurant pages), for Googlebot too but
+  // never for Bingbot, and Google only accepts a canonical from <head>.
+  htmlLimitedBots: /.*/,
   // The restaurants API falls back to these JSON files when the database is unavailable.
   outputFileTracingIncludes: {
     "/api/restaurants": ["./data/*.json"],

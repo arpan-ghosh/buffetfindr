@@ -4,6 +4,7 @@ import fs from "fs";
 import path from "path";
 import { REGION_KEYS, ALL_REGION_FILES } from "@/lib/regions";
 import { allSnapshotSuburbs } from "@/lib/suburbs";
+import { posts } from "@/lib/blog";
 
 const BASE = "https://www.buffetfindr.com";
 const REGIONS = REGION_KEYS;
@@ -51,6 +52,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority:        0.75,
   }));
 
+  const blogUrls: MetadataRoute.Sitemap = [
+    { url: `${BASE}/blog`, changeFrequency: "monthly", priority: 0.5 },
+    ...posts.map(p => ({
+      url:             `${BASE}/blog/${p.slug}`,
+      lastModified:    new Date(p.date),
+      changeFrequency: "yearly" as const,
+      priority:        0.5,
+    })),
+  ];
+
   return [
     { url: BASE,               changeFrequency: "daily",  priority: 1.0 },
     { url: `${BASE}/buffets`,  changeFrequency: "weekly", priority: 0.9 },
@@ -58,5 +69,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...regionUrls,
     ...suburbUrls,
     ...restaurantUrls,
+    ...blogUrls,
   ];
 }

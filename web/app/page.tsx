@@ -14,6 +14,7 @@ import { distanceMiles } from "@/lib/cluster";
 import { isOpenNow } from "@/lib/utils";
 import { REGION_DEFS, REGION_KEYS } from "@/lib/regions";
 import { REGION_META } from "@/lib/region-meta";
+import { trackFilter, useTrackSearch } from "@/lib/analytics";
 import type { MapBounds, RestaurantSummary, RestaurantWithDetails } from "@/lib/types";
 
 const RestaurantMap = dynamic(
@@ -91,6 +92,8 @@ export default function Home() {
   const [bounds, setBounds] = useState<MapBounds | null>(null);
   const [mapUnavailable, setMapUnavailable] = useState(false);
   const [detail, setDetail] = useState<RestaurantWithDetails | null>(null);
+  // Match count of the last load, kept with the filters it answers (for search analytics).
+  const [matches, setMatches] = useState<{ filters: string; total: number } | null>(null);
   const loaded = useRef<Loaded | null>(null);
   const requestSeq = useRef(0);
   const focusSeq = useRef(0);
@@ -131,6 +134,7 @@ export default function Home() {
     setNearMe(false);
     setState(next);
     updateUrlParam("region", next === "all" ? null : next);
+    trackFilter("region", next === "all" ? "" : next);
   }, [updateUrlParam]);
 
   const handleViewChange = useCallback((next: "map" | "list") => {
@@ -151,6 +155,7 @@ export default function Home() {
         const loc = { lat: pos.coords.latitude, lng: pos.coords.longitude };
         setUserLocation(loc);
         setNearMe(true);
+        trackFilter("near_me", true); // never the coordinates
         setState("all");
         updateUrlParam("region", null);
         setSortBy("distance");
@@ -217,6 +222,7 @@ export default function Home() {
         if (seq !== requestSeq.current) return; // a newer request has been issued since
         const rows: RestaurantSummary[] = data.restaurants ?? [];
         setRestaurants(rows);
+        setMatches({ filters, total: data.total ?? rows.length });
         loaded.current = { filters, state, box, complete: (data.total ?? rows.length) <= rows.length };
       } catch {
         // Superseded or failed: keep showing what we have.
@@ -227,6 +233,10 @@ export default function Home() {
 
     return () => { clearTimeout(timer); controller.abort(); };
   }, [state, confidence, search, buffetsOnly, area, byArea]);
+
+  // A confidence filter can empty the results by itself, so it is not reported as a gap.
+  const searchTotal = matches?.filters === [state, confidence, search, buffetsOnly].join("|") ? matches.total : null;
+  useTrackSearch(search, searchTotal, `map:${state}`, confidence === "");
 
   const handleMapUnavailable = useCallback(() => setMapUnavailable(true), []);
 
@@ -277,6 +287,7 @@ export default function Home() {
   const handleBuffetsOnlyChange = (v: boolean) => {
     setBuffetsOnly(v);
     if (!v) setSchedule("");
+    trackFilter("all_restaurants", !v);
   };
 
   const distances = useMemo(() => {
@@ -328,24 +339,24 @@ export default function Home() {
     buffetsOnly,
     schedule,
     onStateChange: handleStateChange,
-    onConfidenceChange: setConfidence,
+    onConfidenceChange: (c: string) => { setConfidence(c); trackFilter("confidence", c); },
     onSearchChange: setSearch,
     onBuffetsOnlyChange: handleBuffetsOnlyChange,
-    onScheduleChange: setSchedule,
+    onScheduleChange: (s: string) => { setSchedule(s); trackFilter("schedule", s); },
     nearMe,
     locating,
     onNearMe: handleNearMe,
     openNow,
-    onOpenNowChange: setOpenNow,
+    onOpenNowChange: (v: boolean) => { setOpenNow(v); trackFilter("open_now", v); },
     visitedOnly,
     visitedCount: visitedIds.size,
-    onVisitedOnlyChange: setVisitedOnly,
+    onVisitedOnlyChange: (v: boolean) => { setVisitedOnly(v); trackFilter("visited", v); },
     sortBy,
-    onSortByChange: setSortBy,
+    onSortByChange: (s: SortOption) => { setSortBy(s); trackFilter("sort", s === "score" ? "" : s); },
     hasUserLocation: !!userLocation,
     showDiscontinued,
     discontinuedCount: buffetsOnly ? discontinuedCount : 0,
-    onShowDiscontinuedChange: setShowDiscontinued,
+    onShowDiscontinuedChange: (v: boolean) => { setShowDiscontinued(v); trackFilter("show_discontinued", v); },
   };
 
   // Only the very first load shows a spinner; after that the previous results stay up

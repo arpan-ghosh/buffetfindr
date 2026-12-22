@@ -7,6 +7,7 @@ import { Check, Globe2, Loader2, MapPin, Navigation, Search, X } from "lucide-re
 import { REGION_DEFS, REGION_KEYS } from "@/lib/regions";
 import { REGION_GROUPS, REGION_META, type RegionGroup } from "@/lib/region-meta";
 import { cn } from "@/lib/utils";
+import { useTrackSearch } from "@/lib/analytics";
 
 export interface RegionPickerModalProps {
   open: boolean;
@@ -105,6 +106,9 @@ export function RegionPickerModal({
       items: ALL_REGIONS.filter((r) => r.group === group && matches(r)),
     })).filter((s) => s.items.length > 0);
   }, [trimmed]);
+
+  // A city nobody can find here is a city we don't cover yet.
+  useTrackSearch(query, groupedSections.reduce((n, s) => n + s.items.length, 0), "region_picker");
 
   const handleClose = () => {
     setQuery("");
