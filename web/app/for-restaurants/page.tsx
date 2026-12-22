@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Check, Mail, Search } from "lucide-react";
+import { CorrectionForm } from "@/components/CorrectionForm";
 import { SALES_EMAIL, SUPPORT_EMAIL, mailtoLink } from "@/lib/contact";
 import { REGION_DEFS, REGION_KEYS } from "@/lib/regions";
 import { snapshotBuffets } from "@/lib/snapshot";
@@ -100,14 +101,11 @@ export default function ForRestaurantsPage() {
             BuffetFindr helps people find an Indian or South Asian buffet nearby. We list more than {buffetCount} buffets
             across {REGION_KEYS.length} metro areas in the US, Canada, the UK and Singapore. Check that yours is there, and that it&rsquo;s right.
           </p>
-          <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+          <CorrectionForm canSend={!!process.env.RESEND_API_KEY} buttonClass={SECONDARY} submitClass={PRIMARY}>
             <Link href="/?view=list" className={PRIMARY}>
               <Search size={18} aria-hidden="true" /> Find my restaurant
             </Link>
-            <a href={CORRECT_LINK} className={SECONDARY}>
-              <Mail size={18} aria-hidden="true" /> Claim or correct my listing
-            </a>
-          </div>
+          </CorrectionForm>
         </section>
 
         <section>

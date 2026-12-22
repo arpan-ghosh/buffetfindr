@@ -60,7 +60,7 @@ export default function PrivacyPage() {
 
           <SubSection title="Restaurant Owners and Emails">
             <p>
-              If you email us, for example to correct a listing or ask about a sponsored spot, we receive
+              If you email us or send us a form, for example to correct a listing or ask about a sponsored spot, we receive
               your email address and whatever you include, such as your name, role, phone number and
               restaurant details. We may also keep business contact details for restaurants we contact,
               taken from public sources or given to us by the restaurant, along with notes of our
