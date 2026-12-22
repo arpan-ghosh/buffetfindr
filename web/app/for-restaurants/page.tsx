@@ -34,7 +34,7 @@ const DETAILS = [
 ];
 
 const CORRECT_LINK = mailtoLink(SUPPORT_EMAIL, "Claim or correct my BuffetFindr listing", [
-  "Hi Arpan,",
+  "Hi BuffetFindr team,",
   "",
   "I'd like to claim or correct my restaurant's listing.",
   "",
@@ -43,7 +43,7 @@ const CORRECT_LINK = mailtoLink(SUPPORT_EMAIL, "Claim or correct my BuffetFindr 
 ]);
 
 const PILOT_LINK = mailtoLink(SALES_EMAIL, "Question about the free 60-day pilot", [
-  "Hi Arpan,",
+  "Hi BuffetFindr team,",
   "",
   "I'd like to know more about the free 60-day Sponsored pilot.",
   "",
@@ -122,7 +122,7 @@ export default function ForRestaurantsPage() {
               building BuffetFindr, using AI to help work out which restaurants have one. It can get things wrong, so if
               your listing isn&rsquo;t right, please tell me.
             </p>
-            <p className="font-semibold">Arpan Ghosh, founder</p>
+            <p className="font-semibold">Founder, BuffetFindr</p>
           </div>
         </section>
 
@@ -195,7 +195,7 @@ export default function ForRestaurantsPage() {
               take you off our contact list. Your free listing stays up unless you ask us to change it.
             </Question>
             <Question title="Who runs BuffetFindr?">
-              Arpan Ghosh, through Community AI, LLC. Write to{" "}
+              Community AI, LLC. Write to{" "}
               <a href={`mailto:${SUPPORT_EMAIL}`} className={`${TEXT_LINK} break-words`}>{SUPPORT_EMAIL}</a>.
             </Question>
           </div>
