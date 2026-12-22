@@ -4,7 +4,7 @@ import { useState, useEffect, useCallback, useMemo, useRef } from "react";
 import dynamic from "next/dynamic";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
-import { Map, List, Loader2, Info, X, ChevronLeft, ChevronRight, Globe2 } from "lucide-react";
+import { Map, List, Loader2, Menu, X, ChevronLeft, ChevronRight, Globe2 } from "lucide-react";
 import { RestaurantCard } from "@/components/RestaurantCard";
 import { FilterBar, type SortOption } from "@/components/FilterBar";
 import { RestaurantDetail } from "@/components/RestaurantDetail";
@@ -75,6 +75,7 @@ export default function Home() {
   const [submitOpen, setSubmitOpen] = useState(false);
   const cardScrollRef = useRef<HTMLDivElement>(null);
   const [infoOpen, setInfoOpen]     = useState(false);
+  const [menuOpen, setMenuOpen]     = useState(false);
   const [state, setState] = useState("all");
   const [confidence, setConfidence] = useState("");
   const [search, setSearch] = useState("");
@@ -413,32 +414,24 @@ export default function Home() {
               {initialLoading ? "Loading…" : buffetsOnly ? `${displayRestaurants.length} buffets near you` : `${displayRestaurants.length} Indian restaurants`}
             </p>
           </div>
-          <button
-            onClick={() => setInfoOpen(true)}
-            aria-label="About this app"
-            className="ml-0.5 p-1 rounded-full text-[var(--muted)] hover:text-[var(--text)] hover:bg-black/5 transition-colors"
-          >
-            <Info size={15} />
-          </button>
         </div>
 
         {/* Right side: cities + submit + view toggle */}
         <div className="flex items-center gap-2">
+        <nav aria-label="About and contact" className="hidden lg:flex items-center rounded-full border border-[var(--border)] bg-white px-1.5 shadow-sm">
+          <button type="button" onClick={() => setInfoOpen(true)} className={NAV_LINK}>About</button>
+          <Link href="/for-restaurants" className={NAV_LINK}>For Restaurants</Link>
+          <a href={`mailto:${SUPPORT_EMAIL}`} className={NAV_LINK}>Contact Us</a>
+        </nav>
         <Link
           href="/buffets"
           className="hidden sm:flex items-center gap-1 rounded-full border border-[var(--border)] bg-white px-3 py-1.5 text-xs font-semibold text-[var(--text)] shadow-sm hover:bg-gray-50 transition-colors"
         >
           <Globe2 size={13} className="text-brand-500" /> {REGION_KEYS.length} Cities
         </Link>
-        <Link
-          href="/for-restaurants"
-          className="hidden md:flex items-center rounded-full border border-[var(--border)] bg-white px-3 py-1.5 text-xs font-semibold text-[var(--text)] shadow-sm hover:bg-gray-50 transition-colors"
-        >
-          For Restaurants
-        </Link>
         <button
           onClick={() => setSubmitOpen(true)}
-          className="flex items-center gap-1 rounded-full border border-[var(--border)] bg-white px-3 py-1.5 text-xs font-semibold text-[var(--text)] shadow-sm hover:bg-gray-50 transition-colors"
+          className="hidden sm:flex items-center gap-1 rounded-full border border-[var(--border)] bg-white px-3 py-1.5 text-xs font-semibold text-[var(--text)] shadow-sm hover:bg-gray-50 transition-colors"
         >
           <span className="text-sm leading-none">+</span> Submit
         </button>
@@ -461,6 +454,36 @@ export default function Home() {
           >
             <List size={13} /> List
           </button>
+        </div>
+
+        {/* Phones and tablets: the links that don't fit in the header */}
+        <div className="relative lg:hidden" onKeyDown={e => { if (e.key === "Escape") setMenuOpen(false); }}>
+          <button
+            type="button"
+            onClick={() => setMenuOpen(o => !o)}
+            aria-expanded={menuOpen}
+            aria-controls="site-menu"
+            className="flex items-center gap-1 rounded-full border border-[var(--border)] bg-white px-3 py-1.5 text-xs font-semibold text-[var(--text)] shadow-sm hover:bg-gray-50 transition-colors"
+          >
+            <Menu size={13} /> Menu
+          </button>
+          {menuOpen && (
+            <>
+              <div className="fixed inset-0" onClick={() => setMenuOpen(false)} />
+              <nav
+                id="site-menu"
+                aria-label="Menu"
+                onClick={() => setMenuOpen(false)}
+                className="absolute right-0 top-full mt-2 w-52 overflow-hidden rounded-2xl border border-[var(--border)] bg-white py-1 shadow-xl"
+              >
+                <button type="button" onClick={() => setInfoOpen(true)} className={MENU_ITEM}>About</button>
+                <Link href="/for-restaurants" className={MENU_ITEM}>For Restaurants</Link>
+                <a href={`mailto:${SUPPORT_EMAIL}`} className={MENU_ITEM}>Contact Us</a>
+                <Link href="/buffets" className={`${MENU_ITEM} sm:hidden`}>All {REGION_KEYS.length} Cities</Link>
+                <button type="button" onClick={() => setSubmitOpen(true)} className={`${MENU_ITEM} sm:hidden`}>Submit a Buffet</button>
+              </nav>
+            </>
+          )}
         </div>
         </div>
       </div>
@@ -510,9 +533,6 @@ export default function Home() {
               </div>
             )}
 
-            <div className="flex-shrink-0 border-t border-[var(--border)] bg-white pb-safe">
-              <SiteLinks onAbout={() => setInfoOpen(true)} />
-            </div>
           </motion.div>
         )}
       </AnimatePresence>
@@ -543,7 +563,7 @@ export default function Home() {
 
               <div
                 ref={cardScrollRef}
-                className="flex gap-3 px-10 pb-3 overflow-x-auto no-scrollbar"
+                className="flex gap-3 px-10 pb-6 overflow-x-auto no-scrollbar"
                 style={{ scrollSnapType: "x mandatory" }}
               >
                 {initialLoading ? (
@@ -573,10 +593,6 @@ export default function Home() {
               >
                 <ChevronRight size={16} />
               </button>
-            </div>
-
-            <div className="mx-auto mb-2 rounded-full border border-[var(--border)] bg-white shadow-sm">
-              <SiteLinks onAbout={() => setInfoOpen(true)} />
             </div>
           </motion.div>
         )}
@@ -644,7 +660,7 @@ export default function Home() {
 
                 <Section title="Know one we missed?">
                   <p className="text-sm text-[var(--muted)] leading-relaxed">
-                    Tap the <span className="font-semibold text-[var(--text)]">+ Know a buffet we&apos;re missing?</span> button at the bottom of the screen to submit a restaurant. We review all submissions.
+                    Tap <span className="font-semibold text-[var(--text)]">Submit</span> at the top of the screen (on phones, it&apos;s in the Menu) to send us a restaurant. We review all submissions.
                   </p>
                 </Section>
 
@@ -665,17 +681,8 @@ export default function Home() {
   );
 }
 
-/** About / For Restaurants / Contact Us, always visible at the bottom of both views. */
-function SiteLinks({ onAbout }: { onAbout: () => void }) {
-  const link = "flex min-h-10 items-center px-3 text-xs font-semibold text-[var(--text)] hover:text-brand-600 hover:underline";
-  return (
-    <nav aria-label="About and contact" className="flex items-center justify-center">
-      <button type="button" onClick={onAbout} className={link}>About</button>
-      <Link href="/for-restaurants" className={link}>For Restaurants</Link>
-      <a href={`mailto:${SUPPORT_EMAIL}`} className={link}>Contact Us</a>
-    </nav>
-  );
-}
+const NAV_LINK = "px-2.5 py-1.5 text-xs font-semibold text-[var(--text)] hover:text-brand-600 transition-colors";
+const MENU_ITEM = "block w-full px-4 py-3 text-left text-sm font-semibold text-[var(--text)] hover:bg-brand-50";
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
