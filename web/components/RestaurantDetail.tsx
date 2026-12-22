@@ -22,31 +22,6 @@ interface Props {
 
 const DAY_ORDER = ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
 
-const DISH_POOL = [
-  "Butter Chicken","Chana Masala","Dal Makhani","Saag Paneer","Palak Paneer",
-  "Biryani","Chicken Biryani","Lamb Biryani","Tandoori Chicken","Chicken Tikka",
-  "Naan","Garlic Naan","Puri","Roti","Paratha",
-  "Samosa","Pakora","Aloo Tikki","Papdi Chaat",
-  "Raita","Mango Lassi","Tamarind Chutney",
-  "Gulab Jamun","Kheer","Halwa","Jalebi","Rasmalai",
-  "Aloo Gobi","Matar Paneer","Baingan Bharta","Bhindi Masala","Rajma",
-  "Korma","Vindaloo","Rogan Josh","Keema",
-  "Dosa","Idli Sambhar","Uttapam",
-];
-
-// Deterministic shuffle seeded by place_id — same restaurant always shows same dishes
-function dishesFor(placeId: string): string[] {
-  let seed = 0;
-  for (let i = 0; i < placeId.length; i++) seed = (seed * 31 + placeId.charCodeAt(i)) >>> 0;
-  const pool = [...DISH_POOL];
-  for (let i = pool.length - 1; i > 0; i--) {
-    seed = (seed * 1664525 + 1013904223) >>> 0;
-    const j = seed % (i + 1);
-    [pool[i], pool[j]] = [pool[j], pool[i]];
-  }
-  return pool.slice(0, 9);
-}
-
 interface Review {
   author: string;
   photoUrl: string | null;
@@ -368,26 +343,6 @@ export function RestaurantDetail({ restaurant: r, onClose, onVisitedChange }: Pr
                     <p className="text-xs font-semibold uppercase tracking-wide text-[var(--muted)] mb-0.5">Address</p>
                     <p className="text-sm text-[var(--text)]">{r.address}</p>
                   </div>
-                </div>
-
-                {/* What to expect */}
-                <div>
-                  <p className="text-xs font-semibold uppercase tracking-wide text-[var(--muted)] mb-2">
-                    What you&apos;ll typically find 🍽️
-                  </p>
-                  <div className="flex flex-wrap gap-1.5">
-                    {dishesFor(r.place_id).map(dish => (
-                      <span
-                        key={dish}
-                        className="rounded-full bg-amber-50 border border-amber-100 px-2.5 py-1 text-xs font-medium text-amber-800"
-                      >
-                        {dish}
-                      </span>
-                    ))}
-                  </div>
-                  <p className="text-[10px] text-[var(--muted)] mt-2">
-                    Common items at Indian buffets — may vary by restaurant.
-                  </p>
                 </div>
 
                 {/* Google reviews */}

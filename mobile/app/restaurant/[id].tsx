@@ -13,8 +13,6 @@ import {
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
 const DAY_ORDER = ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
-const BUFFET_STAPLES = ["Butter Chicken","Chana Masala","Dal Makhani","Saag Paneer","Biryani","Tandoori Chicken","Naan","Samosa","Raita","Gulab Jamun","Kheer","Aloo Gobi"];
-
 // Same colours as the web detail badges.
 const SCHEDULE_COLOR: Record<BuffetSchedule, string> = {
   BOTH:         "#22c55e",
@@ -203,19 +201,6 @@ export default function RestaurantDetail() {
           <Text style={styles.sectionText}>{r.address}</Text>
         </View>
 
-        {/* What you'll find */}
-        <View style={styles.card}>
-          <Text style={styles.cardTitle}>What you'll typically find 🍽️</Text>
-          <View style={styles.staples}>
-            {BUFFET_STAPLES.map(dish => (
-              <View key={dish} style={styles.staplePill}>
-                <Text style={styles.stapleText}>{dish}</Text>
-              </View>
-            ))}
-          </View>
-          <Text style={styles.disclaimer}>Common at Indian buffets — varies by restaurant.</Text>
-        </View>
-
         {/* Hours */}
         {r.hours?.length > 0 && (
           <View style={styles.card}>
@@ -313,10 +298,6 @@ const styles = StyleSheet.create({
   sectionText:    { flex: 1, fontSize: 14, color: "#1c1c1e", lineHeight: 20 },
   card:           { backgroundColor: "#fff", borderRadius: 16, padding: 14, gap: 8, shadowColor: "#000", shadowOpacity: 0.05, shadowRadius: 8, elevation: 2 },
   cardTitle:      { fontSize: 14, fontWeight: "700", color: "#1c1c1e" },
-  staples:        { flexDirection: "row", flexWrap: "wrap", gap: 6 },
-  staplePill:     { backgroundColor: "#fffbeb", borderRadius: 20, borderWidth: 1, borderColor: "#fef3c7", paddingHorizontal: 10, paddingVertical: 4 },
-  stapleText:     { fontSize: 12, color: "#92400e" },
-  disclaimer:     { fontSize: 10, color: "#8e8e93" },
   hoursRow:       { flexDirection: "row", justifyContent: "space-between", paddingVertical: 2 },
   hoursDay:       { fontSize: 13, color: "#8e8e93", width: 30 },
   hoursTime:      { fontSize: 13, color: "#8e8e93", textAlign: "right", flex: 1 },
