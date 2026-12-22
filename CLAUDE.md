@@ -21,7 +21,7 @@ BuffetFindr finds Indian (and South Asian) buffet restaurants near users across 
 
 | Item | Value |
 |---|---|
-| Google Places/Maps API key | `AIzaSyBDmaBgMYFmT6QTMvar44x_toK50GhcoTA` (in `scraper/.env` and `web/.env.local`) |
+| Google API keys | never commit — browser key: `NEXT_PUBLIC_GOOGLE_MAPS_API_KEY`; server key: `GOOGLE_PLACES_API_KEY` (Vercel env, `web/.env.local`, `scraper/.env`) |
 | Vercel token (Full Account) | in project memory — do not commit |
 | Apple Developer Team ID | `KAYFZW7626` |
 | App Store Connect App ID | `6770199090` |
@@ -209,7 +209,8 @@ Runs on port 3000 (or 3001 if taken). If you see 500 errors after accidental `np
 ### Environment (`web/.env.local`)
 ```
 DATABASE_URL=postgresql://...          # Neon (auto-injected by Vercel Marketplace)
-NEXT_PUBLIC_GOOGLE_MAPS_API_KEY=AIza...
+NEXT_PUBLIC_GOOGLE_MAPS_API_KEY=AIza...  # browser: Maps JavaScript API only, restricted to our domains
+GOOGLE_PLACES_API_KEY=AIza...            # server only: Places API (New)
 ```
 
 ### API parameters (`/api/restaurants`)

@@ -15,7 +15,7 @@
  *
  * Required env vars (from process.env, web/.env.local, or fallback repo .env.local):
  *   DATABASE_URL
- *   NEXT_PUBLIC_GOOGLE_MAPS_API_KEY (or GOOGLE_MAPS_API_KEY)
+ *   GOOGLE_PLACES_API_KEY (or NEXT_PUBLIC_GOOGLE_MAPS_API_KEY, GOOGLE_MAPS_API_KEY)
  *   ANTHROPIC_API_KEY
  */
 import * as dotenv from "dotenv";
@@ -176,8 +176,12 @@ async function main() {
   if (!process.env.ANTHROPIC_API_KEY) {
     throw new Error("ANTHROPIC_API_KEY is not set");
   }
-  if (!process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY && !process.env.GOOGLE_MAPS_API_KEY) {
-    throw new Error("NEXT_PUBLIC_GOOGLE_MAPS_API_KEY (or GOOGLE_MAPS_API_KEY) is not set");
+  if (
+    !process.env.GOOGLE_PLACES_API_KEY &&
+    !process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY &&
+    !process.env.GOOGLE_MAPS_API_KEY
+  ) {
+    throw new Error("GOOGLE_PLACES_API_KEY is not set");
   }
 
   const sql = neon(process.env.DATABASE_URL);

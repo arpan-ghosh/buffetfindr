@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 
-const KEY = process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY;
+// Server-only key. NEXT_PUBLIC_ values are shipped to browsers, so that one is for the map.
+const KEY = process.env.GOOGLE_PLACES_API_KEY || process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY;
 
 // Google Places photo resource names expire, so the refs stored in the DB go stale.
 // When Google rejects one, we look up the place's current photo names and serve the
@@ -33,6 +34,16 @@ function clampWidth(raw: string | null): number {
 
 async function fetchPhoto(name: string, w: number) {
   return fetch(`https://places.googleapis.com/v1/${name}/media?maxWidthPx=${w}&key=${KEY}`);
+}
+
+/** 403/429 mean Google is refusing us (quota cap, key restriction, billing), not that the ref is stale. */
+const isRefusal = (status: number) => status === 403 || status === 429;
+
+/** Puts Google's own explanation in the server logs, with any API key removed. */
+async function logUpstreamError(res: Response) {
+  const body = await res.text().catch(() => "");
+  const safe = body.replace(/AIza[0-9A-Za-z_-]{35}/g, "<key>").replace(/\s+/g, " ").slice(0, 600);
+  console.warn(`[photo] Google returned ${res.status}: ${safe}`);
 }
 
 async function freshPhotoNames(placeId: string): Promise<string[]> {
@@ -76,7 +87,8 @@ export async function GET(req: NextRequest) {
 
   let upstream = await fetchPhoto(ref, w);
 
-  if (!upstream.ok) {
+  // A new photo name can't fix a refusal, so only look one up when the ref itself looks bad.
+  if (!upstream.ok && !isRefusal(upstream.status)) {
     const placeId = ref.match(/^places\/([^/]+)\/photos\//)?.[1];
     if (placeId) {
       const names = await freshPhotoNames(placeId);
@@ -85,7 +97,14 @@ export async function GET(req: NextRequest) {
     }
   }
 
-  if (!upstream.ok) return NextResponse.json({ error: "Photo not found" }, { status: 404 });
+  if (!upstream.ok) {
+    await logUpstreamError(upstream);
+    // `googleStatus` lets the cause be read from the browser's network tab.
+    return NextResponse.json(
+      { error: "Photo not available", googleStatus: upstream.status },
+      { status: isRefusal(upstream.status) ? 503 : 404, headers: { "Cache-Control": "no-store" } },
+    );
+  }
 
   const buf = await upstream.arrayBuffer();
   return new NextResponse(buf, {

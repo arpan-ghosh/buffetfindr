@@ -36,7 +36,10 @@ const ANTHROPIC_TIMEOUT_MS = 20_000;
 export async function analyzeBuffetSchedule(placeId: string): Promise<ScheduleResult> {
   if (!PLACE_ID_RE.test(placeId)) throw new Error("Invalid place_id");
 
-  const googleApiKey = process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY ?? process.env.GOOGLE_MAPS_API_KEY;
+  const googleApiKey =
+    process.env.GOOGLE_PLACES_API_KEY ||
+    process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY ||
+    process.env.GOOGLE_MAPS_API_KEY;
   if (!googleApiKey) throw new Error("Google API key not configured");
 
   const url = `https://places.googleapis.com/v1/places/${encodeURIComponent(placeId)}?languageCode=en`;

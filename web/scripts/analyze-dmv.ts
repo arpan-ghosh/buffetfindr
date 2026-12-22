@@ -4,7 +4,7 @@
  *
  * Requires in .env.local:
  *   DATABASE_URL
- *   NEXT_PUBLIC_GOOGLE_MAPS_API_KEY
+ *   GOOGLE_PLACES_API_KEY
  *   ANTHROPIC_API_KEY
  */
 import * as dotenv from "dotenv";
@@ -28,7 +28,9 @@ interface Row {
 async function main() {
   if (!process.env.DATABASE_URL) throw new Error("DATABASE_URL not set in .env.local");
   if (!process.env.ANTHROPIC_API_KEY) throw new Error("ANTHROPIC_API_KEY not set in .env.local");
-  if (!process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY) throw new Error("NEXT_PUBLIC_GOOGLE_MAPS_API_KEY not set in .env.local");
+  if (!process.env.GOOGLE_PLACES_API_KEY && !process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY) {
+    throw new Error("GOOGLE_PLACES_API_KEY not set in .env.local");
+  }
 
   const sql = neon(process.env.DATABASE_URL);
 

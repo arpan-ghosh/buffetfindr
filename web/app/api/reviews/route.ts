@@ -20,7 +20,7 @@ export async function GET(req: NextRequest) {
   if (!placeId || !PLACE_ID_RE.test(placeId))
     return NextResponse.json({ error: "Valid place_id required" }, { status: 400 });
 
-  const apiKey = process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY;
+  const apiKey = process.env.GOOGLE_PLACES_API_KEY || process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY;
   if (!apiKey)
     return NextResponse.json({ error: "API key not configured" }, { status: 500 });
 
