@@ -9,8 +9,12 @@ import { HoursRows, OpenBadge } from "@/components/LiveHours";
 import { regionFor, ALL_REGION_FILES } from "@/lib/regions";
 import { snapshotBuffets } from "@/lib/snapshot";
 import { TrackedOutboundLink } from "@/components/TrackedOutboundLink";
+import { keepBriefly } from "@/lib/cache";
 
 export const revalidate = 2592000; // 30 days (ISR); admin changes and deployments refresh sooner
+// None are built up front; each page is cached after its first visit. Without this, Next
+// renders the route on every visit.
+export const generateStaticParams = async () => [];
 
 const DAY_ORDER = ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
 
@@ -21,6 +25,7 @@ async function getRestaurant(placeId: string): Promise<Restaurant | null> {
     return (rows[0] as unknown as Restaurant) ?? null;
   } catch (err) {
     console.error("[restaurant] DB failed, using JSON snapshot:", err instanceof Error ? err.message : err);
+    await keepBriefly();
     return snapshotBuffets(ALL_REGION_FILES).find(r => r.place_id === placeId) ?? null;
   }
 }

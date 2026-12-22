@@ -6,6 +6,7 @@ import { ALL_REGION_FILES, REGION_KEYS, inRegion } from "@/lib/regions";
 import { REGION_META } from "@/lib/region-meta";
 import { snapshotBuffets } from "@/lib/snapshot";
 import { CitiesDirectory, type CityEntry } from "@/components/CitiesDirectory";
+import { keepBriefly } from "@/lib/cache";
 
 export const revalidate = 2592000; // 30 days (ISR); admin changes and deployments refresh sooner
 
@@ -41,6 +42,7 @@ async function loadAllBuffets(): Promise<MinimalRow[]> {
     `) as unknown as MinimalRow[];
   } catch (err) {
     console.error("[buffets-index] DB failed, using JSON snapshot:", err instanceof Error ? err.message : err);
+    await keepBriefly();
     return snapshotBuffets(ALL_REGION_FILES).map(r => ({
       place_id: r.place_id,
       state: r.state ?? null,

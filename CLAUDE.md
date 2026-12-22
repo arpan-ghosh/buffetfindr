@@ -350,6 +350,8 @@ Google returns a **302 redirect** to `lh3.googleusercontent.com`. Node's `fetch(
 
 Pages (`revalidate = 2592000`), the restaurant list, photos and reviews are kept 30 days. Anything time-dependent on a cached page must be computed in the browser (`components/LiveHours.tsx`). Votes (`/api/feedback`) and admin routes are not cached.
 
+Dynamic page routes need `generateStaticParams` (returning `[]`), or Next renders them on every visit and `revalidate` does nothing. A page that falls back to the JSON snapshot calls `keepBriefly()` (`lib/cache.ts`) so it is kept 1 minute, not 30 days.
+
 ---
 
 ## Saved thumbnails (`web/scripts/cache-thumbnails.mjs`)

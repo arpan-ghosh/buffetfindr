@@ -9,8 +9,12 @@ import { snapshotBuffets } from "@/lib/snapshot";
 import { groupSuburbs } from "@/lib/suburbs";
 import { RegionBuffetList } from "@/components/RegionBuffetList";
 import type { Restaurant, RestaurantSummary } from "@/lib/types";
+import { keepBriefly } from "@/lib/cache";
 
 export const revalidate = 2592000; // 30 days (ISR); admin changes and deployments refresh sooner
+// None are built up front; each page is cached after its first visit. Without this, Next
+// renders the route on every visit.
+export const generateStaticParams = async () => [];
 
 async function getRegionBuffets(region: string): Promise<Restaurant[]> {
   try {
@@ -25,6 +29,7 @@ async function getRegionBuffets(region: string): Promise<Restaurant[]> {
     return (rows as unknown as Restaurant[]).filter(r => inRegion(r, region));
   } catch (err) {
     console.error("[suburb] DB failed, using JSON snapshot:", err instanceof Error ? err.message : err);
+    await keepBriefly();
     return snapshotBuffets(REGION_DEFS[region].files)
       .filter(r => inRegion(r, region))
       .sort((a, b) => (b.buffet_score ?? 0) - (a.buffet_score ?? 0));
