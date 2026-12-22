@@ -4,13 +4,15 @@ import { useState } from "react";
 import { X, Send, CheckCircle2, UtensilsCrossed } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { cn } from "@/lib/utils";
+import { REGION_DEFS, REGION_KEYS } from "@/lib/regions";
 
 interface Props {
   open: boolean;
   onClose: () => void;
 }
 
-const STATES = ["DC","MD","VA"];
+// Every state, province and country code the site has a region for
+const STATES = Array.from(new Set(REGION_KEYS.flatMap(k => REGION_DEFS[k].states))).sort();
 
 export function SubmitRestaurantModal({ open, onClose }: Props) {
   const [form, setForm] = useState({ name: "", city: "", state: "MD", phone: "", website: "", notes: "" });

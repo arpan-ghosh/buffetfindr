@@ -590,7 +590,7 @@ export default function Home() {
                   <img src="/icon.png" alt="BuffetFindr" className="w-8 h-8 rounded-xl object-cover" />
                   <div>
                     <h2 className="text-base font-bold text-[var(--text)]">Buffet Findr</h2>
-                    <p className="text-[11px] text-[var(--muted)]">{REGION_KEYS.length} US, Canada &amp; UK metros · 2,500+ Indian &amp; South Asian buffets</p>
+                    <p className="text-[11px] text-[var(--muted)]">{REGION_KEYS.length} US, Canada, UK &amp; Singapore metros · 2,500+ Indian &amp; South Asian buffets</p>
                   </div>
                 </div>
                 <button
@@ -602,7 +602,7 @@ export default function Home() {
               </div>
 
               <p className="text-sm text-[var(--text)] leading-relaxed mb-4">
-                Buffet Findr maps Indian and South Asian buffet restaurants across {REGION_KEYS.length} US, Canada &amp; UK metro areas including London, Birmingham, Manchester, Toronto, Vancouver, NYC, Bay Area, Dallas, Chicago, and more. Restaurants are sourced from Google Places and scored based on reviews, website mentions, and search signals.
+                Buffet Findr maps Indian and South Asian buffet restaurants across {REGION_KEYS.length} US, Canada, UK &amp; Singapore metro areas including London, Birmingham, Manchester, Toronto, Vancouver, Singapore, NYC, Bay Area, Dallas, Chicago, and more. Restaurants are sourced from Google Places and scored based on reviews, website mentions, and search signals.
               </p>
 
               <Link

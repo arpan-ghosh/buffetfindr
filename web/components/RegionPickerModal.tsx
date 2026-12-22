@@ -163,7 +163,7 @@ export function RegionPickerModal({
                   Choose a region
                 </h2>
                 <p className="text-xs text-[var(--muted)] mt-0.5">
-                  Browse Indian buffets across {REGION_KEYS.length} US, Canada &amp; UK metros
+                  Browse Indian buffets across {REGION_KEYS.length} US, Canada, UK &amp; Singapore metros
                 </p>
               </div>
               <button
@@ -287,7 +287,7 @@ export function RegionPickerModal({
                         All Regions
                       </span>
                       <span className="block truncate text-xs text-[var(--muted)]">
-                        {REGION_KEYS.length} US, Canada &amp; UK metro areas
+                        {REGION_KEYS.length} US, Canada, UK &amp; Singapore metro areas
                       </span>
                     </span>
                     {!nearMe && selected === "all" && (

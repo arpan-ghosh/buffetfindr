@@ -1,4 +1,4 @@
-export const REGION_GROUPS = ["Northeast", "Midwest", "South", "West", "Canada", "United Kingdom"] as const;
+export const REGION_GROUPS = ["Northeast", "Midwest", "South", "West", "Canada", "United Kingdom", "Singapore"] as const;
 export type RegionGroup = (typeof REGION_GROUPS)[number];
 
 export interface RegionMeta {
@@ -85,4 +85,7 @@ export const REGION_META: Record<string, RegionMeta> = {
   liverpool:    { label: "Liverpool", description: "Liverpool, Birkenhead, Wirral, Chester, and Preston", group: "United Kingdom" },
   bristol:      { label: "Bristol & Cardiff", description: "Bristol, Cardiff, Bath, Newport, Swindon, and the Southwest", group: "United Kingdom" },
   newcastle:    { label: "Newcastle", description: "Newcastle upon Tyne, Gateshead, Sunderland, and Middlesbrough", group: "United Kingdom" },
+
+  // Singapore
+  singapore:    { label: "Singapore", description: "Little India, Orchard, Chinatown, Katong, Tampines, Jurong, and across Singapore", group: "Singapore" },
 };

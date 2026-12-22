@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { REGION_KEYS } from "@/lib/regions";
 
 export const runtime = "nodejs";
-export const alt = "BuffetFindr — Find Verified Indian Buffets Across US, Canada & UK";
+export const alt = "BuffetFindr — Find Verified Indian Buffets Across US, Canada, UK & Singapore";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -64,7 +64,7 @@ export default function OgImage() {
         {/* Main headline */}
         <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
           <div style={{ display: "flex", fontSize: "60px", fontWeight: 800, lineHeight: 1.08, letterSpacing: "-0.03em" }}>
-            Find Verified Indian Buffets Across US, Canada &amp; UK
+            Find Verified Indian Buffets Across US, Canada, UK &amp; Singapore
           </div>
           <div style={{ display: "flex", fontSize: "28px", color: "#6E4D38", lineHeight: 1.35 }}>
             Interactive map with Daily, Weekend-Only &amp; Weekday schedules, hours, ratings, and directions.
@@ -99,7 +99,7 @@ export default function OgImage() {
             <div style={{ display: "flex", fontSize: "34px", fontWeight: 800, color: "#1C0A00" }}>
               {REGION_KEYS.length} Metros
             </div>
-            <div style={{ display: "flex", fontSize: "18px", color: "#8C6B55" }}>US, Canada &amp; UK</div>
+            <div style={{ display: "flex", fontSize: "18px", color: "#8C6B55" }}>US, Canada, UK &amp; Singapore</div>
           </div>
           <div
             style={{

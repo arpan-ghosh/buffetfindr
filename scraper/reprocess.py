@@ -95,7 +95,7 @@ def reprocess_state(state_key: str, overrides: dict):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--state", choices=["maryland", "virginia", "dc", "all"], default="all")
+    parser.add_argument("--state", choices=list(STATE_MAP.keys()) + ["all"], default="all")
     args = parser.parse_args()
 
     overrides = load_overrides()

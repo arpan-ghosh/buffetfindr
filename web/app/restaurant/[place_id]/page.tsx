@@ -4,7 +4,7 @@ import { neon } from "@neondatabase/serverless";
 import { Star, MapPin, Phone, Clock, Navigation2, Globe, ChevronLeft } from "lucide-react";
 import Link from "next/link";
 import type { Restaurant } from "@/lib/types";
-import { cityFromAddress, isOpenNow } from "@/lib/utils";
+import { cityFromAddress, isOpenNow, todayName } from "@/lib/utils";
 import { regionFor, ALL_REGION_FILES } from "@/lib/regions";
 import { snapshotBuffets } from "@/lib/snapshot";
 import { TrackedOutboundLink } from "@/components/TrackedOutboundLink";
@@ -37,6 +37,11 @@ const UK_POSTCODE_CAPTURE_RE = /\b([A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2})$/i;
 function parseAddress(address: string) {
   const parts = address.split(",").map(s => s.trim()).filter(Boolean);
   const last = parts[parts.length - 1] ?? "";
+  const sg = last.match(/\bSingapore(?:\s+(\d{6}))?$/);
+  if (sg) {
+    const street = parts.slice(0, -1).join(", ");
+    return { street, city: "Singapore", state: "SG", postalCode: sg[1] ?? "" };
+  }
   if (last === "UK" || last === "United Kingdom") {
     const street = parts[0] ?? "";
     const townPart = parts[parts.length - 2] ?? "";
@@ -60,7 +65,7 @@ const REGION_LABELS: Record<string, string> = {
   IN: "Indiana", OR: "Oregon", MO: "Missouri", KS: "Kansas", TN: "Tennessee", UT: "Utah", CT: "Connecticut",
   WI: "Wisconsin", LA: "Louisiana", OK: "Oklahoma", NE: "Nebraska", NM: "New Mexico", AL: "Alabama",
   ON: "Ontario", BC: "British Columbia", AB: "Alberta", QC: "Quebec", MB: "Manitoba",
-  UK: "United Kingdom",
+  UK: "United Kingdom", SG: "Singapore",
 };
 
 const REGION_NAMES: Record<string, string> = {
@@ -83,6 +88,7 @@ const REGION_NAMES: Record<string, string> = {
   leeds: "Leeds & Bradford", leicester: "Leicester & East Midlands",
   glasgow: "Glasgow", edinburgh: "Edinburgh", liverpool: "Liverpool",
   bristol: "Bristol & Cardiff", newcastle: "Newcastle",
+  singapore: "Singapore",
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ place_id: string }> }): Promise<Metadata> {
@@ -92,8 +98,9 @@ export async function generateMetadata({ params }: { params: Promise<{ place_id:
 
   const city = cityFromAddress(r.address ?? "");
   const region = REGION_LABELS[r.state] ?? r.state;
-  const title = `${r.name} — Indian Buffet in ${city}, ${r.state} | BuffetFindr`;
-  const description = `${r.name} is an Indian buffet restaurant in ${city}, ${region}. ${r.rating ? `Rated ${r.rating}/5 from ${r.review_count?.toLocaleString()} reviews. ` : ""}Find hours, photos, and directions.`;
+  const cityState = r.state === "SG"; // avoid "Singapore, Singapore"
+  const title = `${r.name} — Indian Buffet in ${cityState ? city : `${city}, ${r.state}`} | BuffetFindr`;
+  const description = `${r.name} is an Indian buffet restaurant in ${cityState ? city : `${city}, ${region}`}. ${r.rating ? `Rated ${r.rating}/5 from ${r.review_count?.toLocaleString()} reviews. ` : ""}Find hours, photos, and directions.`;
   // Use our free generated OG card instead of /api/photo so social bots & crawlers
   // never trigger paid Google Places GetPhotoMedia calls.
   const ogImage = "https://www.buffetfindr.com/opengraph-image";
@@ -119,7 +126,7 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
   const photos    = r.photo_refs?.slice(0, 5) ?? [];
   const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(r.address ?? r.name)}`;
   const mapsUrl   = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(r.name)}&query_place_id=${place_id}`;
-  const today     = new Date().toLocaleDateString("en-US", { weekday: "long" });
+  const today     = todayName(r.state);
   const hours     = DAY_ORDER.map(d => r.hours?.find(h => h.startsWith(d)) ?? `${d}: Closed`);
 
   // Exact values, not substrings: "PRICE_LEVEL_INEXPENSIVE" contains "EXPENSIVE".
@@ -149,7 +156,9 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
       addressCountry:
         (r.state ?? "").toUpperCase() === "UK"
           ? "GB"
-          : CANADA_PROVINCES.has((r.state ?? "").toUpperCase())
+          : (r.state ?? "").toUpperCase() === "SG"
+            ? "SG"
+            : CANADA_PROVINCES.has((r.state ?? "").toUpperCase())
             ? "CA"
             : "US",
     },
@@ -275,7 +284,7 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
             <MapPin size={16} className="text-brand-500 mt-0.5 flex-shrink-0" />
             <div>
               <p className="text-sm font-medium text-[var(--text)]">{r.address}</p>
-              <p className="text-xs text-[var(--muted)] mt-0.5">{city}, {REGION_LABELS[r.state] ?? r.state}</p>
+              <p className="text-xs text-[var(--muted)] mt-0.5">{r.state === "SG" ? city : `${city}, ${REGION_LABELS[r.state] ?? r.state}`}</p>
             </div>
           </div>
 

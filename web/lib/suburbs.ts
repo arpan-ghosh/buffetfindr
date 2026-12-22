@@ -34,7 +34,8 @@ export function groupSuburbs<T extends { address?: string | null; state?: string
 
   for (const r of rows) {
     const city = cityFromAddress(r.address ?? "").trim();
-    if (!city) continue;
+    // Singapore is a city-state: a "Singapore" city page would repeat the region page.
+    if (!city || city === "Singapore") continue;
     const slug = slugifyCity(city);
     if (!slug || /^\d+$/.test(slug)) continue;
 

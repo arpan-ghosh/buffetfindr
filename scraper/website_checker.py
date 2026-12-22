@@ -1,10 +1,10 @@
 """Scrape restaurant websites to check for buffet mentions."""
 
 import logging
-from typing import Optional, Tuple, List
+from typing import Optional, Tuple, List, Sequence
 import requests
 from bs4 import BeautifulSoup
-from scorer import BUFFET_KEYWORDS, NON_BUFFET_SIGNALS
+from scorer import BUFFET_KEYWORDS, NON_BUFFET_SIGNALS, strip_phrases
 
 logger = logging.getLogger(__name__)
 
@@ -20,7 +20,7 @@ HEADERS = {
 TIMEOUT = 10
 
 
-def check(url: str) -> Tuple[bool, List[str]]:
+def check(url: str, ignore_phrases: Sequence[str] = ()) -> Tuple[bool, List[str]]:
     """
     Returns (has_buffet, matched_keywords).
     Checks homepage and /menu path if homepage is inconclusive.
@@ -32,7 +32,7 @@ def check(url: str) -> Tuple[bool, List[str]]:
     if text is None:
         return False, []
 
-    found = _scan(text)
+    found = _scan(text, ignore_phrases)
     if found:
         return True, found
 
@@ -41,7 +41,7 @@ def check(url: str) -> Tuple[bool, List[str]]:
     if menu_url and menu_url != url:
         menu_text = _fetch_text(menu_url)
         if menu_text:
-            found = _scan(menu_text)
+            found = _scan(menu_text, ignore_phrases)
             if found:
                 return True, found
 
@@ -66,8 +66,8 @@ def _fetch_text(url: str) -> Optional[str]:
         return None
 
 
-def _scan(text: str) -> List[str]:
-    lower = text.lower()
+def _scan(text: str, ignore_phrases: Sequence[str] = ()) -> List[str]:
+    lower = strip_phrases(text, ignore_phrases)
     # Negative signals cancel out
     for neg in NON_BUFFET_SIGNALS:
         if neg in lower:

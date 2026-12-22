@@ -73,6 +73,7 @@ const REGION_VIEW: Record<string, { center: { lat: number; lng: number }; zoom: 
   liverpool:    { center: { lat: 53.41, lng: -2.96  }, zoom: 10 },
   bristol:      { center: { lat: 51.48, lng: -2.65  }, zoom: 9  },
   newcastle:    { center: { lat: 54.90, lng: -1.50  }, zoom: 10 },
+  singapore:    { center: { lat: 1.35,  lng: 103.82 }, zoom: 11 },
 };
 
 const MAP_STYLE = [

@@ -13,6 +13,7 @@ import {
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
 const DAY_ORDER = ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
+const DAY_NAMES = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
 // Same colours as the web detail badges.
 const SCHEDULE_COLOR: Record<BuffetSchedule, string> = {
   BOTH:         "#22c55e",
@@ -22,9 +23,18 @@ const SCHEDULE_COLOR: Record<BuffetSchedule, string> = {
   UNKNOWN:      "#8e8e93",
 };
 
-function isOpenNow(hours: string[]): boolean | null {
+/** Day name and minutes since midnight where the restaurant is (same rule as web/lib/utils.ts). */
+function clockFor(state: string) {
+  const now = new Date();
+  // Singapore is UTC+8 all year; every other state uses the phone's clock.
+  if (state !== "SG") return { today: DAY_NAMES[now.getDay()], minutes: now.getHours() * 60 + now.getMinutes() };
+  const there = new Date(now.getTime() + 8 * 3_600_000);
+  return { today: DAY_NAMES[there.getUTCDay()], minutes: there.getUTCHours() * 60 + there.getUTCMinutes() };
+}
+
+function isOpenNow(hours: string[], state: string): boolean | null {
   if (!hours?.length) return null;
-  const today = new Date().toLocaleDateString("en-US", { weekday: "long" });
+  const { today, minutes: cur } = clockFor(state);
   const line = hours.find(h => h.startsWith(today));
   if (!line || line.includes("Closed")) return false;
   const m = line.match(/(\d+:\d+\s*[AP]M)\s*[–-]\s*(\d+:\d+\s*[AP]M)/i);
@@ -36,8 +46,6 @@ function isOpenNow(hours: string[]): boolean | null {
     if (period?.toUpperCase() === "AM" && h === 12) h = 0;
     return h * 60 + min;
   };
-  const now = new Date();
-  const cur = now.getHours() * 60 + now.getMinutes();
   return cur >= parse(m[1]) && cur <= parse(m[2]);
 }
 
@@ -127,11 +135,11 @@ export default function RestaurantDetail() {
   }
 
   const r = restaurant;
-  const open = isOpenNow(r.hours);
+  const open = isOpenNow(r.hours, r.state);
   const photo = r.photo_refs?.[0] ? photoUrl(r.photo_refs[0]) : null;
   const schedule = localSchedule !== undefined ? localSchedule : (r.buffet_schedule ?? null);
   const scheduleLabel = schedule ? SCHEDULE_LABEL[schedule]?.long : null;
-  const today = new Date().toLocaleDateString("en-US", { weekday: "long" });
+  const today = clockFor(r.state).today;
 
   return (
     <ScrollView style={styles.container} contentContainerStyle={styles.content}>
