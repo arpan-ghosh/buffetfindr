@@ -216,8 +216,8 @@ GOOGLE_PLACES_API_KEY=AIza...            # server only: Places API (New)
 ### API parameters (`/api/restaurants`)
 Legacy requests (`state`, `limit`, `min_score`, `confidence`, `search`, `buffets_only`) return exactly what they always did — shipped iOS apps rely on that; `limit` is floored at 1000. Opt-in params: `bbox=minLng,minLat,maxLng,maxLat`, `fields=lite` (14 keys per row, one photo ref), and `place_id=` (one full row). List responses are CDN-cached 5 min (`s-maxage=300`).
 
-### Neon free-plan limits and fallback
-The DB is Neon on the **Free plan** via the Vercel Marketplace: 5 GB network transfer and 100 CU-hours per month (storage 1 GB). Exceeding either suspends the DB (queries fail with HTTP 402) until the monthly reset. In Nov 2026 transfer hit 8.3 GB from uncached ~4 MB "All" queries and heavy testing. If the DB fails, `/api/restaurants`, `/buffets/[region]`, `/restaurant/[id]` and the sitemap serve the committed `web/data/*_buffets.json` snapshot (API marks it `x-data-source: files`; no schedule data, feedback/submissions/analyze-schedule fail). Keep `web/data` committed and current. Avoid bulk test traffic against production; check usage in the Neon console (Vercel → Storage → Neon → Open in Neon).
+### Neon limits and fallback
+The DB is Neon via the Vercel Marketplace, on a paid plan since Dec 2026 (it was on the Free plan, which suspends the DB with HTTP 402 when monthly transfer or compute runs out). Transfer can grow quickly from uncached ~4 MB "All" queries and heavy testing. If the DB fails, `/api/restaurants`, `/buffets/[region]`, `/restaurant/[id]` and the sitemap serve the committed `web/data/*_buffets.json` snapshot (API marks it `x-data-source: files`; no schedule data, feedback/submissions/analyze-schedule fail). Keep `web/data` committed and current. Avoid bulk test traffic against production; check usage in the Neon console (Vercel → Storage → Neon → Open in Neon).
 
 ### Database
 ```bash
@@ -341,6 +341,12 @@ Google returns a **302 redirect** to `lh3.googleusercontent.com`. Node's `fetch(
 | RestaurantCard compact (carousel) | 420 |
 | RestaurantCard list thumbnail | 200 |
 | RestaurantDetail hero / strip | 800 |
+
+---
+
+## Saved thumbnails (`web/scripts/cache-thumbnails.mjs`)
+
+`npm run thumbs` (Node 22) shows what is left and sends nothing to Google; `npm run thumbs -- --max N` downloads up to N first photos into the public `thumbnails` bucket (Neon Object Storage, declared in `web/neon.ts`) and lists them in `web/data/thumbs.json`. `next.config.ts` rewrites `/thumbs/:file` to the bucket so Vercel's CDN caches it. `/api/photo` redirects to a saved copy (photo index 0) before calling Google, for web and iOS alike. Images are not committed to git; commit `thumbs.json` after a download so the site uses them. Google's terms do not allow storing photos; the owner chose to accept that risk (Dec 2026). Never run the download without the owner's approval.
 
 ---
 

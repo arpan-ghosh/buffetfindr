@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import thumbs from "@/data/thumbs.json";
 
 // Server-only key. NEXT_PUBLIC_ values are shipped to browsers, so that one is for the map.
 const KEY = process.env.GOOGLE_PLACES_API_KEY || process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY;
@@ -24,6 +25,9 @@ const REF_RE = /^places\/[A-Za-z0-9_-]{10,255}\/photos\/[A-Za-z0-9_-]{10,1024}$/
 // web: 200 (thumbnails), 420 (carousel), 800 (detail); mobile: 200, 600 (default).
 const ALLOWED_WIDTHS = [200, 420, 600, 800];
 const MAX_PHOTO_INDEX = 20;
+
+// Saved copies of each restaurant's first photo, written by scripts/cache-thumbnails.mjs.
+const SAVED = thumbs as Record<string, { src: string }>;
 
 /** Snaps any requested width to the nearest allowed one (default 600). */
 function clampWidth(raw: string | null): number {
@@ -85,11 +89,17 @@ export async function GET(req: NextRequest) {
   if (!ref) return NextResponse.json({ error: "Missing ref" }, { status: 400 });
   if (!REF_RE.test(ref)) return NextResponse.json({ error: "Invalid ref" }, { status: 400 });
 
+  const placeId = ref.match(/^places\/([^/]+)\/photos\//)?.[1] ?? "";
+
+  // A saved copy costs nothing, so use it before asking Google.
+  if (i === 0 && SAVED[placeId]) {
+    return NextResponse.redirect(new URL(SAVED[placeId].src, req.nextUrl), 302);
+  }
+
   let upstream = await fetchPhoto(ref, w);
 
   // A new photo name can't fix a refusal, so only look one up when the ref itself looks bad.
   if (!upstream.ok && !isRefusal(upstream.status)) {
-    const placeId = ref.match(/^places\/([^/]+)\/photos\//)?.[1];
     if (placeId) {
       const names = await freshPhotoNames(placeId);
       const name = names[i] ?? names[0];

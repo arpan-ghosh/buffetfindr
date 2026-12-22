@@ -1,5 +1,8 @@
 import type { NextConfig } from "next";
 
+// Public-read bucket on the main Neon branch (see neon.ts). Reading it needs no credentials.
+const THUMBS_ORIGIN = "https://br-round-scene-aptuiqoe.storage.c-7.us-east-1.aws.neon.tech/thumbnails";
+
 const nextConfig: NextConfig = {
   // The restaurants API falls back to these JSON files when the database is unavailable.
   outputFileTracingIncludes: {
@@ -11,6 +14,14 @@ const nextConfig: NextConfig = {
     "/buffets/[region]/[city]/opengraph-image": ["./data/*_buffets.json"],
     "/restaurant/[place_id]": ["./data/*_buffets.json"],
     "/sitemap.xml": ["./data/*_buffets.json"],
+  },
+  // Saved thumbnails live in Neon's public bucket. Serving them through our own domain
+  // lets Vercel's CDN cache them, so Neon is only asked on a cache miss.
+  async rewrites() {
+    return [{ source: "/thumbs/:file", destination: `${THUMBS_ORIGIN}/:file` }];
+  },
+  async headers() {
+    return [{ source: "/thumbs/:file", headers: [{ key: "x-vercel-enable-rewrite-caching", value: "1" }] }];
   },
   images: {
     remotePatterns: [
