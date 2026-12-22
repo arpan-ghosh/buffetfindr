@@ -155,6 +155,8 @@ export default async function BuffetsDirectoryPage() {
             <span>·</span>
             <Link href="/" className="underline hover:text-[var(--text)]">Interactive Map</Link>
             <span>·</span>
+            <Link href="/blog" className="underline hover:text-[var(--text)]">Blog</Link>
+            <span>·</span>
             <Link href="/privacy" className="underline hover:text-[var(--text)]">Privacy</Link>
           </footer>
         </main>

@@ -8,6 +8,7 @@ import {
   Share2, Check,
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import { TrackedOutboundLink } from "./TrackedOutboundLink";
 import type { RestaurantWithDetails } from "@/lib/types";
 import { isOpenNow, photoUrl, cn } from "@/lib/utils";
 import { FeedbackButtons } from "./FeedbackButtons";
@@ -306,19 +307,21 @@ export function RestaurantDetail({ restaurant: r, onClose, onVisitedChange }: Pr
 
                 {/* Action buttons */}
                 <div className="flex gap-2">
-                  <a
+                  <TrackedOutboundLink
+                    action="directions" restaurantId={r.place_id} address={r.address} state={r.state}
                     href={directionsUrl} target="_blank" rel="noopener noreferrer"
                     className="flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-brand-500 px-3 py-2.5 text-sm font-semibold text-white hover:bg-brand-600 transition-colors whitespace-nowrap"
                   >
                     <Navigation2 size={14} /> Directions
-                  </a>
+                  </TrackedOutboundLink>
                   {r.phone && (
-                    <a
+                    <TrackedOutboundLink
+                      action="phone" restaurantId={r.place_id} address={r.address} state={r.state}
                       href={`tel:${r.phone}`}
                       className="flex items-center justify-center gap-1.5 rounded-xl border border-[var(--border)] bg-white px-3.5 py-2.5 text-sm font-semibold text-[var(--text)] hover:bg-gray-50 transition-colors whitespace-nowrap"
                     >
                       <Phone size={14} /> Call
-                    </a>
+                    </TrackedOutboundLink>
                   )}
                   <a
                     href={mapsPlaceUrl} target="_blank" rel="noopener noreferrer"
@@ -328,13 +331,14 @@ export function RestaurantDetail({ restaurant: r, onClose, onVisitedChange }: Pr
                     <img src="/google-maps-icon.svg" alt="Google Maps" className="h-4 w-4" />
                   </a>
                   {r.website && (
-                    <a
+                    <TrackedOutboundLink
+                      action="website" restaurantId={r.place_id} address={r.address} state={r.state}
                       href={r.website} target="_blank" rel="noopener noreferrer"
                       title="Restaurant website"
                       className="flex items-center justify-center rounded-xl border border-[var(--border)] bg-white px-3 py-2.5 text-[var(--text)] hover:bg-gray-50 transition-colors"
                     >
                       <Globe size={14} />
-                    </a>
+                    </TrackedOutboundLink>
                   )}
                   <button
                     type="button"

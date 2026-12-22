@@ -7,6 +7,7 @@ import type { Restaurant } from "@/lib/types";
 import { cityFromAddress, isOpenNow } from "@/lib/utils";
 import { regionFor, ALL_REGION_FILES } from "@/lib/regions";
 import { snapshotBuffets } from "@/lib/snapshot";
+import { TrackedOutboundLink } from "@/components/TrackedOutboundLink";
 
 export const revalidate = 86400; // ISR — rebuild at most once per day
 
@@ -22,6 +23,13 @@ async function getRestaurant(placeId: string): Promise<Restaurant | null> {
     return snapshotBuffets(ALL_REGION_FILES).find(r => r.place_id === placeId) ?? null;
   }
 }
+
+const PRICE_RANGE: Record<string, string> = {
+  PRICE_LEVEL_INEXPENSIVE: "$",
+  PRICE_LEVEL_MODERATE: "$$",
+  PRICE_LEVEL_EXPENSIVE: "$$$",
+  PRICE_LEVEL_VERY_EXPENSIVE: "$$$$",
+};
 
 const CANADA_PROVINCES = new Set(["ON", "BC", "AB", "QC", "MB", "SK", "NS", "NB", "NL", "PE"]);
 const UK_POSTCODE_CAPTURE_RE = /\b([A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2})$/i;
@@ -114,6 +122,20 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
   const today     = new Date().toLocaleDateString("en-US", { weekday: "long" });
   const hours     = DAY_ORDER.map(d => r.hours?.find(h => h.startsWith(d)) ?? `${d}: Closed`);
 
+  // Exact values, not substrings: "PRICE_LEVEL_INEXPENSIVE" contains "EXPENSIVE".
+  const priceRange = PRICE_RANGE[r.price_level ?? ""];
+  const breadcrumbs = [
+    { name: "BuffetFindr", item: "https://www.buffetfindr.com" },
+    { name: "All Cities", item: "https://www.buffetfindr.com/buffets" },
+    ...(region ? [{ name: REGION_NAMES[region], item: `https://www.buffetfindr.com/buffets/${region}` }] : []),
+    { name: r.name, item: `https://www.buffetfindr.com/restaurant/${place_id}` },
+  ];
+  const breadcrumbLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: breadcrumbs.map((b, i) => ({ "@type": "ListItem", position: i + 1, ...b })),
+  };
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Restaurant",
@@ -122,7 +144,7 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
       "@type": "PostalAddress",
       streetAddress: addr.street,
       addressLocality: addr.city || city,
-      addressRegion: r.state,
+      ...(r.state === "UK" ? {} : { addressRegion: r.state }), // "UK" is a country, not a region
       postalCode: addr.postalCode,
       addressCountry:
         (r.state ?? "").toUpperCase() === "UK"
@@ -136,13 +158,14 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
     ...(r.lat && r.lng ? { geo: { "@type": "GeoCoordinates", latitude: r.lat, longitude: r.lng } } : {}),
     ...(r.rating  ? { aggregateRating: { "@type": "AggregateRating", ratingValue: String(r.rating), reviewCount: String(r.review_count ?? 0) } } : {}),
     servesCuisine: "Indian",
-    priceRange: r.price_level?.includes("MODERATE") ? "$$" : r.price_level?.includes("EXPENSIVE") ? "$$$" : "$",
+    ...(priceRange ? { priceRange } : {}),
     image: "https://www.buffetfindr.com/opengraph-image",
   };
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
 
       <div className="min-h-dvh bg-[var(--bg)] font-[family-name:var(--font-geist-sans)]">
 
@@ -222,25 +245,28 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
 
           {/* Action buttons */}
           <div className="flex gap-2 flex-wrap">
-            <a href={directionsUrl} target="_blank" rel="noopener noreferrer"
+            <TrackedOutboundLink action="directions" restaurantId={r.place_id} address={r.address} state={r.state}
+              href={directionsUrl} target="_blank" rel="noopener noreferrer"
               className="flex items-center gap-2 rounded-xl bg-brand-500 px-5 py-2.5 text-sm font-semibold text-white hover:bg-brand-600 transition-colors">
               <Navigation2 size={14} /> Directions
-            </a>
+            </TrackedOutboundLink>
             <a href={mapsUrl} target="_blank" rel="noopener noreferrer"
               className="flex items-center gap-2 rounded-xl border border-[var(--border)] bg-white px-5 py-2.5 text-sm font-semibold text-[var(--text)] hover:bg-gray-50 transition-colors">
               <img src="/google-maps-icon.svg" alt="" className="h-4 w-4" /> Google Maps
             </a>
             {r.phone && (
-              <a href={`tel:${r.phone}`}
+              <TrackedOutboundLink action="phone" restaurantId={r.place_id} address={r.address} state={r.state}
+                href={`tel:${r.phone}`}
                 className="flex items-center gap-2 rounded-xl border border-[var(--border)] bg-white px-5 py-2.5 text-sm font-semibold text-[var(--text)] hover:bg-gray-50 transition-colors">
                 <Phone size={14} /> Call
-              </a>
+              </TrackedOutboundLink>
             )}
             {r.website && (
-              <a href={r.website} target="_blank" rel="noopener noreferrer"
+              <TrackedOutboundLink action="website" restaurantId={r.place_id} address={r.address} state={r.state}
+                href={r.website} target="_blank" rel="noopener noreferrer"
                 className="flex items-center gap-2 rounded-xl border border-[var(--border)] bg-white px-4 py-2.5 text-sm font-semibold text-[var(--text)] hover:bg-gray-50 transition-colors">
                 <Globe size={14} /> Website
-              </a>
+              </TrackedOutboundLink>
             )}
           </div>
 
@@ -254,7 +280,7 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
           </div>
 
           {/* Hours */}
-          {hours.length > 0 && (
+          {r.hours?.length > 0 && ( // without this, unknown hours read as "Closed" all week
             <div className="p-4 rounded-2xl bg-white border border-[var(--border)]">
               <div className="flex items-center gap-2 mb-3">
                 <Clock size={15} className="text-[var(--muted)]" />
