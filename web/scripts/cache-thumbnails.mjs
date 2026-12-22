@@ -7,8 +7,9 @@
 // Needs Node 22, and in web/.env.local: GOOGLE_PLACES_API_KEY plus the AWS_* storage
 // variables from `neon env pull`.
 // Each restaurant takes one photo request ($7 per 1,000 after 1,000 free a month). The
-// current photo name is looked up first (free, but with its own daily quota); if lookups
-// are refused, the name already in data/ is used instead. Images are stored as WebP. Saved restaurants are skipped, so it is
+// current photo name is looked up first (free, but with its own daily quota). The names in
+// data/ often expire, so they are not used: each failed try would spend a request.
+// Images are stored as WebP. Saved restaurants are skipped, so it is
 // safe to run again. It stops at --max, as soon as Google answers 403 or 429, or if an
 // upload fails. A photo stays in .thumbs-cache/ until it is uploaded, so it is never
 // paid for twice.
@@ -160,27 +161,17 @@ function forget(placeId, ext) {
 let requested = 0; // photo requests sent, which is what --max limits
 let saved = 0;
 let failuresInARow = 0;
-let lookupRefusal = null; // set once Google stops answering lookups
 
 function requestPhoto(name) {
   requested++;
   return google(`https://places.googleapis.com/v1/${name}/media?maxWidthPx=${WIDTH}&key=${key}`, key);
 }
 
-/** The restaurant's current photos, or undefined once Google refuses lookups. */
 async function lookUp(placeId) {
-  if (lookupRefusal) return undefined;
-  try {
-    const list = await google(`https://places.googleapis.com/v1/places/${placeId}`, key, {
-      headers: { "X-Goog-Api-Key": key, "X-Goog-FieldMask": "photos" },
-    });
-    return (await list.json()).photos ?? [];
-  } catch (err) {
-    if (!(err instanceof Refused)) throw err;
-    lookupRefusal = err;
-    console.error(`Lookups refused, carrying on with stored photo names. ${err.message}`);
-    return undefined;
-  }
+  const list = await google(`https://places.googleapis.com/v1/places/${placeId}`, key, {
+    headers: { "X-Goog-Api-Key": key, "X-Goog-FieldMask": "photos" },
+  });
+  return (await list.json()).photos ?? [];
 }
 
 for (const r of todo) {
@@ -194,13 +185,13 @@ for (const r of todo) {
       continue;
     }
     const found = await lookUp(r.place_id);
-    if (found && !found.length) {
+    if (!found.length) {
       console.log(`no photo: ${r.name}`);
       continue;
     }
-    const name = found?.[0].name ?? r.photo_refs[0];
+    const name = found[0].name;
     if (!/^places\/[A-Za-z0-9_-]+\/photos\/[A-Za-z0-9_-]+$/.test(name)) throw new Error("unexpected photo name");
-    const author = found?.[0].authorAttributions?.[0];
+    const author = found[0].authorAttributions?.[0];
     const media = await requestPhoto(name);
     const bytes = Buffer.from(await media.arrayBuffer());
     const ext = imageType(bytes);
