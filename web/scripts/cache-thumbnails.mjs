@@ -10,8 +10,8 @@
 // current photo name is looked up first (free, but with its own daily quota). The names in
 // data/ often expire, so they are not used: each failed try would spend a request.
 // Images are stored as WebP. Saved restaurants are skipped, so it is
-// safe to run again. It stops at --max, as soon as Google answers 403 or 429, or if an
-// upload fails. A photo stays in .thumbs-cache/ until it is uploaded, so it is never
+// safe to run again. It waits out a per-minute limit; it stops at --max, on any other 403
+// or 429 (or five waits without progress), or if an upload fails. A photo stays in .thumbs-cache/ until it is uploaded, so it is never
 // paid for twice.
 
 import { createHash } from "node:crypto";
@@ -162,10 +162,19 @@ let requested = 0; // photo requests sent, which is what --max limits
 let saved = 0;
 let failuresInARow = 0;
 
-function requestPhoto(name) {
+async function requestPhoto(name) {
   requested++;
-  return google(`https://places.googleapis.com/v1/${name}/media?maxWidthPx=${WIDTH}&key=${key}`, key);
+  try {
+    return await google(`https://places.googleapis.com/v1/${name}/media?maxWidthPx=${WIDTH}&key=${key}`, key);
+  } catch (err) {
+    if (err instanceof Refused) requested--; // refused requests are not billed
+    throw err;
+  }
 }
+
+const perMinute = err => err instanceof Refused && /per ?minute/i.test(err.message);
+const MAX_WAITS_IN_A_ROW = 5;
+let waitsInARow = 0;
 
 async function lookUp(placeId) {
   const list = await google(`https://places.googleapis.com/v1/places/${placeId}`, key, {
@@ -174,7 +183,8 @@ async function lookUp(placeId) {
   return (await list.json()).photos ?? [];
 }
 
-for (const r of todo) {
+for (let i = 0; i < todo.length; i++) {
+  const r = todo[i];
   if (requested >= max) break;
   try {
     const earlier = cached(r.place_id);
@@ -203,8 +213,17 @@ for (const r of todo) {
     forget(r.place_id, ext);
     saved++;
     failuresInARow = 0;
+    waitsInARow = 0;
     if (saved % 25 === 0) console.log(`${saved} saved...`);
   } catch (err) {
+    if (perMinute(err) && waitsInARow < MAX_WAITS_IN_A_ROW) {
+      // A per-minute limit clears by itself, so wait and try the same restaurant again.
+      if (!waitsInARow) console.log("Google's per-minute limit reached; waiting a minute.");
+      waitsInARow++;
+      await new Promise(resolve => setTimeout(resolve, 61_000));
+      i--;
+      continue;
+    }
     if (err instanceof Refused || err instanceof UploadFailed) {
       console.error(`Stopped. ${err instanceof UploadFailed ? "Upload failed: " : ""}${err.message}`);
       process.exitCode = 1;
