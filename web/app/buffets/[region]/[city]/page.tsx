@@ -218,6 +218,7 @@ export default async function SuburbPage({
             Data sourced from Google Places ·{" "}
             <Link href={`/buffets/${region}`} className="underline">{meta.label}</Link> ·{" "}
             <Link href="/buffets" className="underline">All Cities</Link> ·{" "}
+            <Link href="/for-restaurants" className="underline">For restaurants</Link> ·{" "}
             <Link href="/privacy" className="underline">Privacy</Link>
           </p>
         </main>

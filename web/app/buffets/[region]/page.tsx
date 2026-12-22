@@ -221,6 +221,7 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
           <p className="text-[11px] text-[var(--muted)] text-center mt-8 pb-4">
             Data sourced from Google Places ·{" "}
             <Link href="/buffets" className="underline">All Cities</Link> ·{" "}
+            <Link href="/for-restaurants" className="underline">For restaurants</Link> ·{" "}
             <Link href="/privacy" className="underline">Privacy</Link>
           </p>
         </div>

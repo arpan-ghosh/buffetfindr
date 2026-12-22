@@ -98,6 +98,7 @@ export default function BlogPage() {
         <div className="max-w-5xl mx-auto px-6 py-6 text-center text-xs text-[#8C6B55]">
           © {new Date().getFullYear()} BuffetFindr ·{" "}
           <Link href="/" className="underline">Find Buffets</Link> ·{" "}
+          <Link href="/for-restaurants" className="underline">For restaurants</Link> ·{" "}
           <Link href="/privacy" className="underline">Privacy</Link>
         </div>
       </div>

@@ -632,6 +632,14 @@ export default function Home() {
                     Tap the <span className="font-semibold text-[var(--text)]">+ Know a buffet we&apos;re missing?</span> button at the bottom of the screen to submit a restaurant. We review all submissions.
                   </p>
                 </Section>
+
+                <Link
+                  href="/for-restaurants"
+                  onClick={() => setInfoOpen(false)}
+                  className="text-xs text-[var(--muted)] underline hover:text-[var(--text)]"
+                >
+                  For restaurants
+                </Link>
               </div>
             </motion.div>
           </>

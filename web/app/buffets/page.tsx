@@ -159,6 +159,8 @@ export default async function BuffetsDirectoryPage() {
             <span>·</span>
             <Link href="/blog" className="underline hover:text-[var(--text)]">Blog</Link>
             <span>·</span>
+            <Link href="/for-restaurants" className="underline hover:text-[var(--text)]">For restaurants</Link>
+            <span>·</span>
             <Link href="/privacy" className="underline hover:text-[var(--text)]">Privacy</Link>
           </footer>
         </main>

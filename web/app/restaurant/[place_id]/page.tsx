@@ -326,7 +326,9 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
           </div>
 
           <p className="text-[11px] text-[var(--muted)] text-center pb-4">
-            Data sourced from Google Places · <Link href="/privacy" className="underline">Privacy</Link>
+            Data sourced from Google Places ·{" "}
+            <Link href="/for-restaurants" className="underline">For restaurants</Link> ·{" "}
+            <Link href="/privacy" className="underline">Privacy</Link>
           </p>
         </div>
       </div>
