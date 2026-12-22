@@ -9,6 +9,7 @@ import { RestaurantCard } from "@/components/RestaurantCard";
 import { FilterBar, type SortOption } from "@/components/FilterBar";
 import { RestaurantDetail } from "@/components/RestaurantDetail";
 import { SubmitRestaurantModal } from "@/components/SubmitRestaurantModal";
+import { SUPPORT_EMAIL } from "@/lib/contact";
 import type { MapFocusTarget, UserLocation } from "@/components/RestaurantMap";
 import { distanceMiles } from "@/lib/cluster";
 import { isOpenNow } from "@/lib/utils";
@@ -429,6 +430,12 @@ export default function Home() {
         >
           <Globe2 size={13} className="text-brand-500" /> {REGION_KEYS.length} Cities
         </Link>
+        <Link
+          href="/for-restaurants"
+          className="hidden md:flex items-center rounded-full border border-[var(--border)] bg-white px-3 py-1.5 text-xs font-semibold text-[var(--text)] shadow-sm hover:bg-gray-50 transition-colors"
+        >
+          For Restaurants
+        </Link>
         <button
           onClick={() => setSubmitOpen(true)}
           className="flex items-center gap-1 rounded-full border border-[var(--border)] bg-white px-3 py-1.5 text-xs font-semibold text-[var(--text)] shadow-sm hover:bg-gray-50 transition-colors"
@@ -502,6 +509,10 @@ export default function Home() {
                 </div>
               </div>
             )}
+
+            <div className="flex-shrink-0 border-t border-[var(--border)] bg-white pb-safe">
+              <SiteLinks onAbout={() => setInfoOpen(true)} />
+            </div>
           </motion.div>
         )}
       </AnimatePresence>
@@ -532,7 +543,7 @@ export default function Home() {
 
               <div
                 ref={cardScrollRef}
-                className="flex gap-3 px-10 pb-6 overflow-x-auto no-scrollbar"
+                className="flex gap-3 px-10 pb-3 overflow-x-auto no-scrollbar"
                 style={{ scrollSnapType: "x mandatory" }}
               >
                 {initialLoading ? (
@@ -562,6 +573,10 @@ export default function Home() {
               >
                 <ChevronRight size={16} />
               </button>
+            </div>
+
+            <div className="mx-auto mb-2 rounded-full border border-[var(--border)] bg-white shadow-sm">
+              <SiteLinks onAbout={() => setInfoOpen(true)} />
             </div>
           </motion.div>
         )}
@@ -647,6 +662,18 @@ export default function Home() {
       </AnimatePresence>
 
     </div>
+  );
+}
+
+/** About / For Restaurants / Contact Us, always visible at the bottom of both views. */
+function SiteLinks({ onAbout }: { onAbout: () => void }) {
+  const link = "flex min-h-10 items-center px-3 text-xs font-semibold text-[var(--text)] hover:text-brand-600 hover:underline";
+  return (
+    <nav aria-label="About and contact" className="flex items-center justify-center">
+      <button type="button" onClick={onAbout} className={link}>About</button>
+      <Link href="/for-restaurants" className={link}>For Restaurants</Link>
+      <a href={`mailto:${SUPPORT_EMAIL}`} className={link}>Contact Us</a>
+    </nav>
   );
 }
 
