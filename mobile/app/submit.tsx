@@ -8,7 +8,7 @@ import { Ionicons } from "@expo/vector-icons";
 import { router } from "expo-router";
 
 const BASE = "https://buffetfindr-asw9k6p3s-arpan-ghoshs-projects-d7c4c085.vercel.app";
-const STATES = ["MD", "VA", "DC", "MA", "NY"];
+const STATES = ["MD", "VA", "DC", "MA", "NY", "SG"];
 
 export default function SubmitScreen() {
   const [form, setForm] = useState({ name: "", city: "", state: "MD", phone: "", website: "", notes: "" });

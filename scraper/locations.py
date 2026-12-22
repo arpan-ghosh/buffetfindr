@@ -1291,6 +1291,30 @@ NEWCASTLE = [
     {"name": "Middlesbrough / Stockton-on-Tees",          "lat": 54.5742, "lng": -1.2350},
 ]
 
+# ── Singapore ─────────────────────────────────────────────────────────────────
+# A small, dense city-state: many anchors with a small search radius. Johor Bahru
+# (Malaysia) and Batam (Indonesia) are within 20 km, so "country" filters by address.
+
+SINGAPORE = [
+    {"name": "Little India / Serangoon Rd / Farrer Park", "lat": 1.3075, "lng": 103.8525},
+    {"name": "CBD / Chinatown / Tanjong Pagar / City Hall", "lat": 1.2840, "lng": 103.8480},
+    {"name": "Orchard / Newton / Tanglin",                "lat": 1.3050, "lng": 103.8320},
+    {"name": "Holland Village / Bukit Timah / Buona Vista", "lat": 1.3120, "lng": 103.7900},
+    {"name": "Katong / Marine Parade / East Coast",       "lat": 1.3050, "lng": 103.9050},
+    {"name": "Tampines / Bedok / Changi",                 "lat": 1.3450, "lng": 103.9450},
+    {"name": "Serangoon / Ang Mo Kio / Hougang / Punggol", "lat": 1.3700, "lng": 103.8750},
+    {"name": "Jurong East / Clementi",                    "lat": 1.3340, "lng": 103.7430},
+    {"name": "Bukit Panjang / Choa Chu Kang",             "lat": 1.3800, "lng": 103.7600},
+    {"name": "Woodlands / Yishun / Sembawang",            "lat": 1.4320, "lng": 103.8100},
+]
+
+# Optional per-region keys:
+#   state_from_address  read each place's state from its address (metros on a state line)
+#   radius              search radius in metres (default 12 km)
+#   country             drop places whose address doesn't end in this country
+#   name_hints          extra South Asian name hints
+#   name_excludes       extra names that are not South Asian
+#   ignore_phrases      phrases that say "buffet" without meaning a dine-in buffet
 STATE_MAP = {
     "maryland":      {"locations": MARYLAND,      "abbr": "MD"},
     "virginia":      {"locations": VIRGINIA,      "abbr": "VA"},
@@ -1360,4 +1384,17 @@ STATE_MAP = {
     "liverpool":     {"locations": LIVERPOOL,     "abbr": "UK"},
     "bristol":       {"locations": BRISTOL,       "abbr": "UK"},
     "newcastle":     {"locations": NEWCASTLE,     "abbr": "UK"},
+    "singapore": {
+        "locations": SINGAPORE,
+        "abbr": "SG",
+        "radius": 4_000,
+        "country": "Singapore",
+        "name_hints": ["briyani", "beryani", "prata", "chettinad", "bhavan", "banana leaf"],
+        "name_excludes": ["hainan"],  # Hainanese curry rice is Chinese
+        # In Singapore "buffet" very often means catering
+        "ignore_phrases": [
+            "buffet catering", "buffet caterer", "catering buffet",
+            "mini buffet", "mini-buffet", "buffet delivery",
+        ],
+    },
 }

@@ -4,7 +4,7 @@ Score >= 30 → tagged as likely buffet.
 Score >= 60 → high confidence buffet.
 """
 
-from typing import Tuple, List, Optional
+from typing import Tuple, List, Optional, Sequence
 
 BUFFET_KEYWORDS = [
     "buffet",
@@ -28,8 +28,16 @@ NON_BUFFET_SIGNALS = [
 ]
 
 
-def _text_has_buffet(text: str) -> Tuple[bool, List[str]]:
+def strip_phrases(text: str, phrases: Sequence[str]) -> str:
+    """Lower-case `text` and blank out phrases that must not count as a buffet mention."""
     lower = text.lower()
+    for phrase in phrases:
+        lower = lower.replace(phrase, " ")
+    return lower
+
+
+def _text_has_buffet(text: str, ignore_phrases: Sequence[str] = ()) -> Tuple[bool, List[str]]:
+    lower = strip_phrases(text, ignore_phrases)
     # Check for negative signals first
     for neg in NON_BUFFET_SIGNALS:
         if neg in lower:
@@ -38,7 +46,12 @@ def _text_has_buffet(text: str) -> Tuple[bool, List[str]]:
     return len(found) > 0, found
 
 
-def score(details: dict, search_was_buffet_query: bool = False, website_keywords: Optional[List[str]] = None) -> Tuple[int, List[str]]:
+def score(
+    details: dict,
+    search_was_buffet_query: bool = False,
+    website_keywords: Optional[List[str]] = None,
+    ignore_phrases: Sequence[str] = (),
+) -> Tuple[int, List[str]]:
     """
     Returns (score 0–100, evidence list).
     details = Place Details API result dict.
@@ -47,7 +60,8 @@ def score(details: dict, search_was_buffet_query: bool = False, website_keywords
     evidence = []
 
     display = details.get("displayName", {})
-    name = (display.get("text", "") if isinstance(display, dict) else details.get("name", "")).lower()
+    name = display.get("text", "") if isinstance(display, dict) else details.get("name", "")
+    name = strip_phrases(name, ignore_phrases)
     if "buffet" in name:
         pts += 50
         evidence.append("'buffet' in restaurant name")
@@ -60,7 +74,7 @@ def score(details: dict, search_was_buffet_query: bool = False, website_keywords
         # Places API (New) nests review text under text.text
         raw = r.get("text", "")
         text = raw.get("text", "") if isinstance(raw, dict) else raw
-        has_buffet, kws = _text_has_buffet(text)
+        has_buffet, kws = _text_has_buffet(text, ignore_phrases)
         if has_buffet:
             buffet_reviews += 1
         elif kws and kws[0].startswith("negative"):
@@ -93,7 +107,7 @@ def score(details: dict, search_was_buffet_query: bool = False, website_keywords
     # Editorial summary
     summary = details.get("editorialSummary", {}).get("text", "")
     if summary:
-        has_buffet, kws = _text_has_buffet(summary)
+        has_buffet, kws = _text_has_buffet(summary, ignore_phrases)
         if has_buffet:
             pts += 15
             evidence.append(f"buffet in Google summary")

@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { Star, MapPin, ChevronRight, Search } from "lucide-react";
 import type { RestaurantSummary } from "@/lib/types";
-import { cityFromAddress, isOpenNow } from "@/lib/utils";
+import { shortLocation, isOpenNow } from "@/lib/utils";
 
 type ScheduleFilter = "" | "BOTH" | "WEEKEND_ONLY" | "WEEKDAY_ONLY";
 type SortKey = "score" | "rating" | "reviews";
@@ -171,7 +171,7 @@ export function RegionBuffetList({ buffets }: { buffets: RestaurantSummary[] }) 
       ) : (
         <div className="flex flex-col gap-3">
           {filtered.map(r => {
-            const city = cityFromAddress(r.address ?? "");
+            const location = shortLocation(r.address ?? "", r.state);
             const open = openMap[r.place_id];
             const sched = r.buffet_schedule ? SCHEDULE_BADGE[r.buffet_schedule] : null;
             return (
@@ -211,7 +211,7 @@ export function RegionBuffetList({ buffets }: { buffets: RestaurantSummary[] }) 
                     )}
                     <div className="flex items-center gap-1 text-xs text-[var(--muted)]">
                       <MapPin size={11} />
-                      <span className="truncate">{city}, {r.state}</span>
+                      <span className="truncate">{location}</span>
                     </div>
                   </div>
 

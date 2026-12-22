@@ -109,6 +109,8 @@ export const REGION_DEFS: Record<string, RegionDef> = {
   liverpool:    { states: ["UK"], files: ["liverpool"],     boxes: [{ minLat: 53.1, maxLat: 54.5, maxLng: -2.65 }] },
   bristol:      { states: ["UK"], files: ["bristol"],       boxes: [{ maxLat: 52.1, maxLng: -1.55 }] },
   newcastle:    { states: ["UK"], files: ["newcastle"],     boxes: [{ minLat: 54.5, maxLat: 55.2 }] },
+  // ── Singapore (state="SG", one region for the whole country) ──
+  singapore:    { states: ["SG"], files: ["singapore"] },
 };
 
 export const REGION_KEYS = Object.keys(REGION_DEFS);

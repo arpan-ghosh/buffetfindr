@@ -16,10 +16,11 @@ import logging
 import math
 import os
 import re
+import sys
 import time
 from datetime import datetime
 from pathlib import Path
-from typing import List, Dict
+from typing import List, Dict, Optional
 
 from dotenv import load_dotenv
 
@@ -152,8 +153,7 @@ def scrape_state(
     candidates = {}  # type: Dict[str, Dict]
     seen_ids = set()  # type: ignore
     results = []  # type: List[Dict]
-    search_calls = 0
-    detail_calls = 0
+    calls_before = dict(places_api.request_counts)
     reused = 0
     upgraded = 0
 
@@ -180,20 +180,24 @@ def scrape_state(
     # before spending Place Details API calls.
     for location in locations:
         for query, is_buffet_query in SEARCH_QUERIES:
+            if places_api.limit_reached:
+                break
             logger.info(f"  [{location['name']}] '{query}'")
             page_token = None
             page = 0
 
             while True:
                 try:
-                    search_calls += 1
                     data = places_api.text_search(
                         query=query,
                         location=location,
-                        radius=SEARCH_RADIUS,
+                        radius=state_cfg.get("radius", SEARCH_RADIUS),
                         api_key=API_KEY,
                         page_token=page_token,
                     )
+                except places_api.RequestLimitReached as e:
+                    logger.warning(f"    Stopping searches: {e}")
+                    break
                 except Exception as e:
                     logger.error(f"    Search error: {e}")
                     break
@@ -215,7 +219,11 @@ def scrape_state(
 
                     # Exclude non-South-Asian places (especially on paginated pages 2-3,
                     # where Google backfills generic buffets and unrelated cuisines)
-                    if not _is_south_asian(place):
+                    if not _is_south_asian(place, state_cfg):
+                        continue
+
+                    # Drop places across a border (only checked where the region says so)
+                    if not _in_country(place.get("formattedAddress", ""), state_cfg):
                         continue
 
                     # Drop places far outside the metro grid (locationBias is only a hint)
@@ -236,7 +244,8 @@ def scrape_state(
 
     new_count = sum(1 for pid in candidates if pid not in existing_by_id)
     logger.info(
-        f"  Collected {len(candidates)} unique candidates in {search_calls} search calls "
+        f"  Collected {len(candidates)} unique candidates in "
+        f"{places_api.request_counts['search'] - calls_before['search']} search calls "
         f"({new_count} new, {len(candidates) - new_count} already known)"
     )
 
@@ -261,8 +270,9 @@ def scrape_state(
         time.sleep(0.08)
 
         try:
-            detail_calls += 1
             details = places_api.place_details(pid, API_KEY)
+        except places_api.RequestLimitReached:
+            continue   # carry on: already-known places further down cost nothing
         except Exception as e:
             logger.error(f"    Details error for {pid}: {e}")
             continue
@@ -286,13 +296,14 @@ def scrape_state(
         # Website buffet check
         web_has_buffet, web_kws = False, []
         if website:
-            web_has_buffet, web_kws = website_checker.check(website)
+            web_has_buffet, web_kws = website_checker.check(website, state_cfg.get("ignore_phrases", ()))
 
         # Score (scorer reads displayName and reviews from details)
         score, evidence = scorer.score(
             details,
             search_was_buffet_query=c["buffet_query"],
             website_keywords=web_kws if web_has_buffet else None,
+            ignore_phrases=state_cfg.get("ignore_phrases", ()),
         )
         confidence = scorer.confidence_label(score)
         is_buffet = score >= 30
@@ -341,8 +352,9 @@ def scrape_state(
         logger.info(f"  Fetching override not found in search: {ov.get('name', pid)}")
         time.sleep(0.08)
         try:
-            detail_calls += 1
             details = places_api.place_details(pid, API_KEY)
+        except places_api.RequestLimitReached:
+            break
         except Exception as e:
             logger.error(f"    Override details error for {pid}: {e}")
             continue
@@ -355,8 +367,12 @@ def scrape_state(
         website  = details.get("websiteUri", "")
         web_has_buffet, web_kws = False, []
         if website:
-            web_has_buffet, web_kws = website_checker.check(website)
-        score, evidence = scorer.score(details, website_keywords=web_kws if web_has_buffet else None)
+            web_has_buffet, web_kws = website_checker.check(website, state_cfg.get("ignore_phrases", ()))
+        score, evidence = scorer.score(
+            details,
+            website_keywords=web_kws if web_has_buffet else None,
+            ignore_phrases=state_cfg.get("ignore_phrases", ()),
+        )
         evidence = [f"manually verified buffet{': ' + ov_notes if ov_notes else ''}"] + evidence
 
         record = {
@@ -389,25 +405,50 @@ def scrape_state(
         logger.info(f"    ★ OVERRIDE  [{score:3d}]  {name}")
 
     logger.info(
-        f"  API usage ({state_key}): {search_calls} text searches, {detail_calls} place details "
+        f"  API usage ({state_key}): "
+        f"{places_api.request_counts['search'] - calls_before['search']} text searches, "
+        f"{places_api.request_counts['details'] - calls_before['details']} place details "
         f"(reused={reused}, upgraded={upgraded})"
     )
     return results
 
 
-def _is_south_asian(place: Dict) -> bool:
+def _is_excluded_name(name: str, state_cfg: Optional[Dict] = None) -> bool:
+    lower = name.lower()
+    extra = (state_cfg or {}).get("name_excludes", [])
+    return any(t in lower for t in NON_SOUTH_ASIAN_TERMS + extra)
+
+
+def _is_south_asian(place: Dict, state_cfg: Optional[Dict] = None) -> bool:
     name = place.get("displayName", {}).get("text", "").lower()
-    if any(t in name for t in NON_SOUTH_ASIAN_TERMS):
+    if _is_excluded_name(name, state_cfg):
         return False
     if any(t in SOUTH_ASIAN_TYPES for t in place.get("types", [])):
         return True
-    return any(h in name for h in SOUTH_ASIAN_NAME_HINTS)
+    extra = (state_cfg or {}).get("name_hints", [])
+    return any(h in name for h in SOUTH_ASIAN_NAME_HINTS + extra)
+
+
+def _ends_in_country(address: str, country: str) -> bool:
+    """True for "…, Singapore 217959" or "…, Singapore": the country, then maybe a postal code."""
+    return re.search(rf"\b{re.escape(country)}(?:\s+\d{{4,6}})?\s*$", address) is not None
+
+
+def _in_country(address: str, state_cfg: Dict) -> bool:
+    """
+    For regions with a "country", keep only addresses in it. The anchor distance alone
+    would let in Johor Bahru and Batam next to Singapore.
+    """
+    country = state_cfg.get("country")
+    return not country or _ends_in_country(address, country)
 
 
 def _state_from_address(address: str, default: str) -> str:
-    """Metros can straddle a state/province line — trust the US ZIP, Canadian postal code, or UK suffix."""
+    """Metros can straddle a state/province line — trust the US ZIP, Canadian postal code, or UK/Singapore suffix."""
     if address.endswith(", UK") or address.endswith(", United Kingdom"):
         return "UK"
+    if _ends_in_country(address, "Singapore"):
+        return "SG"
     m = re.search(r", ([A-Z]{2}) (?:\d{5}|[A-Z]\d[A-Z]\s?\d[A-Z]\d)", address)
     return m.group(1) if m else default
 
@@ -440,15 +481,21 @@ def scrape_top(state_key: str, top_n: int, overrides: Dict[str, Dict], max_pages
 
     for location in state_cfg["locations"]:
         for query, is_buffet_query in SEARCH_QUERIES:
+            if places_api.limit_reached:
+                break
             logger.info(f"  [{location['name']}] '{query}'")
             page_token = None
             for _ in range(max_pages):
                 try:
                     data = places_api.text_search(
-                        query=query, location=location, radius=SEARCH_RADIUS,
+                        query=query, location=location,
+                        radius=state_cfg.get("radius", SEARCH_RADIUS),
                         api_key=API_KEY, page_token=page_token,
                         field_mask=places_api.SEARCH_FIELDS_RANKED,
                     )
+                except places_api.RequestLimitReached as e:
+                    logger.warning(f"    Stopping searches: {e}")
+                    break
                 except Exception as e:
                     logger.error(f"    Search error: {e}")
                     break
@@ -458,7 +505,7 @@ def scrape_top(state_key: str, top_n: int, overrides: Dict[str, Dict], max_pages
                     break
                 for place in data.get("places", []):
                     pid = place.get("id")
-                    if not pid or not _is_south_asian(place):
+                    if not pid or not _is_south_asian(place, state_cfg):
                         continue
                     c = candidates.setdefault(pid, {"place": place, "buffet_query": False, "query": query, "anchor": location["name"]})
                     if is_buffet_query and not c["buffet_query"]:
@@ -474,6 +521,7 @@ def scrape_top(state_key: str, top_n: int, overrides: Dict[str, Dict], max_pages
     eligible = [
         (pid, c) for pid, c in candidates.items()
         if c["place"].get("businessStatus", "OPERATIONAL") == "OPERATIONAL"
+        and _in_country(c["place"].get("formattedAddress", ""), state_cfg)
         and _km_to_nearest_anchor(c["place"], state_cfg["locations"]) <= MAX_KM_FROM_ANCHOR
         and (c["place"].get("userRatingCount") or 0) >= MIN_REVIEWS_FOR_RANKING
         and (c["place"].get("rating") or 0) >= MIN_RATING_FOR_RANKING
@@ -485,16 +533,22 @@ def scrape_top(state_key: str, top_n: int, overrides: Dict[str, Dict], max_pages
     results = []  # type: List[Dict]
     for rank, (pid, c) in enumerate(finalists, 1):
         time.sleep(0.08)
-        details = places_api.place_details(pid, API_KEY)
+        try:
+            details = places_api.place_details(pid, API_KEY)
+        except places_api.RequestLimitReached as e:
+            logger.warning(f"    Stopping details: {e}")
+            break
         if not details:
             continue
         name = details.get("displayName", {}).get("text", "")
         website = details.get("websiteUri", "")
-        web_has_buffet, web_kws = (website_checker.check(website) if website else (False, []))
+        ignore_phrases = state_cfg.get("ignore_phrases", ())
+        web_has_buffet, web_kws = (website_checker.check(website, ignore_phrases) if website else (False, []))
         score, evidence = scorer.score(
             details,
             search_was_buffet_query=c["buffet_query"],
             website_keywords=web_kws if web_has_buffet else None,
+            ignore_phrases=ignore_phrases,
         )
         is_buffet = score >= 30
         if pid in overrides and overrides[pid].get("state", "").upper() == state_abbr.upper():
@@ -546,13 +600,15 @@ def merge_with_existing(results: List[Dict], state_key: str, overrides: Dict[str
     if not existing:
         return results
 
-    anchors = STATE_MAP[state_key]["locations"]
+    state_cfg = STATE_MAP[state_key]
+    anchors = state_cfg["locations"]
 
     def eligible(r: Dict) -> bool:
         if r.get("place_id") in overrides or r.get("found_via") == "manual override":
             return True
-        name = (r.get("name") or "").lower()
-        if any(t in name for t in NON_SOUTH_ASIAN_TERMS):
+        if _is_excluded_name(r.get("name") or "", state_cfg):
+            return False
+        if not _in_country(r.get("address") or "", state_cfg):
             return False
         lat, lng = r.get("lat"), r.get("lng")
         if lat is not None and lng is not None:
@@ -619,6 +675,13 @@ def save_results(results: List[Dict], state_key: str):
     return len(buffets)
 
 
+def _non_negative(raw: str) -> int:
+    value = int(raw)
+    if value < 0:
+        raise argparse.ArgumentTypeError("must be 0 or more")
+    return value
+
+
 def main():
     if not API_KEY:
         logger.error("GOOGLE_PLACES_API_KEY not set. Copy .env.example → .env and add your key.")
@@ -647,6 +710,10 @@ def main():
         "--skip-existing", action="store_true",
         help="Skip Place Details calls for place_ids already in existing snapshots (still upgrades buffet-query bonus)",
     )
+    parser.add_argument(
+        "--max-requests", type=_non_negative, default=None,
+        help="Hard ceiling on Google requests (text searches + place details) for the whole run",
+    )
     args = parser.parse_args()
 
     states = list(STATE_MAP.keys()) if args.state == "all" else [args.state]
@@ -655,6 +722,12 @@ def main():
         logger.info(f"Loaded {len(overrides)} manual override(s) from {OVERRIDES_FILE.name}")
 
     max_pages = max(1, min(args.max_pages, 3))
+    places_api.set_request_limit(args.max_requests)
+    if args.max_requests is not None:
+        worst_searches = sum(len(STATE_MAP[s]["locations"]) for s in states) * len(SEARCH_QUERIES) * max_pages
+        logger.info(f"Request ceiling: {args.max_requests} (searches alone can take up to {worst_searches})")
+        if args.max_requests <= worst_searches:
+            logger.warning("  The ceiling may be used up by searches, leaving none for place details")
     for state in states:
         existing = load_existing_records(state) if args.skip_existing else {}
         results = (
@@ -662,13 +735,30 @@ def main():
             if args.top
             else scrape_state(state, overrides, max_pages=max_pages, existing_by_id=existing)
         )
-        if args.merge:
+        # A run cut short must not replace earlier data with less of it
+        if args.merge or places_api.limit_reached:
             results = merge_with_existing(results, state, overrides)
+        if places_api.limit_reached and not results:
+            logger.warning(f"  {state.upper()}: nothing fetched before the ceiling; no files written")
+            break
         buffet_count = save_results(results, state)
         logger.info(
             f"\n  {state.upper()} DONE: {len(results)} Indian restaurants found, "
             f"{buffet_count} likely buffets\n"
         )
+        if places_api.limit_reached:
+            break
+
+    logger.info(
+        f"Google requests sent: {places_api.request_counts['search']} text searches, "
+        f"{places_api.request_counts['details']} place details"
+    )
+    if places_api.limit_reached:
+        logger.warning(
+            f"STOPPED at --max-requests {args.max_requests}: results are INCOMPLETE. "
+            "To finish, run again with --skip-existing --merge and a new ceiling."
+        )
+        sys.exit(2)
 
 
 if __name__ == "__main__":

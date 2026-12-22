@@ -18,13 +18,17 @@ const SCHEDULE_STYLE = {
   WEEKDAY_ONLY: { bg: "#eff6ff", fg: "#1d4ed8" },
 } as const;
 
-function formatDistance(mi: number) {
-  return mi < 10 ? `${mi.toFixed(1)} mi` : `${Math.round(mi)} mi`;
+/** km for Singapore restaurants, miles elsewhere. */
+function formatDistance(mi: number, state: string) {
+  const [value, unit] = state === "SG" ? [mi * 1.609344, "km"] : [mi, "mi"];
+  return `${value < 10 ? value.toFixed(1) : Math.round(value)} ${unit}`;
 }
 
 function RestaurantCardBase({ restaurant: r, onPress, distanceMi }: Props) {
   const photo = r.photo_refs?.[0] ? photoUrl(r.photo_refs[0], 200) : null;
   const city  = r.address?.split(",").slice(-3, -2)[0]?.trim() ?? r.address;
+  // In Singapore, a city-state, show the street instead of "city, state".
+  const location = r.state === "SG" ? r.address?.split(",")[0].trim() : `${city}, ${r.state}`;
 
   // Same three badges as the web card (discontinued/unknown are only shown on the detail screen).
   const schedule = r.buffet_schedule;
@@ -51,8 +55,8 @@ function RestaurantCardBase({ restaurant: r, onPress, distanceMi }: Props) {
         <Text style={styles.name} numberOfLines={1}>{r.name}</Text>
         <View style={styles.addressRow}>
           <Ionicons name="location-outline" size={11} color="#8e8e93" />
-          <Text style={styles.address} numberOfLines={1}>{city}, {r.state}</Text>
-          {distanceMi != null && <Text style={styles.distance}>{formatDistance(distanceMi)}</Text>}
+          <Text style={styles.address} numberOfLines={1}>{location}</Text>
+          {distanceMi != null && <Text style={styles.distance}>{formatDistance(distanceMi, r.state)}</Text>}
         </View>
         <View style={styles.badgeRow}>
           {r.rating != null && r.rating > 0 && (

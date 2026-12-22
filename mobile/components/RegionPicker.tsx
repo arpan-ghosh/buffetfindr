@@ -97,7 +97,7 @@ export function RegionPicker({ visible, selected, nearMe, locating, onSelect, on
                   )}
                   <View style={styles.separator} />
                   {renderRow(
-                    ALL_REGION_KEY, "earth", "All regions", `${REGIONS.length} metro areas across the US`,
+                    ALL_REGION_KEY, "earth", "All regions", `${REGIONS.length} metro areas in the US, Canada, UK & Singapore`,
                     !nearMe && selected === ALL_REGION_KEY, () => pick(ALL_REGION_KEY),
                   )}
                 </View>

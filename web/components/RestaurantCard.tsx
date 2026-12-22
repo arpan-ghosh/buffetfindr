@@ -3,7 +3,7 @@
 import { Check, MapPin, Star } from "lucide-react";
 import { motion } from "framer-motion";
 import type { RestaurantSummary } from "@/lib/types";
-import { cn, isOpenNow, cityFromAddress, photoUrl } from "@/lib/utils";
+import { cn, isOpenNow, shortLocation, formatDistance, photoUrl } from "@/lib/utils";
 
 interface Props {
   restaurant: RestaurantSummary;
@@ -12,11 +12,6 @@ interface Props {
   compact?: boolean;
   distanceMi?: number | null;
   visited?: boolean;
-}
-
-function formatDistance(distanceMi?: number | null): string | null {
-  if (distanceMi == null || !Number.isFinite(distanceMi) || distanceMi < 0) return null;
-  return distanceMi < 10 ? `${distanceMi.toFixed(1)} mi` : `${Math.round(distanceMi)} mi`;
 }
 
 function getScheduleBadge(
@@ -45,10 +40,10 @@ export function RestaurantCard({
   visited,
 }: Props) {
   const open = isOpenNow(r);
-  const city = cityFromAddress(r.address ?? "");
+  const location = shortLocation(r.address ?? "", r.state);
   const apiKey = process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY ?? "";
   const photo = r.photo_refs?.[0] ? photoUrl(r.photo_refs[0], apiKey, compact ? 420 : 200) : null;
-  const distLabel = formatDistance(distanceMi);
+  const distLabel = formatDistance(distanceMi, r.state);
   const scheduleBadge = getScheduleBadge(r.buffet_schedule);
 
   // ── Compact vertical card (bottom sheet scroll) ──────────────────────────
@@ -92,7 +87,7 @@ export function RestaurantCard({
           <div className="flex items-center justify-between gap-2 text-[var(--muted)]">
             <div className="flex items-center gap-1 min-w-0">
               <MapPin size={10} className="flex-shrink-0" />
-              <span className="text-xs truncate">{city}, {r.state}</span>
+              <span className="text-xs truncate">{location}</span>
             </div>
             {distLabel && (
               <span className="text-xs text-brand-600 font-semibold flex-shrink-0 whitespace-nowrap">

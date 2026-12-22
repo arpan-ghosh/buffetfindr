@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import type { RestaurantWithDetails } from "@/lib/types";
-import { isOpenNow, photoUrl, cn } from "@/lib/utils";
+import { isOpenNow, todayName, photoUrl, cn } from "@/lib/utils";
 import { FeedbackButtons } from "./FeedbackButtons";
 
 interface Props {
@@ -54,8 +54,8 @@ interface Review {
   timeAgo: string;
 }
 
-function HoursTable({ hours }: { hours: string[] }) {
-  const today = new Date().toLocaleDateString("en-US", { weekday: "long" });
+function HoursTable({ hours, state }: { hours: string[]; state: string }) {
+  const today = todayName(state);
   const sorted = DAY_ORDER.map(d => hours.find(h => h.startsWith(d)) ?? `${d}: Closed`);
   return (
     <div className="flex flex-col gap-1.5">
@@ -434,7 +434,7 @@ export function RestaurantDetail({ restaurant: r, onClose, onVisitedChange }: Pr
                     </div>
                     <div className="flex-1">
                       <p className="text-xs font-semibold uppercase tracking-wide text-[var(--muted)] mb-2">Hours</p>
-                      <HoursTable hours={r.hours} />
+                      <HoursTable hours={r.hours} state={r.state} />
                     </div>
                   </div>
                 )}

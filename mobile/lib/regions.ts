@@ -9,7 +9,7 @@
 //   lat/lng/delta — map centre and span (degrees) to fly to when selected
 //   aliases — optional extra search terms ("sf", "maryland", …)
 
-export const REGION_GROUPS = ["Northeast", "Midwest", "South", "West", "Canada", "United Kingdom"] as const;
+export const REGION_GROUPS = ["Northeast", "Midwest", "South", "West", "Canada", "United Kingdom", "Singapore"] as const;
 export type RegionGroup = (typeof REGION_GROUPS)[number];
 
 export interface RegionDef {
@@ -105,6 +105,8 @@ export const REGIONS: RegionDef[] = [
   { key: "liverpool",    label: "Liverpool",      hint: "Merseyside, Wirral & Preston",       group: "United Kingdom", lat: 53.41, lng: -2.96,  delta: 0.8, aliases: ["uk", "england", "merseyside", "wirral", "birkenhead", "chester", "preston"] },
   { key: "bristol",      label: "Bristol & Cardiff", hint: "Southwest England & South Wales", group: "United Kingdom", lat: 51.48, lng: -2.65,  delta: 1.0, aliases: ["uk", "england", "wales", "cardiff", "bath", "newport", "swindon"] },
   { key: "newcastle",    label: "Newcastle",      hint: "Tyneside, Sunderland & Teesside",    group: "United Kingdom", lat: 54.90, lng: -1.50,  delta: 0.8, aliases: ["uk", "england", "gateshead", "sunderland", "middlesbrough", "tyneside"] },
+  // ── Singapore ──
+  { key: "singapore",    label: "Singapore",      hint: "Little India, Orchard & island-wide", group: "Singapore", lat: 1.35, lng: 103.82, delta: 0.4, aliases: ["sg", "little india", "serangoon", "orchard", "katong", "tampines", "jurong", "woodlands"] },
 ];
 
 const BY_KEY = new Map(REGIONS.map(r => [r.key, r]));
