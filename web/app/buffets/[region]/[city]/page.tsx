@@ -10,7 +10,7 @@ import { groupSuburbs } from "@/lib/suburbs";
 import { RegionBuffetList } from "@/components/RegionBuffetList";
 import type { Restaurant, RestaurantSummary } from "@/lib/types";
 
-export const revalidate = 86400;
+export const revalidate = 2592000; // 30 days (ISR); admin changes and deployments refresh sooner
 
 async function getRegionBuffets(region: string): Promise<Restaurant[]> {
   try {

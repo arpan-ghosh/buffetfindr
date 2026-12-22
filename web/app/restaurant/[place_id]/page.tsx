@@ -4,12 +4,13 @@ import { neon } from "@neondatabase/serverless";
 import { Star, MapPin, Phone, Clock, Navigation2, Globe, ChevronLeft } from "lucide-react";
 import Link from "next/link";
 import type { Restaurant } from "@/lib/types";
-import { cityFromAddress, isOpenNow, todayName } from "@/lib/utils";
+import { cityFromAddress } from "@/lib/utils";
+import { HoursRows, OpenBadge } from "@/components/LiveHours";
 import { regionFor, ALL_REGION_FILES } from "@/lib/regions";
 import { snapshotBuffets } from "@/lib/snapshot";
 import { TrackedOutboundLink } from "@/components/TrackedOutboundLink";
 
-export const revalidate = 86400; // ISR — rebuild at most once per day
+export const revalidate = 2592000; // 30 days (ISR); admin changes and deployments refresh sooner
 
 const DAY_ORDER = ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
 
@@ -121,12 +122,10 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
 
   const city      = cityFromAddress(r.address ?? "");
   const region    = regionFor(r); // metros sharing a state are split by bounding box (lib/regions.ts)
-  const open      = isOpenNow(r);
   const addr      = parseAddress(r.address ?? "");
   const photos    = r.photo_refs?.slice(0, 5) ?? [];
   const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(r.address ?? r.name)}`;
   const mapsUrl   = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(r.name)}&query_place_id=${place_id}`;
-  const today     = todayName(r.state);
   const hours     = DAY_ORDER.map(d => r.hours?.find(h => h.startsWith(d)) ?? `${d}: Closed`);
 
   // Exact values, not substrings: "PRICE_LEVEL_INEXPENSIVE" contains "EXPENSIVE".
@@ -211,8 +210,7 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
           )}
           <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
           <div className="absolute bottom-4 left-4 flex gap-2 flex-wrap">
-            {open === true  && <span className="badge-open shadow">Open Now</span>}
-            {open === false && <span className="badge-closed shadow">Closed</span>}
+            <OpenBadge hours={r.hours ?? []} state={r.state} />
             {r.buffet_confidence === "HIGH" && <span className="badge bg-brand-500 text-white shadow">Verified Buffet</span>}
             {r.buffet_schedule === "BOTH" && <span className="badge bg-green-600 text-white shadow">Buffet Daily</span>}
             {r.buffet_schedule === "WEEKEND_ONLY" && <span className="badge bg-[var(--gold)] text-white shadow">Weekend Buffet Only</span>}
@@ -295,19 +293,7 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
                 <Clock size={15} className="text-[var(--muted)]" />
                 <p className="text-sm font-semibold text-[var(--text)]">Hours</p>
               </div>
-              <div className="flex flex-col gap-1.5">
-                {hours.map(line => {
-                  const [day, ...rest] = line.split(": ");
-                  const isToday = day === today;
-                  return (
-                    <div key={day} className={`flex justify-between text-sm gap-4 ${isToday ? "font-semibold text-[var(--text)]" : "text-[var(--muted)]"}`}>
-                      <span className="w-10 flex-shrink-0">{day.slice(0, 3)}</span>
-                      <span className="text-right flex-1">{rest.join(": ") || "Closed"}</span>
-                      {isToday && <span className="badge-open text-[10px] self-center">Today</span>}
-                    </div>
-                  );
-                })}
-              </div>
+              <HoursRows lines={hours} state={r.state} />
             </div>
           )}
 

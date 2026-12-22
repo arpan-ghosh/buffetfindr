@@ -1,4 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
+import { revalidatePath } from "next/cache";
+import { invalidateByTag } from "@vercel/functions";
+import { RESTAURANTS_TAG } from "@/lib/cache";
 import { checkAdminRequest } from "@/lib/admin-auth";
 import { PLACE_ID_RE } from "@/lib/analyze-schedule";
 
@@ -143,6 +146,16 @@ export async function PATCH(req: NextRequest) {
         DELETE FROM restaurant_feedback
         WHERE place_id = ${placeId} AND vote = 'down'
       `;
+    }
+    // Lists and pages are cached for 30 days, so a change to a restaurant refreshes them now.
+    if (action !== "clear_downvotes") {
+      try {
+        revalidatePath(`/restaurant/${placeId}`);
+        revalidatePath("/buffets", "layout");
+        await invalidateByTag(RESTAURANTS_TAG);
+      } catch (err) {
+        console.warn("[admin] saved, but the cache was not purged:", err instanceof Error ? err.message : err);
+      }
     }
     return NextResponse.json({ ok: true, place_id: placeId, action });
   }

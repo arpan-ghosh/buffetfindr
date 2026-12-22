@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { CACHE_30_DAYS } from "@/lib/cache";
 
 const PLACE_ID_RE = /^[A-Za-z0-9_-]{10,255}$/;
 const BOT_UA_RE =
@@ -26,11 +27,11 @@ export async function GET(req: NextRequest) {
 
   const res = await fetch(
     `https://places.googleapis.com/v1/places/${placeId}?fields=reviews&key=${apiKey}&languageCode=en`,
-    { next: { revalidate: 86400 } } // cache 24h
+    { next: { revalidate: 2592000 } } // cache 30 days
   );
 
   if (!res.ok)
-    return NextResponse.json({ reviews: [] });
+    return NextResponse.json({ reviews: [] }, { headers: { "Cache-Control": "no-store" } });
 
   const data = await res.json();
   const reviews = (data.reviews ?? []).slice(0, 3).map((r: Record<string, unknown>) => ({
@@ -39,7 +40,8 @@ export async function GET(req: NextRequest) {
     rating:    r.rating as number,
     text:      (r.text as Record<string, string>)?.text ?? "",
     timeAgo:   r.relativePublishTimeDescription as string ?? "",
+    publishedAt: r.publishTime as string ?? "",
   }));
 
-  return NextResponse.json({ reviews });
+  return NextResponse.json({ reviews }, { headers: CACHE_30_DAYS });
 }

@@ -1,5 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import thumbs from "@/data/thumbs.json";
+import { CACHE_30_DAYS } from "@/lib/cache";
+import { canStorePhotos, isStored, photoKey, storePhoto } from "@/lib/photo-store";
 
 // Server-only key. NEXT_PUBLIC_ values are shipped to browsers, so that one is for the map.
 const KEY = process.env.GOOGLE_PLACES_API_KEY || process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY;
@@ -28,6 +30,10 @@ const MAX_PHOTO_INDEX = 20;
 
 // Saved copies of each restaurant's first photo, written by scripts/cache-thumbnails.mjs.
 const SAVED = thumbs as Record<string, { src: string }>;
+
+/** Sends the browser to a copy we already hold. */
+const toSaved = (path: string, req: NextRequest) =>
+  NextResponse.redirect(new URL(path, req.nextUrl), { status: 302, headers: CACHE_30_DAYS });
 
 /** Snaps any requested width to the nearest allowed one (default 600). */
 function clampWidth(raw: string | null): number {
@@ -92,18 +98,20 @@ export async function GET(req: NextRequest) {
   const placeId = ref.match(/^places\/([^/]+)\/photos\//)?.[1] ?? "";
 
   // A saved copy costs nothing, so use it before asking Google.
-  if (i === 0 && SAVED[placeId]) {
-    return NextResponse.redirect(new URL(SAVED[placeId].src, req.nextUrl), 302);
-  }
+  if (i === 0 && SAVED[placeId]) return toSaved(SAVED[placeId].src, req);
+  const key = photoKey(placeId, ref);
+  if (canStorePhotos && (await isStored(key))) return toSaved(`/thumbs/${key}`, req);
 
-  let upstream = await fetchPhoto(ref, w);
+  // A saved copy serves every size from then on, so buy the size the bucket keeps.
+  const size = canStorePhotos ? 600 : w;
+  let upstream = await fetchPhoto(ref, size);
 
   // A new photo name can't fix a refusal, so only look one up when the ref itself looks bad.
   if (!upstream.ok && !isRefusal(upstream.status)) {
     if (placeId) {
       const names = await freshPhotoNames(placeId);
       const name = names[i] ?? names[0];
-      if (name) upstream = await fetchPhoto(name, w);
+      if (name) upstream = await fetchPhoto(name, size);
     }
   }
 
@@ -116,11 +124,12 @@ export async function GET(req: NextRequest) {
     );
   }
 
+  const type = upstream.headers.get("Content-Type") ?? "image/jpeg";
+  // Only real images are kept: a cached broken answer once outlived its fix.
+  if (!type.startsWith("image/")) {
+    return NextResponse.json({ error: "Photo not available" }, { status: 404, headers: { "Cache-Control": "no-store" } });
+  }
   const buf = await upstream.arrayBuffer();
-  return new NextResponse(buf, {
-    headers: {
-      "Content-Type": upstream.headers.get("Content-Type") ?? "image/jpeg",
-      "Cache-Control": "no-store",
-    },
-  });
+  if (canStorePhotos) await storePhoto(key, buf, type);
+  return new NextResponse(buf, { headers: { "Content-Type": type, ...CACHE_30_DAYS } });
 }

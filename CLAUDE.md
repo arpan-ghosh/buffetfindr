@@ -214,7 +214,7 @@ GOOGLE_PLACES_API_KEY=AIza...            # server only: Places API (New)
 ```
 
 ### API parameters (`/api/restaurants`)
-Legacy requests (`state`, `limit`, `min_score`, `confidence`, `search`, `buffets_only`) return exactly what they always did — shipped iOS apps rely on that; `limit` is floored at 1000. Opt-in params: `bbox=minLng,minLat,maxLng,maxLat`, `fields=lite` (14 keys per row, one photo ref), and `place_id=` (one full row). List responses are CDN-cached 5 min (`s-maxage=300`).
+Legacy requests (`state`, `limit`, `min_score`, `confidence`, `search`, `buffets_only`) return exactly what they always did — shipped iOS apps rely on that; `limit` is floored at 1000. Opt-in params: `bbox=minLng,minLat,maxLng,maxLat`, `fields=lite` (14 keys per row, one photo ref), and `place_id=` (one full row). List responses are CDN-cached 30 days (the owner's choice, Dec 2026) and tagged `restaurants`: admin changes purge the tag, every deployment starts a fresh cache, and **after `db:seed` you must redeploy** to show the new rows.
 
 ### Neon limits and fallback
 The DB is Neon via the Vercel Marketplace, on a paid plan since Dec 2026 (it was on the Free plan, which suspends the DB with HTTP 402 when monthly transfer or compute runs out). Transfer can grow quickly from uncached ~4 MB "All" queries and heavy testing. If the DB fails, `/api/restaurants`, `/buffets/[region]`, `/restaurant/[id]` and the sitemap serve the committed `web/data/*_buffets.json` snapshot (API marks it `x-data-source: files`; no schedule data, feedback/submissions/analyze-schedule fail). Keep `web/data` committed and current. Avoid bulk test traffic against production; check usage in the Neon console (Vercel → Storage → Neon → Open in Neon).
@@ -333,7 +333,9 @@ Google returns a **302 redirect** to `lh3.googleusercontent.com`. Node's `fetch(
 
 **Critical pitfall — `skipHttpRedirect=true`**: Adding this param to the Google URL does NOT return the image binary. It returns `200 application/json` with `{ name, photoUri }`. If you pass that JSON through as `image/jpeg` every photo breaks silently. **Never use `skipHttpRedirect=true`.**
 
-**Cache-Control**: Set to `no-store` intentionally. Using `public` caused Vercel's CDN to cache broken responses and serve them even after the proxy was fixed — the only escape was changing the `w` parameter to get a fresh URL. `no-store` prevents that class of bug entirely.
+**Caching**: images and redirects to saved copies are cached 30 days (browser and CDN); errors and non-images are always `no-store`. Never cache an error: a cached broken response once outlived its fix.
+
+**Saved on first view**: photos other than the saved first one are copied to the `thumbnails` bucket when first requested, if `PHOTO_STORE_KEY_ID` and `PHOTO_STORE_SECRET` (the storage keys; `AWS_*` names are reserved on Vercel) are set in Vercel. See `web/lib/photo-store.ts`. Saved copies do not expire.
 
 **Width conventions**:
 | Context | Width |
@@ -341,6 +343,12 @@ Google returns a **302 redirect** to `lh3.googleusercontent.com`. Node's `fetch(
 | RestaurantCard compact (carousel) | 420 |
 | RestaurantCard list thumbnail | 200 |
 | RestaurantDetail hero / strip | 800 |
+
+---
+
+## Caching
+
+Pages (`revalidate = 2592000`), the restaurant list, photos and reviews are kept 30 days. Anything time-dependent on a cached page must be computed in the browser (`components/LiveHours.tsx`). Votes (`/api/feedback`) and admin routes are not cached.
 
 ---
 
@@ -436,7 +444,7 @@ Tools: `scrape_buffets`, `get_buffet_results`, `check_scrape_status`
 - **Verified overrides**: The Mint Room (Ellicott City MD, `ChIJcaSB9fEhyIkR_s8lKKOY6rw`) and Biryani Joint (Burtonsville MD) are in `known_buffets_override.json`.
 - **React peer dep conflict**: `react@19.1.0` vs `react-dom@19.2.6` — resolved via `.npmrc` `legacy-peer-deps=true`.
 - **Git builds failed until Oct 2026**: the project Root Directory was `.` while the app lives in `web/`, so every Git-triggered build errored (`Couldn't find any pages or app directory`) while `cd web && vercel --prod` worked. Root Directory is now `web`; deploy the CLI from the repo root.
-- **Photo proxy `no-store`**: Cache-Control is intentionally `no-store`. Using `public` caused Vercel CDN to cache broken responses that survived proxy fixes. Don't change it back.
+- **Photo proxy caching**: successful images are cached 30 days, errors `no-store`. Keep errors uncached.
 - **`npm run build` in web/**: NEVER run locally. Corrupts dev server cache. Delete `.next/` + restart if accidentally run.
 
 ---

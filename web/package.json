@@ -25,6 +25,7 @@
     "@react-google-maps/api": "^2.20.3",
     "@tailwindcss/typography": "^0.5.19",
     "@vercel/analytics": "^2.0.1",
+    "@vercel/functions": "^4.0.7",
     "clsx": "^2.1.1",
     "drizzle-orm": "^0.41.0",
     "files-sdk": "^3.2.3",

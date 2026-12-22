@@ -28,6 +28,19 @@ interface Review {
   rating: number;
   text: string;
   timeAgo: string;
+  publishedAt?: string;
+}
+
+/** Google's "2 weeks ago" is fixed when fetched and answers are kept 30 days, so count from the date. */
+function sinceDate(iso?: string): string | null {
+  const days = iso ? Math.floor((Date.now() - Date.parse(iso)) / 86_400_000) : NaN;
+  if (!(days >= 0)) return null;
+  const [n, unit] =
+    days < 7 ? [days, "day" as const] :
+    days < 30 ? [Math.floor(days / 7), "week" as const] :
+    days < 365 ? [Math.floor(days / 30), "month" as const] :
+    [Math.floor(days / 365), "year" as const];
+  return n ? new Intl.RelativeTimeFormat("en").format(-n, unit) : "today";
 }
 
 function HoursTable({ hours, state }: { hours: string[]; state: string }) {
@@ -373,7 +386,7 @@ export function RestaurantDetail({ restaurant: r, onClose, onVisitedChange }: Pr
                                   {Array.from({ length: 5 }).map((_, s) => (
                                     <Star key={s} size={10} className={s < rev.rating ? "fill-amber-400 text-amber-400" : "fill-gray-200 text-gray-200"} />
                                   ))}
-                                  <span className="text-[10px] text-[var(--muted)] ml-1">{rev.timeAgo}</span>
+                                  <span className="text-[10px] text-[var(--muted)] ml-1">{sinceDate(rev.publishedAt) ?? rev.timeAgo}</span>
                                 </div>
                               </div>
                             </div>

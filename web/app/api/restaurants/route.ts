@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { RESTAURANTS_TAG, THIRTY_DAYS } from "@/lib/cache";
 import path from "path";
 import fs from "fs";
 import type { Restaurant } from "@/lib/types";
@@ -21,7 +22,7 @@ import { REGION_DEFS, ALL_REGION_FILES, inRegionBounds, type Box } from "@/lib/r
 
 const USE_DB = !!process.env.DATABASE_URL;
 
-const CACHE_OK = "public, s-maxage=300, stale-while-revalidate=3600";
+const CACHE_OK = `public, s-maxage=${THIRTY_DAYS}, stale-while-revalidate=86400`;
 const CACHE_FALLBACK = "public, s-maxage=60";
 
 // Floor on results per request. The shipped iOS app (1.1.0) and the web page ask for
@@ -259,9 +260,10 @@ function badRequest(error: string) {
 async function withFallback(fromDb: () => Promise<Result>, fromFiles: () => Result) {
   if (!USE_DB) return NextResponse.json(fromFiles());
   try {
-    // The data changes a few times a week, but every uncached request pulls rows out of Neon
-    // and its free plan caps network transfer, so let Vercel's CDN answer repeats for 5 min.
-    return NextResponse.json(await fromDb(), { headers: { "Cache-Control": CACHE_OK } });
+    // Every uncached request pulls rows out of Neon, so Vercel's CDN answers repeats for 30
+    // days. A deployment starts a fresh cache and admin changes purge the tag; after
+    // `db:seed`, redeploy to show the new rows.
+    return NextResponse.json(await fromDb(), { headers: { "Cache-Control": CACHE_OK, "Vercel-Cache-Tag": RESTAURANTS_TAG } });
   } catch (err) {
     console.error("[restaurants] DB failed, serving JSON snapshot:", err instanceof Error ? err.message : err);
     // Short, so the live data is back within a minute of the database recovering.

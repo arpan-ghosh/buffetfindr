@@ -7,7 +7,7 @@ import { REGION_META } from "@/lib/region-meta";
 import { snapshotBuffets } from "@/lib/snapshot";
 import { CitiesDirectory, type CityEntry } from "@/components/CitiesDirectory";
 
-export const revalidate = 86400;
+export const revalidate = 2592000; // 30 days (ISR); admin changes and deployments refresh sooner
 
 export const metadata: Metadata = {
   title: "Indian Buffets by City — 67 US, Canada, UK & Singapore Metro Areas | BuffetFindr",

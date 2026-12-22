@@ -10,7 +10,7 @@ import { REGION_META } from "@/lib/region-meta";
 import { groupSuburbs } from "@/lib/suburbs";
 import { RegionBuffetList } from "@/components/RegionBuffetList";
 
-export const revalidate = 86400;
+export const revalidate = 2592000; // 30 days (ISR); admin changes and deployments refresh sooner
 
 async function getBuffets(region: string): Promise<Restaurant[]> {
   try {
