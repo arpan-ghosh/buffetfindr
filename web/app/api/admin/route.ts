@@ -25,59 +25,13 @@ export async function GET(req: NextRequest) {
   const { neon } = await import("@neondatabase/serverless");
   const sql = neon(process.env.DATABASE_URL);
 
-  const [submissions, flagged, statsRows] = await Promise.all([
-    sql`
-      SELECT id, name, city, state, phone, website, notes, status, submitted_at
-      FROM restaurant_submissions
-      ORDER BY submitted_at DESC
-      LIMIT 200
-    `,
-    sql`
-      SELECT
-        f.place_id,
-        COUNT(*) FILTER (WHERE f.vote = 'up')::int AS up_votes,
-        COUNT(*) FILTER (WHERE f.vote = 'down')::int AS down_votes,
-        MAX(f.created_at) AS last_vote_at,
-        r.name,
-        r.address,
-        r.state,
-        r.buffet_score,
-        r.buffet_confidence,
-        r.buffet_schedule,
-        r.is_buffet,
-        r.verified
-      FROM restaurant_feedback f
-      LEFT JOIN restaurants r ON r.place_id = f.place_id
-      GROUP BY
-        f.place_id, r.name, r.address, r.state,
-        r.buffet_score, r.buffet_confidence, r.buffet_schedule, r.is_buffet, r.verified
-      HAVING COUNT(*) FILTER (WHERE f.vote = 'down') > 0
-      ORDER BY COUNT(*) FILTER (WHERE f.vote = 'down') DESC, MAX(f.created_at) DESC
-      LIMIT 150
-    `,
-    sql`
-      SELECT
-        COUNT(*) FILTER (WHERE is_buffet = true)::int AS total_buffets,
-        COUNT(*) FILTER (WHERE is_buffet = true AND buffet_schedule = 'DISCONTINUED')::int AS discontinued_buffets
-      FROM restaurants
-    `,
-  ]);
-
-  const s = (statsRows[0] as { total_buffets: number; discontinued_buffets: number } | undefined) ?? {
-    total_buffets: 0,
-    discontinued_buffets: 0,
-  };
-
-  return NextResponse.json({
-    submissions,
-    flagged,
-    stats: {
-      totalBuffets: s.total_buffets,
-      discontinuedBuffets: s.discontinued_buffets,
-      pendingSubmissions: (submissions as { status?: string }[]).filter(r => (r.status ?? "pending") === "pending").length,
-      flaggedCount: flagged.length,
-    },
-  });
+  const submissions = await sql`
+    SELECT id, name, city, state, phone, website, notes, status, submitted_at
+    FROM restaurant_submissions
+    ORDER BY (COALESCE(status, 'pending') = 'pending') DESC, submitted_at DESC
+    LIMIT 200
+  `;
+  return NextResponse.json({ submissions }, { headers: { "Cache-Control": "private, no-store" } });
 }
 
 export async function PATCH(req: NextRequest) {

@@ -16,6 +16,7 @@ import { isOpenNow } from "@/lib/utils";
 import { REGION_DEFS, REGION_KEYS } from "@/lib/regions";
 import { REGION_META } from "@/lib/region-meta";
 import { trackFilter, useTrackSearch } from "@/lib/analytics";
+import { recordEvent } from "@/lib/record-event";
 import type { MapBounds, RestaurantSummary, RestaurantWithDetails } from "@/lib/types";
 
 const RestaurantMap = dynamic(
@@ -131,6 +132,10 @@ export default function Home() {
     }
     if (saved.size > 0) setVisitedIds(saved);
   }, []);
+
+  // Usage counts for the admin dashboard: metros picked and restaurants opened, never the location.
+  useEffect(() => { if (state !== "all") recordEvent({ event: "region_view", region: state }); }, [state]);
+  useEffect(() => { if (selected) recordEvent({ event: "listing_view", place: selected }); }, [selected]);
 
   const handleStateChange = useCallback((next: string) => {
     setNearMe(false);

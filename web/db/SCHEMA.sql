@@ -91,6 +91,52 @@ CREATE TABLE restaurant_corrections (
 
 CREATE INDEX idx_corrections_place_id ON restaurant_corrections (place_id);
 
+-- ── PRIVATE: messages from the "Claim or correct my listing" form ──────────────
+
+CREATE TABLE contact_messages (
+  id               TEXT            PRIMARY KEY,       -- UUID
+  restaurant       TEXT            NOT NULL,
+  city             TEXT            NOT NULL,
+  person           TEXT,
+  email            TEXT            NOT NULL,
+  buffet           TEXT,
+  message          TEXT,
+  status           TEXT            NOT NULL DEFAULT 'new',             -- 'new' | 'in_progress' | 'done' | 'spam'
+  email_status     TEXT            NOT NULL DEFAULT 'not_configured',  -- 'not_configured' | 'sent' | 'failed'
+  admin_notes      TEXT,
+  created_at       TIMESTAMPTZ     NOT NULL DEFAULT NOW(),
+  updated_at       TIMESTAMPTZ     NOT NULL DEFAULT NOW()
+);
+
+CREATE INDEX idx_contact_messages_created ON contact_messages (created_at);
+
+-- ── Usage totals for the admin dashboard: counts only, nothing about visitors ──
+
+CREATE TABLE analytics_daily (
+  day              DATE            NOT NULL,          -- US Eastern
+  event            TEXT            NOT NULL,          -- web/lib/site-events.ts
+  place_id         TEXT            NOT NULL DEFAULT '',
+  region           TEXT            NOT NULL DEFAULT '',
+  count            INTEGER         NOT NULL DEFAULT 0,
+  CONSTRAINT analytics_daily_pk PRIMARY KEY (day, event, place_id, region)
+);
+
+CREATE TABLE search_terms_daily (                     -- rows are deleted after 90 days
+  day              DATE            NOT NULL,
+  term             TEXT            NOT NULL,
+  searches         INTEGER         NOT NULL DEFAULT 0,
+  zero_results     INTEGER         NOT NULL DEFAULT 0,
+  CONSTRAINT search_terms_daily_pk PRIMARY KEY (day, term)
+);
+
+-- ── Admin sign-in throttle (rows are deleted after 15 minutes) ────────────────
+
+CREATE TABLE admin_login_attempts (
+  key              TEXT            PRIMARY KEY,       -- keyed hash of the network address
+  attempts         INTEGER         NOT NULL DEFAULT 0,
+  window_start     TIMESTAMPTZ     NOT NULL DEFAULT NOW()
+);
+
 -- ── Indexes ───────────────────────────────────────────────────────────────────
 
 CREATE INDEX idx_restaurants_state        ON restaurants (state);

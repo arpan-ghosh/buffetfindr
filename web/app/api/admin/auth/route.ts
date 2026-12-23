@@ -1,40 +1,59 @@
-import { NextRequest, NextResponse } from "next/server";
-import { ADMIN_COOKIE, expectedAdminToken, verifyAdminSecret } from "@/lib/admin-auth";
+import { NextRequest } from "next/server";
+import {
+  ADMIN_COOKIE, SESSION_SECONDS, adminMode, createSession, isSameOrigin, loginKey, verifyLogin,
+} from "@/lib/admin-auth";
+import { adminJson } from "@/lib/admin-api";
+import { getSql } from "@/lib/db";
+
+// Wrong passwords are limited per network address, never site-wide: a stranger guessing can
+// only block their own address. The window is fixed, so more tries don't make it longer.
+const MAX_ATTEMPTS = 5;
+const WINDOW_MINUTES = 15;
+
+const cookie = (maxAge: number) => ({
+  httpOnly: true,
+  sameSite: "lax" as const,
+  secure: process.env.NODE_ENV === "production",
+  path: "/",
+  maxAge,
+});
 
 export async function POST(req: NextRequest) {
-  const token = expectedAdminToken();
-  if (!token) {
-    return NextResponse.json(
-      { error: "ADMIN_SECRET is not configured on this server." },
-      { status: 503 },
-    );
+  if (!isSameOrigin(req)) return adminJson({ error: "Request blocked." }, 403);
+  if (!adminMode()) return adminJson({ error: "Admin login is not configured." }, 503);
+  const sql = getSql();
+  if (!sql) return adminJson({ error: "Database not configured." }, 503);
+
+  const body = await req.json().catch(() => null) as Record<string, unknown> | null;
+  const key = loginKey(req);
+  try {
+    // Counted before the password is checked, so many tries at once can't slip through.
+    const [, rows] = await sql.transaction([
+      sql`DELETE FROM admin_login_attempts WHERE window_start < now() - make_interval(mins => ${WINDOW_MINUTES})`,
+      sql`
+        INSERT INTO admin_login_attempts (key, attempts) VALUES (${key}, 1)
+        ON CONFLICT (key) DO UPDATE SET attempts = admin_login_attempts.attempts + 1
+        RETURNING attempts
+      `,
+    ]);
+    if ((rows[0].attempts as number) > MAX_ATTEMPTS) {
+      return adminJson({ error: `Too many attempts. Please wait ${WINDOW_MINUTES} minutes and try again.` }, 429);
+    }
+    if (!(await verifyLogin(body))) return adminJson({ error: "That sign-in didn't work. Please check it and try again." }, 401);
+    await sql`DELETE FROM admin_login_attempts WHERE key = ${key}`;
+  } catch (err) {
+    console.error("[admin] sign-in failed:", err instanceof Error ? err.message : err);
+    return adminJson({ error: "Sign-in isn't available right now. Please try again." }, 503);
   }
 
-  const body = await req.json().catch(() => null) as { secret?: unknown } | null;
-  const secret = typeof body?.secret === "string" ? body.secret : "";
-  if (!verifyAdminSecret(secret)) {
-    return NextResponse.json({ error: "Invalid admin secret." }, { status: 401 });
-  }
-
-  const res = NextResponse.json({ ok: true });
-  res.cookies.set(ADMIN_COOKIE, token, {
-    httpOnly: true,
-    sameSite: "lax",
-    secure: process.env.NODE_ENV === "production",
-    path: "/",
-    maxAge: 60 * 60 * 24 * 7, // 7 days
-  });
+  const res = adminJson({ ok: true });
+  res.cookies.set(ADMIN_COOKIE, createSession(), cookie(SESSION_SECONDS));
   return res;
 }
 
-export async function DELETE() {
-  const res = NextResponse.json({ ok: true });
-  res.cookies.set(ADMIN_COOKIE, "", {
-    httpOnly: true,
-    sameSite: "lax",
-    secure: process.env.NODE_ENV === "production",
-    path: "/",
-    maxAge: 0,
-  });
+export async function DELETE(req: NextRequest) {
+  if (!isSameOrigin(req)) return adminJson({ error: "Request blocked." }, 403);
+  const res = adminJson({ ok: true });
+  res.cookies.set(ADMIN_COOKIE, "", cookie(0));
   return res;
 }

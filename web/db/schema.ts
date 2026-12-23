@@ -1,5 +1,5 @@
 import { sql } from "drizzle-orm";
-import { pgTable, serial, text, real, integer, boolean, jsonb, timestamp, index, smallint } from "drizzle-orm/pg-core";
+import { pgTable, serial, text, real, integer, boolean, jsonb, timestamp, index, smallint, date, primaryKey } from "drizzle-orm/pg-core";
 
 export const restaurants = pgTable("restaurants", {
   id:               serial("id").primaryKey(),
@@ -80,3 +80,49 @@ export const restaurantCorrections = pgTable("restaurant_corrections", {
 }, (t) => [
   index("idx_corrections_place_id").on(t.place_id),
 ]);
+
+/** PRIVATE: messages from the "Claim or correct my listing" form. Never return it from a public route. */
+export const contactMessages = pgTable("contact_messages", {
+  id:           text("id").primaryKey(),
+  restaurant:   text("restaurant").notNull(),
+  city:         text("city").notNull(),
+  person:       text("person"),
+  email:        text("email").notNull(),
+  buffet:       text("buffet"),
+  message:      text("message"),
+  status:       text("status").notNull().default("new"),                    // new | in_progress | done | spam
+  email_status: text("email_status").notNull().default("not_configured"),   // not_configured | sent | failed
+  admin_notes:  text("admin_notes"),
+  created_at:   timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  updated_at:   timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
+}, (t) => [
+  index("idx_contact_messages_created").on(t.created_at),
+]);
+
+/** Daily totals only: nothing about who did it. Empty place_id or region = not about one. */
+export const analyticsDaily = pgTable("analytics_daily", {
+  day:      date("day").notNull(),                 // US Eastern
+  event:    text("event").notNull(),               // see lib/site-events.ts
+  place_id: text("place_id").notNull().default(""),
+  region:   text("region").notNull().default(""),
+  count:    integer("count").notNull().default(0),
+}, (t) => [
+  primaryKey({ name: "analytics_daily_pk", columns: [t.day, t.event, t.place_id, t.region] }),
+]);
+
+/** Search words per day, not linked to anyone. Deleted after 90 days (lib/site-events.ts). */
+export const searchTermsDaily = pgTable("search_terms_daily", {
+  day:          date("day").notNull(),
+  term:         text("term").notNull(),
+  searches:     integer("searches").notNull().default(0),
+  zero_results: integer("zero_results").notNull().default(0),
+}, (t) => [
+  primaryKey({ name: "search_terms_daily_pk", columns: [t.day, t.term] }),
+]);
+
+/** Sign-in throttle. key is a keyed hash of the network address; rows go after 15 minutes. */
+export const adminLoginAttempts = pgTable("admin_login_attempts", {
+  key:          text("key").primaryKey(),
+  attempts:     integer("attempts").notNull().default(0),
+  window_start: timestamp("window_start", { withTimezone: true }).notNull().defaultNow(),
+});

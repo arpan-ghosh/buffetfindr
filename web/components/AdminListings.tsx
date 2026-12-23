@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { ChevronLeft, ExternalLink, Lock, LockOpen, Search } from "lucide-react";
 import { WEEKDAYS, formatDays, scheduleFromDays } from "@/lib/buffet-days";
@@ -65,8 +65,11 @@ async function call(path: string, onSignedOut: () => void, init?: RequestInit) {
 
 const message = (err: unknown) => (err instanceof Error ? err.message : "Something went wrong.");
 
-export function AdminListings({ onSignedOut }: { onSignedOut: () => void }) {
-  const [query, setQuery] = useState("");
+/** What to show first when another tab links here. */
+export interface ListingTarget { placeId?: string; query?: string }
+
+export function AdminListings({ target, onSignedOut }: { target: ListingTarget; onSignedOut: () => void }) {
+  const [query, setQuery] = useState(target.query ?? "");
   const [results, setResults] = useState<{ listings: ListingSummary[]; more: boolean } | null>(null);
   const [open, setOpen] = useState<{ listing: Listing; history: LogEntry[] } | null>(null);
   const [version, setVersion] = useState(0); // remounts the form with fresh values
@@ -88,6 +91,13 @@ export function AdminListings({ onSignedOut }: { onSignedOut: () => void }) {
     setOpen(await call(`/api/admin/listings?place_id=${encodeURIComponent(placeId)}`, onSignedOut));
     setVersion(v => v + 1);
   };
+
+  // Once per visit from another tab: the parent remounts this component for each new target.
+  useEffect(() => {
+    if (target.placeId) void run(() => load(target.placeId!));
+    else if (target.query && target.query.trim().length >= 2) void run(search);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const save = (body: Record<string, unknown>) => run(async () => {
     const placeId = open!.listing.place_id;

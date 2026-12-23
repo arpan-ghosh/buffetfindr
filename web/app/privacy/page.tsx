@@ -62,7 +62,8 @@ export default function PrivacyPage() {
             <p>
               If you email us or send us a form, for example to correct a listing or ask about a sponsored spot, we receive
               your email address and whatever you include, such as your name, role, phone number and
-              restaurant details. We may also keep business contact details for restaurants we contact,
+              restaurant details. Messages sent with the form on our website are saved in our private
+              database, with our notes on how we handled them, and may also be emailed to us. We may also keep business contact details for restaurants we contact,
               taken from public sources or given to us by the restaurant, along with notes of our
               conversations and any request not to be contacted.
             </p>
@@ -98,12 +99,26 @@ export default function PrivacyPage() {
               Visitors are told apart by a hash of the request that is discarded after 24 hours.
             </p>
             <p className="mt-2">
-              We also record a few actions on the website: tapping Directions, Call or Website
-              (with the restaurant&rsquo;s ID and city), changing filters, and searching. For a
-              search we record which search box was used and how many results it found. Only when
-              a search finds nothing do we also record the words searched for, so we can tell
-              which places we are missing. Words containing numbers or an @ sign, and longer
-              phrases, are left out. Please don&rsquo;t type personal information into a search box.
+              We also record a few actions on the website with Vercel: tapping Directions, Call or
+              Website (with the restaurant&rsquo;s ID and city), changing filters, and searching. For
+              a search we record which search box was used and how many results it found, and the
+              words searched for if it found nothing.
+            </p>
+            <p className="mt-2">
+              Separately, we keep our own daily totals in our database: how many times pages,
+              restaurants and metro areas were viewed, how many times Directions, Call and Website
+              were tapped for each restaurant, how many searches were made, and how often each word or
+              phrase was searched for. These are counts only. They are not linked to you, your device,
+              your location or your other activity, and we do not store your IP address or a visitor ID with them.
+            </p>
+            <p className="mt-2">
+              Searches containing numbers or an @ sign, and longer phrases, are left out of the words
+              we record in both places. In our own totals we look only at words searched for several
+              times, and we delete them after 90 days. Please don&rsquo;t type personal information into a search box.
+            </p>
+            <p className="mt-2">
+              To block spam and automated traffic, our server briefly checks the IP address and
+              browser type of requests like these. We do not save them with your message, vote or search.
             </p>
             <p className="mt-2">
               The mobile app does not currently use analytics or crash reporting tools.
@@ -170,8 +185,9 @@ export default function PrivacyPage() {
           <p>
             Restaurant submissions are retained indefinitely to build the database.
             Anonymous vote counts are retained indefinitely.
+            Daily usage totals are retained indefinitely, except the words searched for, which are deleted after 90 days.
             On-device data is retained until you delete the app.
-            We keep emails and owner contact details for as long as we need them to manage listings
+            We keep emails, form messages and owner contact details for as long as we need them to manage listings
             and our relationship with the restaurant, or until you ask us to delete them. If you ask us
             not to contact you, we keep a record of that so we can honor it.
           </p>

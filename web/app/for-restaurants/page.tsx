@@ -101,7 +101,7 @@ export default function ForRestaurantsPage() {
             BuffetFindr helps people find an Indian or South Asian buffet nearby. We list more than {buffetCount} buffets
             across {REGION_KEYS.length} metro areas in the US, Canada, the UK and Singapore. Check that yours is there, and that it&rsquo;s right.
           </p>
-          <CorrectionForm canSend={!!process.env.RESEND_API_KEY} buttonClass={SECONDARY} submitClass={PRIMARY}>
+          <CorrectionForm canSend={!!process.env.DATABASE_URL} buttonClass={SECONDARY} submitClass={PRIMARY}>
             <Link href="/?view=list" className={PRIMARY}>
               <Search size={18} aria-hidden="true" /> Find my restaurant
             </Link>

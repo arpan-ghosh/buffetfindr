@@ -16,7 +16,7 @@ const EMPTY = { restaurant: "", city: "", person: "", email: "", buffet: "", mes
 
 /** Hero buttons plus the form that "Claim or correct my listing" opens. `children` is the first button. */
 export function CorrectionForm({ canSend, buttonClass, submitClass, children }: {
-  canSend: boolean; // false until email sending is set up: the form then opens the visitor's email app
+  canSend: boolean; // false when messages can't be saved: the form then opens the visitor's email app
   buttonClass: string;
   submitClass: string;
   children: React.ReactNode;

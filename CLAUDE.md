@@ -226,6 +226,15 @@ npm run db:migrate    # apply migrations to Neon
 npm run db:seed       # upsert all web/data/*.json into Neon
 ```
 
+### Admin dashboard (`/admin`)
+Tabs: Overview, Inbox (form messages), Listings, Feedback (votes), Traffic, Suggested (submissions). Works on both domains; each has its own login cookie.
+
+- **Login**: `ADMIN_USERNAME` + `ADMIN_PASSWORD_HASH` (`npm run admin:password` makes the hash; redeploy after setting them). Once both are valid, `ADMIN_SECRET` stops working. Sessions last 7 days, signed with a key made from those two values, so a new password signs everyone out. 5 tries per address per 15 minutes (`admin_login_attempts`).
+- **Every admin route** must start with `withAdmin` (`lib/admin-api.ts`) or `checkAdminRequest`; both also block changes from other sites. `/admin` is noindex and deliberately not in `robots.txt`, the sitemap or any public page.
+- **Messages**: `/api/contact` saves to the private `contact_messages` table first, then tries Resend. No public route may read it.
+- **Traffic**: `lib/record-event.ts` sends one beacon per visit to `/api/events`, which adds to `analytics_daily` (totals per day, US Eastern). Never store an IP, user agent, cookie, ID or location. Counting something new means updating `app/privacy/page.tsx` in the same deploy.
+- **Search words** go to `search_terms_daily` only if `safeQuery` (`lib/site-events.ts`) allows them, are shown from 3 searches up, and are deleted after 90 days: with every saved visit, and daily by `/api/cron/retention` (`web/vercel.json`).
+
 ### Correcting a listing (owner corrections)
 `/admin` → **Listings** tab → search by name, city or place_id → edit → Save. The site refreshes right away. Tick "The restaurant confirmed these buffet days and hours" only when it did: that sets `owner_confirmed_at`, and the exact days and hours are public only while it is set.
 
@@ -469,5 +478,5 @@ Tools: `scrape_buffets`, `get_buffet_results`, `check_scrape_status`
 - [ ] AdMob ads (free app monetization) — requires `react-native-google-mobile-ads` + ATT consent
 - [ ] Android app (Google Play) — Expo already configured for Android, just needs Play Console setup
 - [x] Expand to 49 US metros (all 49 full-grid scraped, paginated to 3 pages/query, seeded, and schedule-classified — 1,802 unique buffets)
-- [ ] Admin dashboard to review/approve user submissions
+- [x] Admin dashboard (`/admin`)
 - [ ] Weekly email digest of new buffets
