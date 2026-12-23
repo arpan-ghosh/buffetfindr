@@ -15,6 +15,13 @@
       "when": 1779415693489,
       "tag": "0001_omniscient_bishop",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797983921832,
+      "tag": "0002_owner_corrections",
+      "breakpoints": true
     }
   ]
 }

@@ -10,6 +10,7 @@ import { groupSuburbs } from "@/lib/suburbs";
 import { RegionBuffetList } from "@/components/RegionBuffetList";
 import type { Restaurant, RestaurantSummary } from "@/lib/types";
 import { keepBriefly } from "@/lib/cache";
+import { jsonLdHtml } from "@/lib/json-ld";
 
 export const revalidate = 2592000; // 30 days (ISR); admin changes and deployments refresh sooner
 // None are built up front; each page is cached after its first visit. Without this, Next
@@ -129,8 +130,8 @@ export default async function SuburbPage({
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(itemListLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(breadcrumbLd) }} />
 
       <div className="min-h-dvh bg-[var(--bg)] font-[family-name:var(--font-geist-sans)]">
         <header className="sticky top-0 z-10 bg-white/90 backdrop-blur-sm border-b border-[var(--border)] px-4 py-3 flex items-center gap-2 text-sm overflow-x-auto no-scrollbar">

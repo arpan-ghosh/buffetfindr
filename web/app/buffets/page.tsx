@@ -7,6 +7,7 @@ import { REGION_META } from "@/lib/region-meta";
 import { snapshotBuffets } from "@/lib/snapshot";
 import { CitiesDirectory, type CityEntry } from "@/components/CitiesDirectory";
 import { keepBriefly } from "@/lib/cache";
+import { jsonLdHtml } from "@/lib/json-ld";
 
 export const revalidate = 2592000; // 30 days (ISR); admin changes and deployments refresh sooner
 
@@ -101,7 +102,7 @@ export default async function BuffetsDirectoryPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }}
       />
 
       <div className="min-h-dvh bg-[var(--bg)] font-[family-name:var(--font-geist-sans)]">

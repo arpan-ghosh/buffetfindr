@@ -54,12 +54,42 @@ CREATE TABLE restaurants (
   verified         BOOLEAN         DEFAULT FALSE,     -- manually confirmed by a human
   active           BOOLEAN         DEFAULT TRUE,      -- set FALSE to soft-delete without losing data
 
+  -- Buffet schedule (AI classification, or set from the admin page)
+  buffet_schedule  TEXT,                              -- 'BOTH' | 'WEEKEND_ONLY' | 'WEEKDAY_ONLY' | 'DISCONTINUED' | 'UNKNOWN'
+  buffet_schedule_fetched_at TIMESTAMPTZ,
+
+  -- Corrections from the restaurant (admin page, "Listings" tab)
+  -- This table is public: the API returns whole rows. Contact details, prices and notes
+  -- go in restaurant_corrections, never here.
+  buffet_days      JSONB,                             -- string[]  e.g. ["Friday", "Saturday", "Sunday"]
+  buffet_hours     TEXT,                              -- e.g. "11:30 AM – 3 PM"
+  owner_confirmed_at TIMESTAMPTZ,                     -- when the restaurant confirmed its buffet days/hours
+  owner_locked     TEXT[]          NOT NULL DEFAULT '{}', -- fields db:seed and schedule analysis must not overwrite
+                                                      --   'is_buffet' also protects score and confidence
+
   -- Timestamps
   scraped_at       TIMESTAMPTZ,                       -- when Google Places was queried
   created_at       TIMESTAMPTZ     DEFAULT NOW(),
   updated_at       TIMESTAMPTZ     DEFAULT NOW()
 
 );
+
+-- PRIVATE: audit log of admin edits, plus what owners told us. No public route reads it.
+CREATE TABLE restaurant_corrections (
+  id               SERIAL          PRIMARY KEY,
+  place_id         TEXT            NOT NULL,
+  old_values       JSONB           NOT NULL,          -- only the columns that changed
+  new_values       JSONB           NOT NULL,
+  buffet_price     TEXT,                              -- kept on file, not displayed
+  contact_name     TEXT,
+  contact_email    TEXT,
+  contact_phone    TEXT,
+  source           TEXT,                              -- 'phone' | 'email' | 'in_person' | 'website' | 'other' | 'moderation'
+  notes            TEXT,
+  created_at       TIMESTAMPTZ     NOT NULL DEFAULT NOW()
+);
+
+CREATE INDEX idx_corrections_place_id ON restaurant_corrections (place_id);
 
 -- ── Indexes ───────────────────────────────────────────────────────────────────
 

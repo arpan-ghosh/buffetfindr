@@ -1,9 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
-import { revalidatePath } from "next/cache";
-import { invalidateByTag } from "@vercel/functions";
-import { RESTAURANTS_TAG } from "@/lib/cache";
 import { checkAdminRequest } from "@/lib/admin-auth";
 import { PLACE_ID_RE } from "@/lib/analyze-schedule";
+import { InvalidCorrection, planEdit, planModeration } from "@/lib/corrections";
+import { purgeRestaurant } from "@/lib/purge";
+import { saveCorrection, type SaveResult } from "@/lib/save-correction";
 
 const SUBMISSION_STATUSES = new Set(["pending", "approved", "rejected"]);
 const RESTAURANT_ACTIONS = new Set([
@@ -11,6 +11,7 @@ const RESTAURANT_ACTIONS = new Set([
   "remove_buffet",
   "verify_buffet",
   "clear_downvotes",
+  "edit_restaurant", // body shape: planEdit in lib/corrections.ts
 ]);
 
 export async function GET(req: NextRequest) {
@@ -116,48 +117,47 @@ export async function PATCH(req: NextRequest) {
       return NextResponse.json({ error: "Valid place_id and action required." }, { status: 400 });
     }
 
-    if (action === "mark_discontinued") {
-      await sql`
-        UPDATE restaurants
-        SET buffet_schedule = 'DISCONTINUED',
-            buffet_schedule_fetched_at = NOW(),
-            updated_at = NOW()
-        WHERE place_id = ${placeId}
-      `;
-    } else if (action === "remove_buffet") {
-      await sql`
-        UPDATE restaurants
-        SET is_buffet = false,
-            updated_at = NOW()
-        WHERE place_id = ${placeId}
-      `;
-    } else if (action === "verify_buffet") {
-      await sql`
-        UPDATE restaurants
-        SET is_buffet = true,
-            verified = true,
-            buffet_confidence = 'HIGH',
-            buffet_score = GREATEST(COALESCE(buffet_score, 0), 80),
-            updated_at = NOW()
-        WHERE place_id = ${placeId}
-      `;
-    } else if (action === "clear_downvotes") {
-      await sql`
+    if (action === "clear_downvotes") {
+      const deleted = await sql`
         DELETE FROM restaurant_feedback
         WHERE place_id = ${placeId} AND vote = 'down'
+        RETURNING id
       `;
+      if (!deleted.length) return NextResponse.json({ error: "No downvotes found." }, { status: 404 });
+      return NextResponse.json({ ok: true, place_id: placeId, action });
     }
-    // Lists and pages are cached for 30 days, so a change to a restaurant refreshes them now.
-    if (action !== "clear_downvotes") {
-      try {
-        revalidatePath(`/restaurant/${placeId}`);
-        revalidatePath("/buffets", "layout");
-        await invalidateByTag(RESTAURANTS_TAG);
-      } catch (err) {
-        console.warn("[admin] saved, but the cache was not purged:", err instanceof Error ? err.message : err);
+
+    let result: SaveResult;
+    try {
+      result = await saveCorrection(sql, placeId, row =>
+        action === "edit_restaurant"
+          ? planEdit(body, row)
+          : planModeration(action as Parameters<typeof planModeration>[0], row),
+      );
+    } catch (err) {
+      if (err instanceof InvalidCorrection) return NextResponse.json({ error: err.message }, { status: 400 });
+      console.error("[admin] save failed:", err instanceof Error ? err.message : err);
+      return NextResponse.json({ error: "Could not save. Reload the listing before trying again." }, { status: 500 });
+    }
+    switch (result.status) {
+      case "not_found":
+        return NextResponse.json({ error: "Restaurant not found." }, { status: 404 });
+      case "conflict":
+        return NextResponse.json({ error: "The listing changed while saving. Nothing was changed; try again." }, { status: 409 });
+      case "nothing":
+        return NextResponse.json({ error: "Nothing to save." }, { status: 400 });
+      case "logged":
+        return NextResponse.json({ ok: true, place_id: placeId, action, changed: [] });
+      case "saved": {
+        const purged = await purgeRestaurant(placeId);
+        return NextResponse.json({
+          ok: true, place_id: placeId, action, changed: result.changed, cache_purged: purged,
+          ...(purged ? {} : {
+            warning: "Saved, but the site's cache wasn't refreshed. Visitors may see the old version until the next deployment.",
+          }),
+        });
       }
     }
-    return NextResponse.json({ ok: true, place_id: placeId, action });
   }
 
   return NextResponse.json({ error: "Unknown update kind." }, { status: 400 });

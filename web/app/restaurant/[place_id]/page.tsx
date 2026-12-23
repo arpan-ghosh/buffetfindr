@@ -5,11 +5,13 @@ import { Star, MapPin, Phone, Clock, Navigation2, Globe, ChevronLeft } from "luc
 import Link from "next/link";
 import type { Restaurant } from "@/lib/types";
 import { cityFromAddress } from "@/lib/utils";
+import { ConfirmedBuffet, confirmedDays } from "@/components/ConfirmedBuffet";
 import { HoursRows, OpenBadge } from "@/components/LiveHours";
 import { regionFor, ALL_REGION_FILES } from "@/lib/regions";
 import { snapshotBuffets } from "@/lib/snapshot";
 import { TrackedOutboundLink } from "@/components/TrackedOutboundLink";
 import { keepBriefly } from "@/lib/cache";
+import { jsonLdHtml } from "@/lib/json-ld";
 
 export const revalidate = 2592000; // 30 days (ISR); admin changes and deployments refresh sooner
 // None are built up front; each page is cached after its first visit. Without this, Next
@@ -131,6 +133,7 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
   const photos    = r.photo_refs?.slice(0, 5) ?? [];
   const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(r.address ?? r.name)}`;
   const mapsUrl   = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(r.name)}&query_place_id=${place_id}`;
+  const buffetDays = confirmedDays(r); // exact, so it replaces the approximate badges
   const hours     = DAY_ORDER.map(d => r.hours?.find(h => h.startsWith(d)) ?? `${d}: Closed`);
 
   // Exact values, not substrings: "PRICE_LEVEL_INEXPENSIVE" contains "EXPENSIVE".
@@ -177,8 +180,8 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(breadcrumbLd) }} />
 
       <div className="min-h-dvh bg-[var(--bg)] font-[family-name:var(--font-geist-sans)]">
 
@@ -217,9 +220,10 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
           <div className="absolute bottom-4 left-4 flex gap-2 flex-wrap">
             <OpenBadge hours={r.hours ?? []} state={r.state} />
             {r.buffet_confidence === "HIGH" && <span className="badge bg-brand-500 text-white shadow">Verified Buffet</span>}
-            {r.buffet_schedule === "BOTH" && <span className="badge bg-green-600 text-white shadow">Buffet Daily</span>}
-            {r.buffet_schedule === "WEEKEND_ONLY" && <span className="badge bg-[var(--gold)] text-white shadow">Weekend Buffet Only</span>}
-            {r.buffet_schedule === "WEEKDAY_ONLY" && <span className="badge bg-amber-500 text-white shadow">Weekday Buffet Only</span>}
+            {buffetDays && <span className="badge bg-green-600 text-white shadow">Buffet {buffetDays}</span>}
+            {!buffetDays && r.buffet_schedule === "BOTH" && <span className="badge bg-green-600 text-white shadow">Buffet Daily</span>}
+            {!buffetDays && r.buffet_schedule === "WEEKEND_ONLY" && <span className="badge bg-[var(--gold)] text-white shadow">Weekend Buffet Only</span>}
+            {!buffetDays && r.buffet_schedule === "WEEKDAY_ONLY" && <span className="badge bg-amber-500 text-white shadow">Weekday Buffet Only</span>}
             {r.buffet_schedule === "DISCONTINUED" && <span className="badge bg-red-600 text-white shadow">Buffet Discontinued</span>}
           </div>
         </div>
@@ -254,6 +258,8 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
               </span>
             </div>
           </div>
+
+          <ConfirmedBuffet restaurant={r} />
 
           {/* Action buttons */}
           <div className="flex gap-2 flex-wrap">

@@ -13,6 +13,8 @@
  *                      (NULL rows are always prioritized first, then oldest fetched_at, then highest buffet_score)
  *   --concurrency <N>  Parallel requests per batch (default: 3)
  *
+ * Schedules locked on the admin page are skipped.
+ *
  * Required env vars (from process.env, web/.env.local, or fallback repo .env.local):
  *   DATABASE_URL
  *   GOOGLE_PLACES_API_KEY (or NEXT_PUBLIC_GOOGLE_MAPS_API_KEY, GOOGLE_MAPS_API_KEY)
@@ -190,6 +192,7 @@ async function main() {
     SELECT place_id, name, state, buffet_score, buffet_schedule_fetched_at
     FROM restaurants
     WHERE is_buffet = true
+      AND NOT ('buffet_schedule' = ANY(owner_locked))
       AND (${opts.state}::text IS NULL OR state = ${opts.state})
       AND (
         buffet_schedule_fetched_at IS NULL
@@ -249,6 +252,7 @@ async function main() {
             SET buffet_schedule = ${result.buffet_schedule},
                 buffet_schedule_fetched_at = NOW()
             WHERE place_id = ${row.place_id}
+              AND NOT ('buffet_schedule' = ANY(owner_locked))
           `;
           updated = true;
         } catch (dbErr) {

@@ -6,6 +6,7 @@ import {
   CheckCircle2, XCircle, Trash2, RefreshCw, LogOut, Lock,
   ExternalLink, ThumbsUp, ThumbsDown, ShieldCheck, AlertTriangle, RotateCcw,
 } from "lucide-react";
+import { AdminListings } from "./AdminListings";
 
 interface Submission {
   id: string;
@@ -41,7 +42,7 @@ interface AdminStats {
   flaggedCount: number;
 }
 
-type Tab = "submissions" | "feedback";
+type Tab = "submissions" | "feedback" | "listings";
 type StatusFilter = "pending" | "approved" | "rejected" | "all";
 
 export function AdminDashboard({
@@ -165,8 +166,10 @@ export function AdminDashboard({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ kind: "restaurant", place_id: placeId, action }),
       });
-      if (!res.ok) throw new Error("Action failed.");
+      const data = await res.json().catch(() => null) as { error?: string; warning?: string } | null;
+      if (!res.ok) throw new Error(data?.error || "Action failed.");
       await loadData();
+      if (data?.warning) setError(data.warning);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Action failed.");
     } finally {
@@ -238,7 +241,7 @@ export function AdminDashboard({
         <div>
           <h1 className="text-xl font-bold text-[var(--text)]">Moderation Dashboard</h1>
           <p className="text-xs text-[var(--muted)] mt-0.5">
-            Review user-submitted buffets and community &ldquo;No buffet&rdquo; flags
+            Correct listings, review user-submitted buffets and community &ldquo;No buffet&rdquo; flags
           </p>
         </div>
         <div className="flex items-center gap-2">
@@ -287,7 +290,7 @@ export function AdminDashboard({
       )}
 
       {/* Tabs */}
-      <div className="flex items-center gap-2 mb-5 border-b border-[var(--border)] pb-3">
+      <div className="flex flex-wrap items-center gap-2 mb-5 border-b border-[var(--border)] pb-3">
         <button
           onClick={() => setTab("submissions")}
           className={`rounded-full px-4 py-1.5 text-xs font-semibold transition-all ${
@@ -308,7 +311,19 @@ export function AdminDashboard({
         >
           Flagged Feedback ({flagged.length})
         </button>
+        <button
+          onClick={() => setTab("listings")}
+          className={`rounded-full px-4 py-1.5 text-xs font-semibold transition-all ${
+            tab === "listings"
+              ? "bg-brand-500 text-white shadow-sm"
+              : "bg-white border border-[var(--border)] text-[var(--muted)] hover:border-brand-300"
+          }`}
+        >
+          Listings
+        </button>
       </div>
+
+      {tab === "listings" && <AdminListings onSignedOut={() => setAuthed(false)} />}
 
       {/* Submissions tab */}
       {tab === "submissions" && (

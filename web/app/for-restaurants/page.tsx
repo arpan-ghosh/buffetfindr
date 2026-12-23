@@ -129,7 +129,7 @@ export default function ForRestaurantsPage() {
           <ul className="mt-4 space-y-3 text-base leading-relaxed text-[#3D1F0A]">
             <Item><strong>Your listing.</strong> It costs nothing to be on BuffetFindr.</Item>
             <Item>
-              <strong>Corrections.</strong> Send us your buffet days, hours, price or better photos. Listings don&rsquo;t
+              <strong>Corrections.</strong> Send us your buffet days, hours or price. Listings don&rsquo;t
               show a buffet price yet, but we&rsquo;ll keep yours on file.
             </Item>
           </ul>

@@ -28,6 +28,11 @@ export interface Restaurant extends RestaurantSummary {
   business_status?: string;
   buffet_evidence: string[];
   buffet_schedule_fetched_at?: string | null;
+  /** Weekday names, Monday first. Show these two only when `owner_confirmed_at` is set. */
+  buffet_days?: string[] | null;
+  buffet_hours?: string | null;
+  /** When the restaurant itself confirmed the buffet days and hours. */
+  owner_confirmed_at?: string | null;
   scraped_at: string;
 }
 

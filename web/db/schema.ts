@@ -1,3 +1,4 @@
+import { sql } from "drizzle-orm";
 import { pgTable, serial, text, real, integer, boolean, jsonb, timestamp, index, smallint } from "drizzle-orm/pg-core";
 
 export const restaurants = pgTable("restaurants", {
@@ -26,6 +27,13 @@ export const restaurants = pgTable("restaurants", {
   active:           boolean("active").default(true),
   buffet_schedule:  text("buffet_schedule"),
   buffet_schedule_fetched_at: timestamp("buffet_schedule_fetched_at", { withTimezone: true }),
+  // Set from the admin page. This table is public (the API returns whole rows): contact
+  // details, prices and notes belong in restaurant_corrections, never here.
+  buffet_days:      jsonb("buffet_days").$type<string[]>(),
+  buffet_hours:     text("buffet_hours"),
+  owner_confirmed_at: timestamp("owner_confirmed_at", { withTimezone: true }),
+  /** Fields that seeding and schedule analysis must not overwrite. */
+  owner_locked:     text("owner_locked").array().notNull().default(sql`'{}'::text[]`),
   scraped_at:       timestamp("scraped_at", { withTimezone: true }),
   created_at:       timestamp("created_at", { withTimezone: true }).defaultNow(),
   updated_at:       timestamp("updated_at", { withTimezone: true }).defaultNow(),
@@ -55,3 +63,20 @@ export const restaurantSubmissions = pgTable("restaurant_submissions", {
   status:       text("status").default("pending"),
   submitted_at: timestamp("submitted_at", { withTimezone: true }).defaultNow(),
 });
+
+/** PRIVATE: audit log of admin edits, and what owners told us. Never return it from a public route. */
+export const restaurantCorrections = pgTable("restaurant_corrections", {
+  id:            serial("id").primaryKey(),
+  place_id:      text("place_id").notNull(),
+  old_values:    jsonb("old_values").$type<Record<string, unknown>>().notNull(),
+  new_values:    jsonb("new_values").$type<Record<string, unknown>>().notNull(),
+  buffet_price:  text("buffet_price"),
+  contact_name:  text("contact_name"),
+  contact_email: text("contact_email"),
+  contact_phone: text("contact_phone"),
+  source:        text("source"),
+  notes:         text("notes"),
+  created_at:    timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+}, (t) => [
+  index("idx_corrections_place_id").on(t.place_id),
+]);

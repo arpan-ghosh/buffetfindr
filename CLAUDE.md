@@ -226,6 +226,16 @@ npm run db:migrate    # apply migrations to Neon
 npm run db:seed       # upsert all web/data/*.json into Neon
 ```
 
+### Correcting a listing (owner corrections)
+`/admin` → **Listings** tab → search by name, city or place_id → edit → Save. The site refreshes right away. Tick "The restaurant confirmed these buffet days and hours" only when it did: that sets `owner_confirmed_at`, and the exact days and hours are public only while it is set.
+
+- **Locks**: every corrected field is added to `restaurants.owner_locked`, and confirming also locks the buffet fields and `is_buffet`. `db:seed`, `/api/analyze-schedule`, `analyze:backfill` and `analyze:dmv` keep locked values; `is_buffet` also protects score and confidence. Any new script that writes to `restaurants` must respect locks. Unlock a field by tapping its lock.
+- **`restaurants` is public** (the API returns whole rows, minus `owner_locked`). Price, contact details and notes go only in the private `restaurant_corrections` table, which is also the log of old and new values. No public route may read it.
+- **Code**: rules in `web/lib/corrections.ts`, the one-statement save and log in `web/lib/save-correction.ts`, `PATCH /api/admin` (`edit_restaurant`), `GET /api/admin/listings`. `npm test` (in `web/`) covers the rules.
+- "Open Now" is worked out from the `hours` text, not `hours_periods`; the edit form writes both.
+- Changing an address does not move the map pin (`lat`/`lng`) or change `state`.
+- During a database outage the site serves the `web/data` files, which don't contain corrections.
+
 ### Deployment
 The Vercel project's **Root Directory is `web`**, so `git push` to `main` auto-builds and deploys the *committed* tree. Commit before you expect something to ship.
 
@@ -303,9 +313,10 @@ Check results with `vercel ls`; a failed Git build shows as `Error` there with t
 | `components/FilterBar.tsx` | All/DMV/Boston/NYC + Verified/Likely pills |
 | `components/FeedbackButtons.tsx` | Thumbs up/down with vote counts |
 | `components/SubmitRestaurantModal.tsx` | User submission form |
-| `db/schema.ts` | Drizzle schema: restaurants, restaurant_feedback, restaurant_submissions |
+| `db/schema.ts` | Drizzle schema: restaurants, restaurant_feedback, restaurant_submissions, restaurant_corrections (private) |
 | `db/SCHEMA.sql` | Human-readable schema reference with annotations |
-| `scripts/seed.ts` | Loads web/data/*.json → Neon (upserts; also updates `state` on conflict) |
+| `scripts/seed.ts` | Loads web/data/*.json → Neon (upserts; also updates `state` on conflict; keeps fields in `owner_locked`) |
+| `components/AdminListings.tsx` | Admin "Listings" tab: search and correct a listing |
 | `app/api/photo/route.ts` | Proxies Google Places photos — key stays server-side |
 
 ### Color theme (Indian palette)
