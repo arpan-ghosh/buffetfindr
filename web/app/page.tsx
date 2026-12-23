@@ -8,6 +8,7 @@ import { Map, List, Loader2, Menu, X, ChevronLeft, ChevronRight, Globe2 } from "
 import { RestaurantCard } from "@/components/RestaurantCard";
 import { FilterBar, type SortOption } from "@/components/FilterBar";
 import { RestaurantDetail } from "@/components/RestaurantDetail";
+import { SponsorBubble } from "@/components/SponsorBubble";
 import { SubmitRestaurantModal } from "@/components/SubmitRestaurantModal";
 import { SUPPORT_EMAIL } from "@/lib/contact";
 import type { MapFocusTarget, UserLocation } from "@/components/RestaurantMap";
@@ -618,6 +619,13 @@ export default function Home() {
           </motion.div>
         )}
       </AnimatePresence>
+
+      {/* Below the header on the map (cards fill the bottom), bottom corner over the list */}
+      <SponsorBubble
+        key={view}
+        className={`absolute right-4 z-20 ${view === "map" ? "top-16" : "bottom-4"}`}
+        hidden={!!selected || infoOpen || menuOpen || submitOpen}
+      />
 
       {/* ── Info sheet ──────────────────────────────────────────────── */}
       <AnimatePresence>

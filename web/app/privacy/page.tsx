@@ -89,6 +89,10 @@ export default function PrivacyPage() {
             <p className="mt-2">
               This data never leaves your device and is deleted if you uninstall the app.
             </p>
+            <p className="mt-2">
+              The website keeps the same two things in your browser, and remembers for 90 days if you
+              closed our message for restaurant owners. Clearing your browser&rsquo;s site data removes them.
+            </p>
           </SubSection>
 
           <SubSection title="Usage Data">

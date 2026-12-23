@@ -11,6 +11,7 @@ import { RegionBuffetList } from "@/components/RegionBuffetList";
 import type { Restaurant, RestaurantSummary } from "@/lib/types";
 import { keepBriefly } from "@/lib/cache";
 import { jsonLdHtml } from "@/lib/json-ld";
+import { SponsorBubble } from "@/components/SponsorBubble";
 
 export const revalidate = 2592000; // 30 days (ISR); admin changes and deployments refresh sooner
 // None are built up front; each page is cached after its first visit. Without this, Next
@@ -224,6 +225,7 @@ export default async function SuburbPage({
           </p>
         </main>
       </div>
+      <SponsorBubble />
     </>
   );
 }

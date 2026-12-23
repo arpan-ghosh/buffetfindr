@@ -135,7 +135,7 @@ export default function ForRestaurantsPage() {
           </ul>
         </section>
 
-        <section className="rounded-2xl border border-[var(--border)] bg-white p-6 sm:p-8">
+        <section id="pilot" className="scroll-mt-20 rounded-2xl border border-[var(--border)] bg-white p-6 sm:p-8">
           <h2 className="text-2xl font-bold">Ask to join our free 60-day pilot</h2>
           <p className="mt-3 text-base leading-relaxed text-[#3D1F0A]">
             We&rsquo;re running a small test: a spot at the top of your metro area&rsquo;s list on our website.
