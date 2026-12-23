@@ -2,7 +2,7 @@ import { randomUUID } from "crypto";
 import { NextRequest, NextResponse } from "next/server";
 import { Resend } from "resend";
 import { SUPPORT_EMAIL } from "@/lib/contact";
-import { correctionLines, validateCorrection, type CorrectionForm } from "@/lib/correction-form";
+import { contactTopic, correctionLines, validateCorrection, type ContactTopic, type CorrectionForm } from "@/lib/correction-form";
 import { getSql } from "@/lib/db";
 
 // Messages are saved for the admin inbox first; the email to support is a bonus copy. Success
@@ -33,7 +33,7 @@ function tooMany(ip: string): boolean {
 
 const fail = (error: string, status: number) => NextResponse.json({ error }, { status });
 
-async function sendCopy(form: CorrectionForm): Promise<"sent" | "failed" | "not_configured"> {
+async function sendCopy(form: CorrectionForm, topic: ContactTopic): Promise<"sent" | "failed" | "not_configured"> {
   if (!process.env.RESEND_API_KEY) return "not_configured";
   let timer: ReturnType<typeof setTimeout> | undefined;
   try {
@@ -42,7 +42,7 @@ async function sendCopy(form: CorrectionForm): Promise<"sent" | "failed" | "not_
         from: FROM,
         to: SUPPORT_EMAIL,
         replyTo: form.email,
-        subject: `Listing correction: ${form.restaurant} (${form.city})`,
+        subject: `${topic === "pilot" ? "Pilot question" : "Listing correction"}: ${form.restaurant} (${form.city})`,
         text: correctionLines(form).join("\n"),
       }),
       new Promise<never>((_, reject) => { timer = setTimeout(() => reject(new Error("timed out")), EMAIL_TIMEOUT_MS); }),
@@ -99,7 +99,7 @@ export async function POST(req: NextRequest) {
     return fail("We couldn't send your message.", 503);
   }
 
-  const emailStatus = await sendCopy(form);
+  const emailStatus = await sendCopy(form, contactTopic(body));
   if (emailStatus !== "not_configured") {
     await sql`UPDATE contact_messages SET email_status = ${emailStatus} WHERE id = ${id}`.catch(() => {});
   }

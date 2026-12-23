@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Check, Mail, Search } from "lucide-react";
+import { Check, Search } from "lucide-react";
 import { CorrectionForm } from "@/components/CorrectionForm";
-import { SALES_EMAIL, SUPPORT_EMAIL, mailtoLink } from "@/lib/contact";
+import { SUPPORT_EMAIL, mailtoLink } from "@/lib/contact";
 import { REGION_DEFS, REGION_KEYS } from "@/lib/regions";
 import { snapshotBuffets } from "@/lib/snapshot";
 
@@ -41,14 +41,6 @@ const CORRECT_LINK = mailtoLink(SUPPORT_EMAIL, "Claim or correct my BuffetFindr 
   "",
   ...DETAILS,
   "What should we fix or add? ",
-]);
-
-const PILOT_LINK = mailtoLink(SALES_EMAIL, "Question about the free 60-day pilot", [
-  "Hi BuffetFindr team,",
-  "",
-  "I'd like to know more about the free 60-day Sponsored pilot.",
-  "",
-  ...DETAILS,
 ]);
 
 const OPT_OUT_LINK = mailtoLink(SUPPORT_EMAIL, "Please don't contact my restaurant", [
@@ -147,9 +139,7 @@ export default function ForRestaurantsPage() {
             <Item>Only a few spots in each metro area</Item>
             <Item>Always clearly labeled &ldquo;Sponsored&rdquo;</Item>
           </ul>
-          <a href={PILOT_LINK} className={`${PRIMARY} mt-6 w-full sm:w-auto`}>
-            <Mail size={18} aria-hidden="true" /> Ask about the pilot
-          </a>
+          <CorrectionForm topic="pilot" canSend={!!process.env.DATABASE_URL} buttonClass={PRIMARY} submitClass={PRIMARY} />
         </section>
 
         <section>
