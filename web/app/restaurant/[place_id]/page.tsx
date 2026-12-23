@@ -13,6 +13,7 @@ import { TrackedOutboundLink } from "@/components/TrackedOutboundLink";
 import { keepBriefly } from "@/lib/cache";
 import { jsonLdHtml } from "@/lib/json-ld";
 import { SponsorBubble } from "@/components/SponsorBubble";
+import { TryBeta } from "@/components/TryBeta";
 
 export const revalidate = 2592000; // 30 days (ISR); admin changes and deployments refresh sooner
 // None are built up front; each page is cached after its first visit. Without this, Next
@@ -205,7 +206,9 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
               </Link>
             </>
           )}
+          <TryBeta look="header" href={`/v2/restaurant/${r.place_id}`} />
         </header>
+        <TryBeta look="strip" href={`/v2/restaurant/${r.place_id}`} />
 
         {/* Hero */}
         <div className="relative h-56 sm:h-72 bg-gradient-to-br from-orange-100 to-amber-50 overflow-hidden">

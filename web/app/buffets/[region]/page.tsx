@@ -12,6 +12,7 @@ import { RegionBuffetList } from "@/components/RegionBuffetList";
 import { keepBriefly } from "@/lib/cache";
 import { jsonLdHtml } from "@/lib/json-ld";
 import { SponsorBubble } from "@/components/SponsorBubble";
+import { TryBeta } from "@/components/TryBeta";
 
 export const revalidate = 2592000; // 30 days (ISR); admin changes and deployments refresh sooner
 // None are built up front; each page is cached after its first visit. Without this, Next
@@ -130,7 +131,9 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
           </Link>
           <span className="text-[var(--border)]">/</span>
           <span className="font-semibold text-[var(--text)] truncate">{config.label}</span>
+          <TryBeta look="header" href={`/v2/buffets/${region}`} />
         </header>
+        <TryBeta look="strip" href={`/v2/buffets/${region}`} />
 
         <div className="max-w-2xl mx-auto px-4 py-8">
 

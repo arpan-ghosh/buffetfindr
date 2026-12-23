@@ -9,6 +9,7 @@ import { RestaurantCard } from "@/components/RestaurantCard";
 import { FilterBar, type SortOption } from "@/components/FilterBar";
 import { RestaurantDetail } from "@/components/RestaurantDetail";
 import { SponsorBubble } from "@/components/SponsorBubble";
+import { TryBeta } from "@/components/TryBeta";
 import { SubmitRestaurantModal } from "@/components/SubmitRestaurantModal";
 import { SUPPORT_EMAIL } from "@/lib/contact";
 import type { MapFocusTarget, UserLocation } from "@/components/RestaurantMap";
@@ -443,6 +444,10 @@ export default function Home() {
           <Link href="/for-restaurants" className={NAV_LINK}>For Restaurants</Link>
           <a href={`mailto:${SUPPORT_EMAIL}`} className={NAV_LINK}>Contact Us</a>
         </nav>
+        <TryBeta
+          look="pill"
+          href={state === "all" ? "/v2" : `/v2?region=${state}`}
+        />
         <Link
           href="/buffets"
           className="hidden sm:flex items-center gap-1 rounded-full border border-[var(--border)] bg-white px-3 py-1.5 text-xs font-semibold text-[var(--text)] shadow-sm hover:bg-gray-50 transition-colors"
@@ -496,6 +501,7 @@ export default function Home() {
                 onClick={() => setMenuOpen(false)}
                 className="absolute right-0 top-full mt-2 w-52 overflow-hidden rounded-2xl border border-[var(--border)] bg-white py-1 shadow-xl"
               >
+                <TryBeta look="menu" href={state === "all" ? "/v2" : `/v2?region=${state}`} />
                 <button type="button" onClick={() => setInfoOpen(true)} className={MENU_ITEM}>About</button>
                 <Link href="/for-restaurants" className={MENU_ITEM}>For Restaurants</Link>
                 <a href={`mailto:${SUPPORT_EMAIL}`} className={MENU_ITEM}>Contact Us</a>
