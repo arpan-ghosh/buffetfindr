@@ -192,7 +192,7 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
           )}
 
           {/* Interactive filtered list */}
-          <RegionBuffetList buffets={summaries} />
+          <RegionBuffetList buffets={summaries} region={region} />
 
           {/* Related metros in the same region for SEO internal linking */}
           {relatedRegions.length > 0 && (

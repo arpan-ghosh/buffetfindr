@@ -12,6 +12,8 @@ interface Props {
   compact?: boolean;
   distanceMi?: number | null;
   visited?: boolean;
+  /** Shown here because of a sponsored spot. */
+  sponsored?: boolean;
 }
 
 function getScheduleBadge(
@@ -38,6 +40,7 @@ export function RestaurantCard({
   compact,
   distanceMi,
   visited,
+  sponsored,
 }: Props) {
   const open = isOpenNow(r);
   const location = shortLocation(r.address ?? "", r.state);
@@ -69,6 +72,7 @@ export function RestaurantCard({
             />
           )}
           <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
+          {sponsored && <span className="badge absolute top-2 left-2 bg-white text-[var(--text)] shadow-sm">Sponsored</span>}
           {visited && (
             <div className="absolute top-2 right-2">
               <span className="badge bg-green-600/90 text-white shadow-sm backdrop-blur-sm text-[11px] px-2 py-0.5">
@@ -173,6 +177,7 @@ export function RestaurantCard({
 
         {/* Badges row */}
         <div className="flex items-center gap-2 flex-wrap mt-2">
+          {sponsored && <span className="badge border border-[var(--border)] bg-white text-[var(--text)]">Sponsored</span>}
           {r.rating && (
             <div className="flex items-center gap-0.5">
               <Star size={11} className="fill-amber-400 text-amber-400" />

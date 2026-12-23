@@ -180,3 +180,8 @@ CREATE INDEX idx_restaurants_buffet_score ON restaurants (buffet_score DESC);
 --
 --  types (string[]):
 --    ["restaurant", "food", "point_of_interest", "establishment"]
+
+-- ── Sponsored spots (private; /api/sponsored shows only the running ones) ─────
+--
+--  sponsorships: id, place_id, region (key in lib/regions.ts), starts_at, ends_at.
+--  Ending one early moves ends_at to now. Rows are kept as history.

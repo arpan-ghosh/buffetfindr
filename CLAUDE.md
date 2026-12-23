@@ -247,6 +247,13 @@ Tabs: Overview, Inbox (form messages), Listings, Feedback (votes), Traffic, Sugg
 - Changing an address does not move the map pin (`lat`/`lng`) or change `state`.
 - During a database outage the site serves the `web/data` files, which don't contain corrections.
 
+### Sponsored spots
+`/admin` → Listings → open a restaurant → **Start free 60-day spot**. It ends by itself; **End now** stops it early. The Listings tab shows every spot with its views and clicks.
+
+- Rows live in the private `sponsorships` table, never in `restaurants` (which is public and cached 30 days). `/api/sponsored` gives the running ones; admin changes purge its tag, and the browser checks `ends_at`, so a spot ends on time without a purge.
+- `lib/sponsored.ts` moves a sponsor to the top of a list it is already in: up to 3 per metro, taking turns daily, always labeled "Sponsored", never past a filter and never while searching. On the "All" map it needs to be zoomed in to about one metro. It must not touch scores, votes or Verified (`/for-restaurants` promises that).
+- Website only: the iOS app doesn't show spots.
+
 ### Deployment
 The Vercel project's **Root Directory is `web`**, so `git push` to `main` auto-builds and deploys the *committed* tree. Commit before you expect something to ship.
 

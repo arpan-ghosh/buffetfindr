@@ -189,7 +189,7 @@ export default async function SuburbPage({
             <ChevronRight size={18} className="group-hover:translate-x-0.5 transition-transform flex-shrink-0" />
           </Link>
 
-          <RegionBuffetList buffets={summaries} />
+          <RegionBuffetList buffets={summaries} region={region} />
 
           {siblingSuburbs.length > 0 && (
             <section className="mt-10 pt-6 border-t border-[var(--border)]">

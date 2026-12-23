@@ -17,6 +17,8 @@ import { REGION_DEFS, REGION_KEYS } from "@/lib/regions";
 import { REGION_META } from "@/lib/region-meta";
 import { trackFilter, useTrackSearch } from "@/lib/analytics";
 import { recordEvent } from "@/lib/record-event";
+import { MAX_SPAN, pinSponsors } from "@/lib/sponsored";
+import { useSponsors } from "@/lib/use-sponsors";
 import type { MapBounds, RestaurantSummary, RestaurantWithDetails } from "@/lib/types";
 
 const RestaurantMap = dynamic(
@@ -339,6 +341,18 @@ export default function Home() {
     return sorted;
   }, [mapRestaurants, area, sortBy, distances]);
 
+  // Sponsored spots go first in a chosen metro, or on the "All" map once it's zoomed in to
+  // about one. Never while searching: someone looking for a name should get that name first.
+  const sponsors = useSponsors();
+  const { rows: listed, pinned } = useMemo(() => {
+    const local = state !== "all" || (area !== null && area.north - area.south <= MAX_SPAN);
+    return pinSponsors(displayRestaurants, search || !local ? [] : sponsors, state === "all" ? null : state);
+  }, [displayRestaurants, sponsors, search, state, area]);
+
+  // Cards added in front leave the strip snapped to the old first card, hiding the new ones.
+  const pinnedKey = [...pinned].join();
+  useEffect(() => { if (pinnedKey) cardScrollRef.current?.scrollTo({ left: 0 }); }, [pinnedKey]);
+
   const sharedFilterProps = {
     state,
     confidence,
@@ -519,13 +533,14 @@ export default function Home() {
             ) : (
               <div className="flex-1 overflow-y-auto px-4 pb-8 pt-1">
                 <div className="flex flex-col gap-2 max-w-2xl mx-auto">
-                  {displayRestaurants.map(r => (
+                  {listed.map(r => (
                     <RestaurantCard
                       key={r.place_id}
                       restaurant={r}
                       selected={selected === r.place_id}
                       distanceMi={distances?.[r.place_id] ?? null}
                       visited={visitedIds.has(r.place_id)}
+                      sponsored={pinned.has(r.place_id)}
                       onClick={() => handleSelect(r.place_id)}
                     />
                   ))}
@@ -576,13 +591,14 @@ export default function Home() {
                     <Loader2 size={20} className="animate-spin text-brand-500" />
                   </div>
                 ) : (
-                  displayRestaurants.slice(0, 20).map(r => (
+                  listed.slice(0, 20).map(r => (
                     <div key={r.place_id} style={{ scrollSnapAlign: "start" }}>
                       <RestaurantCard
                         restaurant={r}
                         selected={selected === r.place_id}
                         distanceMi={distances?.[r.place_id] ?? null}
                         visited={visitedIds.has(r.place_id)}
+                        sponsored={pinned.has(r.place_id)}
                         compact
                         onClick={() => handleSelect(r.place_id)}
                       />

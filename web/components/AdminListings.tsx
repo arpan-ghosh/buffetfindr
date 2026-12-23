@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ChevronLeft, ExternalLink, Lock, LockOpen, Search } from "lucide-react";
 import { WEEKDAYS, formatDays, scheduleFromDays } from "@/lib/buffet-days";
 import { sameValue, type EditableField } from "@/lib/corrections";
+import { AdminSponsored } from "./AdminSponsored";
 
 interface ListingSummary {
   place_id: string;
@@ -137,6 +138,7 @@ export function AdminListings({ target, onSignedOut }: { target: ListingTarget; 
           <ChevronLeft size={16} /> Back to search
         </button>
         {banners}
+        <AdminSponsored placeId={open.listing.place_id} onSignedOut={onSignedOut} />
         <EditForm key={version} listing={open.listing} busy={busy} onSave={save} footer={error && banners} />
         <History entries={open.history} />
       </div>
@@ -155,6 +157,7 @@ export function AdminListings({ target, onSignedOut }: { target: ListingTarget; 
         </button>
       </form>
       {banners}
+      {!results && <AdminSponsored onOpen={id => void run(() => load(id))} onSignedOut={onSignedOut} />}
       {results?.listings.length === 0 && (
         <p className={`${CARD} text-center text-sm text-[var(--muted)]`}>No restaurants match.</p>
       )}

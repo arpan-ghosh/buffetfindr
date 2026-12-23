@@ -126,3 +126,14 @@ export const adminLoginAttempts = pgTable("admin_login_attempts", {
   attempts:     integer("attempts").notNull().default(0),
   window_start: timestamp("window_start", { withTimezone: true }).notNull().defaultNow(),
 });
+
+/** PRIVATE: sponsored spots, past and present. /api/sponsored shows only which are running. */
+export const sponsorships = pgTable("sponsorships", {
+  id:         serial("id").primaryKey(),
+  place_id:   text("place_id").notNull(),
+  region:     text("region").notNull(),            // key in lib/regions.ts, set when it starts
+  starts_at:  timestamp("starts_at", { withTimezone: true }).notNull().defaultNow(),
+  ends_at:    timestamp("ends_at", { withTimezone: true }).notNull(), // moved up when ended early
+}, (t) => [
+  index("idx_sponsorships_ends").on(t.ends_at),
+]);

@@ -138,8 +138,8 @@ export default function ForRestaurantsPage() {
         <section className="rounded-2xl border border-[var(--border)] bg-white p-6 sm:p-8">
           <h2 className="text-2xl font-bold">Ask to join our free 60-day pilot</h2>
           <p className="mt-3 text-base leading-relaxed text-[#3D1F0A]">
-            We&rsquo;re planning a small test: a spot at the top of your metro area&rsquo;s list. It isn&rsquo;t live yet.
-            We&rsquo;re asking restaurants first, to see who&rsquo;d like to try it.
+            We&rsquo;re running a small test: a spot at the top of your metro area&rsquo;s list on our website.
+            If a few restaurants have one, they take turns being first.
           </p>
           <ul className="mt-4 space-y-3 text-base leading-relaxed text-[#3D1F0A]">
             <Item>Free for 60 days, starting when your spot goes live</Item>

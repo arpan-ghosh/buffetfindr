@@ -1,6 +1,6 @@
 import { revalidatePath } from "next/cache";
 import { invalidateByTag } from "@vercel/functions";
-import { RESTAURANTS_TAG } from "./cache";
+import { RESTAURANTS_TAG, SPONSORED_TAG } from "./cache";
 
 /** Without this API on Vercel, invalidateByTag quietly does nothing. */
 function hasPurgeApi(): boolean {
@@ -8,6 +8,22 @@ function hasPurgeApi(): boolean {
     Symbol.for("@vercel/request-context")
   ];
   return Boolean(ctx?.get?.()?.purge);
+}
+
+async function purgeTag(tag: string) {
+  if (process.env.VERCEL && !hasPurgeApi()) throw new Error("Vercel purge API unavailable");
+  await invalidateByTag(tag);
+}
+
+/** After a sponsored spot starts or ends. False if visitors may see the old answer for a day. */
+export async function purgeSponsored(): Promise<boolean> {
+  try {
+    await purgeTag(SPONSORED_TAG);
+    return true;
+  } catch (err) {
+    console.warn("[admin] spot saved, but the cache was not purged:", err instanceof Error ? err.message : err);
+    return false;
+  }
 }
 
 /**
@@ -19,8 +35,7 @@ export async function purgeRestaurant(placeId: string): Promise<boolean> {
   try {
     revalidatePath(`/restaurant/${placeId}`);
     revalidatePath("/buffets", "layout");
-    if (process.env.VERCEL && !hasPurgeApi()) throw new Error("Vercel purge API unavailable");
-    await invalidateByTag(RESTAURANTS_TAG);
+    await purgeTag(RESTAURANTS_TAG);
     return true;
   } catch (err) {
     console.warn("[admin] saved, but the cache was not purged:", err instanceof Error ? err.message : err);

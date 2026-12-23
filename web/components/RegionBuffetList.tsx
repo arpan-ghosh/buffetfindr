@@ -4,6 +4,8 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { Star, MapPin, ChevronRight, Search } from "lucide-react";
 import { trackFilter, useTrackSearch } from "@/lib/analytics";
+import { pinSponsors } from "@/lib/sponsored";
+import { useSponsors } from "@/lib/use-sponsors";
 import type { RestaurantSummary } from "@/lib/types";
 import { shortLocation, isOpenNow } from "@/lib/utils";
 
@@ -17,7 +19,7 @@ const SCHEDULE_BADGE: Record<string, { label: string; className: string }> = {
   DISCONTINUED: { label: "Discontinued", className: "bg-red-50 text-red-700" },
 };
 
-export function RegionBuffetList({ buffets }: { buffets: RestaurantSummary[] }) {
+export function RegionBuffetList({ buffets, region }: { buffets: RestaurantSummary[]; region: string }) {
   const [query, setQuery] = useState("");
   const [verifiedOnly, setVerifiedOnly] = useState(false);
   const [openOnly, setOpenOnly] = useState(false);
@@ -62,6 +64,13 @@ export function RegionBuffetList({ buffets }: { buffets: RestaurantSummary[] }) 
     }
     return sorted;
   }, [buffets, query, verifiedOnly, openOnly, schedule, showDiscontinued, sortBy, openMap]);
+
+  // Not while searching: someone looking for a name should get that name first.
+  const sponsors = useSponsors();
+  const { rows, pinned } = useMemo(
+    () => pinSponsors(filtered, query.trim() ? [] : sponsors, region),
+    [filtered, query, sponsors, region],
+  );
 
   useTrackSearch(query, filtered.length, "region_list", !verifiedOnly && !openOnly && !schedule);
 
@@ -176,7 +185,7 @@ export function RegionBuffetList({ buffets }: { buffets: RestaurantSummary[] }) 
         </div>
       ) : (
         <div className="flex flex-col gap-3">
-          {filtered.map(r => {
+          {rows.map(r => {
             const location = shortLocation(r.address ?? "", r.state);
             const open = openMap[r.place_id];
             const sched = r.buffet_schedule ? SCHEDULE_BADGE[r.buffet_schedule] : null;
@@ -222,6 +231,7 @@ export function RegionBuffetList({ buffets }: { buffets: RestaurantSummary[] }) 
                   </div>
 
                   <div className="flex items-center gap-1.5 mt-2 flex-wrap">
+                    {pinned.has(r.place_id) && <span className="badge border border-[var(--border)] bg-white text-[var(--text)]">Sponsored</span>}
                     {open === true && <span className="badge-open">Open Now</span>}
                     {open === false && <span className="badge-closed">Closed</span>}
                     {sched && (
