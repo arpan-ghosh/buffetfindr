@@ -35,6 +35,8 @@ export async function purgeRestaurant(placeId: string): Promise<boolean> {
   try {
     revalidatePath(`/restaurant/${placeId}`);
     revalidatePath("/buffets", "layout");
+    revalidatePath(`/v2/restaurant/${placeId}`);
+    revalidatePath("/v2/buffets", "layout");
     await purgeTag(RESTAURANTS_TAG);
     return true;
   } catch (err) {
