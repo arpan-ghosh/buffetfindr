@@ -98,7 +98,7 @@ export function AdminFeedback({ days, onDays, onSignedOut, onOpenListing, refres
         ]}
       />
       <p className="text-xs leading-relaxed text-[#6F5140]">
-        Votes are anonymous, and one person can vote more than once: changing or undoing a vote adds another one. Treat them as a hint, not
+        Votes are anonymous. Since Dec 22, 2026, changing or undoing a vote replaces it; before that, each tap added another one, so older totals run high. Votes from browsers signed in here aren’t counted. Treat them as a hint, not
         proof, especially when there are only a few. Totals below are for all time.
       </p>
 

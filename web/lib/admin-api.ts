@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import type { NeonQueryFunction } from "@neondatabase/serverless";
 import { checkAdminRequest } from "@/lib/admin-auth";
 import { getSql } from "@/lib/db";
+import { INTERNAL_COOKIE, internalCookie } from "@/lib/internal";
 
 export const PERIODS = [7, 30, 90] as const;
 
@@ -17,7 +18,9 @@ export async function withAdmin(req: NextRequest, work: (sql: Sql) => Promise<Ne
   const sql = getSql();
   if (!sql) return adminJson({ error: "Database not configured." }, 503);
   try {
-    return await work(sql);
+    const res = await work(sql);
+    res.cookies.set(INTERNAL_COOKIE, "1", internalCookie); // also covers sessions from before this existed
+    return res;
   } catch (err) {
     console.error(`[admin] ${req.method} ${req.nextUrl.pathname} failed:`, err instanceof Error ? err.message : err);
     return adminJson({ error: "The database didn't answer. Please try again." }, 500);

@@ -37,7 +37,7 @@ export function AdminTraffic({ days, onDays, onSignedOut, onOpenListing, refresh
       <ErrorNote>{error}</ErrorNote>
       <p className="text-xs leading-relaxed text-[#6F5140]">
         {data.firstDay ? `Counted since ${formatDay(data.firstDay, true)}; earlier days show 0.` : "Nothing counted yet. Counting starts when this dashboard goes live."}{" "}
-        These are actions, not different people, and your own visits count too. Known bots are left out, and some browsers block counting, so treat the
+        These are actions, not different people, and visits from browsers that have signed in here aren’t counted. Known bots are left out, and some browsers block counting, so treat the
         numbers as close, not exact. The iPhone app isn&rsquo;t included. Vercel&rsquo;s Analytics page has visitor estimates and older data.
       </p>
 

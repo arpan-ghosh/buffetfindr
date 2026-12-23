@@ -46,14 +46,17 @@ export function FeedbackButtons({ placeId }: Props) {
     else      localStorage.removeItem(`vote_${placeId}`);
 
     try {
-      await fetch("/api/feedback", {
+      const res = await fetch("/api/feedback", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ place_id: placeId, vote: v, previous: prev }),
       });
+      if (!res.ok) throw new Error("not saved");
     } catch {
       // Revert on failure
       setMyVote(prev);
+      if (prev) localStorage.setItem(`vote_${placeId}`, prev);
+      else      localStorage.removeItem(`vote_${placeId}`);
       setVotes(cur => {
         const reverted = { ...cur };
         if (next) reverted[next] = Math.max(0, reverted[next] - 1);

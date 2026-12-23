@@ -3,6 +3,7 @@ import {
   ADMIN_COOKIE, SESSION_SECONDS, adminMode, createSession, isSameOrigin, loginKey, verifyLogin,
 } from "@/lib/admin-auth";
 import { adminJson } from "@/lib/admin-api";
+import { INTERNAL_COOKIE, internalCookie } from "@/lib/internal";
 import { getSql } from "@/lib/db";
 
 // Wrong passwords are limited per network address, never site-wide: a stranger guessing can
@@ -48,6 +49,7 @@ export async function POST(req: NextRequest) {
 
   const res = adminJson({ ok: true });
   res.cookies.set(ADMIN_COOKIE, createSession(), cookie(SESSION_SECONDS));
+  res.cookies.set(INTERNAL_COOKIE, "1", internalCookie);
   return res;
 }
 

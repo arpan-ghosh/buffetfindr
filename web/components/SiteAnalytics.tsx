@@ -3,9 +3,10 @@
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { Analytics } from "@vercel/analytics/next";
+import { isInternalBrowser } from "@/lib/internal";
 import { recordEvent } from "@/lib/record-event";
 
-/** Vercel Web Analytics plus our own page counts. Admin pages are left out of both. */
+/** Vercel Web Analytics plus our own page counts. Admin pages and the owner's browsers are left out of both. */
 export function SiteAnalytics() {
   const pathname = usePathname();
 
@@ -16,5 +17,5 @@ export function SiteAnalytics() {
     if (section === "buffets" && key) recordEvent({ event: "region_view", region: key });
   }, [pathname]);
 
-  return <Analytics beforeSend={e => (new URL(e.url).pathname.startsWith("/admin") ? null : e)} />;
+  return <Analytics beforeSend={e => (new URL(e.url).pathname.startsWith("/admin") || isInternalBrowser() ? null : e)} />;
 }

@@ -1,6 +1,10 @@
 import { NextRequest, NextResponse } from "next/server";
 import fs from "fs";
 import path from "path";
+import { getSql } from "@/lib/db";
+import { INTERNAL_COOKIE } from "@/lib/internal";
+import { PLACE_ID } from "@/lib/site-events";
+import { isVote, saveVote, type Vote } from "@/lib/votes";
 
 const FILE = path.join(process.cwd(), "data", "feedback.json");
 const USE_DB = !!process.env.DATABASE_URL;
@@ -26,23 +30,19 @@ async function dbGet(ids: string[]): Promise<Votes> {
   return result;
 }
 
-async function dbVote(placeId: string, vote: "up" | "down") {
-  const { neon } = await import("@neondatabase/serverless");
-  const sql = neon(process.env.DATABASE_URL!);
-  await sql`
-    INSERT INTO restaurant_feedback (place_id, vote)
-    VALUES (${placeId}, ${vote})
-  `;
-  const rows = await sql`
-    SELECT vote, COUNT(*)::int AS cnt
-    FROM restaurant_feedback
-    WHERE place_id = ${placeId}
-    GROUP BY vote
-  `;
-  const counts = { up: 0, down: 0 };
-  for (const r of rows as { vote: string; cnt: number }[])
-    counts[r.vote as "up" | "down"] = r.cnt;
-  return counts;
+// Best effort against a script changing the totals: each server instance counts separately,
+// in memory only. The address is never stored.
+const WINDOW_MS = 10 * 60 * 1000;
+const MAX_PER_WINDOW = 30;
+let windowStart = 0;
+const hits = new Map<string, number>();
+
+function tooMany(ip: string): boolean {
+  const now = Date.now();
+  if (now - windowStart > WINDOW_MS || hits.size > 5000) { hits.clear(); windowStart = now; }
+  const n = (hits.get(ip) ?? 0) + 1;
+  hits.set(ip, n);
+  return n > MAX_PER_WINDOW;
 }
 
 // ── File helpers (local dev only) ─────────────────────────────────────────────
@@ -74,17 +74,20 @@ export async function GET(req: NextRequest) {
 }
 
 export async function POST(req: NextRequest) {
-  const { place_id, vote, previous } = await req.json() as {
-    place_id: string;
-    vote: "up" | "down";
-    previous?: "up" | "down" | null;
-  };
-  if (!place_id || !["up", "down"].includes(vote))
+  const body = await req.json().catch(() => null);
+  const place_id: unknown = body?.place_id;
+  const vote: unknown = body?.vote;
+  const previous: Vote | null = isVote(body?.previous) ? body.previous : null;
+  if (typeof place_id !== "string" || !PLACE_ID.test(place_id) || !isVote(vote))
     return NextResponse.json({ error: "Invalid" }, { status: 400 });
 
   if (USE_DB) {
-    const counts = await dbVote(place_id, vote);
-    return NextResponse.json(counts);
+    // The owner's own browser: answer as usual, save nothing.
+    if (req.cookies.get(INTERNAL_COOKIE)?.value === "1")
+      return NextResponse.json((await dbGet([place_id]))[place_id] ?? { up: 0, down: 0 });
+    if (tooMany(req.headers.get("x-forwarded-for")?.split(",")[0].trim() || "unknown"))
+      return NextResponse.json({ error: "Too many votes. Please try again later." }, { status: 429 });
+    return NextResponse.json(await saveVote(getSql()!, place_id, vote, previous));
   }
 
   const all = fileLoad();

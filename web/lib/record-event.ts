@@ -1,3 +1,4 @@
+import { isInternalBrowser } from "@/lib/internal";
 import { MAX_BATCH, safeQuery, type EventBatch, type EventItem } from "@/lib/site-events";
 
 // Counts are collected in memory and sent in one request when the visitor leaves or switches
@@ -18,7 +19,8 @@ function flush() {
   }
 }
 
-const hidden = () => typeof window === "undefined" || window.location.pathname.startsWith("/admin");
+const hidden = () =>
+  typeof window === "undefined" || window.location.pathname.startsWith("/admin") || isInternalBrowser();
 
 function afterAdd() {
   if (!listening) {

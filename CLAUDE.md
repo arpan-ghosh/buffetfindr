@@ -233,6 +233,8 @@ Tabs: Overview, Inbox (form messages), Listings, Feedback (votes), Traffic, Sugg
 - **Every admin route** must start with `withAdmin` (`lib/admin-api.ts`) or `checkAdminRequest`; both also block changes from other sites. `/admin` is noindex and deliberately not in `robots.txt`, the sitemap or any public page.
 - **Messages**: `/api/contact` saves to the private `contact_messages` table first, then tries Resend. No public route may read it.
 - **Traffic**: `lib/record-event.ts` sends one beacon per visit to `/api/events`, which adds to `analytics_daily` (totals per day, US Eastern). Never store an IP, user agent, cookie, ID or location. Counting something new means updating `app/privacy/page.tsx` in the same deploy.
+- **Not counting ourselves**: signing in sets the `bf_internal` cookie (`lib/internal.ts`, one year, kept after sign-out). Browsers with it send no visits, clicks or searches, and their votes are not saved. It is per browser and per domain; the iOS app has no equivalent.
+- **Votes** (`lib/votes.ts`): changing or undoing a vote takes the previous one back. Rows from before Dec 22, 2026 include repeat taps.
 - **Search words** go to `search_terms_daily` only if `safeQuery` (`lib/site-events.ts`) allows them, are shown from 3 searches up, and are deleted after 90 days: with every saved visit, and daily by `/api/cron/retention` (`web/vercel.json`).
 
 ### Correcting a listing (owner corrections)

@@ -1,6 +1,7 @@
 import { NextRequest } from "next/server";
 import { isSameOrigin } from "@/lib/admin-auth";
 import { getSql } from "@/lib/db";
+import { INTERNAL_COOKIE } from "@/lib/internal";
 import { REGION_DEFS } from "@/lib/regions";
 import { deleteExpired } from "@/lib/retention";
 import { cleanBatch, looksLikeBot } from "@/lib/site-events";
@@ -25,6 +26,7 @@ function tooMany(ip: string): boolean {
 /** Always answers 204: the visitor's browser has nothing to do about a count that wasn't kept. */
 export async function POST(req: NextRequest) {
   const done = new Response(null, { status: 204, headers: { "Cache-Control": "no-store" } });
+  if (req.cookies.get(INTERNAL_COOKIE)?.value === "1") return done; // the owner's own browser
   if (!isSameOrigin(req) || looksLikeBot(req.headers.get("user-agent"))) return done;
   if (tooMany(req.headers.get("x-forwarded-for")?.split(",")[0].trim() || "unknown")) return done;
 
