@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.buffetfindr.com"),
   title: "BuffetFindr — Find Verified Indian Buffets Across US, Canada, UK & Singapore",
   description:
-    "Map and compare 2,500+ verified Indian and South Asian buffet restaurants across 67 metro areas in the US, Canada, UK & Singapore. Filter by Daily, Weekend-Only, and Weekday lunch buffets with hours, ratings, and directions.",
+    "Map and compare 2,500+ verified Indian and South Asian buffet restaurants across 68 metro areas in the US, Canada, UK & Singapore. Filter by Daily, Weekend-Only, and Weekday lunch buffets with hours, ratings, and directions.",
   keywords: [
     "indian buffet",
     "indian buffet near me",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "BuffetFindr — Find Verified Indian Buffets Across US, Canada, UK & Singapore",
     description:
-      "Map and compare 2,500+ Indian & South Asian buffet restaurants across 67 metro areas in the US, Canada, UK & Singapore, tagged by Daily vs. Weekend-Only schedules.",
+      "Map and compare 2,500+ Indian & South Asian buffet restaurants across 68 metro areas in the US, Canada, UK & Singapore, tagged by Daily vs. Weekend-Only schedules.",
     url: "https://www.buffetfindr.com",
     siteName: "BuffetFindr",
     type: "website",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "BuffetFindr — Find Verified Indian Buffets Across US, Canada, UK & Singapore",
     description:
-      "2,500+ Indian & South Asian buffet restaurants across 67 US, Canada, UK & Singapore metros — with verified scores, Daily vs. Weekend schedules, hours, and maps.",
+      "2,500+ Indian & South Asian buffet restaurants across 68 US, Canada, UK & Singapore metros — with verified scores, Daily vs. Weekend schedules, hours, and maps.",
   },
   // "./" is each page's own path. A fixed URL here is inherited by every page that doesn't
   // set one, which told search engines the blog and privacy pages were copies of the home page.

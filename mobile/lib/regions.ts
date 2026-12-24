@@ -33,6 +33,7 @@ export const REGIONS: RegionDef[] = [
   // ── Northeast ──
   { key: "boston",     label: "Boston",       hint: "Massachusetts",               group: "Northeast", lat: 42.36, lng: -71.06,  delta: 0.7, aliases: ["ma", "cambridge"] },
   { key: "ct",         label: "Connecticut",  hint: "Hartford, New Haven & Stamford", group: "Northeast", lat: 41.52, lng: -72.85, delta: 1.2, aliases: ["ct", "hartford", "new haven", "stamford", "norwalk"] },
+  { key: "nh",         label: "New Hampshire", hint: "Manchester, Nashua, Salem & Hanover", group: "Northeast", lat: 43.15, lng: -71.50, delta: 1.5, aliases: ["nh", "new hampshire", "manchester", "nashua", "salem", "concord", "hanover", "portsmouth"] },
   { key: "nyc",        label: "NYC",          hint: "New York City & Long Island", group: "Northeast", lat: 40.73, lng: -73.95,  delta: 0.6, aliases: ["ny", "new york", "manhattan", "queens", "brooklyn"] },
   { key: "upstateny",  label: "Upstate NY",   hint: "Buffalo, Rochester, Syracuse & Albany", group: "Northeast", lat: 42.90, lng: -76.50, delta: 3.5, aliases: ["ny", "new york", "buffalo", "rochester", "syracuse", "albany", "ithaca"] },
   { key: "nj",         label: "New Jersey",   hint: "Edison, Jersey City & more",  group: "Northeast", lat: 40.45, lng: -74.35,  delta: 1.2, aliases: ["nj", "newark", "iselin"] },

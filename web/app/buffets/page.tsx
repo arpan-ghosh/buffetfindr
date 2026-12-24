@@ -12,13 +12,13 @@ import { jsonLdHtml } from "@/lib/json-ld";
 export const revalidate = 2592000; // 30 days (ISR); admin changes and deployments refresh sooner
 
 export const metadata: Metadata = {
-  title: "Indian Buffets by City — 67 US, Canada, UK & Singapore Metro Areas | BuffetFindr",
+  title: "Indian Buffets by City — 68 US, Canada, UK & Singapore Metro Areas | BuffetFindr",
   description:
-    "Browse verified Indian and South Asian buffet restaurants across 67 metro areas in the US, Canada, UK & Singapore. Compare daily, weekend, and weekday lunch buffets with hours, ratings, and maps.",
+    "Browse verified Indian and South Asian buffet restaurants across 68 metro areas in the US, Canada, UK & Singapore. Compare daily, weekend, and weekday lunch buffets with hours, ratings, and maps.",
   openGraph: {
-    title: "Indian Buffets by City — 67 US, Canada, UK & Singapore Metro Areas | BuffetFindr",
+    title: "Indian Buffets by City — 68 US, Canada, UK & Singapore Metro Areas | BuffetFindr",
     description:
-      "Browse 2,500+ Indian buffet restaurants across 67 US, Canada, UK & Singapore metro areas with schedules, ratings, and interactive maps.",
+      "Browse 2,500+ Indian buffet restaurants across 68 US, Canada, UK & Singapore metro areas with schedules, ratings, and interactive maps.",
     type: "website",
     siteName: "BuffetFindr",
   },

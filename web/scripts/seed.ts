@@ -81,7 +81,7 @@ async function seedFile(file: string, label: string, total: { n: number }) {
 async function seed() {
   const all = ["maryland", "virginia", "dc", "massachusetts", "new_york", "philadelphia", "new_jersey", "illinois", "washington", "los_angeles", "dallas", "houston", "miami", "atlanta", "bay_area", "phoenix", "columbus", "cincinnati", "cleveland",
     "austin", "san_antonio", "san_diego", "sacramento", "las_vegas", "detroit", "minneapolis", "denver", "tampa", "orlando", "charlotte", "raleigh",
-    "indianapolis", "pittsburgh", "portland", "st_louis", "kansas_city", "nashville", "salt_lake_city", "connecticut",
+    "indianapolis", "pittsburgh", "portland", "st_louis", "kansas_city", "nashville", "salt_lake_city", "connecticut", "new_hampshire",
     "milwaukee", "jacksonville", "central_valley", "upstate_ny", "new_orleans", "oklahoma_city",
     "louisville", "memphis", "omaha", "tucson", "albuquerque", "birmingham",
     "toronto", "vancouver", "calgary", "edmonton", "ottawa", "montreal", "winnipeg",
