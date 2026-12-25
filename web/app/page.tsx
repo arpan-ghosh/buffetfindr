@@ -442,9 +442,14 @@ export default function Home() {
           <button
             onClick={() => { setChatOpen(true); setChatUsed(true); }}
             aria-label="Ask about buffets"
-            className="flex items-center gap-1 rounded-full border border-[var(--border)] bg-white px-2.5 py-1.5 text-xs font-semibold text-[var(--text)] shadow-sm hover:bg-gray-50 transition-colors"
+            // The header has no room on phones, so there it floats: under the header over the map,
+            // and bottom-right over the list, whose filters sit where the map would be.
+            className={`${
+              view === "map" ? "absolute top-full right-4" : "fixed bottom-6 right-4"
+            } sm:static flex h-11 w-11 sm:h-auto sm:w-auto items-center justify-center gap-1 rounded-full border border-[var(--border)] bg-white sm:px-2.5 sm:py-1.5 text-xs font-semibold text-[var(--text)] shadow-md sm:shadow-sm hover:bg-gray-50 transition-colors`}
           >
-            <MessageCircle size={13} className="text-brand-500" /> <span className="hidden sm:inline">Ask</span>
+            <MessageCircle className="h-5 w-5 sm:h-[13px] sm:w-[13px] text-brand-500" />
+            <span className="hidden sm:inline">Ask</span>
           </button>
         )}
 

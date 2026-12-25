@@ -91,14 +91,15 @@ export const lookupPublic: net.LookupFunction = (hostname, options, callback) =>
   });
 };
 
-const request: Transport = (url, signal) =>
+/** The real download. Only tests pass another `lookup`, to reach a server on this machine. */
+export const httpTransport = (lookup: net.LookupFunction = lookupPublic): Transport => (url, signal) =>
   new Promise((resolve, reject) => {
     const client = url.protocol === "https:" ? https : http;
     const req = client.get(
       url,
       {
         agent: false, // no pooled sockets: every connection goes through the lookup check
-        lookup: lookupPublic,
+        lookup,
         signal,
         headers: { "User-Agent": USER_AGENT, Accept: "text/html,text/plain", "Accept-Encoding": "identity" },
       },
@@ -123,6 +124,8 @@ const request: Transport = (url, signal) =>
     );
     req.on("error", reject);
   });
+
+const request = httpTransport();
 
 function decode({ headers, body }: RawResponse): string {
   const encoding = headers["content-encoding"];

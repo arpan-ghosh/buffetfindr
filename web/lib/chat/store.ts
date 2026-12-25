@@ -53,7 +53,8 @@ export function neonStore(databaseUrl: string): Store {
   const together = async (statements: [string, unknown[]][]) =>
     (await sql.transaction(
       statements.map(([text, values]) => sql(text, values)),
-      { fetchOptions: { cache: "no-store" } },
+      // takeBudget counts after taking its lock, so each statement must see what others committed.
+      { isolationLevel: "ReadCommitted", fetchOptions: { cache: "no-store" } },
     )) as Record<string, unknown>[][];
 
   return {

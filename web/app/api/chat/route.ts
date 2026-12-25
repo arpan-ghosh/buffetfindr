@@ -3,12 +3,12 @@
 //                                                        into the knowledge store if needed
 //
 // Spending: every paid step is counted in the database before it happens (lib/chat/answer.ts).
-// If the database, the role or a counter is unavailable, nothing is spent.
+// If the database, the Azure settings or a counter is unavailable, nothing is spent.
 import { createHmac } from "node:crypto";
 import { answerQuestion, warm, type Deps } from "@/lib/chat/answer";
-import { awsCredentials, roleIsInOurAccount } from "@/lib/chat/aws";
-import { converseStream } from "@/lib/chat/bedrock";
+import { accessToken, azureConfig, streamChat } from "@/lib/chat/azure";
 import { limits, MAX_HISTORY, MAX_HISTORY_CHARS, MAX_QUESTION } from "@/lib/chat/config";
+import { ModelError } from "@/lib/chat/model";
 import { searchProvider } from "@/lib/chat/search";
 import { neonStore } from "@/lib/chat/store";
 import type { ChatSource, Turn } from "@/lib/chat/types";
@@ -118,7 +118,8 @@ export async function POST(request: Request) {
   if (tooMany(`${kind}:${ip}`, PER_MINUTE[kind])) return fail(429, "Slow down a little and try again in a minute.");
 
   const databaseUrl = process.env.DATABASE_URL;
-  if (!databaseUrl || !roleIsInOurAccount(process.env.CHAT_ROLE_ARN)) {
+  const azure = azureConfig();
+  if (!databaseUrl || !azure) {
     return fail(503, "Chat isn't switched on yet.");
   }
 
@@ -141,7 +142,7 @@ export async function POST(request: Request) {
     const deps: Deps = {
       store,
       model: async function* (modelRequest) {
-        yield* converseStream(await awsCredentials(oidc), modelRequest, request.signal);
+        yield* streamChat(azure, await accessToken(azure, oidc), modelRequest, request.signal);
       },
       readSite,
       search: searchProvider(),
@@ -165,6 +166,8 @@ export async function POST(request: Request) {
     return streamed(reply.text, reply.sources);
   } catch (error) {
     console.error("[chat] failed:", (error as Error)?.name, (error as Error)?.message);
+    if (error instanceof ModelError && error.kind === "busy") return fail(429, "Chat is busy. Try again in a minute.");
+    if (error instanceof ModelError && error.kind === "refused") return fail(400, "I can't help with that one.");
     return fail(502, "Chat isn't available right now. Try again in a moment.");
   }
 }

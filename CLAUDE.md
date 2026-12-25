@@ -300,6 +300,9 @@ Check results with `vercel ls`; a failed Git build shows as `Error` there with t
 | `app/privacy/page.tsx` | Privacy policy at `/privacy` |
 | `components/RestaurantMap.tsx` | Google Maps with 🍛 pins, pans on region change |
 | `components/RestaurantDetail.tsx` | Right-side detail panel |
+| `app/api/chat/route.ts` | Chat: checks, rate limits, streaming (see "Chat") |
+| `lib/chat/` | Chat logic: `answer.ts` (flow), `azure.ts` (model), `store.ts` (SQL), `website.ts` (reader) |
+| `components/RestaurantChat.tsx` | "Ask about this place" box |
 | `components/FilterBar.tsx` | All/DMV/Boston/NYC + Verified/Likely pills |
 | `components/FeedbackButtons.tsx` | Thumbs up/down with vote counts |
 | `components/SubmitRestaurantModal.tsx` | User submission form |
@@ -357,6 +360,33 @@ Dynamic page routes need `generateStaticParams` (returning `[]`), or Next render
 ## Saved thumbnails (`web/scripts/cache-thumbnails.mjs`)
 
 `npm run thumbs` (Node 22) shows what is left and sends nothing to Google; `npm run thumbs -- --max N` downloads up to N first photos into the public `thumbnails` bucket (Neon Object Storage, declared in `web/neon.ts`) and lists them in `web/data/thumbs.json`. `next.config.ts` rewrites `/thumbs/:file` to the bucket so Vercel's CDN caches it. `/api/photo` redirects to a saved copy (photo index 0) before calling Google, for web and iOS alike. Images are not committed to git; commit `thumbs.json` after a download so the site uses them. Google's terms do not allow storing photos; the owner chose to accept that risk (Dec 2026). Never run the download without the owner's approval.
+
+---
+
+## Chat ("Ask about this place")
+
+**Off** unless `NEXT_PUBLIC_CHAT_ENABLED=1` (UI) and `DATABASE_URL` plus the four `CHAT_AZURE_*` settings (API) are set. It is web only.
+
+**How a question is answered** (`lib/chat/answer.ts`): a saved answer, else the listing plus `restaurant_facts`; only if the model says that is not enough, the restaurant's own website is read (or a search provider, none is configured), saved for 14 days, and the model is asked again. Opening a restaurant reads its website ahead of time.
+
+**Data rule:** the chat tables hold only `place_id` from Google. Never write Google Places content (name, address, hours, rating, reviews) into them. For the same reason only answers written from web text alone are cached. A search provider must set `keepDays` to what its terms allow (Bing/Web IQ: 0).
+
+**Model:** Azure (Microsoft Foundry), `gpt-oss-120b`, or `gpt-6-luna` by changing the deployment. Signed in by exchanging the Vercel OIDC token for a managed identity's token: no key or secret. Never give the site an admin service principal. The provider is one function (`lib/chat/model.ts`); an Amazon Bedrock one is in the git history.
+
+**Caps** (counted in Postgres before each paid step; if counting fails nothing is spent; env var, 0 = off):
+
+| Setting | Default |
+|---|---|
+| `CHAT_DAILY_CALLS` / `CHAT_MONTHLY_CALLS` | 200 / 3000 model calls |
+| `CHAT_DAILY_SITE_READS` / `CHAT_MONTHLY_SITE_READS` | 200 / 3000 |
+| `CHAT_DAILY_SEARCHES` / `CHAT_MONTHLY_SEARCHES` | 30 / 500 |
+| `CHAT_VISITOR_DAILY_QUESTIONS` / `CHAT_VISITOR_DAILY_WARMS` | 30 / 60 |
+
+Also 700 output tokens per call, and the deployment's tokens-per-minute capacity in `infra/chat/main.bicep`. Budgets do not work on Azure sponsorship subscriptions, which become pay-as-you-go when the credits end; the metric alerts do work.
+
+**Setting up** (none of it done yet): `npm run db:migrate` (tables in `drizzle/0002_chat.sql`), then `infra/chat/deploy.sh`, then enable OIDC in the Vercel project, set the env vars in Production and redeploy.
+
+**Tests:** `npm test` (no network). The SQL and API tests also need a throwaway Postgres on 127.0.0.1 that lets user `test` in: `CHAT_TEST_PG_PORT=<port> npm test`.
 
 ---
 

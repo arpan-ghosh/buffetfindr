@@ -1,17 +1,10 @@
 // Settings for the restaurant chat. Server only.
 
-/** The only AWS account the chat may use. A role in any other account is refused. */
-export const AWS_ACCOUNT = "652185430563";
-export const AWS_REGION = "us-east-1";
-
-/** Cheapest open-weight model on Bedrock that fits; infra/chat/chat.yaml grants this one only. */
-export const MODEL_ID = process.env.CHAT_MODEL_ID || "openai.gpt-oss-20b-1:0";
-
 export const MAX_QUESTION = 300;
 /** Earlier messages sent with a follow-up question, and how much of each. */
 export const MAX_HISTORY = 4;
 export const MAX_HISTORY_CHARS = 600;
-/** Output cap per model call. gpt-oss counts its reasoning against this too. */
+/** Output cap per model call. A reasoning model's thinking counts against this too. */
 export const MAX_OUTPUT_TOKENS = 700;
 
 /** How long text read from a restaurant's own website is kept, then read again. */

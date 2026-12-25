@@ -127,7 +127,7 @@ export function RestaurantChat({ placeId, name, className }: Props) {
       </div>
 
       {messages.length > 0 && (
-        <div ref={log} aria-live="polite" className="flex flex-col gap-2 max-h-72 overflow-y-auto mb-3">
+        <div ref={log} aria-live="polite" className="flex flex-col gap-2 max-h-72 overflow-y-auto mb-3 -mr-3 pr-3">
           {messages.map((m, i) => (
             <div
               key={i}

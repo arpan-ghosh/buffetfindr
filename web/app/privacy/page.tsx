@@ -84,8 +84,8 @@ export default function PrivacyPage() {
           {CHAT_ENABLED && (
             <SubSection title="Chat Questions">
               <p>
-                If you ask the chat a question, it is sent to our server and to Amazon Web Services
-                (Amazon Bedrock) to write an answer. We do not keep the text of your question. We may
+                If you ask the chat a question, it is sent to our server and to Microsoft Azure (which
+                runs the AI model) to write an answer. We do not keep the text of your question. We may
                 keep an answer, filed under a one-way fingerprint of the question, to reuse it for the
                 same question. To stop abuse we count requests using a scrambled form of your IP address
                 that changes every day and is deleted within a few days. Please don&rsquo;t type personal

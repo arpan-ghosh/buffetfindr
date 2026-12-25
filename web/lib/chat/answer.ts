@@ -6,7 +6,7 @@
 // Every model call, website read and search is counted in the database first.
 import { createHash } from "node:crypto";
 import { cityFromAddress, todayName } from "@/lib/utils";
-import type { CallModel } from "./bedrock";
+import type { CallModel } from "./model";
 import { SITE_FACT_DAYS, SITE_RETRY_HOURS, type Limits } from "./config";
 import { LOOKUP, listingText, messages, pageText, systemPrompt, untrusted } from "./prompt";
 import type { SearchProvider } from "./search";
