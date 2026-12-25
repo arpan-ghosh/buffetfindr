@@ -1,4 +1,4 @@
-import { pgTable, serial, text, real, integer, boolean, jsonb, timestamp, index, smallint } from "drizzle-orm/pg-core";
+import { pgTable, serial, text, real, integer, boolean, jsonb, timestamp, index, smallint, primaryKey } from "drizzle-orm/pg-core";
 
 export const restaurants = pgTable("restaurants", {
   id:               serial("id").primaryKey(),
@@ -54,4 +54,52 @@ export const restaurantSubmissions = pgTable("restaurant_submissions", {
   notes:        text("notes"),
   status:       text("status").default("pending"),
   submitted_at: timestamp("submitted_at", { withTimezone: true }).defaultNow(),
+});
+
+// ── Chat ────────────────────────────────────────────────────────────────────
+// Only place_id comes from Google in these tables. Do not add Google Places content
+// (name, address, hours, rating, reviews): its terms do not allow storing it.
+
+/** Text read from a restaurant's own website (or a search provider that permits keeping it). */
+export const restaurantFacts = pgTable("restaurant_facts", {
+  id:          serial("id").primaryKey(),
+  place_id:    text("place_id").notNull(),
+  source_type: text("source_type").notNull(),     // "website" | "search"
+  source_url:  text("source_url").notNull(),
+  title:       text("title"),
+  content:     text("content").notNull(),
+  fetched_at:  timestamp("fetched_at", { withTimezone: true }).defaultNow().notNull(),
+  expires_at:  timestamp("expires_at", { withTimezone: true }).notNull(),
+}, (t) => [
+  index("idx_restaurant_facts_place").on(t.place_id),
+  index("idx_restaurant_facts_expires").on(t.expires_at),
+]);
+
+/** Who may fetch next: one attempt per restaurant (and search query) until retry_after. */
+export const restaurantLookups = pgTable("restaurant_lookups", {
+  place_id:    text("place_id").notNull(),
+  kind:        text("kind").notNull(),            // "website" | "search"
+  lookup_key:  text("lookup_key").notNull(),      // "" or a hash of the search query
+  retry_after: timestamp("retry_after", { withTimezone: true }).notNull(),
+  busy_until:  timestamp("busy_until", { withTimezone: true }).notNull(),  // in the future while a fetch runs
+}, (t) => [
+  primaryKey({ columns: [t.place_id, t.kind, t.lookup_key] }),
+]);
+
+/** Answers written from web text alone, reused for the same question. */
+export const chatAnswers = pgTable("chat_answers", {
+  place_id:     text("place_id").notNull(),
+  question_key: text("question_key").notNull(),   // hash; the question itself is not kept
+  answer:       text("answer").notNull(),
+  sources:      jsonb("sources").notNull(),
+  expires_at:   timestamp("expires_at", { withTimezone: true }).notNull(),
+}, (t) => [
+  primaryKey({ columns: [t.place_id, t.question_key] }),
+]);
+
+/** Spending counters, per day, month and visitor. */
+export const chatUsage = pgTable("chat_usage", {
+  id:         text("id").primaryKey(),            // e.g. "model:day:2026-12-25"
+  calls:      integer("calls").notNull(),
+  expires_at: timestamp("expires_at", { withTimezone: true }).notNull(),
 });

@@ -9,6 +9,7 @@ import { HoursRows, OpenBadge } from "@/components/LiveHours";
 import { regionFor, ALL_REGION_FILES } from "@/lib/regions";
 import { snapshotBuffets } from "@/lib/snapshot";
 import { TrackedOutboundLink } from "@/components/TrackedOutboundLink";
+import { RestaurantChat } from "@/components/RestaurantChat";
 import { keepBriefly } from "@/lib/cache";
 
 export const revalidate = 2592000; // 30 days (ISR); admin changes and deployments refresh sooner
@@ -290,6 +291,8 @@ export default async function RestaurantPage({ params }: { params: Promise<{ pla
               <p className="text-xs text-[var(--muted)] mt-0.5">{r.state === "SG" ? city : `${city}, ${REGION_LABELS[r.state] ?? r.state}`}</p>
             </div>
           </div>
+
+          <RestaurantChat placeId={r.place_id} name={r.name} />
 
           {/* Hours */}
           {r.hours?.length > 0 && ( // without this, unknown hours read as "Closed" all week

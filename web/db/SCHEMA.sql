@@ -104,3 +104,14 @@ CREATE INDEX idx_restaurants_buffet_score ON restaurants (buffet_score DESC);
 --
 --  types (string[]):
 --    ["restaurant", "food", "point_of_interest", "establishment"]
+
+-- ── Chat tables (drizzle/0002_chat.sql) ───────────────────────────────────────
+--
+-- Only place_id comes from Google here. Never add Google Places content (name,
+-- address, hours, rating, reviews) to these tables: its terms do not allow storing it.
+--
+--  restaurant_facts    text read from a restaurant's own website, with source_url,
+--                      fetched_at and expires_at (14 days); expired rows are deleted
+--  restaurant_lookups  one fetch attempt per restaurant (or search query) until retry_after
+--  chat_answers        answers written from web text alone, keyed by a hash of the question
+--  chat_usage          spending counters per day, month and visitor

@@ -12,7 +12,8 @@
     "db:seed": "tsx scripts/seed.ts",
     "analyze:dmv": "tsx scripts/analyze-dmv.ts",
     "analyze:backfill": "tsx scripts/backfill-schedules.ts",
-    "thumbs": "node --env-file-if-exists=.env.local scripts/cache-thumbnails.mjs"
+    "thumbs": "node --env-file-if-exists=.env.local scripts/cache-thumbnails.mjs",
+    "test": "tsx --test tests/chat/*.test.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.98.0",
@@ -23,6 +24,8 @@
     "@neon/env": "^2.1.31",
     "@neondatabase/serverless": "^0.10.0",
     "@react-google-maps/api": "^2.20.3",
+    "@smithy/core": "^3.43.3",
+    "@smithy/signature-v4": "^5.7.6",
     "@tailwindcss/typography": "^0.5.19",
     "@vercel/analytics": "^2.0.1",
     "@vercel/functions": "^4.0.7",

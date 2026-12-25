@@ -5,7 +5,8 @@ export const metadata: Metadata = {
   description: "Privacy policy for the BuffetFindr app and website.",
 };
 
-const LAST_UPDATED = "December 22, 2026";
+const CHAT_ENABLED = process.env.NEXT_PUBLIC_CHAT_ENABLED === "1";
+const LAST_UPDATED = CHAT_ENABLED ? "December 25, 2026" : "December 22, 2026";
 const CONTACT_EMAIL = "arpanghosh95@gmail.com";
 
 export default function PrivacyPage() {
@@ -79,6 +80,19 @@ export default function PrivacyPage() {
               This data never leaves your device and is deleted if you uninstall the app.
             </p>
           </SubSection>
+
+          {CHAT_ENABLED && (
+            <SubSection title="Chat Questions">
+              <p>
+                If you ask the chat a question, it is sent to our server and to Amazon Web Services
+                (Amazon Bedrock) to write an answer. We do not keep the text of your question. We may
+                keep an answer, filed under a one-way fingerprint of the question, to reuse it for the
+                same question. To stop abuse we count requests using a scrambled form of your IP address
+                that changes every day and is deleted within a few days. Please don&rsquo;t type personal
+                information into the chat.
+              </p>
+            </SubSection>
+          )}
 
           <SubSection title="Usage Data">
             <p>

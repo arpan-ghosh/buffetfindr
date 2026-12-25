@@ -12,6 +12,7 @@ import { TrackedOutboundLink } from "./TrackedOutboundLink";
 import type { RestaurantWithDetails } from "@/lib/types";
 import { isOpenNow, todayName, photoUrl, cn } from "@/lib/utils";
 import { FeedbackButtons } from "./FeedbackButtons";
+import { RestaurantChat } from "./RestaurantChat";
 
 interface Props {
   /** Opens straight away from the list's summary row; the page swaps in the full row when it arrives. */
@@ -346,6 +347,8 @@ export function RestaurantDetail({ restaurant: r, onClose, onVisitedChange }: Pr
 
                 {/* Community feedback */}
                 <FeedbackButtons placeId={r.place_id} />
+
+                <RestaurantChat key={r.place_id} placeId={r.place_id} name={r.name} />
 
                 {/* Address */}
                 <div className="flex gap-3 items-start">

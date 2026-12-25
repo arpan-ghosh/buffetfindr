@@ -4,11 +4,12 @@ import { useState, useEffect, useCallback, useMemo, useRef } from "react";
 import dynamic from "next/dynamic";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
-import { Map, List, Loader2, Info, X, ChevronLeft, ChevronRight, Globe2 } from "lucide-react";
+import { Map, List, Loader2, Info, X, ChevronLeft, ChevronRight, Globe2, MessageCircle } from "lucide-react";
 import { RestaurantCard } from "@/components/RestaurantCard";
 import { FilterBar, type SortOption } from "@/components/FilterBar";
 import { RestaurantDetail } from "@/components/RestaurantDetail";
 import { SubmitRestaurantModal } from "@/components/SubmitRestaurantModal";
+import { CHAT_ENABLED, RestaurantChat } from "@/components/RestaurantChat";
 import type { MapFocusTarget, UserLocation } from "@/components/RestaurantMap";
 import { distanceMiles } from "@/lib/cluster";
 import { isOpenNow } from "@/lib/utils";
@@ -74,6 +75,8 @@ export default function Home() {
   const [submitOpen, setSubmitOpen] = useState(false);
   const cardScrollRef = useRef<HTMLDivElement>(null);
   const [infoOpen, setInfoOpen]     = useState(false);
+  const [chatOpen, setChatOpen]     = useState(false);
+  const [chatUsed, setChatUsed]     = useState(false); // stays mounted, so closing keeps the conversation
   const [state, setState] = useState("all");
   const [confidence, setConfidence] = useState("");
   const [search, setSearch] = useState("");
@@ -435,6 +438,15 @@ export default function Home() {
         >
           <span className="text-sm leading-none">+</span> Submit
         </button>
+        {CHAT_ENABLED && (
+          <button
+            onClick={() => { setChatOpen(true); setChatUsed(true); }}
+            aria-label="Ask about buffets"
+            className="flex items-center gap-1 rounded-full border border-[var(--border)] bg-white px-2.5 py-1.5 text-xs font-semibold text-[var(--text)] shadow-sm hover:bg-gray-50 transition-colors"
+          >
+            <MessageCircle size={13} className="text-brand-500" /> <span className="hidden sm:inline">Ask</span>
+          </button>
+        )}
 
         {/* View toggle */}
         <div className="flex rounded-xl overflow-hidden border border-[var(--border)] bg-white shadow-sm">
@@ -566,6 +578,25 @@ export default function Home() {
           </motion.div>
         )}
       </AnimatePresence>
+
+      {/* ── General chat sheet ──────────────────────────────────────── */}
+      {chatUsed && (
+        <div className={chatOpen ? "" : "hidden"}>
+          <div className="absolute inset-0 z-30 bg-black/40" onClick={() => setChatOpen(false)} />
+          <div className="absolute bottom-0 left-0 right-0 z-40 mx-auto max-w-lg rounded-t-2xl bg-white px-3 pt-2 pb-6 shadow-2xl max-h-[85dvh] overflow-y-auto">
+            <div className="flex justify-end">
+              <button
+                onClick={() => setChatOpen(false)}
+                aria-label="Close chat"
+                className="p-1.5 rounded-full hover:bg-black/5 text-[var(--muted)] transition-colors"
+              >
+                <X size={16} />
+              </button>
+            </div>
+            <RestaurantChat />
+          </div>
+        </div>
+      )}
 
       {/* ── Info sheet ──────────────────────────────────────────────── */}
       <AnimatePresence>
