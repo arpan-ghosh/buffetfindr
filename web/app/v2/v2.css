@@ -595,6 +595,38 @@ body:has(> .bf) { background: #E3E9E5; }
 }
 @media (min-width: 900px) { .bf-finder .bf-nudge { bottom: 40px; right: 66px; } }
 
+/* ── The chat button and its panel ── */
+.bf-ask-open { position: fixed; z-index: 45; right: 18px; bottom: calc(18px + env(safe-area-inset-bottom)); display: inline-flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 20px; border: 1.5px solid var(--ink); border-radius: 14px 14px 4px 14px; background: var(--turmeric); font-size: 18px !important; font-weight: 700 !important; box-shadow: 0 4px 16px rgb(18 36 27 / .3); }
+.bf-ask-panel { position: fixed; z-index: 45; right: 18px; bottom: calc(18px + env(safe-area-inset-bottom)); width: min(370px, calc(100vw - 36px)); max-height: calc(100dvh - var(--top) - 36px); overflow-y: auto; overscroll-behavior: contain; border: 1.5px solid var(--ink); border-radius: 16px 16px 4px 16px; background: var(--plate); box-shadow: 0 14px 40px rgb(18 36 27 / .28); }
+.bf-ask-panel[hidden] { display: none; }
+.bf-ask-close { position: absolute; z-index: 1; top: 4px; right: 4px; }
+/* The chat box itself is shared with the current site; this is its v2 dress. */
+.bf-ask-panel { --border: var(--line); --text: var(--ink); --muted: var(--soft); --bg: var(--steel-lit); }
+.bf-ask-panel section { border: 0; border-radius: 0; background: transparent; padding: 16px 14px 12px; }
+.bf-ask-panel section > div:first-child { min-height: 24px; padding-right: 40px; }
+.bf-ask-panel .text-sm { font-size: 16px; }
+.bf-ask-panel .text-xs { font-size: 15px; }
+.bf-ask-panel section > p:last-child { font-size: 13px; }
+.bf-ask-panel input { font-size: 16px; } /* smaller text makes iPhones zoom in */
+.bf-ask-panel .text-brand-500 { color: var(--ink); }
+.bf-ask-panel .bg-brand-500 { background-color: var(--ink); }
+.bf-ask-panel button[type="submit"] { min-width: 44px; border: 1.5px solid var(--ink); background: var(--turmeric); color: var(--ink); }
+/* The button owns the corner, so the sponsor invitation sits above it. */
+.bf:has(.bf-ask) .bf-nudge { bottom: calc(82px + env(safe-area-inset-bottom)); }
+@media (min-width: 900px) {
+  /* Left of the map's zoom buttons and credits. */
+  .bf:has(.bf-finder) .bf-ask-open { right: 66px; bottom: 30px; }
+  .bf:has(.bf-ask) .bf-finder .bf-nudge { bottom: 94px; }
+}
+@media (max-width: 899px) {
+  .bf-ask-open { right: 10px; min-height: 50px; padding: 0 16px; }
+  .bf-ask-panel { right: 0; bottom: 0; left: 0; width: auto; max-height: 85dvh; border-width: 1.5px 0 0; border-radius: 16px 16px 0 0; padding-bottom: env(safe-area-inset-bottom); }
+  .bf:has(.bf-ask) .bf-finder .bf-nudge { bottom: calc(76px + env(safe-area-inset-bottom)); }
+  /* Above whatever already fills the bottom: the map's cards, or a restaurant's Directions and Call bar. */
+  .bf:has(.bf-finder.is-map:not(.has-place)) .bf-ask-open { bottom: calc(208px + env(safe-area-inset-bottom)); }
+  .bf:has(.bf-detail, .bf-place-page) .bf-ask-open { bottom: calc(84px + env(safe-area-inset-bottom)); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .bf *, .bf *::before, .bf *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }

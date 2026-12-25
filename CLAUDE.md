@@ -331,6 +331,7 @@ Check results with `vercel ls`; a failed Git build shows as `Error` there with t
 | `app/api/chat/route.ts` | Chat: checks, rate limits, streaming (see "Chat") |
 | `lib/chat/` | Chat logic: `answer.ts` (flow), `azure.ts` (model), `store.ts` (SQL), `website.ts` (reader) |
 | `components/RestaurantChat.tsx` | "Ask about this place" box |
+| `components/v2/AskDock.tsx` | The chat button and panel on every `/v2` page; styled in `app/v2/v2.css` |
 | `components/FilterBar.tsx` | All/DMV/Boston/NYC + Verified/Likely pills |
 | `components/FeedbackButtons.tsx` | Thumbs up/down with vote counts |
 | `components/SubmitRestaurantModal.tsx` | User submission form |
