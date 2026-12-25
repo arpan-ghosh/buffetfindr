@@ -18,6 +18,8 @@ const nextConfig: NextConfig = {
     "/buffets/[region]/[city]/opengraph-image": ["./data/*_buffets.json"],
     "/restaurant/[place_id]": ["./data/*_buffets.json"],
     "/sitemap.xml": ["./data/*_buffets.json"],
+    "/v2/buffets/[region]": ["./data/*_buffets.json"],
+    "/v2/restaurant/[place_id]": ["./data/*_buffets.json"],
   },
   // Saved thumbnails live in Neon's public bucket. Serving them through our own domain
   // lets Vercel's CDN cache them, so Neon is only asked on a cache miss.

@@ -7,13 +7,14 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
+    "test": "tsx --test lib/*.test.ts tests/chat/*.test.ts",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:seed": "tsx scripts/seed.ts",
+    "admin:password": "tsx scripts/admin-password.ts",
     "analyze:dmv": "tsx scripts/analyze-dmv.ts",
     "analyze:backfill": "tsx scripts/backfill-schedules.ts",
-    "thumbs": "node --env-file-if-exists=.env.local scripts/cache-thumbnails.mjs",
-    "test": "tsx --test tests/chat/*.test.ts"
+    "thumbs": "node --env-file-if-exists=.env.local scripts/cache-thumbnails.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.98.0",

@@ -226,6 +226,34 @@ npm run db:migrate    # apply migrations to Neon
 npm run db:seed       # upsert all web/data/*.json into Neon
 ```
 
+### Admin dashboard (`/admin`)
+Tabs: Overview, Inbox (form messages), Listings, Feedback (votes), Traffic, Suggested (submissions). Works on both domains; each has its own login cookie.
+
+- **Login**: `ADMIN_USERNAME` + `ADMIN_PASSWORD_HASH` (`npm run admin:password` makes the hash; redeploy after setting them). Once both are valid, `ADMIN_SECRET` stops working. Sessions last 7 days, signed with a key made from those two values, so a new password signs everyone out. 5 tries per address per 15 minutes (`admin_login_attempts`).
+- **Every admin route** must start with `withAdmin` (`lib/admin-api.ts`) or `checkAdminRequest`; both also block changes from other sites. `/admin` is noindex and deliberately not in `robots.txt`, the sitemap or any public page.
+- **Messages**: `/api/contact` saves to the private `contact_messages` table first, then tries Resend. No public route may read it.
+- **Traffic**: `lib/record-event.ts` sends one beacon per visit to `/api/events`, which adds to `analytics_daily` (totals per day, US Eastern). Never store an IP, user agent, cookie, ID or location. Counting something new means updating `app/privacy/page.tsx` in the same deploy.
+- **Not counting ourselves**: signing in sets the `bf_internal` cookie (`lib/internal.ts`, one year, kept after sign-out). Browsers with it send no visits, clicks or searches, and their votes are not saved. It is per browser and per domain; the iOS app has no equivalent.
+- **Votes** (`lib/votes.ts`): changing or undoing a vote takes the previous one back. Rows from before Dec 22, 2026 include repeat taps.
+- **Search words** go to `search_terms_daily` only if `safeQuery` (`lib/site-events.ts`) allows them, are shown from 3 searches up, and are deleted after 90 days: with every saved visit, and daily by `/api/cron/retention` (`web/vercel.json`).
+
+### Correcting a listing (owner corrections)
+`/admin` → **Listings** tab → search by name, city or place_id → edit → Save. The site refreshes right away. Tick "The restaurant confirmed these buffet days and hours" only when it did: that sets `owner_confirmed_at`, and the exact days and hours are public only while it is set.
+
+- **Locks**: every corrected field is added to `restaurants.owner_locked`, and confirming also locks the buffet fields and `is_buffet`. `db:seed`, `/api/analyze-schedule`, `analyze:backfill` and `analyze:dmv` keep locked values; `is_buffet` also protects score and confidence. Any new script that writes to `restaurants` must respect locks. Unlock a field by tapping its lock.
+- **`restaurants` is public** (the API returns whole rows, minus `owner_locked`). Price, contact details and notes go only in the private `restaurant_corrections` table, which is also the log of old and new values. No public route may read it.
+- **Code**: rules in `web/lib/corrections.ts`, the one-statement save and log in `web/lib/save-correction.ts`, `PATCH /api/admin` (`edit_restaurant`), `GET /api/admin/listings`. `npm test` (in `web/`) covers the rules.
+- "Open Now" is worked out from the `hours` text, not `hours_periods`; the edit form writes both.
+- Changing an address does not move the map pin (`lat`/`lng`) or change `state`.
+- During a database outage the site serves the `web/data` files, which don't contain corrections.
+
+### Sponsored spots
+`/admin` → Listings → open a restaurant → **Start free 60-day spot**. It ends by itself; **End now** stops it early. The Listings tab shows every spot with its views and clicks.
+
+- Rows live in the private `sponsorships` table, never in `restaurants` (which is public and cached 30 days). `/api/sponsored` gives the running ones; admin changes purge its tag, and the browser checks `ends_at`, so a spot ends on time without a purge.
+- `lib/sponsored.ts` moves a sponsor to the top of a list it is already in: up to 3 per metro, taking turns daily, always labeled "Sponsored", never past a filter and never while searching. On the "All" map it needs to be zoomed in to about one metro. It must not touch scores, votes or Verified (`/for-restaurants` promises that).
+- Website only: the iOS app doesn't show spots.
+
 ### Deployment
 The Vercel project's **Root Directory is `web`**, so `git push` to `main` auto-builds and deploys the *committed* tree. Commit before you expect something to ship.
 
@@ -306,9 +334,10 @@ Check results with `vercel ls`; a failed Git build shows as `Error` there with t
 | `components/FilterBar.tsx` | All/DMV/Boston/NYC + Verified/Likely pills |
 | `components/FeedbackButtons.tsx` | Thumbs up/down with vote counts |
 | `components/SubmitRestaurantModal.tsx` | User submission form |
-| `db/schema.ts` | Drizzle schema: restaurants, restaurant_feedback, restaurant_submissions |
+| `db/schema.ts` | Drizzle schema: restaurants, restaurant_feedback, restaurant_submissions, restaurant_corrections (private) |
 | `db/SCHEMA.sql` | Human-readable schema reference with annotations |
-| `scripts/seed.ts` | Loads web/data/*.json → Neon (upserts; also updates `state` on conflict) |
+| `scripts/seed.ts` | Loads web/data/*.json → Neon (upserts; also updates `state` on conflict; keeps fields in `owner_locked`) |
+| `components/AdminListings.tsx` | Admin "Listings" tab: search and correct a listing |
 | `app/api/photo/route.ts` | Proxies Google Places photos — key stays server-side |
 
 ### Color theme (Indian palette)
@@ -384,7 +413,7 @@ Dynamic page routes need `generateStaticParams` (returning `[]`), or Next render
 
 Also 700 output tokens per call, and the deployment's tokens-per-minute capacity in `infra/chat/main.bicep`. Budgets do not work on Azure sponsorship subscriptions, which become pay-as-you-go when the credits end; the metric alerts do work.
 
-**Setting up** (none of it done yet): `npm run db:migrate` (tables in `drizzle/0002_chat.sql`), then `infra/chat/deploy.sh`, then enable OIDC in the Vercel project, set the env vars in Production and redeploy.
+**Live setup** (2026-12-25): the Azure resources from `infra/chat/deploy.sh` are in resource group `buffetfindr-chat` (account `buffetfindr-chat-c0777f`, model `gpt-oss-120b`, cost alerts to engineering@communityai.tech). The tables come from `drizzle/0005_chat.sql` (`npm run db:migrate`). The chat shows only when `NEXT_PUBLIC_CHAT_ENABLED=1` in Vercel Production, next to the four `CHAT_AZURE_*` values; to switch it off, remove that variable and redeploy.
 
 **Tests:** `npm test` (no network). The SQL and API tests also need a throwaway Postgres on 127.0.0.1 that lets user `test` in: `CHAT_TEST_PG_PORT=<port> npm test`.
 
@@ -488,5 +517,5 @@ Tools: `scrape_buffets`, `get_buffet_results`, `check_scrape_status`
 - [ ] AdMob ads (free app monetization) — requires `react-native-google-mobile-ads` + ATT consent
 - [ ] Android app (Google Play) — Expo already configured for Android, just needs Play Console setup
 - [x] Expand to 49 US metros (all 49 full-grid scraped, paginated to 3 pages/query, seeded, and schedule-classified — 1,802 unique buffets)
-- [ ] Admin dashboard to review/approve user submissions
+- [x] Admin dashboard (`/admin`)
 - [ ] Weekly email digest of new buffets

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SUPPORT_EMAIL } from "@/lib/contact";
 
 export const metadata: Metadata = {
   title: "Privacy Policy — BuffetFindr",
@@ -7,7 +8,6 @@ export const metadata: Metadata = {
 
 const CHAT_ENABLED = process.env.NEXT_PUBLIC_CHAT_ENABLED === "1";
 const LAST_UPDATED = CHAT_ENABLED ? "December 25, 2026" : "December 22, 2026";
-const CONTACT_EMAIL = "arpanghosh95@gmail.com";
 
 export default function PrivacyPage() {
   return (
@@ -59,6 +59,17 @@ export default function PrivacyPage() {
             </p>
           </SubSection>
 
+          <SubSection title="Restaurant Owners and Emails">
+            <p>
+              If you email us or send us a form, for example to correct a listing or ask about a sponsored spot, we receive
+              your email address and whatever you include, such as your name, role, phone number and
+              restaurant details. Messages sent with the form on our website are saved in our private
+              database, with our notes on how we handled them, and may also be emailed to us. We may also keep business contact details for restaurants we contact,
+              taken from public sources or given to us by the restaurant, along with notes of our
+              conversations and any request not to be contacted.
+            </p>
+          </SubSection>
+
           <SubSection title="Buffet Feedback (Votes)">
             <p>
               When you vote &ldquo;Yes, buffet confirmed&rdquo; or &ldquo;No buffet&rdquo; on a restaurant, we store an
@@ -78,6 +89,10 @@ export default function PrivacyPage() {
             </ul>
             <p className="mt-2">
               This data never leaves your device and is deleted if you uninstall the app.
+            </p>
+            <p className="mt-2">
+              The website keeps the same two things in your browser, and remembers for 90 days if you
+              closed our message for restaurant owners. Clearing your browser&rsquo;s site data removes them.
             </p>
           </SubSection>
 
@@ -102,12 +117,26 @@ export default function PrivacyPage() {
               Visitors are told apart by a hash of the request that is discarded after 24 hours.
             </p>
             <p className="mt-2">
-              We also record a few actions on the website: tapping Directions, Call or Website
-              (with the restaurant&rsquo;s ID and city), changing filters, and searching. For a
-              search we record which search box was used and how many results it found. Only when
-              a search finds nothing do we also record the words searched for, so we can tell
-              which places we are missing. Words containing numbers or an @ sign, and longer
-              phrases, are left out. Please don&rsquo;t type personal information into a search box.
+              We also record a few actions on the website with Vercel: tapping Directions, Call or
+              Website (with the restaurant&rsquo;s ID and city), changing filters, and searching. For
+              a search we record which search box was used and how many results it found, and the
+              words searched for if it found nothing.
+            </p>
+            <p className="mt-2">
+              Separately, we keep our own daily totals in our database: how many times pages,
+              restaurants and metro areas were viewed, how many times Directions, Call and Website
+              were tapped for each restaurant, how many searches were made, and how often each word or
+              phrase was searched for. These are counts only. They are not linked to you, your device,
+              your location or your other activity, and we do not store your IP address or a visitor ID with them.
+            </p>
+            <p className="mt-2">
+              Searches containing numbers or an @ sign, and longer phrases, are left out of the words
+              we record in both places. In our own totals we look only at words searched for several
+              times, and we delete them after 90 days. Please don&rsquo;t type personal information into a search box.
+            </p>
+            <p className="mt-2">
+              To block spam and automated traffic, our server briefly checks the IP address and
+              browser type of requests like these. We do not save them with your message, vote or search.
             </p>
             <p className="mt-2">
               The mobile app does not currently use analytics or crash reporting tools.
@@ -120,9 +149,19 @@ export default function PrivacyPage() {
             <li><strong>Location:</strong> Center the map on your current position. Never stored or shared.</li>
             <li><strong>Submissions:</strong> Review and potentially add new restaurants to the database. Submissions are moderated before going live.</li>
             <li><strong>Votes:</strong> Calculate community-verified buffet confidence scores shown on restaurant listings.</li>
+            <li><strong>Owner contact details:</strong> Reply to you, correct listings, tell restaurants about BuffetFindr and sponsored spots, and honor requests not to be contacted. Listing details you send, such as buffet hours, may be published.</li>
           </ul>
           <p className="mt-3">
             We do not sell, rent, or share any data with third parties for marketing purposes.
+            Emails are handled by our email providers.
+          </p>
+        </Section>
+
+        <Section title="Sponsored Listings">
+          <p>
+            We plan to offer restaurants sponsored spots, which will be clearly labeled
+            &ldquo;Sponsored.&rdquo; Sponsorship affects where a restaurant appears. It does not change
+            ratings, votes or Verified status, and we do not give sponsors personal information about visitors.
           </p>
         </Section>
 
@@ -164,8 +203,11 @@ export default function PrivacyPage() {
           <p>
             Restaurant submissions are retained indefinitely to build the database.
             Anonymous vote counts are retained indefinitely.
+            Daily usage totals are retained indefinitely, except the words searched for, which are deleted after 90 days.
             On-device data is retained until you delete the app.
-            We do not retain any personal information.
+            We keep emails, form messages and owner contact details for as long as we need them to manage listings
+            and our relationship with the restaurant, or until you ask us to delete them. If you ask us
+            not to contact you, we keep a record of that so we can honor it.
           </p>
         </Section>
 
@@ -173,14 +215,15 @@ export default function PrivacyPage() {
           <p>
             BuffetFindr is rated 4+ and is suitable for all ages. We do not knowingly collect
             personal information from children under 13. The app does not require account
-            creation and does not collect any personally identifiable information.
+            creation.
           </p>
         </Section>
 
         <Section title="Your Rights">
           <p>
-            Since we do not collect personally identifiable information, there is no personal
-            data to access, correct, or delete. If you submitted a restaurant and want it
+            You can browse BuffetFindr without giving us your name or email. If you have emailed us,
+            or we have contacted your restaurant, you can ask us to show you, correct or delete the
+            contact details we hold, or to stop contacting you. If you submitted a restaurant and want it
             removed, contact us at the email below and we will remove it promptly.
           </p>
         </Section>
@@ -188,8 +231,8 @@ export default function PrivacyPage() {
         <Section title="California Privacy Rights (CCPA)">
           <p>
             BuffetFindr does not sell personal information. California residents have the right
-            to know what personal information is collected — in our case, none that is linked
-            to an individual.
+            to know what personal information is collected, and to ask us to correct or delete it.
+            What we collect is described above; contact us at the email below to make a request.
           </p>
         </Section>
 
@@ -206,8 +249,8 @@ export default function PrivacyPage() {
             Questions about this privacy policy? Contact us at:
           </p>
           <p className="mt-2">
-            <a href={`mailto:${CONTACT_EMAIL}`} className="text-[#C94A1F] font-semibold">
-              {CONTACT_EMAIL}
+            <a href={`mailto:${SUPPORT_EMAIL}`} className="text-[#C94A1F] font-semibold">
+              {SUPPORT_EMAIL}
             </a>
           </p>
           <p className="mt-1 text-sm text-[#8C6B55]">
@@ -220,7 +263,8 @@ export default function PrivacyPage() {
       {/* Footer */}
       <div className="border-t border-[#EDE0D4] mt-12">
         <div className="max-w-3xl mx-auto px-6 py-6 text-center text-xs text-[#8C6B55]">
-          © {new Date().getFullYear()} BuffetFindr · <a href="/" className="underline">Home</a>
+          © {new Date().getFullYear()} BuffetFindr · <a href="/" className="underline">Home</a> ·{" "}
+          <a href="/for-restaurants" className="underline">For restaurants</a>
         </div>
       </div>
     </div>

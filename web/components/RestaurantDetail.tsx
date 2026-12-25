@@ -11,6 +11,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { TrackedOutboundLink } from "./TrackedOutboundLink";
 import type { RestaurantWithDetails } from "@/lib/types";
 import { isOpenNow, todayName, photoUrl, cn } from "@/lib/utils";
+import { ConfirmedBuffet, confirmedDays } from "./ConfirmedBuffet";
 import { FeedbackButtons } from "./FeedbackButtons";
 import { RestaurantChat } from "./RestaurantChat";
 
@@ -238,6 +239,10 @@ export function RestaurantDetail({ restaurant: r, onClose, onVisitedChange }: Pr
                       <Loader2 size={10} className="animate-spin" /> Analyzing schedule…
                     </span>
                   );
+                  const buffetDays = confirmedDays(r); // exact, so it replaces the approximate badges
+                  if (buffetDays) return (
+                    <span className="badge bg-green-500 text-white shadow-sm">Buffet {buffetDays}</span>
+                  );
                   if (schedule === "BOTH") return (
                     <span className="badge bg-green-500 text-white shadow-sm">Buffet Daily</span>
                   );
@@ -293,6 +298,8 @@ export function RestaurantDetail({ restaurant: r, onClose, onVisitedChange }: Pr
                     </span>
                   </div>
                 </div>
+
+                <ConfirmedBuffet restaurant={r} />
 
                 {/* Action buttons */}
                 <div className="flex gap-2">

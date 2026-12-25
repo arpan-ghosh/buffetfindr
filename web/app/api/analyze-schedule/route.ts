@@ -19,6 +19,7 @@ import { analyzeBuffetSchedule, PLACE_ID_RE } from "@/lib/analyze-schedule";
 //      left untouched (NULL for a first attempt). A NULL schedule becomes
 //      eligible again after FAILURE_RETRY_HOURS, so a failure is neither
 //      cached as a result for 30 days nor retryable in a tight loop.
+//   6. A schedule locked on the admin page is never analyzed or overwritten.
 //
 // Only POST is exported; Next.js answers every other method with 405.
 
@@ -54,7 +55,7 @@ function ipAllowed(ip: string): boolean {
   return true;
 }
 
-type Reason = "cached" | "recently_attempted" | "in_progress" | "daily_budget_exhausted" | "rate_limited";
+type Reason = "cached" | "locked" | "recently_attempted" | "in_progress" | "daily_budget_exhausted" | "rate_limited";
 
 /** 200 response that spends nothing: whatever the DB has (possibly null) plus why. */
 function skipped(schedule: unknown, reason: Reason) {
@@ -78,6 +79,7 @@ export async function POST(req: NextRequest) {
 
   const rows = await sql`
     SELECT buffet_schedule,
+           ('buffet_schedule' = ANY(owner_locked)) AS locked,
            (buffet_schedule IS NOT NULL
              AND buffet_schedule_fetched_at > NOW() - make_interval(days => ${CACHE_DAYS})) AS fresh,
            (buffet_schedule IS NULL
@@ -94,6 +96,7 @@ export async function POST(req: NextRequest) {
   }
 
   const row = rows[0];
+  if (row.locked) return skipped(row.buffet_schedule, "locked");
   if (row.fresh) return skipped(row.buffet_schedule, "cached");
   if (row.cooling) return skipped(null, "recently_attempted");
   if ((row.used_24h as number) >= DAILY_ANALYSIS_BUDGET) {
@@ -112,6 +115,7 @@ export async function POST(req: NextRequest) {
       UPDATE restaurants
       SET buffet_schedule_fetched_at = NOW()
       WHERE place_id = ${place_id}
+        AND NOT ('buffet_schedule' = ANY(owner_locked))
         AND (
           buffet_schedule_fetched_at IS NULL
           OR buffet_schedule_fetched_at <= NOW() - make_interval(days => ${CACHE_DAYS})
@@ -132,12 +136,19 @@ export async function POST(req: NextRequest) {
   try {
     const result = await analyzeBuffetSchedule(place_id);
 
-    await sql`
+    const saved = await sql`
       UPDATE restaurants
       SET buffet_schedule = ${result.buffet_schedule},
           buffet_schedule_fetched_at = NOW()
       WHERE place_id = ${place_id}
+        AND NOT ('buffet_schedule' = ANY(owner_locked))
+      RETURNING place_id
     `;
+    if (!saved.length) {
+      // Corrected on the admin page while the analysis ran; the correction wins.
+      const [now] = await sql`SELECT buffet_schedule FROM restaurants WHERE place_id = ${place_id}`;
+      return skipped(now?.buffet_schedule, "locked");
+    }
 
     return NextResponse.json({
       buffet_schedule: result.buffet_schedule,

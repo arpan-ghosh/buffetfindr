@@ -40,6 +40,7 @@ async function main() {
     WHERE state IN ('MD', 'VA', 'DC')
       AND is_buffet = true
       AND buffet_schedule_fetched_at IS NULL
+      AND NOT ('buffet_schedule' = ANY(owner_locked))
     ORDER BY buffet_score DESC
   ` as Row[];
 
@@ -58,6 +59,7 @@ async function main() {
         SET buffet_schedule = ${result.buffet_schedule},
             buffet_schedule_fetched_at = NOW()
         WHERE place_id = ${row.place_id}
+          AND NOT ('buffet_schedule' = ANY(owner_locked))
       `;
       processed++;
       results[result.buffet_schedule] = (results[result.buffet_schedule] ?? 0) + 1;

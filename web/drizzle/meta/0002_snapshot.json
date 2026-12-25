@@ -1,93 +1,11 @@
 {
-  "id": "f69b02f7-192a-4a5d-ac9f-0732f2e0d984",
+  "id": "c74a47a5-4525-466b-aba8-df07b8641709",
   "prevId": "70ae3c4e-4fc7-43bb-8247-929f6615fbca",
   "version": "7",
   "dialect": "postgresql",
   "tables": {
-    "public.chat_answers": {
-      "name": "chat_answers",
-      "schema": "",
-      "columns": {
-        "place_id": {
-          "name": "place_id",
-          "type": "text",
-          "primaryKey": false,
-          "notNull": true
-        },
-        "question_key": {
-          "name": "question_key",
-          "type": "text",
-          "primaryKey": false,
-          "notNull": true
-        },
-        "answer": {
-          "name": "answer",
-          "type": "text",
-          "primaryKey": false,
-          "notNull": true
-        },
-        "sources": {
-          "name": "sources",
-          "type": "jsonb",
-          "primaryKey": false,
-          "notNull": true
-        },
-        "expires_at": {
-          "name": "expires_at",
-          "type": "timestamp with time zone",
-          "primaryKey": false,
-          "notNull": true
-        }
-      },
-      "indexes": {},
-      "foreignKeys": {},
-      "compositePrimaryKeys": {
-        "chat_answers_place_id_question_key_pk": {
-          "name": "chat_answers_place_id_question_key_pk",
-          "columns": [
-            "place_id",
-            "question_key"
-          ]
-        }
-      },
-      "uniqueConstraints": {},
-      "policies": {},
-      "checkConstraints": {},
-      "isRLSEnabled": false
-    },
-    "public.chat_usage": {
-      "name": "chat_usage",
-      "schema": "",
-      "columns": {
-        "id": {
-          "name": "id",
-          "type": "text",
-          "primaryKey": true,
-          "notNull": true
-        },
-        "calls": {
-          "name": "calls",
-          "type": "integer",
-          "primaryKey": false,
-          "notNull": true
-        },
-        "expires_at": {
-          "name": "expires_at",
-          "type": "timestamp with time zone",
-          "primaryKey": false,
-          "notNull": true
-        }
-      },
-      "indexes": {},
-      "foreignKeys": {},
-      "compositePrimaryKeys": {},
-      "uniqueConstraints": {},
-      "policies": {},
-      "checkConstraints": {},
-      "isRLSEnabled": false
-    },
-    "public.restaurant_facts": {
-      "name": "restaurant_facts",
+    "public.restaurant_corrections": {
+      "name": "restaurant_corrections",
       "schema": "",
       "columns": {
         "id": {
@@ -102,65 +20,68 @@
           "primaryKey": false,
           "notNull": true
         },
-        "source_type": {
-          "name": "source_type",
-          "type": "text",
+        "old_values": {
+          "name": "old_values",
+          "type": "jsonb",
           "primaryKey": false,
           "notNull": true
         },
-        "source_url": {
-          "name": "source_url",
-          "type": "text",
+        "new_values": {
+          "name": "new_values",
+          "type": "jsonb",
           "primaryKey": false,
           "notNull": true
         },
-        "title": {
-          "name": "title",
+        "buffet_price": {
+          "name": "buffet_price",
           "type": "text",
           "primaryKey": false,
           "notNull": false
         },
-        "content": {
-          "name": "content",
+        "contact_name": {
+          "name": "contact_name",
           "type": "text",
           "primaryKey": false,
-          "notNull": true
+          "notNull": false
         },
-        "fetched_at": {
-          "name": "fetched_at",
+        "contact_email": {
+          "name": "contact_email",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "contact_phone": {
+          "name": "contact_phone",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "source": {
+          "name": "source",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "notes": {
+          "name": "notes",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "created_at": {
+          "name": "created_at",
           "type": "timestamp with time zone",
           "primaryKey": false,
           "notNull": true,
           "default": "now()"
-        },
-        "expires_at": {
-          "name": "expires_at",
-          "type": "timestamp with time zone",
-          "primaryKey": false,
-          "notNull": true
         }
       },
       "indexes": {
-        "idx_restaurant_facts_place": {
-          "name": "idx_restaurant_facts_place",
+        "idx_corrections_place_id": {
+          "name": "idx_corrections_place_id",
           "columns": [
             {
               "expression": "place_id",
-              "isExpression": false,
-              "asc": true,
-              "nulls": "last"
-            }
-          ],
-          "isUnique": false,
-          "concurrently": false,
-          "method": "btree",
-          "with": {}
-        },
-        "idx_restaurant_facts_expires": {
-          "name": "idx_restaurant_facts_expires",
-          "columns": [
-            {
-              "expression": "expires_at",
               "isExpression": false,
               "asc": true,
               "nulls": "last"
@@ -228,58 +149,6 @@
       },
       "foreignKeys": {},
       "compositePrimaryKeys": {},
-      "uniqueConstraints": {},
-      "policies": {},
-      "checkConstraints": {},
-      "isRLSEnabled": false
-    },
-    "public.restaurant_lookups": {
-      "name": "restaurant_lookups",
-      "schema": "",
-      "columns": {
-        "place_id": {
-          "name": "place_id",
-          "type": "text",
-          "primaryKey": false,
-          "notNull": true
-        },
-        "kind": {
-          "name": "kind",
-          "type": "text",
-          "primaryKey": false,
-          "notNull": true
-        },
-        "lookup_key": {
-          "name": "lookup_key",
-          "type": "text",
-          "primaryKey": false,
-          "notNull": true
-        },
-        "retry_after": {
-          "name": "retry_after",
-          "type": "timestamp with time zone",
-          "primaryKey": false,
-          "notNull": true
-        },
-        "busy_until": {
-          "name": "busy_until",
-          "type": "timestamp with time zone",
-          "primaryKey": false,
-          "notNull": true
-        }
-      },
-      "indexes": {},
-      "foreignKeys": {},
-      "compositePrimaryKeys": {
-        "restaurant_lookups_place_id_kind_lookup_key_pk": {
-          "name": "restaurant_lookups_place_id_kind_lookup_key_pk",
-          "columns": [
-            "place_id",
-            "kind",
-            "lookup_key"
-          ]
-        }
-      },
       "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
@@ -511,6 +380,31 @@
           "type": "timestamp with time zone",
           "primaryKey": false,
           "notNull": false
+        },
+        "buffet_days": {
+          "name": "buffet_days",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "buffet_hours": {
+          "name": "buffet_hours",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "owner_confirmed_at": {
+          "name": "owner_confirmed_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "owner_locked": {
+          "name": "owner_locked",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'{}'::text[]"
         },
         "scraped_at": {
           "name": "scraped_at",

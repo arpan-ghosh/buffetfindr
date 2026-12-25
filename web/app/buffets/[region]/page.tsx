@@ -10,6 +10,9 @@ import { REGION_META } from "@/lib/region-meta";
 import { groupSuburbs } from "@/lib/suburbs";
 import { RegionBuffetList } from "@/components/RegionBuffetList";
 import { keepBriefly } from "@/lib/cache";
+import { jsonLdHtml } from "@/lib/json-ld";
+import { SponsorBubble } from "@/components/SponsorBubble";
+import { TryBeta } from "@/components/TryBeta";
 
 export const revalidate = 2592000; // 30 days (ISR); admin changes and deployments refresh sooner
 // None are built up front; each page is cached after its first visit. Without this, Next
@@ -111,8 +114,8 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(itemListLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(breadcrumbLd) }} />
 
       <div className="min-h-dvh bg-[var(--bg)] font-[family-name:var(--font-geist-sans)]">
 
@@ -128,7 +131,9 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
           </Link>
           <span className="text-[var(--border)]">/</span>
           <span className="font-semibold text-[var(--text)] truncate">{config.label}</span>
+          <TryBeta look="header" href={`/v2/buffets/${region}`} />
         </header>
+        <TryBeta look="strip" href={`/v2/buffets/${region}`} />
 
         <div className="max-w-2xl mx-auto px-4 py-8">
 
@@ -191,7 +196,7 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
           )}
 
           {/* Interactive filtered list */}
-          <RegionBuffetList buffets={summaries} />
+          <RegionBuffetList buffets={summaries} region={region} />
 
           {/* Related metros in the same region for SEO internal linking */}
           {relatedRegions.length > 0 && (
@@ -221,10 +226,12 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
           <p className="text-[11px] text-[var(--muted)] text-center mt-8 pb-4">
             Data sourced from Google Places ·{" "}
             <Link href="/buffets" className="underline">All Cities</Link> ·{" "}
+            <Link href="/for-restaurants" className="underline">For restaurants</Link> ·{" "}
             <Link href="/privacy" className="underline">Privacy</Link>
           </p>
         </div>
       </div>
+      <SponsorBubble />
     </>
   );
 }

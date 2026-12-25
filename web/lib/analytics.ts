@@ -1,9 +1,12 @@
 // Custom events for Vercel Web Analytics. Vercel records these only on Pro and Enterprise
 // plans (Hobby ignores them), and Pro allows 2 properties per event — keep it to 2.
-// Custom events do not change the bounce rate.
+// Custom events do not change the bounce rate. Clicks and searches are also counted in our own
+// database for the admin dashboard (lib/record-event.ts).
 
 import { useCallback, useEffect, useRef } from "react";
 import { track } from "@vercel/analytics";
+import { recordEvent, recordSearch } from "@/lib/record-event";
+import { safeQuery } from "@/lib/site-events";
 import { cityFromAddress } from "@/lib/utils";
 
 export type OutboundAction = "directions" | "phone" | "website";
@@ -17,6 +20,7 @@ export interface OutboundTarget {
 export function trackOutbound(action: OutboundAction, { restaurantId, address, state }: OutboundTarget) {
   const city = [cityFromAddress(address ?? ""), state].filter(Boolean).join(", "); // "Houston, TX"
   track(`outbound_${action}_clicked`, { restaurant_id: restaurantId, city: city || null });
+  recordEvent({ event: `click_${action}`, place: restaurantId });
 }
 
 // ── Filters ───────────────────────────────────────────────────────────────────
@@ -40,20 +44,9 @@ const SEARCH_DEBOUNCE_MS = 1200;
 const MIN_SEARCH_LENGTH = 3;
 
 /**
- * Search text safe to store, or null. Anything that could be a phone number, a street
- * address, a postcode, an email or a sentence is left out.
- */
-export function safeQuery(raw: string): string | null {
-  const q = raw.trim().toLowerCase().replace(/\s+/g, " ");
-  if (q.length < MIN_SEARCH_LENGTH || q.length > 40) return null;
-  if (/[\d@]/.test(q) || q.split(" ").length > 4) return null;
-  return q;
-}
-
-/**
  * Records a text search once the user stops typing: `search_submitted` with the number of
  * matches, and for no matches `zero_results_found` with the search text, to show which
- * places people look for that we don't cover.
+ * places people look for that we don't cover. Our own daily counts also keep the words.
  *
  * @param results    matches for `query`, or null while they are still loading
  * @param scope      which search box (and region) was used
@@ -83,6 +76,7 @@ export function useTrackSearch(query: string, results: number | null, scope: str
       if (key === lastSent.current) return;
       lastSent.current = key;
       track("search_submitted", { scope, results });
+      recordSearch(term, results === 0 && reportZero);
       if (results === 0 && reportZero) track("zero_results_found", { scope, query: safeQuery(term) });
     };
     timer.current = setTimeout(flush, SEARCH_DEBOUNCE_MS);

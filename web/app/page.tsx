@@ -4,18 +4,24 @@ import { useState, useEffect, useCallback, useMemo, useRef } from "react";
 import dynamic from "next/dynamic";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
-import { Map, List, Loader2, Info, X, ChevronLeft, ChevronRight, Globe2, MessageCircle } from "lucide-react";
+import { Map, List, Loader2, Menu, X, ChevronLeft, ChevronRight, Globe2, MessageCircle } from "lucide-react";
 import { RestaurantCard } from "@/components/RestaurantCard";
 import { FilterBar, type SortOption } from "@/components/FilterBar";
 import { RestaurantDetail } from "@/components/RestaurantDetail";
+import { SponsorBubble } from "@/components/SponsorBubble";
+import { TryBeta } from "@/components/TryBeta";
 import { SubmitRestaurantModal } from "@/components/SubmitRestaurantModal";
 import { CHAT_ENABLED, RestaurantChat } from "@/components/RestaurantChat";
+import { SUPPORT_EMAIL } from "@/lib/contact";
 import type { MapFocusTarget, UserLocation } from "@/components/RestaurantMap";
 import { distanceMiles } from "@/lib/cluster";
 import { isOpenNow } from "@/lib/utils";
 import { REGION_DEFS, REGION_KEYS } from "@/lib/regions";
 import { REGION_META } from "@/lib/region-meta";
 import { trackFilter, useTrackSearch } from "@/lib/analytics";
+import { recordEvent } from "@/lib/record-event";
+import { MAX_SPAN, pinSponsors } from "@/lib/sponsored";
+import { useSponsors } from "@/lib/use-sponsors";
 import type { MapBounds, RestaurantSummary, RestaurantWithDetails } from "@/lib/types";
 
 const RestaurantMap = dynamic(
@@ -77,6 +83,7 @@ export default function Home() {
   const [infoOpen, setInfoOpen]     = useState(false);
   const [chatOpen, setChatOpen]     = useState(false);
   const [chatUsed, setChatUsed]     = useState(false); // stays mounted, so closing keeps the conversation
+  const [menuOpen, setMenuOpen]     = useState(false);
   const [state, setState] = useState("all");
   const [confidence, setConfidence] = useState("");
   const [search, setSearch] = useState("");
@@ -132,6 +139,10 @@ export default function Home() {
     }
     if (saved.size > 0) setVisitedIds(saved);
   }, []);
+
+  // Usage counts for the admin dashboard: metros picked and restaurants opened, never the location.
+  useEffect(() => { if (state !== "all") recordEvent({ event: "region_view", region: state }); }, [state]);
+  useEffect(() => { if (selected) recordEvent({ event: "listing_view", place: selected }); }, [selected]);
 
   const handleStateChange = useCallback((next: string) => {
     setNearMe(false);
@@ -335,6 +346,18 @@ export default function Home() {
     return sorted;
   }, [mapRestaurants, area, sortBy, distances]);
 
+  // Sponsored spots go first in a chosen metro, or on the "All" map once it's zoomed in to
+  // about one. Never while searching: someone looking for a name should get that name first.
+  const sponsors = useSponsors();
+  const { rows: listed, pinned } = useMemo(() => {
+    const local = state !== "all" || (area !== null && area.north - area.south <= MAX_SPAN);
+    return pinSponsors(displayRestaurants, search || !local ? [] : sponsors, state === "all" ? null : state);
+  }, [displayRestaurants, sponsors, search, state, area]);
+
+  // Cards added in front leave the strip snapped to the old first card, hiding the new ones.
+  const pinnedKey = [...pinned].join();
+  useEffect(() => { if (pinnedKey) cardScrollRef.current?.scrollTo({ left: 0 }); }, [pinnedKey]);
+
   const sharedFilterProps = {
     state,
     confidence,
@@ -415,17 +438,19 @@ export default function Home() {
               {initialLoading ? "Loading…" : buffetsOnly ? `${displayRestaurants.length} buffets near you` : `${displayRestaurants.length} Indian restaurants`}
             </p>
           </div>
-          <button
-            onClick={() => setInfoOpen(true)}
-            aria-label="About this app"
-            className="ml-0.5 p-1 rounded-full text-[var(--muted)] hover:text-[var(--text)] hover:bg-black/5 transition-colors"
-          >
-            <Info size={15} />
-          </button>
         </div>
 
         {/* Right side: cities + submit + view toggle */}
         <div className="flex items-center gap-2">
+        <nav aria-label="About and contact" className="hidden lg:flex items-center rounded-full border border-[var(--border)] bg-white px-1.5 shadow-sm">
+          <button type="button" onClick={() => setInfoOpen(true)} className={NAV_LINK}>About</button>
+          <Link href="/for-restaurants" className={NAV_LINK}>For Restaurants</Link>
+          <a href={`mailto:${SUPPORT_EMAIL}`} className={NAV_LINK}>Contact Us</a>
+        </nav>
+        <TryBeta
+          look="pill"
+          href={state === "all" ? "/v2" : `/v2?region=${state}`}
+        />
         <Link
           href="/buffets"
           className="hidden sm:flex items-center gap-1 rounded-full border border-[var(--border)] bg-white px-3 py-1.5 text-xs font-semibold text-[var(--text)] shadow-sm hover:bg-gray-50 transition-colors"
@@ -434,7 +459,7 @@ export default function Home() {
         </Link>
         <button
           onClick={() => setSubmitOpen(true)}
-          className="flex items-center gap-1 rounded-full border border-[var(--border)] bg-white px-3 py-1.5 text-xs font-semibold text-[var(--text)] shadow-sm hover:bg-gray-50 transition-colors"
+          className="hidden sm:flex items-center gap-1 rounded-full border border-[var(--border)] bg-white px-3 py-1.5 text-xs font-semibold text-[var(--text)] shadow-sm hover:bg-gray-50 transition-colors"
         >
           <span className="text-sm leading-none">+</span> Submit
         </button>
@@ -472,6 +497,37 @@ export default function Home() {
             <List size={13} /> List
           </button>
         </div>
+
+        {/* Phones and tablets: the links that don't fit in the header */}
+        <div className="relative lg:hidden" onKeyDown={e => { if (e.key === "Escape") setMenuOpen(false); }}>
+          <button
+            type="button"
+            onClick={() => setMenuOpen(o => !o)}
+            aria-expanded={menuOpen}
+            aria-controls="site-menu"
+            className="flex items-center gap-1 rounded-full border border-[var(--border)] bg-white px-3 py-1.5 text-xs font-semibold text-[var(--text)] shadow-sm hover:bg-gray-50 transition-colors"
+          >
+            <Menu size={13} /> Menu
+          </button>
+          {menuOpen && (
+            <>
+              <div className="fixed inset-0" onClick={() => setMenuOpen(false)} />
+              <nav
+                id="site-menu"
+                aria-label="Menu"
+                onClick={() => setMenuOpen(false)}
+                className="absolute right-0 top-full mt-2 w-52 overflow-hidden rounded-2xl border border-[var(--border)] bg-white py-1 shadow-xl"
+              >
+                <TryBeta look="menu" href={state === "all" ? "/v2" : `/v2?region=${state}`} />
+                <button type="button" onClick={() => setInfoOpen(true)} className={MENU_ITEM}>About</button>
+                <Link href="/for-restaurants" className={MENU_ITEM}>For Restaurants</Link>
+                <a href={`mailto:${SUPPORT_EMAIL}`} className={MENU_ITEM}>Contact Us</a>
+                <Link href="/buffets" className={`${MENU_ITEM} sm:hidden`}>All {REGION_KEYS.length} Cities</Link>
+                <button type="button" onClick={() => setSubmitOpen(true)} className={`${MENU_ITEM} sm:hidden`}>Submit a Buffet</button>
+              </nav>
+            </>
+          )}
+        </div>
         </div>
       </div>
 
@@ -501,13 +557,14 @@ export default function Home() {
             ) : (
               <div className="flex-1 overflow-y-auto px-4 pb-8 pt-1">
                 <div className="flex flex-col gap-2 max-w-2xl mx-auto">
-                  {displayRestaurants.map(r => (
+                  {listed.map(r => (
                     <RestaurantCard
                       key={r.place_id}
                       restaurant={r}
                       selected={selected === r.place_id}
                       distanceMi={distances?.[r.place_id] ?? null}
                       visited={visitedIds.has(r.place_id)}
+                      sponsored={pinned.has(r.place_id)}
                       onClick={() => handleSelect(r.place_id)}
                     />
                   ))}
@@ -519,6 +576,7 @@ export default function Home() {
                 </div>
               </div>
             )}
+
           </motion.div>
         )}
       </AnimatePresence>
@@ -557,13 +615,14 @@ export default function Home() {
                     <Loader2 size={20} className="animate-spin text-brand-500" />
                   </div>
                 ) : (
-                  displayRestaurants.slice(0, 20).map(r => (
+                  listed.slice(0, 20).map(r => (
                     <div key={r.place_id} style={{ scrollSnapAlign: "start" }}>
                       <RestaurantCard
                         restaurant={r}
                         selected={selected === r.place_id}
                         distanceMi={distances?.[r.place_id] ?? null}
                         visited={visitedIds.has(r.place_id)}
+                        sponsored={pinned.has(r.place_id)}
                         compact
                         onClick={() => handleSelect(r.place_id)}
                       />
@@ -602,6 +661,18 @@ export default function Home() {
           </div>
         </div>
       )}
+
+      {/* Below the header on the map (cards fill the bottom), bottom corner over the list.
+          On phones the floating Ask button takes those spots, so the bubble moves clear of it. */}
+      <SponsorBubble
+        key={view}
+        className={`absolute right-4 z-20 ${
+          view === "map"
+            ? CHAT_ENABLED ? "top-28 sm:top-16" : "top-16"
+            : CHAT_ENABLED ? "bottom-20 sm:bottom-4" : "bottom-4"
+        }`}
+        hidden={!!selected || infoOpen || menuOpen || submitOpen || chatOpen}
+      />
 
       {/* ── Info sheet ──────────────────────────────────────────────── */}
       <AnimatePresence>
@@ -665,9 +736,17 @@ export default function Home() {
 
                 <Section title="Know one we missed?">
                   <p className="text-sm text-[var(--muted)] leading-relaxed">
-                    Tap the <span className="font-semibold text-[var(--text)]">+ Know a buffet we&apos;re missing?</span> button at the bottom of the screen to submit a restaurant. We review all submissions.
+                    Tap <span className="font-semibold text-[var(--text)]">Submit</span> at the top of the screen (on phones, it&apos;s in the Menu) to send us a restaurant. We review all submissions.
                   </p>
                 </Section>
+
+                <Link
+                  href="/for-restaurants"
+                  onClick={() => setInfoOpen(false)}
+                  className="text-xs text-[var(--muted)] underline hover:text-[var(--text)]"
+                >
+                  For restaurants
+                </Link>
               </div>
             </motion.div>
           </>
@@ -677,6 +756,9 @@ export default function Home() {
     </div>
   );
 }
+
+const NAV_LINK = "px-2.5 py-1.5 text-xs font-semibold text-[var(--text)] hover:text-brand-600 transition-colors";
+const MENU_ITEM = "block w-full px-4 py-3 text-left text-sm font-semibold text-[var(--text)] hover:bg-brand-50";
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (

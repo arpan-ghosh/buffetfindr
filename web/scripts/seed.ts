@@ -3,6 +3,9 @@
  * Run after setting DATABASE_URL:
  *   npm run db:seed                  # all states
  *   npm run db:seed -- houston miami # only these states
+ *
+ * Fields locked on the admin page (owner_locked) keep their current value. A column added
+ * to the update list below needs `unlessLocked` too if the admin page can edit it.
  */
 
 import * as fs from "fs";
@@ -10,13 +13,22 @@ import * as path from "path";
 import { neon } from "@neondatabase/serverless";
 import { drizzle } from "drizzle-orm/neon-http";
 import { restaurants } from "../db/schema";
-import { sql } from "drizzle-orm";
+import { sql, type AnyColumn } from "drizzle-orm";
 
 const db = drizzle(neon(process.env.DATABASE_URL!), {
   schema: { restaurants },
 });
 
 const DATA_DIR = path.join(__dirname, "..", "data");
+
+/**
+ * The scraped value, unless `lock` is in the row's owner_locked list, which keeps the
+ * current one (a correction made on the admin page). Undefined leaves the column alone.
+ */
+function unlessLocked(lock: string, column: AnyColumn, scraped: unknown) {
+  if (scraped === undefined) return undefined;
+  return sql`CASE WHEN ${lock} = ANY(${restaurants.owner_locked}) THEN ${column} ELSE excluded.${sql.identifier(column.name)} END`;
+}
 
 async function seedFile(file: string, label: string, total: { n: number }) {
   if (!fs.existsSync(file)) return;
@@ -52,13 +64,13 @@ async function seedFile(file: string, label: string, total: { n: number }) {
         target: restaurants.place_id,
         set: {
           state:             r.state,
-          buffet_score:      r.buffet_score,
-          buffet_confidence: r.buffet_confidence,
+          buffet_score:      unlessLocked("is_buffet", restaurants.buffet_score, r.buffet_score),
+          buffet_confidence: unlessLocked("is_buffet", restaurants.buffet_confidence, r.buffet_confidence),
           buffet_evidence:   r.buffet_evidence,
-          is_buffet:         r.is_buffet,
+          is_buffet:         unlessLocked("is_buffet", restaurants.is_buffet, r.is_buffet),
           rating:            r.rating,
           review_count:      r.review_count,
-          hours:             r.hours,
+          hours:             unlessLocked("hours", restaurants.hours, r.hours),
           updated_at:        sql`now()`,
         },
       });
@@ -69,7 +81,7 @@ async function seedFile(file: string, label: string, total: { n: number }) {
 async function seed() {
   const all = ["maryland", "virginia", "dc", "massachusetts", "new_york", "philadelphia", "new_jersey", "illinois", "washington", "los_angeles", "dallas", "houston", "miami", "atlanta", "bay_area", "phoenix", "columbus", "cincinnati", "cleveland",
     "austin", "san_antonio", "san_diego", "sacramento", "las_vegas", "detroit", "minneapolis", "denver", "tampa", "orlando", "charlotte", "raleigh",
-    "indianapolis", "pittsburgh", "portland", "st_louis", "kansas_city", "nashville", "salt_lake_city", "connecticut",
+    "indianapolis", "pittsburgh", "portland", "st_louis", "kansas_city", "nashville", "salt_lake_city", "connecticut", "new_hampshire",
     "milwaukee", "jacksonville", "central_valley", "upstate_ny", "new_orleans", "oklahoma_city",
     "louisville", "memphis", "omaha", "tucson", "albuquerque", "birmingham",
     "toronto", "vancouver", "calgary", "edmonton", "ottawa", "montreal", "winnipeg",

@@ -79,6 +79,7 @@ export const REGION_DEFS: Record<string, RegionDef> = {
   nashville:   { states: ["TN"], files: ["nashville"],    boxes: [{ minLng: -88.5 }] },
   saltlakecity:{ states: ["UT"], files: ["salt_lake_city"] },
   ct:          { states: ["CT"], files: ["connecticut"] },
+  nh:          { states: ["NH"], files: ["new_hampshire"] },
   milwaukee:   { states: ["WI"], files: ["milwaukee"] },
   jacksonville:{ states: ["FL"], files: ["jacksonville"], boxes: [{ minLat: 29.4 }] },
   centralvalley:{ states: ["CA"], files: ["central_valley"], boxes: [{ minLat: 35.0, maxLat: 36.0 }, { minLat: 36.0, maxLat: 38.2, minLng: -121.45 }] },

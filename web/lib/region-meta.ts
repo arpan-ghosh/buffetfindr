@@ -16,6 +16,7 @@ export const REGION_META: Record<string, RegionMeta> = {
   philly:       { label: "Philadelphia", description: "Philadelphia and Eastern Pennsylvania", group: "Northeast" },
   pittsburgh:   { label: "Pittsburgh", description: "Pittsburgh, Oakland, Monroeville, and Western Pennsylvania", group: "Northeast" },
   ct:           { label: "Connecticut", description: "Hartford, New Haven, Stamford, and Connecticut", group: "Northeast" },
+  nh:           { label: "New Hampshire", description: "Manchester, Nashua, Salem, Hanover, and New Hampshire", group: "Northeast" },
   upstateny:    { label: "Upstate NY", description: "Buffalo, Rochester, Syracuse, Albany, and Upstate New York", group: "Northeast" },
 
   // Midwest

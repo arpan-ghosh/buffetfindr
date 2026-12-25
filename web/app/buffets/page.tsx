@@ -7,17 +7,18 @@ import { REGION_META } from "@/lib/region-meta";
 import { snapshotBuffets } from "@/lib/snapshot";
 import { CitiesDirectory, type CityEntry } from "@/components/CitiesDirectory";
 import { keepBriefly } from "@/lib/cache";
+import { jsonLdHtml } from "@/lib/json-ld";
 
 export const revalidate = 2592000; // 30 days (ISR); admin changes and deployments refresh sooner
 
 export const metadata: Metadata = {
-  title: "Indian Buffets by City — 67 US, Canada, UK & Singapore Metro Areas | BuffetFindr",
+  title: "Indian Buffets by City — 68 US, Canada, UK & Singapore Metro Areas | BuffetFindr",
   description:
-    "Browse verified Indian and South Asian buffet restaurants across 67 metro areas in the US, Canada, UK & Singapore. Compare daily, weekend, and weekday lunch buffets with hours, ratings, and maps.",
+    "Browse verified Indian and South Asian buffet restaurants across 68 metro areas in the US, Canada, UK & Singapore. Compare daily, weekend, and weekday lunch buffets with hours, ratings, and maps.",
   openGraph: {
-    title: "Indian Buffets by City — 67 US, Canada, UK & Singapore Metro Areas | BuffetFindr",
+    title: "Indian Buffets by City — 68 US, Canada, UK & Singapore Metro Areas | BuffetFindr",
     description:
-      "Browse 2,500+ Indian buffet restaurants across 67 US, Canada, UK & Singapore metro areas with schedules, ratings, and interactive maps.",
+      "Browse 2,500+ Indian buffet restaurants across 68 US, Canada, UK & Singapore metro areas with schedules, ratings, and interactive maps.",
     type: "website",
     siteName: "BuffetFindr",
   },
@@ -101,7 +102,7 @@ export default async function BuffetsDirectoryPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }}
       />
 
       <div className="min-h-dvh bg-[var(--bg)] font-[family-name:var(--font-geist-sans)]">
@@ -158,6 +159,8 @@ export default async function BuffetsDirectoryPage() {
             <Link href="/" className="underline hover:text-[var(--text)]">Interactive Map</Link>
             <span>·</span>
             <Link href="/blog" className="underline hover:text-[var(--text)]">Blog</Link>
+            <span>·</span>
+            <Link href="/for-restaurants" className="underline hover:text-[var(--text)]">For restaurants</Link>
             <span>·</span>
             <Link href="/privacy" className="underline hover:text-[var(--text)]">Privacy</Link>
           </footer>

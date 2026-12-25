@@ -1291,6 +1291,25 @@ NEWCASTLE = [
     {"name": "Middlesbrough / Stockton-on-Tees",          "lat": 54.5742, "lng": -1.2350},
 ]
 
+# ── New Hampshire ────────────────────────────────────────────────────────────
+# Nashua, Salem, Portsmouth and Hanover/Lebanon sit on the MA/ME/VT borders,
+# so state_from_address keeps each restaurant under its actual state.
+
+NEW_HAMPSHIRE = [
+    {"name": "Nashua",                  "lat": 42.7654, "lng": -71.4676},
+    {"name": "Salem / Windham",         "lat": 42.7886, "lng": -71.2009},
+    {"name": "Manchester",              "lat": 42.9956, "lng": -71.4548},
+    {"name": "Londonderry / Derry",     "lat": 42.8651, "lng": -71.3739},
+    {"name": "Concord",                 "lat": 43.2081, "lng": -71.5376},
+    {"name": "Portsmouth",              "lat": 43.0718, "lng": -70.7626},
+    {"name": "Dover / Durham",          "lat": 43.1979, "lng": -70.8737},
+    {"name": "Exeter",                  "lat": 42.9814, "lng": -70.9478},
+    {"name": "Keene",                   "lat": 42.9337, "lng": -72.2781},
+    {"name": "Lebanon / Hanover",       "lat": 43.6423, "lng": -72.2518},
+    {"name": "Laconia / Tilton",        "lat": 43.5279, "lng": -71.4703},
+    {"name": "North Conway",            "lat": 44.0537, "lng": -71.1284},
+]
+
 # ── Singapore ─────────────────────────────────────────────────────────────────
 # A small, dense city-state: many anchors with a small search radius. Johor Bahru
 # (Malaysia) and Batam (Indonesia) are within 20 km, so "country" filters by address.
@@ -1355,6 +1374,7 @@ STATE_MAP = {
     "nashville":     {"locations": NASHVILLE,     "abbr": "TN"},
     "salt_lake_city":{"locations": SALT_LAKE_CITY,"abbr": "UT"},
     "connecticut":   {"locations": CONNECTICUT,   "abbr": "CT"},
+    "new_hampshire": {"locations": NEW_HAMPSHIRE, "abbr": "NH", "state_from_address": True},
     "milwaukee":     {"locations": MILWAUKEE,     "abbr": "WI"},
     "jacksonville":  {"locations": JACKSONVILLE,  "abbr": "FL"},
     "central_valley":{"locations": CENTRAL_VALLEY,"abbr": "CA"},

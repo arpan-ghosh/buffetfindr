@@ -44,6 +44,7 @@ const REGION_VIEW: Record<string, { center: { lat: number; lng: number }; zoom: 
   nashville:   { center: { lat: 36.12, lng: -86.78  }, zoom: 10 },
   saltlakecity:{ center: { lat: 40.66, lng: -111.89 }, zoom: 10 },
   ct:          { center: { lat: 41.52, lng: -72.85  }, zoom: 9  },
+  nh:          { center: { lat: 43.15, lng: -71.50  }, zoom: 8  },
   milwaukee:   { center: { lat: 43.04, lng: -88.00  }, zoom: 10 },
   jacksonville:{ center: { lat: 30.26, lng: -81.60  }, zoom: 10 },
   centralvalley:{ center: { lat: 36.75, lng: -119.78 }, zoom: 8  },

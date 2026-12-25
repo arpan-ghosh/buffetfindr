@@ -3,11 +3,11 @@ import fs from "fs";
 import path from "path";
 import { randomUUID } from "crypto";
 import { Resend } from "resend";
+import { SUPPORT_EMAIL } from "@/lib/contact";
 import { checkAdminRequest } from "@/lib/admin-auth";
 
 const FILE = path.join(process.cwd(), "data", "submissions.json");
 const USE_DB = !!process.env.DATABASE_URL;
-const NOTIFY_EMAIL = "arpanghosh95@gmail.com";
 
 async function dbInsert(sub: object) {
   const { neon } = await import("@neondatabase/serverless");
@@ -66,7 +66,7 @@ export async function POST(req: NextRequest) {
     ].filter(Boolean).join("<br/>");
     await resend.emails.send({
       from: "BuffetFindr <onboarding@resend.dev>",
-      to: NOTIFY_EMAIL,
+      to: SUPPORT_EMAIL,
       subject: `New buffet submission: ${submission.name} (${submission.city}, ${submission.state})`,
       html: `<p>A new restaurant was submitted to BuffetFindr and needs review.</p><p>${lines}</p><p><b>ID:</b> ${submission.id}</p>`,
     }).catch(() => {}); // don't fail the request if email fails

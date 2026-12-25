@@ -33,6 +33,8 @@ const MIN_LIMIT = 1000;
 const MAX_SQL_LIMIT = 1_000_000;
 /** Helper column of the legacy query; never part of a response. */
 const RANK_COL = "_rank";
+/** Admin bookkeeping (which fields are protected from overwrites); never part of a response. */
+const LOCKED_COL = "owner_locked";
 
 /**
  * What map pins and list cards render. Everything else (phone, website, the other photos,
@@ -170,7 +172,7 @@ async function dbQuery(params: ListParams): Promise<Result> {
       `) ranked` + whereSql(where) + ` ORDER BY ${RANK_COL}`;
   }
   const clean = (rows: Record<string, unknown>[]) => {
-    for (const r of rows) delete r[RANK_COL];
+    for (const r of rows) { delete r[RANK_COL]; delete r[LOCKED_COL]; }
     return rows;
   };
 
@@ -204,6 +206,7 @@ async function dbById(placeId: string): Promise<Result> {
   const { neon } = await import("@neondatabase/serverless");
   const sql = neon(process.env.DATABASE_URL!);
   const rows = await sql`SELECT * FROM restaurants WHERE place_id = ${placeId} LIMIT 1`;
+  for (const r of rows) delete r[LOCKED_COL];
   return { restaurants: rows, total: rows.length };
 }
 

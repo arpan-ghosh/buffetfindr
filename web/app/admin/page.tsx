@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { cookies } from "next/headers";
-import { ADMIN_COOKIE, isValidAdminCookie } from "@/lib/admin-auth";
+import { ADMIN_COOKIE, adminMode, isValidAdminCookie } from "@/lib/admin-auth";
 import { AdminDashboard } from "@/components/AdminDashboard";
 
 export const dynamic = "force-dynamic";
@@ -12,9 +12,9 @@ export const metadata: Metadata = {
 };
 
 export default async function AdminPage() {
-  const configured = Boolean(process.env.ADMIN_SECRET?.trim());
+  const mode = adminMode();
   const cookieStore = await cookies();
-  const initialAuthed = configured && isValidAdminCookie(cookieStore.get(ADMIN_COOKIE)?.value);
+  const initialAuthed = mode !== null && isValidAdminCookie(cookieStore.get(ADMIN_COOKIE)?.value);
 
   return (
     <div className="min-h-dvh bg-[var(--bg)] font-[family-name:var(--font-geist-sans)]">
@@ -27,7 +27,7 @@ export default async function AdminPage() {
         <span className="font-semibold text-[var(--text)]">Admin</span>
       </header>
 
-      <AdminDashboard initialAuthed={initialAuthed} configured={configured} />
+      <AdminDashboard initialAuthed={initialAuthed} mode={mode} />
     </div>
   );
 }

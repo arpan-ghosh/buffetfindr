@@ -124,6 +124,7 @@ export default async function BlogPostPage({ params }: Props) {
           © {new Date().getFullYear()} BuffetFindr ·{" "}
           <Link href="/" className="underline">Find Buffets</Link> ·{" "}
           <Link href="/blog" className="underline">Blog</Link> ·{" "}
+          <Link href="/for-restaurants" className="underline">For restaurants</Link> ·{" "}
           <Link href="/privacy" className="underline">Privacy</Link>
         </div>
       </div>

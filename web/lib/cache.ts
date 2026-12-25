@@ -5,6 +5,7 @@ import { unstable_cache } from "next/cache";
 
 export const THIRTY_DAYS = 2_592_000;
 export const RESTAURANTS_TAG = "restaurants";
+export const SPONSORED_TAG = "sponsored";
 
 /** For answers worth keeping in both the browser and Vercel's CDN. Never put on errors. */
 export const CACHE_30_DAYS = {
