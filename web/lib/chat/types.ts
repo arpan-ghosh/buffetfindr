@@ -12,6 +12,8 @@ export interface Listing {
   business_status: string | null;
   hours: string[] | null;
   buffet_schedule: string | null;
+  is_buffet: boolean | null;
+  buffet_confidence: string | null;
 }
 
 export type SourceType = "website" | "search";

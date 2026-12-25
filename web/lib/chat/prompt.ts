@@ -49,6 +49,9 @@ export function listingText(listing: Listing, today: string, brief = false): str
   const lines = [
     `Name: ${listing.name}`,
     listing.address && `Address: ${listing.address}`,
+    // The badge visitors see. Without it the model can't say which places have a buffet.
+    listing.is_buffet && listing.buffet_schedule !== "DISCONTINUED" &&
+      `Buffet: yes, BuffetFindr lists it as a ${listing.buffet_confidence === "HIGH" ? "verified" : "likely"} buffet`,
     listing.business_status && listing.business_status !== "OPERATIONAL" &&
       `Status: ${listing.business_status.replace(/_/g, " ").toLowerCase()}`,
     SCHEDULE[listing.buffet_schedule ?? ""] &&

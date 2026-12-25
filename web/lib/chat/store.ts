@@ -41,7 +41,7 @@ const BUDGET_LOCK_KEY = 742_100_151;
 
 const LISTING_COLUMNS =
   "place_id, name, address, state, phone, website, rating, review_count, price_level, " +
-  "business_status, hours, buffet_schedule";
+  "business_status, hours, buffet_schedule, is_buffet, buffet_confidence";
 
 const iso = (value: unknown) => new Date(value as string | Date).toISOString();
 

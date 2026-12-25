@@ -23,6 +23,8 @@ const listing: Listing = {
   business_status: "OPERATIONAL",
   hours: ["Friday: 11:00 AM – 9:00 PM"],
   buffet_schedule: "BOTH",
+  is_buffet: true,
+  buffet_confidence: "HIGH",
 };
 const sitePage: Page = { url: "http://saffron.example/", title: "Saffron", content: "Free parking behind the shop." };
 
@@ -284,6 +286,7 @@ describe("no restaurant open", () => {
     const { deps, requests, reads } = setup({ store: db.store }, "Two in Testville.");
     const got = await ask(deps, "Buffets in Testville?", { placeId: undefined });
     assert.equal(got.text, "Two in Testville.");
+    assert.match(data(requests[0]), /lists it as a verified buffet/);
     assert.match(data(requests[0]), /Saffron Test Kitchen[\s\S]*Tandoor Test House/);
     assert.deepEqual(reads, []);
   });
