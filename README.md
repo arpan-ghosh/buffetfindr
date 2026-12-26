@@ -4,7 +4,7 @@
 
 **The only app that finds every Indian buffet near you.**
 
-BuffetFindr is a free web app and iOS app that maps Indian (and South Asian) buffet restaurants across the DMV, Boston, and NYC. No more Googling — every verified buffet in one place, with hours, ratings, photos, directions, and community confirmation.
+BuffetFindr is a free web app and iOS app that maps Indian (and South Asian) buffet restaurants across 68 metros and regions in the US, Canada, the UK and Singapore. No more Googling — every verified buffet in one place, with hours, ratings, photos, directions, and community confirmation.
 
 🌐 **Web**: [buffetfindr.com](https://www.buffetfindr.com)  
 📱 **iOS**: [App Store](https://apps.apple.com/nz/app/buffetfindr/id6770199090)  
@@ -30,6 +30,8 @@ BuffetFindr is a free web app and iOS app that maps Indian (and South Asian) buf
 </table>
 
 ### Web App
+
+These show the previous design, still available at [/old](https://www.buffetfindr.com/old).
 
 <table>
   <tr>
@@ -58,7 +60,7 @@ Indian buffets are notoriously hard to find online. They don't show up reliably 
 
 1. **Scraping Google Places** for every Indian restaurant in a metro area
 2. **Scoring each one** for buffet likelihood using reviews, website content, and search signals
-3. **Surfacing them on a map and list** — filterable by region, confidence, and search
+3. **Surfacing them on a map and list** — filterable by metro, buffet day, confidence, and search
 4. **Letting the community verify** — thumbs up/down on each listing to confirm accuracy
 5. **Accepting user submissions** — know a buffet we missed? Submit it for review
 
@@ -73,47 +75,55 @@ Indian buffets are notoriously hard to find online. They don't show up reliably 
 
 ## Features
 
-### 🗺️ Interactive Map
-- Full-screen Google Maps with custom 🍛 pins for every buffet
-- Orange pins = HIGH confidence (verified buffet) · Gold pins = MEDIUM confidence
-- Click any pin to open the restaurant detail panel
-- Region filters (DMV / Boston / NYC) pan and zoom the map automatically
+### 🗺️ Map and list
+- Pick a metro, use **Near me**, or search by city, suburb or restaurant name
+- Map and list side by side on a computer, one tap apart on a phone
+- See which buffets run on each day of the week, where the days are known
+- Move the map and tap **Search this area**
 
-### 📋 List View
-- Scrollable card list with restaurant photo, name, city, rating, and buffet badge
-- Same filtering as the map — switch seamlessly between views
-- Sorted by buffet confidence score
-
-### 🍽️ Restaurant Detail
-- Hero photo + photo gallery strip
-- Open/Closed status based on current time
-- One-tap Directions (Apple Maps / Google Maps), Call, and Website buttons
-- **"What you'll typically find"** — common Indian buffet dishes (Butter Chicken, Biryani, Naan, etc.)
-- Full hours table with today highlighted
-- **"Have you visited?"** tracker — saved locally on your device
-- **Community feedback** — thumbs up/down to confirm or dispute buffet status
-- Collapsible "Why we think it's a buffet" evidence section
-
-### 🔍 Filters
+### 🔍 Filters and sorting
 | Filter | What it does |
 |---|---|
-| **All / DMV / Boston / NYC** | Show only restaurants in that metro area |
-| **All / Verified / Likely** | Filter by buffet confidence score |
-| **Search bar** | Filter by restaurant name or address |
+| **Day of the week** | Buffets known to run that day |
+| **Open now** | Restaurants open at this moment |
+| **When the buffet runs** | Daily, weekends only, or weekdays only |
+| **How sure we are** | Verified (strong evidence) or Likely (some evidence) |
+| **Only places I've been** | Your own list, saved in your browser |
+| **Include ended buffets** | Also show buffets that have reportedly stopped |
 
-### ➕ Submit a Buffet
-Know a buffet we don't have? Hit **+ Submit** and fill in the restaurant name, city, and how you know it has a buffet. Submissions are reviewed before going live.
+Sort by what's on now, nearest, top rated, most reviewed, or best evidence.
+
+### 🍽️ Restaurant page
+- Photos, rating, opening hours, and Google reviews
+- Directions, Call, and Website buttons
+- Buffet days, and why we think there is a buffet
+- Exact buffet hours when the restaurant has confirmed them
+- **Community votes** on whether the buffet information is right
+- **Ask about this place**: an AI chat that answers from the listing and the restaurant's own website (web only)
+
+### ➕ Suggest a buffet
+Know a buffet we don't have? Use **Suggest a buffet** on the web or **Submit** in the iOS app. Suggestions are reviewed before going live.
+
+### 🏪 For restaurants
+Owners can send corrections from [buffetfindr.com/for-restaurants](https://www.buffetfindr.com/for-restaurants).
+
+The iOS app has the map, list, metro picker, Verified / Likely and buffet-day filters, votes, and a "Have you visited?" tracker.
 
 ---
 
 ## Coverage
 
-| Metro Area | Buffets Found |
-|---|---|
-| DMV (DC, Maryland, Virginia) | ~133 |
-| Boston & suburbs | ~42 |
-| NYC (all 5 boroughs + Long Island + NJ) | ~77 |
-| **Total** | **~252** |
+**2,617 buffets in 68 metros and regions**, as of December 2026.
+
+| Area | Buffets | Metros and regions |
+|---|---|---|
+| **US Northeast** | 545 | DMV 160 · New Jersey 130 · Boston 60 · NYC 54 · Upstate NY 53 · Connecticut 31 · Philadelphia 29 · Pittsburgh 21 · New Hampshire 7 |
+| **US Midwest** | 285 | Chicago 71 · Detroit 50 · Indianapolis 27 · Columbus 26 · Twin Cities 25 · Cincinnati 19 · Cleveland 16 · Milwaukee 16 · Kansas City 16 · St. Louis 13 · Omaha 6 |
+| **US South** | 434 | Dallas 83 · Houston 63 · Atlanta 58 · Orlando 30 · Raleigh–Durham 30 · Nashville 26 · Tampa 23 · Miami 22 · Austin 19 · Charlotte 16 · Louisville 13 · Oklahoma City 11 · New Orleans 10 · San Antonio 9 · Birmingham, AL 8 · Memphis 7 · Jacksonville 6 |
+| **US West** | 545 | Bay Area 131 · Los Angeles 120 · Seattle 46 · Denver 41 · Sacramento 39 · Central Valley 32 · Phoenix 28 · San Diego 26 · Salt Lake City 25 · Portland 21 · Las Vegas 20 · Albuquerque 10 · Tucson 6 |
+| **Canada** | 270 | Toronto 111 · Vancouver 52 · Calgary 26 · Edmonton 24 · Montreal 21 · Ottawa 20 · Winnipeg 16 |
+| **United Kingdom** | 496 | London 220 · Leeds & Bradford 46 · Leicester 45 · Manchester 42 · Birmingham 40 · Bristol & Cardiff 32 · Glasgow 23 · Edinburgh 21 · Liverpool 15 · Newcastle 12 |
+| **Singapore** | 42 | Island-wide |
 
 Restaurants scored 30+ on a buffet confidence rubric (0–100) based on Google Places reviews, website content, and search query matching.
 
@@ -130,6 +140,7 @@ Restaurants scored 30+ on a buffet confidence rubric (0–100) based on Google P
 | **Maps** | Google Maps JS API (web), react-native-maps (mobile) |
 | **Database** | Neon PostgreSQL (serverless, Vercel Marketplace) |
 | **ORM** | Drizzle ORM |
+| **AI chat** | gpt-oss-120b on Azure (Microsoft Foundry) |
 | **Deployment** | Vercel (web + API) |
 | **CI/CD** | GitHub → Vercel (auto-deploy on push to `main`) |
 | **Mobile builds** | Expo EAS Build + EAS Submit |
@@ -149,7 +160,9 @@ buffetfindr/
 ├── web/              Next.js 15 web app
 │   ├── app/          App Router pages & API routes
 │   ├── components/   React components
-│   ├── db/           Drizzle schema + seed script
+│   ├── lib/          Regions, chat, votes, SEO and other shared code
+│   ├── db/           Drizzle schema
+│   ├── scripts/      Seed and maintenance scripts
 │   └── data/         Scraped JSON files (source of truth for seeding)
 │
 ├── mobile/           Expo React Native iOS/Android app
@@ -157,6 +170,8 @@ buffetfindr/
 │   ├── components/   React Native components
 │   ├── lib/api.ts    Fetches from live Vercel API
 │   └── eas.json      EAS Build + App Store config
+│
+├── infra/chat/       Azure setup for the AI chat
 │
 ├── mcp/              Claude Code MCP plugin
 │   └── server.js     Exposes scraper tools to Claude
@@ -166,9 +181,9 @@ buffetfindr/
 
 ### How the Scraper Works
 
-The scraper runs a grid search across ~30 coordinates per metro area using **Google Places API (New)**:
+The scraper runs a grid search across each metro area using **Google Places API (New)**:
 
-1. **Text Search** — queries `"Indian restaurant"` and `"Indian buffet"` within 12km of each grid point
+1. **Text Search** — queries `"Indian restaurant"`, `"Indian buffet"`, `"Indian Sunday buffet"` and `"Indian weekend buffet"` around each grid point (12 km by default)
 2. **Place Details** — fetches reviews, hours, photos, website for each result
 3. **Website Scraping** — checks the restaurant's own website for buffet keywords (BeautifulSoup)
 4. **Scoring** — assigns a 0–100 buffet confidence score:
@@ -197,34 +212,45 @@ Opening a restaurant reads its website ahead of time, so one model call is often
 
 ### Database Schema
 
-Three tables in Neon PostgreSQL:
+Neon PostgreSQL, 13 tables:
 
-```sql
-restaurants           -- 252 buffets with location, hours, photos, buffet score
-restaurant_feedback   -- anonymous thumbs up/down votes per restaurant
-restaurant_submissions -- user-submitted restaurants pending review
-```
+| Tables | What they hold |
+|---|---|
+| `restaurants` | Listings: location, hours, photos, buffet score and days |
+| `restaurant_feedback`, `restaurant_submissions` | Votes and suggested restaurants |
+| `restaurant_corrections`, `contact_messages`, `sponsorships` | Private: owner corrections, messages, sponsored spots |
+| `analytics_daily`, `search_terms_daily` | Daily totals, with no personal data |
+| `restaurant_facts`, `restaurant_lookups`, `chat_answers`, `chat_usage` | AI chat: website text, saved answers, usage caps |
+| `admin_login_attempts` | Login rate limiting |
 
-See [`web/db/SCHEMA.sql`](web/db/SCHEMA.sql) for the full annotated schema.
+See [`web/db/schema.ts`](web/db/schema.ts) for every table.
 
 ### API Routes
 
 | Endpoint | Description |
 |---|---|
-| `GET /api/restaurants` | Returns buffets filtered by region, confidence, search |
-| `POST /api/feedback` | Submit a thumbs up/down vote |
-| `GET /api/feedback` | Get vote counts for a list of `place_id`s |
-| `POST /api/submissions` | Submit a new restaurant for review |
-| `GET /api/submissions` | List all pending submissions (admin) |
+| `GET /api/restaurants` | Buffets filtered by region, confidence, search, or map area |
+| `GET /api/photo` | Restaurant photos, without exposing the Google key |
+| `GET /api/reviews` | Google reviews for one restaurant |
+| `GET /api/feedback` | Vote counts for a list of `place_id`s |
+| `POST /api/feedback` | Vote on a listing |
+| `POST /api/submissions` | Suggest a restaurant |
+| `POST /api/contact` | Send a message |
+| `POST /api/chat` | Ask the AI chat a question |
+| `POST /api/analyze-schedule` | Work out a restaurant's buffet days from its reviews |
+| `GET /api/sponsored` | Sponsored spots running now |
+| `POST /api/events` | Anonymous daily visit counts |
 
-The restaurants API automatically uses **Neon DB in production** and falls back to **local JSON files in development** (detected via `DATABASE_URL` presence).
+Admin routes under `/api/admin`, and `GET /api/submissions`, need an admin login.
+
+The restaurants API automatically uses **Neon DB in production** and uses **local JSON files in development** when `DATABASE_URL` is not set. If the database is down, it serves the committed JSON files instead.
 
 ---
 
 ## Running Locally
 
 ### Prerequisites
-- Node.js 18+
+- Node.js 20+ (22 for `npm run thumbs`)
 - Python 3.9+
 - Google Places API key (with Places API New + Maps JavaScript API enabled)
 - Neon PostgreSQL connection string (or use local JSON files without one)
@@ -240,7 +266,8 @@ npm install
 
 # Set up environment
 cp .env.local.example .env.local
-# Edit .env.local with your NEXT_PUBLIC_GOOGLE_MAPS_API_KEY
+# Edit .env.local with your NEXT_PUBLIC_GOOGLE_MAPS_API_KEY (map)
+# and GOOGLE_PLACES_API_KEY (photos and reviews)
 # (DATABASE_URL optional — app uses local JSON files without it)
 
 # Start dev server
@@ -262,7 +289,7 @@ cp .env.example .env
 
 # Scrape a region (takes ~15-20 min)
 python main.py --state maryland
-# Options: maryland | virginia | dc | massachusetts | new_york | all
+# Run `python main.py --help` for every region
 
 # Copy output to web app
 cp data/maryland_buffets.json ../web/data/
@@ -290,10 +317,9 @@ npx expo run:ios  # (always full rebuild for native changes)
 
 ### Web (Vercel)
 
-Every push to `main` auto-deploys via GitHub integration. Manual deploy:
+Every push to `main` auto-deploys via GitHub integration. Manual deploy, from the repo root:
 
 ```bash
-cd web
 vercel --prod
 ```
 
@@ -316,15 +342,16 @@ npx eas-cli@latest submit --platform ios --id <build-id>
 
 ## Adding a New City
 
-1. Add coordinate grid to `scraper/locations.py` → `STATE_MAP`
-2. Add state key to `scraper/main.py` `--state` choices
-3. Run the scraper: `python scraper/main.py --state <new_state>`
-4. Copy output: `cp scraper/data/<state>_buffets.json web/data/`
-5. Add state to `web/scripts/seed.ts` states array
-6. Add region to `web/app/api/restaurants/route.ts` (`REGION_FILES` + `REGION_STATES`)
-7. Add region pill to `web/components/FilterBar.tsx` and `mobile/app/index.tsx`
-8. Run `cd web && npm run db:seed`
-9. Deploy: `cd web && vercel --prod`
+1. Add a coordinate grid to `STATE_MAP` in `scraper/locations.py`
+2. Run the scraper: `python scraper/main.py --state <region>` (this makes paid Google API calls)
+3. Copy the output: `cp scraper/data/<region>_buffets.json web/data/`
+4. Add the region to the list in `web/scripts/seed.ts`
+5. Add it to `REGION_DEFS` in `web/lib/regions.ts`, with bounding boxes if it shares a state with another metro
+6. Add its label and description to `web/lib/region-meta.ts` and its names to `web/lib/seo.ts`
+7. Add its map view to `web/components/RestaurantMap.tsx` (previous design)
+8. Add it to `REGIONS` in `mobile/lib/regions.ts`
+9. Load it into the database: `cd web && npm run db:seed -- <region>`
+10. Commit and push to `main`. The restaurant list is cached for 30 days, so new rows show only after a deploy
 
 ---
 
