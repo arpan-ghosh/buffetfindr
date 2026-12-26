@@ -31,24 +31,22 @@ BuffetFindr is a free web app and iOS app that maps Indian (and South Asian) buf
 
 ### Web App
 
-These show the previous design, still available at [/old](https://www.buffetfindr.com/old).
-
 <table>
   <tr>
-    <td align="center"><b>Map View</b></td>
-    <td align="center"><b>Map + Detail Sidebar</b></td>
+    <td align="center"><b>Home</b></td>
+    <td align="center"><b>List + Map</b></td>
   </tr>
   <tr>
-    <td><img src="screenshots/web/map-view.png" width="420" alt="Web Map View" /></td>
-    <td><img src="screenshots/web/map-detail.png" width="420" alt="Web Map + Detail" /></td>
+    <td><img src="screenshots/web/home.png" width="420" alt="Home page asking whether the buffet is on today, with a photo for each weekday" /></td>
+    <td><img src="screenshots/web/map-view.png" width="420" alt="List of DC-area buffets beside a map, with the number running each day" /></td>
   </tr>
   <tr>
-    <td align="center"><b>List View</b></td>
-    <td align="center"><b>Submit a Buffet</b></td>
+    <td align="center"><b>Restaurant</b></td>
+    <td align="center"><b>Suggest a Buffet</b></td>
   </tr>
   <tr>
-    <td><img src="screenshots/web/list-view.png" width="420" alt="Web List View" /></td>
-    <td><img src="screenshots/web/submit-modal.png" width="420" alt="Submit Modal" /></td>
+    <td><img src="screenshots/web/map-detail.png" width="420" alt="A restaurant panel showing buffet days and opening hours" /></td>
+    <td><img src="screenshots/web/submit-modal.png" width="420" alt="The form for suggesting a buffet" /></td>
   </tr>
 </table>
 
