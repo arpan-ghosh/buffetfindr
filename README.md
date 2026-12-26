@@ -187,6 +187,14 @@ The scraper runs a grid search across ~30 coordinates per metro area using **Goo
 5. **Deduplication** — by `place_id` across overlapping search circles
 6. **Output** — `{state}_raw.json` (all restaurants) + `{state}_buffets.json` (score ≥ 30)
 
+### How the AI Chat Works
+
+When a visitor asks about a restaurant, the server gives the model the listing plus any saved text from the restaurant's own website. The model never browses. If that isn't enough, it replies `NEED_LOOKUP`; the server then reads the website and asks once more.
+
+<img src="screenshots/web/chat-architecture.png" width="900" alt="Flowchart of a chat question: the browser sends it to the /api/chat Vercel function, which checks and counts the request, reads the listing, saved answers and website text from Neon, asks gpt-oss-120b on Azure, reads the restaurant's website and asks again only if needed, then streams the answer back" />
+
+Opening a restaurant reads its website ahead of time, so one model call is often enough. Every model call and website read is counted against daily and monthly caps before it runs. The code is in [`web/lib/chat/`](web/lib/chat/).
+
 ### Database Schema
 
 Three tables in Neon PostgreSQL:
