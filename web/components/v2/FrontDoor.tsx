@@ -45,7 +45,7 @@ export function FrontDoor({ metros, trays, total, locating, notice, onMetro, onN
           );
         })}
       </div>
-      <p className="bf-tray-note">{open ? <>Pictured: <Link href={`/v2/restaurant/${open.id}`}>{open.name}</Link>, {open.place}</> : " "}</p>
+      <p className="bf-tray-note">{open ? <>Pictured: <Link href={`/restaurant/${open.id}`}>{open.name}</Link>, {open.place}</> : " "}</p>
 
       <section className="bf-door-go" aria-label="Where?">
         <button type="button" className="bf-btn is-main is-big" onClick={() => onNear(picked)} disabled={locating}>

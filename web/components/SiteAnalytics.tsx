@@ -12,7 +12,7 @@ export function SiteAnalytics() {
 
   useEffect(() => {
     recordEvent({ event: "page_view" });
-    const [, section, key] = pathname.split("/");
+    const [, section, key] = pathname.replace(/^\/old(?=\/|$)/, "").split("/"); // the old design counts too
     if (section === "restaurant" && key) recordEvent({ event: "listing_view", place: key });
     if (section === "buffets" && key) recordEvent({ event: "region_view", region: key });
   }, [pathname]);

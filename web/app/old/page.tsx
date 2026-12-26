@@ -9,7 +9,7 @@ import { RestaurantCard } from "@/components/RestaurantCard";
 import { FilterBar, type SortOption } from "@/components/FilterBar";
 import { RestaurantDetail } from "@/components/RestaurantDetail";
 import { SponsorBubble } from "@/components/SponsorBubble";
-import { TryBeta } from "@/components/TryBeta";
+import { NewSiteLink } from "@/components/NewSiteLink";
 import { SubmitRestaurantModal } from "@/components/SubmitRestaurantModal";
 import { CHAT_ENABLED, RestaurantChat } from "@/components/RestaurantChat";
 import { SUPPORT_EMAIL } from "@/lib/contact";
@@ -444,12 +444,12 @@ export default function Home() {
         <div className="flex items-center gap-2">
         <nav aria-label="About and contact" className="hidden lg:flex items-center rounded-full border border-[var(--border)] bg-white px-1.5 shadow-sm">
           <button type="button" onClick={() => setInfoOpen(true)} className={NAV_LINK}>About</button>
-          <Link href="/for-restaurants" className={NAV_LINK}>For Restaurants</Link>
+          <Link href="/old/for-restaurants" className={NAV_LINK}>For Restaurants</Link>
           <a href={`mailto:${SUPPORT_EMAIL}`} className={NAV_LINK}>Contact Us</a>
         </nav>
-        <TryBeta
+        <NewSiteLink
           look="pill"
-          href={state === "all" ? "/v2" : `/v2?region=${state}`}
+          href={state === "all" ? "/" : `/?region=${state}`}
         />
         <Link
           href="/buffets"
@@ -518,9 +518,9 @@ export default function Home() {
                 onClick={() => setMenuOpen(false)}
                 className="absolute right-0 top-full mt-2 w-52 overflow-hidden rounded-2xl border border-[var(--border)] bg-white py-1 shadow-xl"
               >
-                <TryBeta look="menu" href={state === "all" ? "/v2" : `/v2?region=${state}`} />
+                <NewSiteLink look="menu" href={state === "all" ? "/" : `/?region=${state}`} />
                 <button type="button" onClick={() => setInfoOpen(true)} className={MENU_ITEM}>About</button>
-                <Link href="/for-restaurants" className={MENU_ITEM}>For Restaurants</Link>
+                <Link href="/old/for-restaurants" className={MENU_ITEM}>For Restaurants</Link>
                 <a href={`mailto:${SUPPORT_EMAIL}`} className={MENU_ITEM}>Contact Us</a>
                 <Link href="/buffets" className={`${MENU_ITEM} sm:hidden`}>All {REGION_KEYS.length} Cities</Link>
                 <button type="button" onClick={() => setSubmitOpen(true)} className={`${MENU_ITEM} sm:hidden`}>Submit a Buffet</button>
@@ -741,7 +741,7 @@ export default function Home() {
                 </Section>
 
                 <Link
-                  href="/for-restaurants"
+                  href="/old/for-restaurants"
                   onClick={() => setInfoOpen(false)}
                   className="text-xs text-[var(--muted)] underline hover:text-[var(--text)]"
                 >

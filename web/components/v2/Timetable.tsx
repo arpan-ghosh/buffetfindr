@@ -65,7 +65,7 @@ export function Timetable({ rows, region, label, description, suburbs, suburbOf 
               : "We don’t know which days they run yet, so call ahead."}
           </p>
         </div>
-        <Link href={`/v2?region=${region}`} className="bf-btn is-main"><MapIcon size={18} aria-hidden="true" /> Open the map</Link>
+        <Link href={`/?region=${region}`} className="bf-btn is-main"><MapIcon size={18} aria-hidden="true" /> Open the map</Link>
       </header>
 
       <div className="bf-metro-tools">
@@ -114,7 +114,7 @@ export function Timetable({ rows, region, label, description, suburbs, suburbOf 
             return (
               <tr key={r.place_id}>
                 <th scope="row">
-                  <Link href={`/v2/restaurant/${r.place_id}`}>
+                  <Link href={`/restaurant/${r.place_id}`}>
                     <Photo name={r.name} photo={r.photo_refs[0]} width={200} />
                     <span>
                       {pinned.has(r.place_id) && <span className="bf-sponsored">Sponsored</span>}

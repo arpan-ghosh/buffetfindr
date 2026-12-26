@@ -104,7 +104,7 @@ const PHOTO_WIDTH = 600;
 // ── The view ──────────────────────────────────────────────────────────────────
 
 /**
- * One restaurant. `panel` sits beside the map, or fills a phone; `page` is /v2/restaurant/[id].
+ * One restaurant. `panel` sits beside the map, or fills a phone; `page` is /restaurant/[id].
  * It can start from a list row (no phone, website or evidence yet) and fill in.
  */
 /** Give it `key={place_id}`: its state belongs to one restaurant. */
@@ -141,7 +141,7 @@ export function PlaceView({ r, now, variant, onBeenHere, children }: {
   const link = { restaurantId: place.place_id, address: place.address, state: place.state };
 
   const share = async () => {
-    const url = `https://www.buffetfindr.com/restaurant/${place.place_id}`; // the lasting address, not the beta's
+    const url = `https://www.buffetfindr.com/restaurant/${place.place_id}`; // the same on either domain
     if (navigator.share && window.matchMedia("(pointer: coarse)").matches) {
       try { await navigator.share({ title: place.name, url }); return; } catch (e) { if ((e as Error).name === "AbortError") return; }
     }
@@ -235,8 +235,8 @@ export function PlaceView({ r, now, variant, onBeenHere, children }: {
         {children}
 
         <p className="bf-fine bf-place-end">
-          {variant === "panel" && <><Link href={`/v2/restaurant/${place.place_id}`}>Open full page</Link> </>}
-          <Link href="/v2/for-restaurants">Is this your restaurant? Correct it</Link>
+          {variant === "panel" && <><Link href={`/restaurant/${place.place_id}`}>Open full page</Link> </>}
+          <Link href="/for-restaurants">Is this your restaurant? Correct it</Link>
         </p>
       </div>
     </article>

@@ -7,13 +7,13 @@ import { CHAT_ENABLED, RestaurantChat } from "@/components/RestaurantChat";
 import { useSearch } from "./url";
 
 /**
- * The chat on every v2 page: a button in the bottom corner that opens a panel.
- * With a restaurant on screen it asks about that one. Placed in the v2 layout.
+ * The chat on every page of the current design: a button in the bottom corner that opens a panel.
+ * With a restaurant on screen it asks about that one. Placed in app/(main)/layout.tsx.
  */
 export function AskDock() {
   const pathname = usePathname();
   const search = useSearch();
-  const place = pathname.match(/^\/v2\/restaurant\/([^/]+)/)?.[1]
+  const place = pathname.match(/^\/restaurant\/([^/]+)/)?.[1]
     ?? new URLSearchParams(search ?? "").get("place") ?? undefined;
 
   const [open, setOpen] = useState(false);

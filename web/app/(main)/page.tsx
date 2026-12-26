@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import thumbs from "@/data/thumbs.json";
 import { Finder } from "@/components/v2/Finder";
 import type { Tray } from "@/components/v2/FrontDoor";
@@ -6,12 +5,6 @@ import { getMetros, roundedTotal } from "@/components/v2/data";
 import { ALL_REGION_FILES } from "@/lib/regions";
 import { snapshotBuffets } from "@/lib/snapshot";
 import { cityFromAddress } from "@/lib/utils";
-
-export const metadata: Metadata = {
-  title: "BuffetFindr: is the Indian buffet on today?",
-  description: "Indian and South Asian buffets near you, the days they run, and who’s open now.",
-  alternates: { canonical: "https://www.buffetfindr.com" },
-};
 
 /** One for each day, chosen by eye: real buffet lines at listed restaurants. */
 const TRAYS = [
@@ -24,7 +17,7 @@ const TRAYS = [
   "ChIJEyJPrIpAK4gRh3fpz_zWiz4", // Tandoori Flame, Mississauga
 ];
 
-export default function V2Home() {
+export default function Home() {
   const saved = thumbs as Record<string, { src: string }>;
   const byId = new Map(snapshotBuffets(ALL_REGION_FILES).map(r => [r.place_id, r]));
   const trays: Tray[] = TRAYS.flatMap(id => {

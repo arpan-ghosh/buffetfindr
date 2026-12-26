@@ -45,10 +45,10 @@ export function OwnerLookup() {
           <>
             <ul>
               {state.list.slice(0, MAX).map(r => (
-                <li key={r.place_id}><Link href={`/v2/restaurant/${r.place_id}`}><b>{r.name}</b><span>{shortLocation(r.address, r.state)}</span><em>{patternLabel(r) ? `Buffet: ${patternLabel(r)}` : "Buffet days unknown"}</em></Link></li>
+                <li key={r.place_id}><Link href={`/restaurant/${r.place_id}`}><b>{r.name}</b><span>{shortLocation(r.address, r.state)}</span><em>{patternLabel(r) ? `Buffet: ${patternLabel(r)}` : "Buffet days unknown"}</em></Link></li>
               ))}
             </ul>
-            {state.list.length > MAX && <p>And {state.list.length - MAX} more. <Link href={`/v2?find=${encodeURIComponent(state.asked)}`}>See them all</Link></p>}
+            {state.list.length > MAX && <p>And {state.list.length - MAX} more. <Link href={`/?find=${encodeURIComponent(state.asked)}`}>See them all</Link></p>}
           </>
         )}
       </div>

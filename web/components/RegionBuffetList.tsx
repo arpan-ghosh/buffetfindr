@@ -19,7 +19,8 @@ const SCHEDULE_BADGE: Record<string, { label: string; className: string }> = {
   DISCONTINUED: { label: "Discontinued", className: "bg-red-50 text-red-700" },
 };
 
-export function RegionBuffetList({ buffets, region }: { buffets: RestaurantSummary[]; region: string }) {
+/** `base` is "/old" on the old design's pages, so their links stay there. */
+export function RegionBuffetList({ buffets, region, base = "" }: { buffets: RestaurantSummary[]; region: string; base?: string }) {
   const [query, setQuery] = useState("");
   const [verifiedOnly, setVerifiedOnly] = useState(false);
   const [openOnly, setOpenOnly] = useState(false);
@@ -192,7 +193,7 @@ export function RegionBuffetList({ buffets, region }: { buffets: RestaurantSumma
             return (
               <Link
                 key={r.place_id}
-                href={`/restaurant/${r.place_id}`}
+                href={`${base}/restaurant/${r.place_id}`}
                 className="flex items-start gap-3 rounded-2xl bg-white border border-[var(--border)] p-4 hover:border-brand-300 hover:shadow-sm transition-all group"
               >
                 {/* Thumbnail */}

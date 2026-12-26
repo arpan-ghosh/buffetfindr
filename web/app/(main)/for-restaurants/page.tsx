@@ -4,23 +4,20 @@ import { OwnerForm } from "@/components/v2/OwnerForm";
 import { OwnerLookup } from "@/components/v2/OwnerLookup";
 import { SiteFooter, SiteHeader, Week } from "@/components/v2/ui";
 import { SUPPORT_EMAIL, mailtoLink } from "@/lib/contact";
+import { ownersMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "For restaurants | BuffetFindr",
-  description: "Check your free listing, correct your buffet days and hours, or ask about the 60-day pilot.",
-  alternates: { canonical: "https://www.buffetfindr.com/for-restaurants" },
-};
+export const metadata: Metadata = ownersMetadata;
 
 const OPT_OUT = mailtoLink(SUPPORT_EMAIL, "Please don't contact my restaurant", [
   "Please take my restaurant off your contact list.", "", "Restaurant name: ", "City, state or province, and country: ", "Phone or email you contacted: ",
 ]);
 
-export default function V2ForRestaurants() {
+export default function ForRestaurantsPage() {
   const metros = getMetros();
   const canSend = !!process.env.DATABASE_URL;
   return (
     <>
-      <SiteHeader classic="/for-restaurants" />
+      <SiteHeader classic="/old/for-restaurants" />
       <main className="bf-owners">
         <section className="bf-owners-top">
           <h1>Diners are asking if your buffet is on. Is our answer right?</h1>
@@ -72,7 +69,7 @@ export default function V2ForRestaurants() {
           <p><b>Founder, BuffetFindr</b></p>
         </section>
       </main>
-      <SiteFooter classic="/for-restaurants" />
+      <SiteFooter classic="/old/for-restaurants" />
     </>
   );
 }

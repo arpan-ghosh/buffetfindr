@@ -3,27 +3,11 @@ import Link from "next/link";
 import { Check, Search } from "lucide-react";
 import { CorrectionForm } from "@/components/CorrectionForm";
 import { SUPPORT_EMAIL, mailtoLink } from "@/lib/contact";
+import { ownersMetadata } from "@/lib/seo";
 import { REGION_DEFS, REGION_KEYS } from "@/lib/regions";
 import { snapshotBuffets } from "@/lib/snapshot";
 
-const TITLE = "For Restaurant Owners — Free Indian Buffet Listings | BuffetFindr";
-const DESCRIPTION =
-  "Your Indian buffet may already be listed on BuffetFindr for free, in the US, Canada, UK or Singapore. Find your restaurant, correct your buffet days and hours, or ask about our free 60-day pilot.";
-const URL = "https://www.buffetfindr.com/for-restaurants";
-
-export const metadata: Metadata = {
-  title: TITLE,
-  description: DESCRIPTION,
-  openGraph: {
-    title: TITLE,
-    description: DESCRIPTION,
-    url: URL,
-    type: "website",
-    siteName: "BuffetFindr",
-    images: ["/opengraph-image"], // setting openGraph here drops the site-wide image otherwise
-  },
-  alternates: { canonical: URL },
-};
+export const metadata: Metadata = ownersMetadata;
 
 const DETAILS = [
   "Restaurant name: ",
@@ -72,7 +56,7 @@ export default function ForRestaurantsPage() {
     <div className="min-h-dvh bg-[var(--bg)] font-[family-name:var(--font-geist-sans)] text-[var(--text)]">
       <header className="border-b border-[var(--border)] bg-white">
         <div className="mx-auto flex max-w-3xl items-center justify-between gap-3 px-5 py-2">
-          <Link href="/" className="flex min-h-11 items-center gap-3">
+          <Link href="/old" className="flex min-h-11 items-center gap-3">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/icon.png" alt="" className="h-9 w-9 rounded-xl" />
             <span className="font-bold">BuffetFindr</span>
@@ -94,7 +78,7 @@ export default function ForRestaurantsPage() {
             across {REGION_KEYS.length} metro areas in the US, Canada, the UK and Singapore. Check that yours is there, and that it&rsquo;s right.
           </p>
           <CorrectionForm canSend={!!process.env.DATABASE_URL} buttonClass={SECONDARY} submitClass={PRIMARY}>
-            <Link href="/?view=list" className={PRIMARY}>
+            <Link href="/old?view=list" className={PRIMARY}>
               <Search size={18} aria-hidden="true" /> Find my restaurant
             </Link>
           </CorrectionForm>
@@ -194,7 +178,7 @@ export default function ForRestaurantsPage() {
         <div className="mx-auto max-w-3xl px-5 py-6 text-center text-xs text-[var(--muted)]">
           <p>BuffetFindr is operated by Community AI, LLC.</p>
           <p className="mt-1">
-            <Link href="/" className="inline-block px-2 py-3 underline">Find Buffets</Link>
+            <Link href="/old" className="inline-block px-2 py-3 underline">Find Buffets</Link>
             <Link href="/buffets" className="inline-block px-2 py-3 underline">All Cities</Link>
             <Link href="/privacy" className="inline-block px-2 py-3 underline">Privacy</Link>
           </p>

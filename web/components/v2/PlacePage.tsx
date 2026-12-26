@@ -20,7 +20,7 @@ export function PlacePage({ r, near, region }: { r: Restaurant; near: { r: Resta
               const a = now === null ? null : answer(x, now);
               return (
                 <li key={x.place_id}>
-                  <Link href={`/v2/restaurant/${x.place_id}`}>
+                  <Link href={`/restaurant/${x.place_id}`}>
                     <Photo name={x.name} photo={x.photo_refs[0]} />
                     <b>{x.name}</b>
                     <span>{a ? `${a.buffetText}. ${a.doorText}` : " "}</span>
@@ -31,7 +31,7 @@ export function PlacePage({ r, near, region }: { r: Restaurant; near: { r: Resta
               );
             })}
           </ul>
-          {region && <p><Link href={`/v2?region=${region}`}>See every buffet in {metroLabel(region)} on the map</Link></p>}
+          {region && <p><Link href={`/?region=${region}`}>See every buffet in {metroLabel(region)} on the map</Link></p>}
         </section>
       )}
     </>

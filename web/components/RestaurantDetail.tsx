@@ -490,7 +490,7 @@ export function RestaurantDetail({ restaurant: r, onClose, onVisitedChange }: Pr
                 <div className="flex items-center justify-between gap-2 text-[10px] text-[var(--muted)] pb-2">
                   <span>Data sourced from Google Places · {r.state}</span>
                   <Link
-                    href={`/restaurant/${r.place_id}`}
+                    href={`/old/restaurant/${r.place_id}`}
                     className="font-semibold text-brand-600 hover:underline whitespace-nowrap"
                   >
                     Full page →

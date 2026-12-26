@@ -126,7 +126,7 @@ scraper/data/*.json  →  web/data/*.json  →  Neon DB (db:seed)  →  web + mo
 3. Run `python3 scraper/main.py --state <new_state>`
 4. Copy output to `web/data/`
 5. Add state to `web/scripts/seed.ts` states array
-6. Add region to `web/lib/regions.ts` `REGION_DEFS` (states, data files, and bounding `boxes` if it shares a state with another metro) — the API route, region page, restaurant page and sitemap all read it; also add label/description to `web/app/buffets/[region]/page.tsx` and `REGION_NAMES`/`REGION_LABELS` in `web/app/restaurant/[place_id]/page.tsx`
+6. Add region to `web/lib/regions.ts` `REGION_DEFS` (states, data files, and bounding `boxes` if it shares a state with another metro) — the API route, region page, restaurant page and sitemap all read it; also add label/description to `web/lib/region-meta.ts` and `REGION_NAMES`/`REGION_LABELS` in `web/lib/seo.ts`
 7. Add pill to `web/components/FilterBar.tsx` `REGIONS` array
 8. Add pan/zoom target to `web/components/RestaurantMap.tsx` `REGION_VIEW`
 9. Add the region (key, label, group, map centre) to `mobile/lib/regions.ts` `REGIONS` — the picker and map views derive from it
@@ -320,7 +320,9 @@ Check results with `vercel ls`; a failed Git build shows as `Error` there with t
 ### Key files
 | File | Purpose |
 |---|---|
-| `app/page.tsx` | Main page: map + list view, filters, header |
+| `app/(main)/` | The current design: `/`, `/buffets/[region]`, `/restaurant/[id]`, `/for-restaurants`; styled by `v2.css`, parts in `components/v2/` |
+| `app/old/` | The previous design, kept at `/old` (noindex): map + list home, metro, restaurant and owner pages |
+| `lib/seo.ts` | Titles, descriptions, link previews and structured data shared by both designs |
 | `app/api/restaurants/route.ts` | GET restaurants — Neon in prod, JSON files in dev |
 | `lib/regions.ts` | Region → states / data files / bounding boxes; `inRegion`, `regionFor` |
 | `app/api/feedback/route.ts` | Thumbs up/down votes |
@@ -331,7 +333,7 @@ Check results with `vercel ls`; a failed Git build shows as `Error` there with t
 | `app/api/chat/route.ts` | Chat: checks, rate limits, streaming (see "Chat") |
 | `lib/chat/` | Chat logic: `answer.ts` (flow), `azure.ts` (model), `store.ts` (SQL), `website.ts` (reader) |
 | `components/RestaurantChat.tsx` | "Ask about this place" box |
-| `components/v2/AskDock.tsx` | The chat button and panel on every `/v2` page; styled in `app/v2/v2.css` |
+| `components/v2/AskDock.tsx` | The chat button and panel on every page of the current design; styled in `app/(main)/v2.css` |
 | `components/FilterBar.tsx` | All/DMV/Boston/NYC + Verified/Likely pills |
 | `components/FeedbackButtons.tsx` | Thumbs up/down with vote counts |
 | `components/SubmitRestaurantModal.tsx` | User submission form |

@@ -18,13 +18,20 @@ const nextConfig: NextConfig = {
     "/buffets/[region]/[city]/opengraph-image": ["./data/*_buffets.json"],
     "/restaurant/[place_id]": ["./data/*_buffets.json"],
     "/sitemap.xml": ["./data/*_buffets.json"],
-    "/v2/buffets/[region]": ["./data/*_buffets.json"],
-    "/v2/restaurant/[place_id]": ["./data/*_buffets.json"],
+    "/old/buffets/[region]": ["./data/*_buffets.json"],
+    "/old/restaurant/[place_id]": ["./data/*_buffets.json"],
   },
   // Saved thumbnails live in Neon's public bucket. Serving them through our own domain
   // lets Vercel's CDN cache them, so Neon is only asked on a cache miss.
   async rewrites() {
     return [{ source: "/thumbs/:file", destination: `${THUMBS_ORIGIN}/:file` }];
+  },
+  // The current design was tried out at /v2 first; links shared then still work.
+  async redirects() {
+    return [
+      { source: "/v2", destination: "/", permanent: false },
+      { source: "/v2/:path*", destination: "/:path*", permanent: false },
+    ];
   },
   async headers() {
     return [{ source: "/thumbs/:file", headers: [{ key: "x-vercel-enable-rewrite-caching", value: "1" }] }];

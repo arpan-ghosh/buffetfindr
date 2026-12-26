@@ -10,9 +10,9 @@ import { REGION_META } from "@/lib/region-meta";
 import { groupSuburbs } from "@/lib/suburbs";
 import { RegionBuffetList } from "@/components/RegionBuffetList";
 import { keepBriefly } from "@/lib/cache";
-import { jsonLdHtml } from "@/lib/json-ld";
+import { metroMetadata } from "@/lib/seo";
 import { SponsorBubble } from "@/components/SponsorBubble";
-import { TryBeta } from "@/components/TryBeta";
+import { NewSiteLink } from "@/components/NewSiteLink";
 
 export const revalidate = 2592000; // 30 days (ISR); admin changes and deployments refresh sooner
 // None are built up front; each page is cached after its first visit. Without this, Next
@@ -41,18 +41,7 @@ async function getBuffets(region: string): Promise<Restaurant[]> {
 
 export async function generateMetadata({ params }: { params: Promise<{ region: string }> }): Promise<Metadata> {
   const { region } = await params;
-  const config = REGION_META[region];
-  if (!config) return { title: "Not Found | BuffetFindr" };
-
-  const title = `Indian Buffets in ${config.label} | BuffetFindr`;
-  const description = `Find the best Indian buffet restaurants in ${config.description}. Verified daily, weekend, and weekday lunch buffets with hours, ratings, and directions.`;
-  return {
-    title,
-    description,
-    openGraph: { title, description, type: "website", siteName: "BuffetFindr" },
-    twitter: { card: "summary_large_image", title, description },
-    alternates: { canonical: `https://www.buffetfindr.com/buffets/${region}` },
-  };
+  return metroMetadata(region);
 }
 
 export default async function RegionPage({ params }: { params: Promise<{ region: string }> }) {
@@ -88,40 +77,13 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
 
   const topSuburbs = groupSuburbs(summaries, 3).slice(0, 14);
 
-  const itemListLd = {
-    "@context": "https://schema.org",
-    "@type": "ItemList",
-    name: `Indian Buffets in ${config.label}`,
-    description: `${summaries.length} Indian buffet restaurants in ${config.description}.`,
-    numberOfItems: summaries.length,
-    itemListElement: summaries.slice(0, 50).map((r, i) => ({
-      "@type": "ListItem",
-      position: i + 1,
-      url: `https://www.buffetfindr.com/restaurant/${r.place_id}`,
-      name: r.name,
-    })),
-  };
-
-  const breadcrumbLd = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: "BuffetFindr", item: "https://www.buffetfindr.com" },
-      { "@type": "ListItem", position: 2, name: "All Cities", item: "https://www.buffetfindr.com/buffets" },
-      { "@type": "ListItem", position: 3, name: config.label, item: `https://www.buffetfindr.com/buffets/${region}` },
-    ],
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(itemListLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(breadcrumbLd) }} />
-
       <div className="min-h-dvh bg-[var(--bg)] font-[family-name:var(--font-geist-sans)]">
 
         {/* Header */}
         <header className="sticky top-0 z-10 bg-white/90 backdrop-blur-sm border-b border-[var(--border)] px-4 py-3 flex items-center gap-2.5 text-sm">
-          <Link href="/" className="flex items-center gap-2 text-[var(--muted)] hover:text-[var(--text)] transition-colors">
+          <Link href="/old" className="flex items-center gap-2 text-[var(--muted)] hover:text-[var(--text)] transition-colors">
             <img src="/icon.png" alt="BuffetFindr" className="w-6 h-6 rounded-lg object-cover" />
             <span className="font-semibold">BuffetFindr</span>
           </Link>
@@ -131,9 +93,9 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
           </Link>
           <span className="text-[var(--border)]">/</span>
           <span className="font-semibold text-[var(--text)] truncate">{config.label}</span>
-          <TryBeta look="header" href={`/v2/buffets/${region}`} />
+          <NewSiteLink look="header" href={`/buffets/${region}`} />
         </header>
-        <TryBeta look="strip" href={`/v2/buffets/${region}`} />
+        <NewSiteLink look="strip" href={`/buffets/${region}`} />
 
         <div className="max-w-2xl mx-auto px-4 py-8">
 
@@ -165,7 +127,7 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
 
           {/* Open in map CTA */}
           <Link
-            href={`/?region=${region}`}
+            href={`/old?region=${region}`}
             className="flex items-center justify-between rounded-2xl bg-brand-500 text-white px-5 py-4 mb-6 hover:bg-brand-600 transition-colors group"
           >
             <div>
@@ -196,7 +158,7 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
           )}
 
           {/* Interactive filtered list */}
-          <RegionBuffetList buffets={summaries} region={region} />
+          <RegionBuffetList base="/old" buffets={summaries} region={region} />
 
           {/* Related metros in the same region for SEO internal linking */}
           {relatedRegions.length > 0 && (
@@ -213,7 +175,7 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
                 {relatedRegions.map(k => (
                   <Link
                     key={k}
-                    href={`/buffets/${k}`}
+                    href={`/old/buffets/${k}`}
                     className="rounded-full bg-white border border-[var(--border)] px-3.5 py-1.5 text-xs font-medium text-[var(--text)] hover:border-brand-300 hover:text-brand-600 transition-colors"
                   >
                     {REGION_META[k].label}
@@ -226,7 +188,7 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
           <p className="text-[11px] text-[var(--muted)] text-center mt-8 pb-4">
             Data sourced from Google Places ·{" "}
             <Link href="/buffets" className="underline">All Cities</Link> ·{" "}
-            <Link href="/for-restaurants" className="underline">For restaurants</Link> ·{" "}
+            <Link href="/old/for-restaurants" className="underline">For restaurants</Link> ·{" "}
             <Link href="/privacy" className="underline">Privacy</Link>
           </p>
         </div>

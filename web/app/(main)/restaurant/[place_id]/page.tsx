@@ -3,29 +3,25 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PlacePage } from "@/components/v2/PlacePage";
 import { getMetro, getPlace } from "@/components/v2/data";
-import { CountView, SiteFooter, SiteHeader } from "@/components/v2/ui";
+import { SiteFooter, SiteHeader } from "@/components/v2/ui";
 import { SponsorNudge } from "@/components/v2/SponsorNudge";
 import { distanceMiles } from "@/lib/cluster";
+import { jsonLdHtml } from "@/lib/json-ld";
 import { REGION_META } from "@/lib/region-meta";
 import { regionFor } from "@/lib/regions";
-import { shortLocation } from "@/lib/utils";
+import { restaurantLd, restaurantMetadata } from "@/lib/seo";
 
-export const revalidate = 2592000; // 30 days, like the current restaurant page
+export const revalidate = 2592000; // 30 days (ISR); admin changes and deployments refresh sooner
 export const generateStaticParams = async () => [];
 
 type Props = { params: Promise<{ place_id: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { place_id } = await params;
-  const r = await getPlace(place_id);
-  if (!r) return { title: "Restaurant not found | BuffetFindr" };
-  return {
-    title: `${r.name}, ${shortLocation(r.address ?? "", r.state)}: is the buffet on? | BuffetFindr`,
-    alternates: { canonical: `https://www.buffetfindr.com/restaurant/${place_id}` },
-  };
+  return restaurantMetadata(await getPlace(place_id), place_id);
 }
 
-export default async function V2Restaurant({ params }: Props) {
+export default async function RestaurantPage({ params }: Props) {
   const { place_id } = await params;
   const r = await getPlace(place_id);
   if (!r) notFound();
@@ -38,13 +34,13 @@ export default async function V2Restaurant({ params }: Props) {
     : [];
   return (
     <>
-      <CountView item={{ event: "listing_view", place: place_id }} />
-      <SiteHeader classic={`/restaurant/${place_id}`} />
+      {restaurantLd(r, place_id).map((d, i) => <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(d) }} />)}
+      <SiteHeader classic={`/old/restaurant/${place_id}`} />
       <main className="bf-place-page">
-        {region && <p className="bf-crumb"><Link href={`/v2/buffets/${region}`}>{REGION_META[region].label}</Link></p>}
+        {region && <p className="bf-crumb"><Link href={`/buffets/${region}`}>{REGION_META[region].label}</Link></p>}
         <PlacePage r={r} near={near} region={region} />
       </main>
-      <SiteFooter classic={`/restaurant/${place_id}`} />
+      <SiteFooter classic={`/old/restaurant/${place_id}`} />
       <SponsorNudge />
     </>
   );

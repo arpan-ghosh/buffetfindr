@@ -298,9 +298,9 @@ export function Finder({ metros, trays, total }: { metros: Metro[]; trays: Tray[
           <Brand />
           <nav aria-label="Main" className="bf-nav">
             <button type="button" onClick={() => start({ region: "all" })}>Map of metros</button>
-            <Link href="/v2/for-restaurants">For restaurants</Link>
+            <Link href="/for-restaurants">For restaurants</Link>
             <button type="button" onClick={() => setDialog("suggest")}>Suggest a buffet</button>
-            <a href="/" className="bf-nav-back">Current site</a>
+            <a href="/old" className="bf-nav-back">Old site</a>
           </nav>
           <button type="button" className="bf-icon bf-phone-only" aria-label="Menu" onClick={() => setDialog("menu")}><Menu size={22} aria-hidden="true" /></button>
         </header>
@@ -432,10 +432,10 @@ export function Finder({ metros, trays, total }: { metros: Metro[]; trays: Tray[
               </div>
             </div>
           )}
-          {scope.kind === "metro" && ready && all.length > 0 && <p className="bf-week-link"><Link href={`/v2/buffets/${scope.key}`}>See the whole week in {title} at a glance</Link></p>}
+          {scope.kind === "metro" && ready && all.length > 0 && <p className="bf-week-link"><Link href={`/buffets/${scope.key}`}>See the whole week in {title} at a glance</Link></p>}
         </>
       )}
-      <SiteFooter classic={scope.kind === "metro" ? `/?region=${scope.key}` : "/"} />
+      <SiteFooter classic={scope.kind === "metro" ? `/old?region=${scope.key}` : "/old"} />
     </>
   );
 
@@ -454,9 +454,9 @@ export function Finder({ metros, trays, total }: { metros: Metro[]; trays: Tray[
           </label>
         )}
         <nav aria-label="Main" className="bf-nav">
-          <Link href="/v2/for-restaurants">For restaurants</Link>
+          <Link href="/for-restaurants">For restaurants</Link>
           <button type="button" onClick={() => setDialog("suggest")}>Suggest a buffet</button>
-          <a href={scope.kind === "metro" ? `/?region=${scope.key}` : "/"} className="bf-nav-back">Current site</a>
+          <a href={scope.kind === "metro" ? `/old?region=${scope.key}` : "/old"} className="bf-nav-back">Old site</a>
         </nav>
         {scope.kind !== "all" && (
           <button type="button" className="bf-icon bf-phone-only" aria-label={searching ? "Close search" : "Search this list"} aria-expanded={searching}
@@ -514,7 +514,7 @@ export function Finder({ metros, trays, total }: { metros: Metro[]; trays: Tray[
         </div>
       </Dialog>
       <SuggestForm open={dialog === "suggest"} onClose={() => setDialog("")} region={scope.kind === "metro" ? scope.key : undefined} />
-      <MenuDialog open={dialog === "menu"} onClose={() => setDialog("")} onSuggest={() => setDialog("suggest")} onMap={() => start({ region: "all" })} classic={scope.kind === "metro" ? `/?region=${scope.key}` : "/"} />
+      <MenuDialog open={dialog === "menu"} onClose={() => setDialog("")} onSuggest={() => setDialog("suggest")} onMap={() => start({ region: "all" })} classic={scope.kind === "metro" ? `/old?region=${scope.key}` : "/old"} />
     </div>
   );
 }
@@ -552,15 +552,15 @@ function Closest({ metros, here, onMetro }: { metros: Metro[]; here: LatLng; onM
   return <p>The closest metro we cover is <button type="button" onClick={() => onMetro(best.key)}>{best.label}</button>, about {Math.round(miles)} miles away.</p>;
 }
 
-function MenuDialog({ open, onClose, onSuggest, onMap, classic = "/" }: { open: boolean; onClose: () => void; onSuggest: () => void; onMap: () => void; classic?: string }) {
+function MenuDialog({ open, onClose, onSuggest, onMap, classic = "/old" }: { open: boolean; onClose: () => void; onSuggest: () => void; onMap: () => void; classic?: string }) {
   return (
     <Dialog open={open} onClose={onClose} title="Menu">
       <nav className="bf-menu" aria-label="Menu">
         <button type="button" onClick={onMap}>Map of metros</button>
         <button type="button" onClick={onSuggest}>Suggest a buffet</button>
-        <Link href="/v2/for-restaurants">For restaurants</Link>
+        <Link href="/for-restaurants">For restaurants</Link>
         <Link href="/privacy">Privacy</Link>
-        <a href={classic}>Back to the current site</a>
+        <a href={classic}>Use the old site</a>
       </nav>
     </Dialog>
   );

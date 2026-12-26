@@ -34,9 +34,10 @@ export async function purgeSponsored(): Promise<boolean> {
 export async function purgeRestaurant(placeId: string): Promise<boolean> {
   try {
     revalidatePath(`/restaurant/${placeId}`);
-    revalidatePath("/buffets", "layout");
-    revalidatePath(`/v2/restaurant/${placeId}`);
-    revalidatePath("/v2/buffets", "layout");
+    revalidatePath("/(main)/buffets", "layout"); // metro pages live in the (main) group
+    revalidatePath("/buffets", "layout"); // suburb pages
+    revalidatePath(`/old/restaurant/${placeId}`);
+    revalidatePath("/old/buffets", "layout");
     await purgeTag(RESTAURANTS_TAG);
     return true;
   } catch (err) {

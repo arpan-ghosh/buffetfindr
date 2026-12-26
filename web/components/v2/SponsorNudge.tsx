@@ -23,7 +23,7 @@ export function SponsorNudge({ hidden = false }: { hidden?: boolean }) {
   if (!show || hidden) return null;
   return (
     <aside className="bf-nudge" aria-label="For restaurant owners">
-      <Link href="/v2/for-restaurants#pilot" onClick={close}>Want to be a sponsored restaurant? <b>Click here!</b></Link>
+      <Link href="/for-restaurants#pilot" onClick={close}>Want to be a sponsored restaurant? <b>Click here!</b></Link>
       <button type="button" onClick={close} aria-label="Close"><X size={16} aria-hidden="true" /></button>
     </aside>
   );

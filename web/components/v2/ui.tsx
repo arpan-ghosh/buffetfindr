@@ -3,9 +3,8 @@
 import { useEffect, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { BadgeCheck, CircleHelp, Star } from "lucide-react";
+import { SUPPORT_EMAIL } from "@/lib/contact";
 import { REGION_META } from "@/lib/region-meta";
-import { recordEvent } from "@/lib/record-event";
-import type { EventItem } from "@/lib/site-events";
 import type { RestaurantSummary } from "@/lib/types";
 import { photoUrl } from "@/lib/utils";
 import { DAYS, type Pan } from "./when";
@@ -37,13 +36,6 @@ export function useMedia(query: string): boolean | null {
   );
 }
 
-/** Pages under /v2 aren't recognised by the site-wide counter, so they report themselves. */
-export function CountView({ item }: { item: EventItem }) {
-  const key = JSON.stringify(item);
-  useEffect(() => { recordEvent(JSON.parse(key) as EventItem); }, [key]);
-  return null;
-}
-
 // ── Brand ─────────────────────────────────────────────────────────────────────
 
 /** A steam-table pan, seen from above, with steam coming off it. */
@@ -61,29 +53,31 @@ export function Brand({ onClick }: { onClick?: () => void }) {
   const inner = <><Mark /> <span>BuffetFindr</span></>;
   return onClick
     ? <button type="button" className="bf-brand" onClick={onClick}>{inner}</button>
-    : <Link href="/v2" className="bf-brand">{inner}</Link>;
+    : <Link href="/" className="bf-brand">{inner}</Link>;
 }
 
-export function SiteHeader({ classic = "/", children }: { classic?: string; children?: React.ReactNode }) {
+export function SiteHeader({ classic = "/old", children }: { classic?: string; children?: React.ReactNode }) {
   return (
     <header className="bf-top">
       <Brand />
       {children}
       <nav aria-label="Main" className="bf-nav">
-        <Link href="/v2?region=all">Map of metros</Link>
-        <Link href="/v2/for-restaurants">For restaurants</Link>
-        <a href={classic} className="bf-nav-back">Current site</a>
+        <Link href="/?region=all">Map of metros</Link>
+        <Link href="/for-restaurants">For restaurants</Link>
+        <a href={classic} className="bf-nav-back">Old site</a>
       </nav>
     </header>
   );
 }
 
-export function SiteFooter({ classic = "/" }: { classic?: string }) {
+export function SiteFooter({ classic = "/old" }: { classic?: string }) {
   return (
     <footer className="bf-foot">
-      <p>You’re trying a new design. <a href={classic}>Back to the current site</a></p>
+      <p>Prefer the old design? <a href={classic}>Use the old site</a></p>
       <p>
-        <Link href="/v2/for-restaurants">For restaurants</Link>
+        <Link href="/buffets">All cities</Link>
+        <Link href="/for-restaurants">For restaurants</Link>
+        <a href={`mailto:${SUPPORT_EMAIL}`}>Contact us</a>
         <Link href="/privacy">Privacy</Link>
         <Link href="/blog">Blog</Link>
       </p>
